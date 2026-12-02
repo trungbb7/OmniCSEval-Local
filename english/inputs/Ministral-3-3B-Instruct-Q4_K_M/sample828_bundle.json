@@ -1,0 +1,12 @@
+{
+  "summary": "Customer inquired about the age range for children in Tesco’s parent-child bays. Initially, an agent advised against using these bays for a 30-year-old son/daughter. Later, another agent clarified that there isn’t an official age limit but noted signs indicate '12 and under'. Customer highlighted the lack of clear signage for age restrictions and requested feedback be logged. Agent requested customer’s name, address, and postcode to submit the suggestion. The feedback was recorded for future review.",
+  "summ_sents": [
+    "Customer inquired about the age range for children in Tesco’s parent-child bays",
+    "Initially, an agent advised against using these bays for a 30-year-old son/daughter",
+    "Later, another agent clarified that there isn’t an official age limit but noted signs indicate '12 and under'",
+    "Customer highlighted the lack of clear signage for age restrictions and requested feedback be logged",
+    "Agent requested customer’s name, address, and postcode to submit the suggestion",
+    "The feedback was recorded for future review",
+    ""
+  ]
+}

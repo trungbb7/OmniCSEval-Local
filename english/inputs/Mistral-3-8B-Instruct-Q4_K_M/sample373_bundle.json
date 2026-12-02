@@ -1,0 +1,17 @@
+{
+  "summary": "A patient named Kim (referred to as Tim initially) consults with a doctor about experiencing lower abdominal pain below the belly button for the past two days. The pain is described as a constant, burning sensation that has been gradually worsening. Kim also reports feeling hot and sweaty, slight nausea, and pink-tinged urine without burning or stinging during urination. Bowel movements are normal, though there was recent constipation. Kim is sexually active with one partner and uses the Implanon for contraception. Her last period was two weeks ago. The doctor considers potential causes such as a urinary tract infection (UTI), gastrointestinal issues, or pregnancy. The doctor prescribes a three-day course of Trimethoprim antibiotics to treat a suspected UTI. Kim is advised to take Paracetamol for pain, drink plenty of fluids, and try cranberry juice. She is instructed to return if symptoms worsen or persist, or if she experiences fever, vomiting, or other concerning symptoms. Kim agrees to the plan and will collect the prescription from her pharmacy.",
+  "summ_sents": [
+    "A patient named Kim (referred to as Tim initially) consults with a doctor about experiencing lower abdominal pain below the belly button for the past two days",
+    "The pain is described as a constant, burning sensation that has been gradually worsening",
+    "Kim also reports feeling hot and sweaty, slight nausea, and pink-tinged urine without burning or stinging during urination",
+    "Bowel movements are normal, though there was recent constipation",
+    "Kim is sexually active with one partner and uses the Implanon for contraception",
+    "Her last period was two weeks ago",
+    "The doctor considers potential causes such as a urinary tract infection (UTI), gastrointestinal issues, or pregnancy",
+    "The doctor prescribes a three-day course of Trimethoprim antibiotics to treat a suspected UTI",
+    "Kim is advised to take Paracetamol for pain, drink plenty of fluids, and try cranberry juice",
+    "She is instructed to return if symptoms worsen or persist, or if she experiences fever, vomiting, or other concerning symptoms",
+    "Kim agrees to the plan and will collect the prescription from her pharmacy",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Scott describes a right knee injury sustained during a pickup soccer game three days prior, where he felt a pop while attempting a plank kick. The knee is swollen (though swelling has reduced), painful (currently 6-7/10, down from 4-5/10 with anti-inflammatory use), and has limited functional movement, particularly in terminal extension and flexion. Scott can bear weight but feels instability and limps noticeably. The doctor performs a physical exam, noting significant effusion, mild bruising, and pain on palpation of the medial joint line. Passive range-of-motion tests reveal limited terminal extension (~115°) and flexion (~20-30° loss), along with a positive Lachman test, suggesting an **anterior cruciate ligament (ACL) tear**. The doctor orders an MRI to confirm the diagnosis and plans to prescribe **meloxicam (50mg/day)** for pain/swelling, advising **icing, activity modification, crutch use, and a knee immobilizer**. Scott’s work (desk-based) and jogging routine are temporarily restricted to avoid aggravating the injury. The doctor humorously checks on Scott’s dog, which is unaffected. Scott is scheduled for an MRI, with follow-up pending results.",
+  "summ_sents": [
+    "Scott describes a right knee injury sustained during a pickup soccer game three days prior, where he felt a pop while attempting a plank kick",
+    "The knee is swollen (though swelling has reduced), painful (currently 6-7/10, down from 4-5/10 with anti-inflammatory use), and has limited functional movement, particularly in terminal extension and flexion",
+    "Scott can bear weight but feels instability and limps noticeably",
+    "The doctor performs a physical exam, noting significant effusion, mild bruising, and pain on palpation of the medial joint line",
+    "Passive range-of-motion tests reveal limited terminal extension (~115°) and flexion (~20-30° loss), along with a positive Lachman test, suggesting an **anterior cruciate ligament (ACL) tear**",
+    "The doctor orders an MRI to confirm the diagnosis and plans to prescribe **meloxicam (50mg/day)** for pain/swelling, advising **icing, activity modification, crutch use, and a knee immobilizer**",
+    "Scott’s work (desk-based) and jogging routine are temporarily restricted to avoid aggravating the injury",
+    "The doctor humorously checks on Scott’s dog, which is unaffected",
+    "Scott is scheduled for an MRI, with follow-up pending results",
+    ""
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor Gohil from Babylon initiates a consultation with Sarah Smith, confirming her identity and ensuring she is in a private, quiet space. Sarah reports sudden shortness of breath while watching TV, which began about an hour before the call. She also mentions a cough that started the previous day and notes she had a C-section four weeks prior. Sarah clarifies she is currently with her baby, who is healthy with no cold or cough symptoms. The doctor asks about her medical history, and Sarah mentions she takes Codeine for pain but hasn’t taken it in a week. She also reveals an allergy to Ibuprofen but is unsure of the specific reaction. The doctor measures Sarah’s heart rate over the phone, finding it elevated at 30 beats in 10 seconds. Concerned about potential blood clots (common post-C-section), the doctor advises Sarah to go to the hospital immediately. She prefers to drive herself rather than call an ambulance. The doctor instructs her to avoid taking Codeine temporarily and to bring baby supplies. Sarah confirms she is alone at home, with her partner at work. The doctor reassures her that clots can be treated if detected and advises prompt hospital evaluation. Sarah expresses understanding and agrees to go to the hospital. The conversation concludes with Sarah thanking the doctor and leaving for the hospital.",
+  "summ_sents": [
+    "Doctor Gohil from Babylon initiates a consultation with Sarah Smith, confirming her identity and ensuring she is in a private, quiet space",
+    "Sarah reports sudden shortness of breath while watching TV, which began about an hour before the call",
+    "She also mentions a cough that started the previous day and notes she had a C-section four weeks prior",
+    "Sarah clarifies she is currently with her baby, who is healthy with no cold or cough symptoms",
+    "The doctor asks about her medical history, and Sarah mentions she takes Codeine for pain but hasn’t taken it in a week",
+    "She also reveals an allergy to Ibuprofen but is unsure of the specific reaction",
+    "The doctor measures Sarah’s heart rate over the phone, finding it elevated at 30 beats in 10 seconds",
+    "Concerned about potential blood clots (common post-C-section), the doctor advises Sarah to go to the hospital immediately",
+    "She prefers to drive herself rather than call an ambulance",
+    "The doctor instructs her to avoid taking Codeine temporarily and to bring baby supplies",
+    "Sarah confirms she is alone at home, with her partner at work",
+    "The doctor reassures her that clots can be treated if detected and advises prompt hospital evaluation",
+    "Sarah expresses understanding and agrees to go to the hospital",
+    "The conversation concludes with Sarah thanking the doctor and leaving for the hospital",
+    ""
+  ]
+}

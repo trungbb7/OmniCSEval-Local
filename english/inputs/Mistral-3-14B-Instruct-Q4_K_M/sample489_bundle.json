@@ -1,0 +1,18 @@
+{
+  "summary": "The team holds a kickoff meeting to design a new remote control. The Project Manager welcomes everyone and outlines the goal: creating an original, trendy, and user-friendly remote control to outperform competitors. The design process is divided into three phases: functional design (identifying user needs and technical functions), conceptual design (specifying components, user interface trends), and desired design (implementing and detailing choices). To spark creativity, each team member draws their favorite animal on a whiteboard. The User Interface Designer draws an abstract orangutan, the Marketing team member draws a cat named Caramel, and the Industrial Designer mentions being short on cables. The Project Manager attempts to draw a cow but it ends up looking like a donkey or bong. The team discusses financial objectives: a production cost under €12.50 and a selling price of twice that, aiming for a €50 million profit. They debate whether the remote control should be single-device or multi-device, deciding it should be multi-device if sold alone. Key design requirements include minimal buttons, fitting comfortably in the hand, being shock-resistant, and waterproof. The Industrial Designer suggests a whistle-tracking feature to locate lost remotes, which the team finds original but potentially costly. The Project Manager assigns tasks for the next meeting: the Industrial Designer will research feasibility of features, the User Interface Designer will focus on button layout and lighting, and the Marketing Expert will identify essential user requirements. The next meeting is scheduled for thirty minutes later.",
+  "summ_sents": [
+    "The team holds a kickoff meeting to design a new remote control",
+    "The Project Manager welcomes everyone and outlines the goal: creating an original, trendy, and user-friendly remote control to outperform competitors",
+    "The design process is divided into three phases: functional design (identifying user needs and technical functions), conceptual design (specifying components, user interface trends), and desired design (implementing and detailing choices)",
+    "To spark creativity, each team member draws their favorite animal on a whiteboard",
+    "The User Interface Designer draws an abstract orangutan, the Marketing team member draws a cat named Caramel, and the Industrial Designer mentions being short on cables",
+    "The Project Manager attempts to draw a cow but it ends up looking like a donkey or bong",
+    "The team discusses financial objectives: a production cost under €12.50 and a selling price of twice that, aiming for a €50 million profit",
+    "They debate whether the remote control should be single-device or multi-device, deciding it should be multi-device if sold alone",
+    "Key design requirements include minimal buttons, fitting comfortably in the hand, being shock-resistant, and waterproof",
+    "The Industrial Designer suggests a whistle-tracking feature to locate lost remotes, which the team finds original but potentially costly",
+    "The Project Manager assigns tasks for the next meeting: the Industrial Designer will research feasibility of features, the User Interface Designer will focus on button layout and lighting, and the Marketing Expert will identify essential user requirements",
+    "The next meeting is scheduled for thirty minutes later",
+    ""
+  ]
+}

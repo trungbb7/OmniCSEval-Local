@@ -1,0 +1,12 @@
+{
+  "summary": "During the meeting, the **Project Manager** outlines the agenda for discussing remote control concepts, focusing on components, materials, user interface, and marketing trends. The **Industrial Designer** initially opts for a whiteboard presentation instead of PowerPoint, detailing the internal structure of remote controls, including components like the printed circuit board (PCB), transistors, LEDs, and chips. Key power sources discussed include batteries (standard cells, dynamos), kinetic energy (wind-up or hand dynamo), and solar cells. The team decides against wind-up remotes due to their unsexy design and kinetic energy remotes due to impracticality (requiring constant tapping). Material options are narrowed down to rubber, plastic, wood, and titanium, with wood being discarded due to bulkiness and practicality concerns. The **User Interface Designer** emphasizes the need for a minimalist, user-friendly interface with a focus on ergonomics and accessibility. Trends highlight a preference for **LCD displays with spinning wheels**, voice recognition, and a ",
+  "summ_sents": [
+    "During the meeting, the **Project Manager** outlines the agenda for discussing remote control concepts, focusing on components, materials, user interface, and marketing trends",
+    "The **Industrial Designer** initially opts for a whiteboard presentation instead of PowerPoint, detailing the internal structure of remote controls, including components like the printed circuit board (PCB), transistors, LEDs, and chips",
+    "Key power sources discussed include batteries (standard cells, dynamos), kinetic energy (wind-up or hand dynamo), and solar cells",
+    "The team decides against wind-up remotes due to their unsexy design and kinetic energy remotes due to impracticality (requiring constant tapping)",
+    "Material options are narrowed down to rubber, plastic, wood, and titanium, with wood being discarded due to bulkiness and practicality concerns",
+    "The **User Interface Designer** emphasizes the need for a minimalist, user-friendly interface with a focus on ergonomics and accessibility",
+    "Trends highlight a preference for **LCD displays with spinning wheels**, voice recognition, and a"
+  ]
+}

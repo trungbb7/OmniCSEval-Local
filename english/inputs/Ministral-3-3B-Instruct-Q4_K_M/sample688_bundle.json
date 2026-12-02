@@ -1,0 +1,22 @@
+{
+  "summary": "April, a 50-year-old patient with type 2 diabetes and high blood pressure (managed with Metformin and Lisinopril), presents with persistent symptoms including a dry, continuous cough that disrupts sleep. a runny nose. general lethargy. mild shivering (possibly indicating low-grade fever). occasional muscle pain. and a brief episode of diarrhea that resolved.. Her symptoms began around five to six days prior.. Key details include no sore throat, ear issues, chest pain, or labored breathing.. She reports feeling generally tired but denies nausea, vomiting, or urinary issues.. Her medical history includes her father’s type 2 diabetes.. April works as an IT developer and has recently cut down on alcohol (wine, ~2-3 glasses per night).. The doctor concludes her symptoms are likely due to a viral illness.. Recommendations include rest, hydration, and Paracetamol for symptom relief.. She should monitor her condition and return if symptoms persist beyond three days.. The doctor advises taking a day or two off work if coughing remains.. Antibiotics may be considered if fever or worsening cough persists..",
+  "summ_sents": [
+    "April, a 50-year-old patient with type 2 diabetes and high blood pressure (managed with Metformin and Lisinopril), presents with persistent symptoms including a dry, continuous cough that disrupts sleep",
+    "a runny nose",
+    "general lethargy",
+    "mild shivering (possibly indicating low-grade fever)",
+    "occasional muscle pain",
+    "and a brief episode of diarrhea that resolved",
+    ". Her symptoms began around five to six days prior",
+    ". Key details include no sore throat, ear issues, chest pain, or labored breathing",
+    ". She reports feeling generally tired but denies nausea, vomiting, or urinary issues",
+    ". Her medical history includes her father’s type 2 diabetes",
+    ". April works as an IT developer and has recently cut down on alcohol (wine, ~2-3 glasses per night)",
+    ". The doctor concludes her symptoms are likely due to a viral illness",
+    ". Recommendations include rest, hydration, and Paracetamol for symptom relief",
+    ". She should monitor her condition and return if symptoms persist beyond three days",
+    ". The doctor advises taking a day or two off work if coughing remains",
+    ". Antibiotics may be considered if fever or worsening cough persists",
+    "."
+  ]
+}

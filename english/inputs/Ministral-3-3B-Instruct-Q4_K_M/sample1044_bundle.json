@@ -1,0 +1,17 @@
+{
+  "summary": "Patient Joe Bloggs (born June 7th, 1974, now 54) reports experiencing sudden chest discomfort—pressure rather than pain—of about seven out of ten intensity, described as if someone were sitting on his chest. Ongoing for a couple of hours after gardening, radiating slightly to his left shoulder and arm. Accompanied by shortness of breath, light-headedness, calf pain, and leg swelling. Previously noted high cholesterol and hypertension, though no current medication. Shortness of breath worsened with stair climbing and uphill walking. No nausea, vomiting, swallowing issues, or bowel problems. Doctor advises calling an ambulance immediately due to potential cardiac concern. Ambulance will monitor heart and breathing. Patient instructed to stay calm, hydrate, and avoid medication. Consultant will assess promptly upon arrival. Doctor schedules a follow-up appointment once recovered.",
+  "summ_sents": [
+    "Patient Joe Bloggs (born June 7th, 1974, now 54) reports experiencing sudden chest discomfort—pressure rather than pain—of about seven out of ten intensity, described as if someone were sitting on his chest",
+    "Ongoing for a couple of hours after gardening, radiating slightly to his left shoulder and arm",
+    "Accompanied by shortness of breath, light-headedness, calf pain, and leg swelling",
+    "Previously noted high cholesterol and hypertension, though no current medication",
+    "Shortness of breath worsened with stair climbing and uphill walking",
+    "No nausea, vomiting, swallowing issues, or bowel problems",
+    "Doctor advises calling an ambulance immediately due to potential cardiac concern",
+    "Ambulance will monitor heart and breathing",
+    "Patient instructed to stay calm, hydrate, and avoid medication",
+    "Consultant will assess promptly upon arrival",
+    "Doctor schedules a follow-up appointment once recovered",
+    ""
+  ]
+}

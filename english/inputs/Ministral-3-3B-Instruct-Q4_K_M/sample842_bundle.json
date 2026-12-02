@@ -1,0 +1,27 @@
+{
+  "summary": "Mr. Allen, a 46-year-old patient with a history of GERD, anxiety, and depression, presents with chronic abdominal pain, constipation, and occasional diarrhea for the past two years. His symptoms have worsened recently, particularly with constipation and diarrhea. He had an abdominal CT on 1/23/2020, which was normal. His symptoms include intermittent mid-abdominal pain, mostly relieved by bowel movements. He experiences constipation (3–4 bowel movements per week, hard stools) and occasional explosive diarrhea triggered by certain foods (e.g., creamy pasta). He has no blood in stool, no nausea/vomiting, or heartburn. His weight is stable but he wants to lose ~25 lbs. He has no family history of GI cancer or liver disease. No prior abdominal surgeries or colonoscopies. His sister has IBS. His medications include Crestor (for cholesterol) and Olmesartan (for blood pressure). He occasionally takes Tylenol for pain and consumes light alcohol (2 beers per weekend). Physical exam reveals normal bowel sounds, localized tenderness in the left mid-abdominal area, increased stool burden in the colon, and slight hepatomegaly (enlarged liver). Elevated liver enzymes (ALT and AST) were noted on recent blood work. Doctor recommends follow-up labs to recheck liver enzymes. Suggests fiber supplement for constipation. Discusses potential liver causes (e.g., medication toxicity, fatty liver, hepatitis). Recommends an ultrasound of the liver. Suggests discussing Crestor alternative with his primary care. Plans to schedule a follow-up in four weeks. Advises avoiding alcohol, increasing water intake, and monitoring trigger foods.",
+  "summ_sents": [
+    "Mr. Allen, a 46-year-old patient with a history of GERD, anxiety, and depression, presents with chronic abdominal pain, constipation, and occasional diarrhea for the past two years",
+    "His symptoms have worsened recently, particularly with constipation and diarrhea",
+    "He had an abdominal CT on 1/23/2020, which was normal",
+    "His symptoms include intermittent mid-abdominal pain, mostly relieved by bowel movements",
+    "He experiences constipation (3–4 bowel movements per week, hard stools) and occasional explosive diarrhea triggered by certain foods (e.g., creamy pasta)",
+    "He has no blood in stool, no nausea/vomiting, or heartburn",
+    "His weight is stable but he wants to lose ~25 lbs",
+    "He has no family history of GI cancer or liver disease",
+    "No prior abdominal surgeries or colonoscopies",
+    "His sister has IBS",
+    "His medications include Crestor (for cholesterol) and Olmesartan (for blood pressure)",
+    "He occasionally takes Tylenol for pain and consumes light alcohol (2 beers per weekend)",
+    "Physical exam reveals normal bowel sounds, localized tenderness in the left mid-abdominal area, increased stool burden in the colon, and slight hepatomegaly (enlarged liver)",
+    "Elevated liver enzymes (ALT and AST) were noted on recent blood work",
+    "Doctor recommends follow-up labs to recheck liver enzymes",
+    "Suggests fiber supplement for constipation",
+    "Discusses potential liver causes (e.g., medication toxicity, fatty liver, hepatitis)",
+    "Recommends an ultrasound of the liver",
+    "Suggests discussing Crestor alternative with his primary care",
+    "Plans to schedule a follow-up in four weeks",
+    "Advises avoiding alcohol, increasing water intake, and monitoring trigger foods",
+    ""
+  ]
+}

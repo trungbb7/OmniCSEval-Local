@@ -1,0 +1,12 @@
+{
+  "summary": "A fourteen-year-old patient visits the doctor with his grandmother complaining of knee pain for about a month. The patient recalls a basketball injury on December 22, 2007, where his knee popped upon landing. After initial treatment with a splint at another clinic and an X-ray at Children’s Hospital, the doctor diagnoses a **tibial tubercle avulsion fracture with patella alta**. The grandmother asks for clarification, and the doctor explains it as a broken leg requiring surgery (O R I F) to reattach the bone with hardware. The grandmother inquires about risks, including infection (historically <1%), anesthesia, hardware removal, bleeding, sensation changes, hardware failure, rehab, and extensor mechanism tension. Assured by the doctor’s experience, the grandmother agrees to proceed with surgery after consulting the patient’s father.",
+  "summ_sents": [
+    "A fourteen-year-old patient visits the doctor with his grandmother complaining of knee pain for about a month",
+    "The patient recalls a basketball injury on December 22, 2007, where his knee popped upon landing",
+    "After initial treatment with a splint at another clinic and an X-ray at Children’s Hospital, the doctor diagnoses a **tibial tubercle avulsion fracture with patella alta**",
+    "The grandmother asks for clarification, and the doctor explains it as a broken leg requiring surgery (O R I F) to reattach the bone with hardware",
+    "The grandmother inquires about risks, including infection (historically <1%), anesthesia, hardware removal, bleeding, sensation changes, hardware failure, rehab, and extensor mechanism tension",
+    "Assured by the doctor’s experience, the grandmother agrees to proceed with surgery after consulting the patient’s father",
+    ""
+  ]
+}

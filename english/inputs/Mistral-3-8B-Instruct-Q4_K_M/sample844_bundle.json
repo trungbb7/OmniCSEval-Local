@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor conducts a thorough examination and asks the patient a series of questions regarding their health. The patient reports no fever, chills, sweating, abnormal weight changes, chest pain, shortness of breath, palpitations, numbness, tingling, fainting, double or blurred vision, hearing issues, allergies, sneezing, indigestion, heartburn, blood in stool, diarrhea, vomiting, frequent thirst, or unusual urine frequency or stream. The urine test shows no pus cells or blood. The patient denies wheezing, mood swings, depression, anxiety, joint pain, heat/cold intolerance, difficulty swallowing, easy bleeding (except for bleeding that stops normally), or abnormal skin lesions. The doctor notes no pedal edema, lesions, or abnormal lymph nodes.",
+  "summ_sents": [
+    "The doctor conducts a thorough examination and asks the patient a series of questions regarding their health",
+    "The patient reports no fever, chills, sweating, abnormal weight changes, chest pain, shortness of breath, palpitations, numbness, tingling, fainting, double or blurred vision, hearing issues, allergies, sneezing, indigestion, heartburn, blood in stool, diarrhea, vomiting, frequent thirst, or unusual urine frequency or stream",
+    "The urine test shows no pus cells or blood",
+    "The patient denies wheezing, mood swings, depression, anxiety, joint pain, heat/cold intolerance, difficulty swallowing, easy bleeding (except for bleeding that stops normally), or abnormal skin lesions",
+    "The doctor notes no pedal edema, lesions, or abnormal lymph nodes",
+    ""
+  ]
+}

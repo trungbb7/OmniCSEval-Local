@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about booking **Kirkwood House** in Cambridge, and the assistant provides its address (172 Chesterton Road), phone number (01223306283), and postcode (CB41DA). The user declines the booking offer. User requests train details from Cambridge to London Liverpool Street by 18:00 on Monday. Assistant suggests **Train TR3602** (departs 15:59, arrives 17:27). User confirms booking for 8 people, with a total fee of **£132.80** payable at the station and reference number **JGX91DYB**. Conversation concludes with polite farewells.",
+  "summ_sents": [
+    "User inquires about booking **Kirkwood House** in Cambridge, and the assistant provides its address (172 Chesterton Road), phone number (01223306283), and postcode (CB41DA)",
+    "The user declines the booking offer",
+    "User requests train details from Cambridge to London Liverpool Street by 18:00 on Monday",
+    "Assistant suggests **Train TR3602** (departs 15:59, arrives 17:27)",
+    "User confirms booking for 8 people, with a total fee of **£132.80** payable at the station and reference number **JGX91DYB**",
+    "Conversation concludes with polite farewells",
+    ""
+  ]
+}

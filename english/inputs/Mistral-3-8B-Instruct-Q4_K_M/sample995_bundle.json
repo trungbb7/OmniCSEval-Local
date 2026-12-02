@@ -1,0 +1,15 @@
+{
+  "summary": "A doctor consults with an 80-year-old patient suffering from dementia and his son regarding the patient’s sudden severe stomach pain. The patient occasionally forgets things but is generally aware of his name and family members. The son mentions the patient’s fluctuating condition, with episodes of forgetfulness and normalcy. The patient lives in a cozy board and care facility. The patient presents with a CT scan report indicating a dilated bladder with thick walls (suggesting outlet obstruction), bilateral hydronephrosis, and hydroureter. The patient has received IV fluids and antibiotics in the emergency room. The patient previously experienced fever, difficulty and painful urination, frequent restroom visits, and urinary accidents. The son confirms nausea and vomiting symptoms are uncertain but notes the patient’s distress during urination. The doctor thanks the son for providing the patient’s medical history for effective treatment.",
+  "summ_sents": [
+    "A doctor consults with an 80-year-old patient suffering from dementia and his son regarding the patient’s sudden severe stomach pain",
+    "The patient occasionally forgets things but is generally aware of his name and family members",
+    "The son mentions the patient’s fluctuating condition, with episodes of forgetfulness and normalcy",
+    "The patient lives in a cozy board and care facility",
+    "The patient presents with a CT scan report indicating a dilated bladder with thick walls (suggesting outlet obstruction), bilateral hydronephrosis, and hydroureter",
+    "The patient has received IV fluids and antibiotics in the emergency room",
+    "The patient previously experienced fever, difficulty and painful urination, frequent restroom visits, and urinary accidents",
+    "The son confirms nausea and vomiting symptoms are uncertain but notes the patient’s distress during urination",
+    "The doctor thanks the son for providing the patient’s medical history for effective treatment",
+    ""
+  ]
+}

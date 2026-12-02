@@ -1,0 +1,13 @@
+{
+  "summary": "The patient, a woman with a history of gestational diabetes, presents with urgent symptoms including general dizziness, vertigo, and lightheadedness. She also experiences intermittent headaches, neck pain, muscle aches, and a new rash on her right calf. The rash appears to be accompanied by new bruises. She reports occasional tightness in her chest, nausea without vomiting, and discomfort/tenderness in her left shoulder. Her blood sugar, measured after lunch, was 155. The doctor inquires about fever, chills, and diarrhea, which the patient denies. The conversation highlights concerns about potential blood sugar fluctuations and other underlying conditions.",
+  "summ_sents": [
+    "The patient, a woman with a history of gestational diabetes, presents with urgent symptoms including general dizziness, vertigo, and lightheadedness",
+    "She also experiences intermittent headaches, neck pain, muscle aches, and a new rash on her right calf",
+    "The rash appears to be accompanied by new bruises",
+    "She reports occasional tightness in her chest, nausea without vomiting, and discomfort/tenderness in her left shoulder",
+    "Her blood sugar, measured after lunch, was 155",
+    "The doctor inquires about fever, chills, and diarrhea, which the patient denies",
+    "The conversation highlights concerns about potential blood sugar fluctuations and other underlying conditions",
+    ""
+  ]
+}

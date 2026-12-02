@@ -1,0 +1,11 @@
+{
+  "summary": "A 62-year-old patient visits the doctor complaining of persistent shoulder pain. The doctor reviews her MRI and confirms a **re-tear of the rotator cuff**. The patient asks about surgery, and the doctor confirms it’s necessary. The doctor explains the **low infection risk (<1%)** and use of antibiotics. The patient, reassured about being asleep during the procedure, agrees to surgery to resume playing tennis.",
+  "summ_sents": [
+    "A 62-year-old patient visits the doctor complaining of persistent shoulder pain",
+    "The doctor reviews her MRI and confirms a **re-tear of the rotator cuff**",
+    "The patient asks about surgery, and the doctor confirms it’s necessary",
+    "The doctor explains the **low infection risk (<1%)** and use of antibiotics",
+    "The patient, reassured about being asleep during the procedure, agrees to surgery to resume playing tennis",
+    ""
+  ]
+}

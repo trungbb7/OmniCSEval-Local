@@ -1,0 +1,19 @@
+{
+  "summary": "A patient consults Doctor Jacob via Babylon regarding a worsening skin condition. The patient describes experiencing red, sore, itchy, and dry skin across their chest, hands, arms, and particularly the insides of their elbows. The patient mentions cracks in the affected areas but no weeping or thickened skin. They have a history of eczema, usually managed with Diprobase cream and Dermal shower products. The patient has previously used over-the-counter Hydrocortisone steroids, which have not helped. No antihistamines have been used, though the patient tried over-the-counter options without success. The patient has asthma, controlled with a blue inhaler used occasionally during flare-ups. No allergies to medications are reported, but the patient’s mother has hypothyroidism and migraines. Doctor Jacob prescribes Fexofenadine (antihistamine) and a stronger steroid cream (Betnovate) for twice-daily use over the next two weeks. The patient is advised to continue using their current emollients (Diprobase and Dermal). The prescription will be sent to Boots pharmacy. The patient is instructed to follow up if symptoms worsen or if adverse reactions occur. The consultation concludes with the patient expressing gratitude and the doctor wishing them well.",
+  "summ_sents": [
+    "A patient consults Doctor Jacob via Babylon regarding a worsening skin condition",
+    "The patient describes experiencing red, sore, itchy, and dry skin across their chest, hands, arms, and particularly the insides of their elbows",
+    "The patient mentions cracks in the affected areas but no weeping or thickened skin",
+    "They have a history of eczema, usually managed with Diprobase cream and Dermal shower products",
+    "The patient has previously used over-the-counter Hydrocortisone steroids, which have not helped",
+    "No antihistamines have been used, though the patient tried over-the-counter options without success",
+    "The patient has asthma, controlled with a blue inhaler used occasionally during flare-ups",
+    "No allergies to medications are reported, but the patient’s mother has hypothyroidism and migraines",
+    "Doctor Jacob prescribes Fexofenadine (antihistamine) and a stronger steroid cream (Betnovate) for twice-daily use over the next two weeks",
+    "The patient is advised to continue using their current emollients (Diprobase and Dermal)",
+    "The prescription will be sent to Boots pharmacy",
+    "The patient is instructed to follow up if symptoms worsen or if adverse reactions occur",
+    "The consultation concludes with the patient expressing gratitude and the doctor wishing them well",
+    ""
+  ]
+}

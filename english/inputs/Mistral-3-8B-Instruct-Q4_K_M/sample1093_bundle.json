@@ -1,0 +1,14 @@
+{
+  "summary": "During the appointment, the patient reports significant pain in both knees, with the left knee being more affected. The pain limits their walking to about half a mile per day and requires taking stairs one at a time. The patient confirms a diagnosis of degenerative joint disease (arthritis) in both knees. They had arthroscopic surgeries on both knees in the early 1990s. The patient has managed the pain with anti-inflammatories, injections, and narcotics prescribed by Doctor X. The doctor suggests a left knee replacement as the next step. The patient mentions a history of multiple back surgeries, including spinal decompression and epidural steroid injections, due to spinal stenosis. The doctor inquires about other medical conditions but no further details are provided.",
+  "summ_sents": [
+    "During the appointment, the patient reports significant pain in both knees, with the left knee being more affected",
+    "The pain limits their walking to about half a mile per day and requires taking stairs one at a time",
+    "The patient confirms a diagnosis of degenerative joint disease (arthritis) in both knees",
+    "They had arthroscopic surgeries on both knees in the early 1990s",
+    "The patient has managed the pain with anti-inflammatories, injections, and narcotics prescribed by Doctor X",
+    "The doctor suggests a left knee replacement as the next step",
+    "The patient mentions a history of multiple back surgeries, including spinal decompression and epidural steroid injections, due to spinal stenosis",
+    "The doctor inquires about other medical conditions but no further details are provided",
+    ""
+  ]
+}

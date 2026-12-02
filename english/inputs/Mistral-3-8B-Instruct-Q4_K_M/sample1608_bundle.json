@@ -1,0 +1,12 @@
+{
+  "summary": "A customer with a Microsoft Family setup on Windows 10 reports that their two child accounts, despite being granted permission multiple times to access specific websites, still require parental approval each time. The issue persists even after authorizing the websites through the parent accounts. The customer confirms this happens for both children and affects various data-heavy websites. The problem began after setting up Microsoft Family, as websites were previously accessible without restrictions. The Microsoft agent suggests reviewing and adjusting the child account limits using provided steps. The agent also inquires if the customer tried accessing the websites using a different web browser. The conversation ends without confirmation if the issue was resolved",
+  "summ_sents": [
+    "A customer with a Microsoft Family setup on Windows 10 reports that their two child accounts, despite being granted permission multiple times to access specific websites, still require parental approval each time",
+    "The issue persists even after authorizing the websites through the parent accounts",
+    "The customer confirms this happens for both children and affects various data-heavy websites",
+    "The problem began after setting up Microsoft Family, as websites were previously accessible without restrictions",
+    "The Microsoft agent suggests reviewing and adjusting the child account limits using provided steps",
+    "The agent also inquires if the customer tried accessing the websites using a different web browser",
+    "The conversation ends without confirmation if the issue was resolved"
+  ]
+}

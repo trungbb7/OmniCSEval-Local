@@ -1,0 +1,15 @@
+{
+  "summary": "A customer (@696781) initially requests assistance to correct their name spelling for an upcoming international flight, as they submitted a web form with a passport copy attachment but received no response. The AirAsia support agent (@AirAsiaSupport) instructs them to submit a screenshot of the passport copy for verification. The customer mentions their new passport was issued recently and matches their birth certificate and ID, asking if they can correct the name without the passport using other identification. The agent (@AirAsiaSupport) clarifies that a passport is mandatory for international flights and cannot be processed without it. The customer agrees to wait for the passport’s issuance. The agent repeatedly requests the passport copy via DM for verification. The customer confirms they sent the passport copy via DM and requests a response. The agent (@AirAsiaSupport) assures the customer that a response was sent via DM. The customer reiterates their request for a response and asks if the name and birth year correction on the ticket has been approved by management, while also checking their DM.",
+  "summ_sents": [
+    "A customer (@696781) initially requests assistance to correct their name spelling for an upcoming international flight, as they submitted a web form with a passport copy attachment but received no response",
+    "The AirAsia support agent (@AirAsiaSupport) instructs them to submit a screenshot of the passport copy for verification",
+    "The customer mentions their new passport was issued recently and matches their birth certificate and ID, asking if they can correct the name without the passport using other identification",
+    "The agent (@AirAsiaSupport) clarifies that a passport is mandatory for international flights and cannot be processed without it",
+    "The customer agrees to wait for the passport’s issuance",
+    "The agent repeatedly requests the passport copy via DM for verification",
+    "The customer confirms they sent the passport copy via DM and requests a response",
+    "The agent (@AirAsiaSupport) assures the customer that a response was sent via DM",
+    "The customer reiterates their request for a response and asks if the name and birth year correction on the ticket has been approved by management, while also checking their DM",
+    ""
+  ]
+}

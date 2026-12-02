@@ -1,0 +1,14 @@
+{
+  "summary": "A patient, a 66-year-old woman, presents to the emergency department reporting severe palpitations and weakness, describing a sensation that her heart will explode. The doctor notes her blood pressure at 195/83 mmHg and heart rate at 121 beats per minute. IV Metoprolol is administered to lower her heart rate. The patient admits to stopping her medications for several months, along with heavy alcohol consumption (about four to five glasses of wine daily) and smoking. The doctor confirms her blood pressure is high due to medication non-adherence and advises reducing alcohol intake. After treatment, her heart rate decreases to 70 beats per minute, and her blood pressure stabilizes. The patient attributes her symptoms partly to alcohol withdrawal. The doctor prescribes 5 mg of Metoprolol and emphasizes the need to cut down on alcohol.",
+  "summ_sents": [
+    "A patient, a 66-year-old woman, presents to the emergency department reporting severe palpitations and weakness, describing a sensation that her heart will explode",
+    "The doctor notes her blood pressure at 195/83 mmHg and heart rate at 121 beats per minute",
+    "IV Metoprolol is administered to lower her heart rate",
+    "The patient admits to stopping her medications for several months, along with heavy alcohol consumption (about four to five glasses of wine daily) and smoking",
+    "The doctor confirms her blood pressure is high due to medication non-adherence and advises reducing alcohol intake",
+    "After treatment, her heart rate decreases to 70 beats per minute, and her blood pressure stabilizes",
+    "The patient attributes her symptoms partly to alcohol withdrawal",
+    "The doctor prescribes 5 mg of Metoprolol and emphasizes the need to cut down on alcohol",
+    ""
+  ]
+}

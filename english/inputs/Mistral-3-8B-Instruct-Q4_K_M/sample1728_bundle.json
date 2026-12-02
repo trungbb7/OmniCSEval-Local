@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# describes a car crash where they hit a fence pole at around forty-five miles per hour due to gravel on the road, causing them to slide out. They mention being lucky to survive and having a cut that is bleeding. #Person2# suggests riding #Person1# on their bike to the hospital. #Person1# insists on tightening a tourniquet to stop the bleeding and wrapping the cut with bandages before attempting to walk. #Person2# helps apply the tourniquet and bandages while #Person1# directs them on the pressure. #Person1# expresses hope that they can walk to the hospital.",
+  "summ_sents": [
+    "#Person1# describes a car crash where they hit a fence pole at around forty-five miles per hour due to gravel on the road, causing them to slide out",
+    "They mention being lucky to survive and having a cut that is bleeding",
+    "#Person2# suggests riding #Person1# on their bike to the hospital",
+    "#Person1# insists on tightening a tourniquet to stop the bleeding and wrapping the cut with bandages before attempting to walk",
+    "#Person2# helps apply the tourniquet and bandages while #Person1# directs them on the pressure",
+    "#Person1# expresses hope that they can walk to the hospital",
+    ""
+  ]
+}

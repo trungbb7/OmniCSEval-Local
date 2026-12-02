@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor discusses a patient’s previous quad-riding accident on October 10, 2007, where he suffered a **fracture-dislocation of the left elbow** (treated with **ORIF**) and a **fracture of the right glenoid neck**. The patient is a **10-year-old right-handed boy** who has been undergoing **physical therapy (PT)** and using a **Dynasplint** due to stiffness. The doctor confirms the right glenoid fracture healed well but plans a **second surgery** to remove the left elbow hardware, aiming to reduce irritation during elbow extension. Risks mentioned include **infection (<1% risk, mitigated by antibiotics)**, bleeding, altered sensation/motion, hardware removal failure, persistent pain, and postoperative stiffness. The family agrees to proceed, with the patient’s father emphasizing the importance of allowing the boy to play sports with friends. The procedure will be done under **anesthesia**, ensuring the patient feels no pain. The doctor notes that while surgery may help, **pain relief isn’t guaranteed**.",
+  "summ_sents": [
+    "The doctor discusses a patient’s previous quad-riding accident on October 10, 2007, where he suffered a **fracture-dislocation of the left elbow** (treated with **ORIF**) and a **fracture of the right glenoid neck**",
+    "The patient is a **10-year-old right-handed boy** who has been undergoing **physical therapy (PT)** and using a **Dynasplint** due to stiffness",
+    "The doctor confirms the right glenoid fracture healed well but plans a **second surgery** to remove the left elbow hardware, aiming to reduce irritation during elbow extension",
+    "Risks mentioned include **infection (<1% risk, mitigated by antibiotics)**, bleeding, altered sensation/motion, hardware removal failure, persistent pain, and postoperative stiffness",
+    "The family agrees to proceed, with the patient’s father emphasizing the importance of allowing the boy to play sports with friends",
+    "The procedure will be done under **anesthesia**, ensuring the patient feels no pain",
+    "The doctor notes that while surgery may help, **pain relief isn’t guaranteed**",
+    ""
+  ]
+}

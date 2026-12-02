@@ -1,0 +1,24 @@
+{
+  "summary": "PhD students and Professor B hold a research meeting to discuss updates and progress on various projects. PhD F takes the lead to run the meeting. PhD C reports that their Eurospeech paper on the Aurora system was accepted and will be presented in Aalborg, Denmark, in September. They discuss online normalization techniques, including experiments with different time constants and separate means for silence and speech. PhD C mentions issues with C-zero and C-one coefficients and the challenges in improving recognition rates. Professor B suggests analyzing error types more closely to understand trade-offs. PhD C shares results from adding white noise to smooth MFCC trajectories, which did not significantly improve performance but made features more consistent. PhD D discusses Wiener filtering implementation issues and plans to use Carlos’s filters for better performance. Grad A talks about preparing for qualifying exams and plans to conduct experiments to evaluate the effectiveness of voicing information in speech recognition. Grad G reports progress on phase normalization, initially encountering bugs but achieving intelligible speech with log magnitude mean subtraction. Grad G also discusses plans to implement mean subtraction in the SmartKom far-mike system and queries about training time for Broadcast News nets. Professor B explains that training time can be reduced by scaling down the network and data. PhD E presents work on Vectorial Taylor Series (VTS) for noise removal, explaining the mathematical approach and its limitations. PhD E notes that VTS alone does not improve results significantly but performs better when combined with VAD. Professor B suggests standardizing noise estimation methods and exploring more complex noise models. The group discusses the use of first-order Taylor series approximations and the potential benefits of higher-order terms. PhD F concludes the meeting by asking for digit readings from those who have them. PhD D begins reading digits.",
+  "summ_sents": [
+    "PhD students and Professor B hold a research meeting to discuss updates and progress on various projects",
+    "PhD F takes the lead to run the meeting",
+    "PhD C reports that their Eurospeech paper on the Aurora system was accepted and will be presented in Aalborg, Denmark, in September",
+    "They discuss online normalization techniques, including experiments with different time constants and separate means for silence and speech",
+    "PhD C mentions issues with C-zero and C-one coefficients and the challenges in improving recognition rates",
+    "Professor B suggests analyzing error types more closely to understand trade-offs",
+    "PhD C shares results from adding white noise to smooth MFCC trajectories, which did not significantly improve performance but made features more consistent",
+    "PhD D discusses Wiener filtering implementation issues and plans to use Carlos’s filters for better performance",
+    "Grad A talks about preparing for qualifying exams and plans to conduct experiments to evaluate the effectiveness of voicing information in speech recognition",
+    "Grad G reports progress on phase normalization, initially encountering bugs but achieving intelligible speech with log magnitude mean subtraction",
+    "Grad G also discusses plans to implement mean subtraction in the SmartKom far-mike system and queries about training time for Broadcast News nets",
+    "Professor B explains that training time can be reduced by scaling down the network and data",
+    "PhD E presents work on Vectorial Taylor Series (VTS) for noise removal, explaining the mathematical approach and its limitations",
+    "PhD E notes that VTS alone does not improve results significantly but performs better when combined with VAD",
+    "Professor B suggests standardizing noise estimation methods and exploring more complex noise models",
+    "The group discusses the use of first-order Taylor series approximations and the potential benefits of higher-order terms",
+    "PhD F concludes the meeting by asking for digit readings from those who have them",
+    "PhD D begins reading digits",
+    ""
+  ]
+}

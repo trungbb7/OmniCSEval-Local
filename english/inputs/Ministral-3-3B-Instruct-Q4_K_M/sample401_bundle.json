@@ -1,0 +1,18 @@
+{
+  "summary": "The patient, a 30-year-old male, reported a timeline of neurological symptoms beginning in July 1993. Initially, he experienced weakness in his right arm and neck pain. He initially sought chiropractic care but later noticed arm atrophy and finger contractures. After further decline, he underwent a neurosurgical C6-T1 laminectomy for spinal decompression. Following surgery, he improved for three months but then worsened. He later developed a burning sensation on his left side, along with bilateral arm weakness. Symptoms included severe balance issues, persistent nausea, rapid heartbeat, and high blood pressure. An MRI revealed diffuse cervical and thoracic spine enlargement with multiple enhancing nodules in the posterior fossa. He had a suboccipital craniotomy with tumor excision and biopsy, which identified a hemangioblastoma (a benign tumor). Post-surgery, he underwent radiation from September 1993 to January 1994. By October 1995, his symptoms had progressed significantly, including severe weakness in both arms and legs, difficulty swallowing, and inability to perform basic tasks. He was referred to NeuroOncology for consideration of chemotherapy.",
+  "summ_sents": [
+    "The patient, a 30-year-old male, reported a timeline of neurological symptoms beginning in July 1993",
+    "Initially, he experienced weakness in his right arm and neck pain",
+    "He initially sought chiropractic care but later noticed arm atrophy and finger contractures",
+    "After further decline, he underwent a neurosurgical C6-T1 laminectomy for spinal decompression",
+    "Following surgery, he improved for three months but then worsened",
+    "He later developed a burning sensation on his left side, along with bilateral arm weakness",
+    "Symptoms included severe balance issues, persistent nausea, rapid heartbeat, and high blood pressure",
+    "An MRI revealed diffuse cervical and thoracic spine enlargement with multiple enhancing nodules in the posterior fossa",
+    "He had a suboccipital craniotomy with tumor excision and biopsy, which identified a hemangioblastoma (a benign tumor)",
+    "Post-surgery, he underwent radiation from September 1993 to January 1994",
+    "By October 1995, his symptoms had progressed significantly, including severe weakness in both arms and legs, difficulty swallowing, and inability to perform basic tasks",
+    "He was referred to NeuroOncology for consideration of chemotherapy",
+    ""
+  ]
+}

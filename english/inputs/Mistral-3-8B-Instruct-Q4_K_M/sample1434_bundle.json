@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor inquires about the patient’s fever, which has been intermittent for several days along with chills. The patient reports taking Tylenol and Advil alternately. Their last temperature reading was 101.4°F taken an hour prior. The patient also mentions increased urination frequency, though unsure if it’s related. The doctor checks for underlying conditions like cataracts, glaucoma, pneumonia, valley fever, blood disorders, neurological symptoms, and mental health concerns. The patient denies any history of these issues, including stroke-like symptoms, seizures, depression, or anxiety. No blood in vomit or feces is reported. Urine test results are pending.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s fever, which has been intermittent for several days along with chills",
+    "The patient reports taking Tylenol and Advil alternately",
+    "Their last temperature reading was 101.4°F taken an hour prior",
+    "The patient also mentions increased urination frequency, though unsure if it’s related",
+    "The doctor checks for underlying conditions like cataracts, glaucoma, pneumonia, valley fever, blood disorders, neurological symptoms, and mental health concerns",
+    "The patient denies any history of these issues, including stroke-like symptoms, seizures, depression, or anxiety",
+    "No blood in vomit or feces is reported",
+    "Urine test results are pending",
+    ""
+  ]
+}

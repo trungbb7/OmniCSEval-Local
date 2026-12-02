@@ -1,0 +1,13 @@
+{
+  "summary": "A customer encountered issues playing downloaded digital games on their PS3, specifically facing licensing update errors and store maintenance notifications. The customer attempted troubleshooting steps like power cycling network devices and deactivating/reactivating the PS3 system. Despite these efforts, they couldn’t access the PlayStation Store. The agent directed them to delete and reinstall the PS Store from the main menu. This resolved the store-related issues. However, the customer later reported that a legacy PS1 game, *Kain: Soul Reaver*, remained inaccessible due to a persistent license update error. The agent advised the customer to follow them for further DM-based assistance.",
+  "summ_sents": [
+    "A customer encountered issues playing downloaded digital games on their PS3, specifically facing licensing update errors and store maintenance notifications",
+    "The customer attempted troubleshooting steps like power cycling network devices and deactivating/reactivating the PS3 system",
+    "Despite these efforts, they couldn’t access the PlayStation Store",
+    "The agent directed them to delete and reinstall the PS Store from the main menu",
+    "This resolved the store-related issues",
+    "However, the customer later reported that a legacy PS1 game, *Kain: Soul Reaver*, remained inaccessible due to a persistent license update error",
+    "The agent advised the customer to follow them for further DM-based assistance",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "The patient reports feeling weak and mentions recent health challenges. They were admitted to the hospital due to multiple seizures. After stabilization, they experienced partial weakness on one side of their body. This led to their transfer to a nursing home due to inability to stand or self-care. The patient had an intestinal infection post-hospitalization, treated with antibiotics and a probiotic. Medical records indicate two surgeries on July 6th and radiation treatment on August 7th. The doctor explains that the surgeries may have contributed to a C. diff infection (a large intestine infection often caused by antibiotic overuse).",
+  "summ_sents": [
+    "The patient reports feeling weak and mentions recent health challenges",
+    "They were admitted to the hospital due to multiple seizures",
+    "After stabilization, they experienced partial weakness on one side of their body",
+    "This led to their transfer to a nursing home due to inability to stand or self-care",
+    "The patient had an intestinal infection post-hospitalization, treated with antibiotics and a probiotic",
+    "Medical records indicate two surgeries on July 6th and radiation treatment on August 7th",
+    "The doctor explains that the surgeries may have contributed to a C. diff infection (a large intestine infection often caused by antibiotic overuse)",
+    ""
+  ]
+}

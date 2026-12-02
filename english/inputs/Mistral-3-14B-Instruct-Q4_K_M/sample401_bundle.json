@@ -1,0 +1,15 @@
+{
+  "summary": "A 30-year-old right-handed patient describes a medical history beginning in July 1993 with weakness in his right arm and neck pain. Initially treated by a chiropractor, his symptoms worsened with arm atrophy and finger contractures. He underwent a CT scan (September 25, 1992) revealing intramedullary (C2-3) and extramedullary (C6-7) lesions, indicating tumors. He had a C6-T1 laminectomy for spinal cord decompression but deteriorated after three months, developing left-sided burning, bilateral arm weakness (worse on the right), balance issues, nausea, rapid heartbeat, and high blood pressure. An MRI (August 31, 1993) showed cervical/thoracic spine enlargement and posterior fossa nodules. He underwent brain surgery (suboccipital craniotomy) on September 1, 1993, for tumor excision, diagnosed as a benign hemangioblastoma. Symptoms stabilized post-surgery, and he completed radiation therapy (September 1993–January 1994). By October 1995, he experienced worsening weakness in arms/legs, swallowing difficulties, and near-total loss of arm function (unable to dress or feed himself), though he could still climb stairs. NeuroOncology recommended chemotherapy.",
+  "summ_sents": [
+    "A 30-year-old right-handed patient describes a medical history beginning in July 1993 with weakness in his right arm and neck pain",
+    "Initially treated by a chiropractor, his symptoms worsened with arm atrophy and finger contractures",
+    "He underwent a CT scan (September 25, 1992) revealing intramedullary (C2-3) and extramedullary (C6-7) lesions, indicating tumors",
+    "He had a C6-T1 laminectomy for spinal cord decompression but deteriorated after three months, developing left-sided burning, bilateral arm weakness (worse on the right), balance issues, nausea, rapid heartbeat, and high blood pressure",
+    "An MRI (August 31, 1993) showed cervical/thoracic spine enlargement and posterior fossa nodules",
+    "He underwent brain surgery (suboccipital craniotomy) on September 1, 1993, for tumor excision, diagnosed as a benign hemangioblastoma",
+    "Symptoms stabilized post-surgery, and he completed radiation therapy (September 1993–January 1994)",
+    "By October 1995, he experienced worsening weakness in arms/legs, swallowing difficulties, and near-total loss of arm function (unable to dress or feed himself), though he could still climb stairs",
+    "NeuroOncology recommended chemotherapy",
+    ""
+  ]
+}

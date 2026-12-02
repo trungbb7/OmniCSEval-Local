@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 greets Person2 (Jack) and asks how he’s doing. Person2 excitedly reveals he’s falling in love with a girl from his econ class, describing her as attractive. Person1 questions whether they’ve gone on a date or even talked yet. Person2 admits he hasn’t spoken to her but claims he’s in love. Person1 asks if she has a boyfriend, and Person2 says he hasn’t seen her with anyone else, though he’s been following her around campus. Person1 calls him out for stalker-like behavior and suggests he just ask her on a date. Person2 plans to approach her in the cafeteria when she’s alone. Person1 dismisses his feelings as ‘blind love’ and leaves, while Person2 agrees to update him next week.",
+  "summ_sents": [
+    "Person1 greets Person2 (Jack) and asks how he’s doing",
+    "Person2 excitedly reveals he’s falling in love with a girl from his econ class, describing her as attractive",
+    "Person1 questions whether they’ve gone on a date or even talked yet",
+    "Person2 admits he hasn’t spoken to her but claims he’s in love",
+    "Person1 asks if she has a boyfriend, and Person2 says he hasn’t seen her with anyone else, though he’s been following her around campus",
+    "Person1 calls him out for stalker-like behavior and suggests he just ask her on a date",
+    "Person2 plans to approach her in the cafeteria when she’s alone",
+    "Person1 dismisses his feelings as ‘blind love’ and leaves, while Person2 agrees to update him next week",
+    ""
+  ]
+}

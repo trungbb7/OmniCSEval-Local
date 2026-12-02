@@ -1,0 +1,15 @@
+{
+  "summary": "Patient reports experiencing chest pain. Doctor inquires about the reason for the visit. Patient mentions a prior hospitalization in October, where a catheter was placed in the heart and a nuclear myocardial perfusion scan was conducted, which was normal. Doctor notes the absence of significant heart artery lesions but suspects it was due to coronary artery spasm. Patient confirms hyperlipidemia. Doctor asks about smoking habits. Patient admits to actively smoking for three to four days due to stress. Doctor inquires about recent exertion or physical activity. Patient denies any exertion, attributing the chest pain solely to recent smoking.",
+  "summ_sents": [
+    "Patient reports experiencing chest pain",
+    "Doctor inquires about the reason for the visit",
+    "Patient mentions a prior hospitalization in October, where a catheter was placed in the heart and a nuclear myocardial perfusion scan was conducted, which was normal",
+    "Doctor notes the absence of significant heart artery lesions but suspects it was due to coronary artery spasm",
+    "Patient confirms hyperlipidemia",
+    "Doctor asks about smoking habits",
+    "Patient admits to actively smoking for three to four days due to stress",
+    "Doctor inquires about recent exertion or physical activity",
+    "Patient denies any exertion, attributing the chest pain solely to recent smoking",
+    ""
+  ]
+}

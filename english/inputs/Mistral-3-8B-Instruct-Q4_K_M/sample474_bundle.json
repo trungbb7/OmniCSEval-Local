@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor initiates a consultation with a 59-year-old patient with a history of breast cancer initially diagnosed in June 1994. The patient has been treated with Zometa, Faslodex, and Aromasin in the past. The cancer has shown progression with rising tumor markers, and a PET-CT scan confirmed metastatic disease. The patient participated in the clinical trial CTSUC40502, randomized to the ixabepilone (Ixempra) plus Avastin group. During the trial, the patient experienced dose-limiting toxicity in the fourth cycle, leading to a dose reduction after skipping Ixempra on the first and eighth days. The patient tolerates the reduced dose well, with only mild neuropathy as a side effect. The patient also consulted an ENT earlier this month regarding a suspected perforated septum, which was later ruled out. The patient is now at the eighth day of the Ixempra treatment cycle.",
+  "summ_sents": [
+    "The doctor initiates a consultation with a 59-year-old patient with a history of breast cancer initially diagnosed in June 1994",
+    "The patient has been treated with Zometa, Faslodex, and Aromasin in the past",
+    "The cancer has shown progression with rising tumor markers, and a PET-CT scan confirmed metastatic disease",
+    "The patient participated in the clinical trial CTSUC40502, randomized to the ixabepilone (Ixempra) plus Avastin group",
+    "During the trial, the patient experienced dose-limiting toxicity in the fourth cycle, leading to a dose reduction after skipping Ixempra on the first and eighth days",
+    "The patient tolerates the reduced dose well, with only mild neuropathy as a side effect",
+    "The patient also consulted an ENT earlier this month regarding a suspected perforated septum, which was later ruled out",
+    "The patient is now at the eighth day of the Ixempra treatment cycle",
+    ""
+  ]
+}

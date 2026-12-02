@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@115714) expresses frustration with Sprint’s reception issues, poor customer service during calls, and the lack of simultaneous voice and data on their mobile network (noting that this was possible in 2012). The agent (@740710) acknowledges the customer’s concerns and explains that simultaneous voice and data are available only when connected to Wi-Fi or on Sprint’s LTE network for devices with Calling Plus/LTE Calling capability (e.g., certain LG and Samsung models). The agent clarifies that single-radio phones prioritize LTE Plus network performance and battery life, limiting data usage during calls. The customer (@sprintcare) then criticizes the agent for ignoring their complaints about service quality and reception. The agent (@740710) apologizes and invites the customer to send a direct message to share more details about their negative experiences. The conversation ends without resolution",
+  "summ_sents": [
+    "A customer (@115714) expresses frustration with Sprint’s reception issues, poor customer service during calls, and the lack of simultaneous voice and data on their mobile network (noting that this was possible in 2012)",
+    "The agent (@740710) acknowledges the customer’s concerns and explains that simultaneous voice and data are available only when connected to Wi-Fi or on Sprint’s LTE network for devices with Calling Plus/LTE Calling capability (e.g., certain LG and Samsung models)",
+    "The agent clarifies that single-radio phones prioritize LTE Plus network performance and battery life, limiting data usage during calls",
+    "The customer (@sprintcare) then criticizes the agent for ignoring their complaints about service quality and reception",
+    "The agent (@740710) apologizes and invites the customer to send a direct message to share more details about their negative experiences",
+    "The conversation ends without resolution"
+  ]
+}

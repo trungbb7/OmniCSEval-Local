@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor Frank greets the patient and inquires about the reason for the visit. The patient reports potential stroke symptoms, including a strange sensation in the throat, dizziness, and numbness in the left hand, jaw, neck, and face upon waking up. The patient also experienced disorientation, mistaking it for the middle of the night. The patient had a previous dizzy episode three weeks ago, resulting in a fall, for which they were prescribed Antivert by Doctor X Y Z. The patient denies other symptoms during the previous episode. The patient mentions a recent earache but no recent cold or illness. The patient is 75 years old.",
+  "summ_sents": [
+    "Doctor Frank greets the patient and inquires about the reason for the visit",
+    "The patient reports potential stroke symptoms, including a strange sensation in the throat, dizziness, and numbness in the left hand, jaw, neck, and face upon waking up",
+    "The patient also experienced disorientation, mistaking it for the middle of the night",
+    "The patient had a previous dizzy episode three weeks ago, resulting in a fall, for which they were prescribed Antivert by Doctor X Y Z",
+    "The patient denies other symptoms during the previous episode",
+    "The patient mentions a recent earache but no recent cold or illness",
+    "The patient is 75 years old",
+    ""
+  ]
+}

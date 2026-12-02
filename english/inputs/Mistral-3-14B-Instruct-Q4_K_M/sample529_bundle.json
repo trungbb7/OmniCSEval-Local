@@ -1,0 +1,12 @@
+{
+  "summary": "Customer Justin inquires why he wasn’t automatically upgraded to First Class on his upcoming flights, specifically noting he only sees Comfort+ on his itinerary (H5C7JU). The agent confirms the complimentary upgrade wasn’t selected and adds him to the First Class waitlist for the eligible MSP to DCA leg. Justin clarifies the upgrade was added for MSP to DCA but not for SEA to MSP, despite his profile preferences being set. The agent acknowledges uncertainty about why the preference didn’t auto-populate. Justin asks if he’s now on the First Class upgrade list for SEA to MSP, as he only sees it for the final leg to DCA. The agent promises to research this further.",
+  "summ_sents": [
+    "Customer Justin inquires why he wasn’t automatically upgraded to First Class on his upcoming flights, specifically noting he only sees Comfort+ on his itinerary (H5C7JU)",
+    "The agent confirms the complimentary upgrade wasn’t selected and adds him to the First Class waitlist for the eligible MSP to DCA leg",
+    "Justin clarifies the upgrade was added for MSP to DCA but not for SEA to MSP, despite his profile preferences being set",
+    "The agent acknowledges uncertainty about why the preference didn’t auto-populate",
+    "Justin asks if he’s now on the First Class upgrade list for SEA to MSP, as he only sees it for the final leg to DCA",
+    "The agent promises to research this further",
+    ""
+  ]
+}

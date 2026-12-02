@@ -1,0 +1,12 @@
+{
+  "summary": "Patient Jonathan Irving reports experiencing breathing difficulties after being stung by a wasp during gardening. Doctor Jacob notes symptoms including shallow breathing, tingling lips, chest tightness, and a blotchy rash. Patient confirms no prior history of similar symptoms. Doctor advises immediate medical attention due to risk of anaphylaxis. Patient’s wife is instructed to call an ambulance and administer antihistamines. Doctor emphasizes urgency to rule out anaphylaxis and ensure prompt hospital care.",
+  "summ_sents": [
+    "Patient Jonathan Irving reports experiencing breathing difficulties after being stung by a wasp during gardening",
+    "Doctor Jacob notes symptoms including shallow breathing, tingling lips, chest tightness, and a blotchy rash",
+    "Patient confirms no prior history of similar symptoms",
+    "Doctor advises immediate medical attention due to risk of anaphylaxis",
+    "Patient’s wife is instructed to call an ambulance and administer antihistamines",
+    "Doctor emphasizes urgency to rule out anaphylaxis and ensure prompt hospital care",
+    ""
+  ]
+}

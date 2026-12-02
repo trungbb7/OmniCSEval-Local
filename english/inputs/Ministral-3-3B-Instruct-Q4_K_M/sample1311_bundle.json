@@ -1,0 +1,23 @@
+{
+  "summary": "Andrea, a 52-year-old female with past medical history of rheumatoid arthritis, atrial fibrillation (a-fib), and reflux, presents for her annual exam. Her self-reported condition has improved significantly over the past year. She has maintained consistent exercise routines like walking, yoga, and dog running, which have alleviated her arthritis symptoms. No recent joint pain, stiffness, or flare-ups have been reported. She continues her weekly methotrexate regimen without issues. Her a-fib persists, with palpitations triggered by stress. She has tried stress management techniques like meditation and exercise but finds them insufficient. She had an event monitor last month, which will be reviewed soon. Her reflux management with Protonix and dietary modifications (cutting out soda and avoiding spicy/caffeinated foods) has been effective, with no flare-ups in over five months. During the physical exam, a mild systolic ejection murmur was noted, which is consistent with prior findings. Right elbow edema and erythema with pain to palpation were observed, with no lower extremity edema. No additional symptoms like chest pain, shortness of breath, nausea, or vomiting were reported. The doctor’s assessment and plan include:. Continuing methotrexate 2.5 mg weekly. Referral to cardiology for cardiac ablation to maintain normal sinus rhythm. Prescribing Protonix 40 mg daily and continuing dietary modifications. No questions were raised by Andrea.",
+  "summ_sents": [
+    "Andrea, a 52-year-old female with past medical history of rheumatoid arthritis, atrial fibrillation (a-fib), and reflux, presents for her annual exam",
+    "Her self-reported condition has improved significantly over the past year",
+    "She has maintained consistent exercise routines like walking, yoga, and dog running, which have alleviated her arthritis symptoms",
+    "No recent joint pain, stiffness, or flare-ups have been reported",
+    "She continues her weekly methotrexate regimen without issues",
+    "Her a-fib persists, with palpitations triggered by stress",
+    "She has tried stress management techniques like meditation and exercise but finds them insufficient",
+    "She had an event monitor last month, which will be reviewed soon",
+    "Her reflux management with Protonix and dietary modifications (cutting out soda and avoiding spicy/caffeinated foods) has been effective, with no flare-ups in over five months",
+    "During the physical exam, a mild systolic ejection murmur was noted, which is consistent with prior findings",
+    "Right elbow edema and erythema with pain to palpation were observed, with no lower extremity edema",
+    "No additional symptoms like chest pain, shortness of breath, nausea, or vomiting were reported",
+    "The doctor’s assessment and plan include:",
+    "Continuing methotrexate 2.5 mg weekly",
+    "Referral to cardiology for cardiac ablation to maintain normal sinus rhythm",
+    "Prescribing Protonix 40 mg daily and continuing dietary modifications",
+    "No questions were raised by Andrea",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "User requests train booking from London King’s Cross to Cambridge for Monday after 11:45 AM. Assistant suggests a 13:17 departure arriving at 14:08, which the user confirms. Assistant books tickets for 8 people with a total fee of 188.8 GBP payable at the station (reference: 2EGCVFWC). User asks for a recommendation for an expensive British cuisine restaurant in Cambridge’s city centre. Assistant suggests Midsummer House Restaurant and books a table for 8 at 15:00 (reference: P0T1HLVC). User confirms and thanks, ending the conversation.",
+  "summ_sents": [
+    "User requests train booking from London King’s Cross to Cambridge for Monday after 11:45 AM",
+    "Assistant suggests a 13:17 departure arriving at 14:08, which the user confirms",
+    "Assistant books tickets for 8 people with a total fee of 188.8 GBP payable at the station (reference: 2EGCVFWC)",
+    "User asks for a recommendation for an expensive British cuisine restaurant in Cambridge’s city centre",
+    "Assistant suggests Midsummer House Restaurant and books a table for 8 at 15:00 (reference: P0T1HLVC)",
+    "User confirms and thanks, ending the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "Mary calls Brian to invite him to her birthday party on Saturday. Brian initially agrees but can’t make it at 7:00 PM due to prior plans, suggesting 7:30 PM instead. Mary accepts the new time. Brian offers to bring food or drinks, but Mary declines, saying she’ll handle everything and just wants him to celebrate. Brian then invites Mary to a piano concert next Friday, which she happily accepts. Brian says he’ll book the tickets right away.",
+  "summ_sents": [
+    "Mary calls Brian to invite him to her birthday party on Saturday",
+    "Brian initially agrees but can’t make it at 7:00 PM due to prior plans, suggesting 7:30 PM instead",
+    "Mary accepts the new time",
+    "Brian offers to bring food or drinks, but Mary declines, saying she’ll handle everything and just wants him to celebrate",
+    "Brian then invites Mary to a piano concert next Friday, which she happily accepts",
+    "Brian says he’ll book the tickets right away",
+    ""
+  ]
+}

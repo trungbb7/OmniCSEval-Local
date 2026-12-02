@@ -1,0 +1,17 @@
+{
+  "summary": "Dr Flores consults with 52-year-old Mr Bruce Ward, newly diagnosed with a pituitary lesion discovered during workup for worsening headaches. Ward presents with a 3-month history of progressive, dull, nagging headaches (6/10 severity) localized behind his eyes, worse in the morning, unresponsive to Tylenol. He denies systemic symptoms like fever, rash, neck stiffness, numbness, weakness, or fainting but reports recent difficulty navigating door frames. No significant past medical history, family history unknown due to adoption, and no alcohol, smoking, or recreational drug use. Physical exam reveals normal alertness, orientation, cranial nerves, motor/sensory function, and visual acuity, but **bitemporal hemianopia** (peripheral vision loss) is detected. MRI confirms a well-defined pituitary mass compressing the optic chiasm, consistent with a **benign pituitary adenoma** (diagnosis pending pathology). Dr Flores explains the need for **transsphenoidal surgery** to decompress the optic chiasm and excise the tumor. Risks of surgery/anesthesia are discussed, including infection, stroke, permanent deficits, or death. Pre-surgery visual field testing is scheduled for baseline comparison, and Ward is reassured about potential vision recovery. Surgery scheduling and follow-up are arranged with the surgery coordinator. Final diagnosis: **pituitary adenoma** with optic chiasmal compression, necessitating surgical intervention.",
+  "summ_sents": [
+    "Dr Flores consults with 52-year-old Mr Bruce Ward, newly diagnosed with a pituitary lesion discovered during workup for worsening headaches",
+    "Ward presents with a 3-month history of progressive, dull, nagging headaches (6/10 severity) localized behind his eyes, worse in the morning, unresponsive to Tylenol",
+    "He denies systemic symptoms like fever, rash, neck stiffness, numbness, weakness, or fainting but reports recent difficulty navigating door frames",
+    "No significant past medical history, family history unknown due to adoption, and no alcohol, smoking, or recreational drug use",
+    "Physical exam reveals normal alertness, orientation, cranial nerves, motor/sensory function, and visual acuity, but **bitemporal hemianopia** (peripheral vision loss) is detected",
+    "MRI confirms a well-defined pituitary mass compressing the optic chiasm, consistent with a **benign pituitary adenoma** (diagnosis pending pathology)",
+    "Dr Flores explains the need for **transsphenoidal surgery** to decompress the optic chiasm and excise the tumor",
+    "Risks of surgery/anesthesia are discussed, including infection, stroke, permanent deficits, or death",
+    "Pre-surgery visual field testing is scheduled for baseline comparison, and Ward is reassured about potential vision recovery",
+    "Surgery scheduling and follow-up are arranged with the surgery coordinator",
+    "Final diagnosis: **pituitary adenoma** with optic chiasmal compression, necessitating surgical intervention",
+    ""
+  ]
+}

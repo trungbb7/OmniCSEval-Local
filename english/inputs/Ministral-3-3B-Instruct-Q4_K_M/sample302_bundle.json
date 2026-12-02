@@ -1,0 +1,12 @@
+{
+  "summary": "User inquired about moderately priced hotels with free parking, specifying a 3-star rating and a stay for 7 people over 5 nights starting Thursday. No specific area preference was mentioned. Reference number for hotel booking: **B6H2PD8G**. User then requested an Italian restaurant in the moderate price range. User preferred an east-side location but was corrected to west (CB30AD postcode). User confirmed they needed the postcode for Prezzo.",
+  "summ_sents": [
+    "User inquired about moderately priced hotels with free parking, specifying a 3-star rating and a stay for 7 people over 5 nights starting Thursday",
+    "No specific area preference was mentioned",
+    "Reference number for hotel booking: **B6H2PD8G**",
+    "User then requested an Italian restaurant in the moderate price range",
+    "User preferred an east-side location but was corrected to west (CB30AD postcode)",
+    "User confirmed they needed the postcode for Prezzo",
+    ""
+  ]
+}

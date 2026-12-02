@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# inquires about #Person2#'s study preferences after confirming they are complete. #Person2# reveals their top choice is medicine. #Person1# asks about the least preferred subject, which is history. #Person2# explains their preference for medicine by emphasizing the importance of doctors in healthcare and their desire to contribute positively to society. They highlight that healthcare is fundamental to well-being and that becoming a doctor would allow them to be impactful and help others.",
+  "summ_sents": [
+    "#Person1# inquires about #Person2#'s study preferences after confirming they are complete",
+    "#Person2# reveals their top choice is medicine",
+    "#Person1# asks about the least preferred subject, which is history",
+    "#Person2# explains their preference for medicine by emphasizing the importance of doctors in healthcare and their desire to contribute positively to society",
+    "They highlight that healthcare is fundamental to well-being and that becoming a doctor would allow them to be impactful and help others",
+    ""
+  ]
+}

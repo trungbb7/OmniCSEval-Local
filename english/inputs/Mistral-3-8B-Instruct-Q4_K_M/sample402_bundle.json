@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor initiates a follow-up evaluation for **COPD and emphysema** with a patient who was last seen in **March 2004**. The patient mentions recent hospitalization for **psychiatric issues** and currently resides in a **nursing facility**, expressing dissatisfaction with the living situation and a desire to return to her apartment, though she acknowledges her illness prevents self-care. The patient reports feeling **stable** overall, with persistent **shortness of breath during activities** as an expected part of her condition. She notes a **new onset of mild cough and mucus production** but denies **fever, chills, or chest pain**. The doctor confirms no significant change in her pulmonary disease since the last visit.",
+  "summ_sents": [
+    "The doctor initiates a follow-up evaluation for **COPD and emphysema** with a patient who was last seen in **March 2004**",
+    "The patient mentions recent hospitalization for **psychiatric issues** and currently resides in a **nursing facility**, expressing dissatisfaction with the living situation and a desire to return to her apartment, though she acknowledges her illness prevents self-care",
+    "The patient reports feeling **stable** overall, with persistent **shortness of breath during activities** as an expected part of her condition",
+    "She notes a **new onset of mild cough and mucus production** but denies **fever, chills, or chest pain**",
+    "The doctor confirms no significant change in her pulmonary disease since the last visit",
+    ""
+  ]
+}

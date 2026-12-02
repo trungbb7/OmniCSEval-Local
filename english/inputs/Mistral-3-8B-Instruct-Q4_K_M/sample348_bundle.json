@@ -1,0 +1,15 @@
+{
+  "summary": "Gregory, a 45-year-old patient, visits the doctor two and a half weeks after injuring his right knee’s outside while stepping off a curb and twisting his ankle. He initially thought his ankle was injured but now experiences pain and a clicking sensation in his knee, particularly when standing on one foot for extended periods or performing full squats. The pain worsens during physical exertion like gardening but improves with rest and ibuprofen at night. He has been icing his knee and has a history of breaking his second toe three times over the last decade, which causes unrelated numbness. The doctor performs a physical exam and finds slight edema and a positive varus test, indicating a lateral collateral ligament strain. X-rays show no acute fractures or bony abnormalities. The doctor prescribes meloxicam and refers Gregory to physical therapy to strengthen the knee. Gregory mentions his symptoms have remained relatively stable over the past two weeks. The doctor suggests an MRI if symptoms persist. Gregory has no further questions and agrees to follow up if needed.",
+  "summ_sents": [
+    "Gregory, a 45-year-old patient, visits the doctor two and a half weeks after injuring his right knee’s outside while stepping off a curb and twisting his ankle. He initially thought his ankle was injured but now experiences pain and a clicking sensation in his knee, particularly when standing on one foot for extended periods or performing full squats",
+    "The pain worsens during physical exertion like gardening but improves with rest and ibuprofen at night",
+    "He has been icing his knee and has a history of breaking his second toe three times over the last decade, which causes unrelated numbness",
+    "The doctor performs a physical exam and finds slight edema and a positive varus test, indicating a lateral collateral ligament strain",
+    "X-rays show no acute fractures or bony abnormalities",
+    "The doctor prescribes meloxicam and refers Gregory to physical therapy to strengthen the knee",
+    "Gregory mentions his symptoms have remained relatively stable over the past two weeks",
+    "The doctor suggests an MRI if symptoms persist",
+    "Gregory has no further questions and agrees to follow up if needed",
+    ""
+  ]
+}

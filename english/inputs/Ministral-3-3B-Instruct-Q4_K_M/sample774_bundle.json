@@ -1,0 +1,20 @@
+{
+  "summary": "The patient reported a right shoulder injury sustained on January 1, 2002. while working as a CNA at the Veteran's House. during a transfer from a wheeled chair to a bed.. The injury was work-related and led to her inability to return to work.. Key personal details included: age 31, White, female, right-handed.. No prior shoulder injuries were reported.. Previous treatments included physical therapy and a subacromion decompression in November 2002.. Doctor Lin diagnosed a brachial plexopathy (specifically right superficial radial neuritis)., which resolved with a nerve block.. Further diagnostic tests revealed a right suprascapular neuropathy and a possible C5 radiculopathy., with an MRI of the cervical spine showing no disk herniation.. The patient underwent suprascapular nerve decompression on December 18, 2003., following which she received additional nerve blocks for persistent pain.. The medical history reflects a prolonged treatment journey with multiple interventions..",
+  "summ_sents": [
+    "The patient reported a right shoulder injury sustained on January 1, 2002",
+    "while working as a CNA at the Veteran's House",
+    "during a transfer from a wheeled chair to a bed",
+    ". The injury was work-related and led to her inability to return to work",
+    ". Key personal details included: age 31, White, female, right-handed",
+    ". No prior shoulder injuries were reported",
+    ". Previous treatments included physical therapy and a subacromion decompression in November 2002",
+    ". Doctor Lin diagnosed a brachial plexopathy (specifically right superficial radial neuritis)",
+    ", which resolved with a nerve block",
+    ". Further diagnostic tests revealed a right suprascapular neuropathy and a possible C5 radiculopathy",
+    ", with an MRI of the cervical spine showing no disk herniation",
+    ". The patient underwent suprascapular nerve decompression on December 18, 2003",
+    ", following which she received additional nerve blocks for persistent pain",
+    ". The medical history reflects a prolonged treatment journey with multiple interventions",
+    "."
+  ]
+}

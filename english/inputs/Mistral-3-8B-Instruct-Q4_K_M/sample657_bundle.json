@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor inquires about the patient’s well-being following their 72nd birthday celebration, which was a surprise party enjoyed by their family and grandchildren. The patient reports feeling unwell, specifically experiencing recent difficulty standing up due to generalized weakness and unexplained lightheadedness. They mention having frequent falling spells—about once a month for the past year—though they’ve always managed to get up independently. The patient denies losing consciousness during these episodes but notes increased weakness as a possible contributing factor. They also describe a new symptom: numbness in their left hand (non-dominant) that lasted around two hours, occurring four hours after the initial weakness episode. The patient denies any other concerning symptoms. The doctor asks if the patient experiences room-spinning dizziness (denied) and confirms their handedness (right-handed). No other symptoms are reported.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s well-being following their 72nd birthday celebration, which was a surprise party enjoyed by their family and grandchildren",
+    "The patient reports feeling unwell, specifically experiencing recent difficulty standing up due to generalized weakness and unexplained lightheadedness",
+    "They mention having frequent falling spells—about once a month for the past year—though they’ve always managed to get up independently",
+    "The patient denies losing consciousness during these episodes but notes increased weakness as a possible contributing factor",
+    "They also describe a new symptom: numbness in their left hand (non-dominant) that lasted around two hours, occurring four hours after the initial weakness episode",
+    "The patient denies any other concerning symptoms",
+    "The doctor asks if the patient experiences room-spinning dizziness (denied) and confirms their handedness (right-handed)",
+    "No other symptoms are reported",
+    ""
+  ]
+}

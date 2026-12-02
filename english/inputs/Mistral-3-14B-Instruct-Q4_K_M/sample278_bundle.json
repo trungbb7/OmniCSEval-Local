@@ -1,0 +1,20 @@
+{
+  "summary": "John Vause introduces a CNN NEWSROOM segment discussing the global and U.S. responses to COVID-19, highlighting concerns over premature easing of lockdowns. The U.S. faces a projected death toll of over 200,000 by August due to rushed economic reopenings, with models now predicting up to 134,000 deaths by early August, nearly double earlier estimates. Nick Watt reports on states like Nebraska, Florida, Montana, and Colorado reopening businesses while maintaining some social distancing restrictions. Despite warnings, many states are seeing rising daily cases, with 20 states experiencing increases, including Wisconsin and Illinois. Experts like Dr. Peter Hotez and Dr. Christopher Murray emphasize the need for continued social distancing, widespread testing, and robust contact tracing to prevent a second wave. Current efforts in these areas are inadequate, raising fears of a significant resurgence. Dr. Hotez explains that densely populated cities may suffer more, while heat and sunlight could mitigate spread in warmer regions. The White House remains optimistic about a vaccine by year-end, though experts like Ashish Jha caution against relying on it. Meanwhile, scientists have developed an antibody (47D11) that neutralizes both COVID-19 and SARS, offering hope for future universal vaccines. France’s new tests reveal the virus circulated earlier than previously thought, underscoring the importance of identifying initial cases. The E.U. commits €1 billion for COVID-19 research, with leaders urging global collaboration and affordable access to treatments and vaccines. Norway, the U.K., Canada, and Japan contribute, but the U.S. is notably absent, with only the Bill and Melinda Gates Foundation pledging $100 million. President Trump continues blaming China for the virus, while allies question U.S. intelligence on its origins. Greece plans to welcome summer tourists by July but warns of a different, more cautious experience.",
+  "summ_sents": [
+    "John Vause introduces a CNN NEWSROOM segment discussing the global and U.S. responses to COVID-19, highlighting concerns over premature easing of lockdowns",
+    "The U.S. faces a projected death toll of over 200,000 by August due to rushed economic reopenings, with models now predicting up to 134,000 deaths by early August, nearly double earlier estimates",
+    "Nick Watt reports on states like Nebraska, Florida, Montana, and Colorado reopening businesses while maintaining some social distancing restrictions",
+    "Despite warnings, many states are seeing rising daily cases, with 20 states experiencing increases, including Wisconsin and Illinois",
+    "Experts like Dr. Peter Hotez and Dr. Christopher Murray emphasize the need for continued social distancing, widespread testing, and robust contact tracing to prevent a second wave",
+    "Current efforts in these areas are inadequate, raising fears of a significant resurgence",
+    "Dr. Hotez explains that densely populated cities may suffer more, while heat and sunlight could mitigate spread in warmer regions",
+    "The White House remains optimistic about a vaccine by year-end, though experts like Ashish Jha caution against relying on it",
+    "Meanwhile, scientists have developed an antibody (47D11) that neutralizes both COVID-19 and SARS, offering hope for future universal vaccines",
+    "France’s new tests reveal the virus circulated earlier than previously thought, underscoring the importance of identifying initial cases",
+    "The E.U. commits €1 billion for COVID-19 research, with leaders urging global collaboration and affordable access to treatments and vaccines",
+    "Norway, the U.K., Canada, and Japan contribute, but the U.S. is notably absent, with only the Bill and Melinda Gates Foundation pledging $100 million",
+    "President Trump continues blaming China for the virus, while allies question U.S. intelligence on its origins",
+    "Greece plans to welcome summer tourists by July but warns of a different, more cautious experience",
+    ""
+  ]
+}

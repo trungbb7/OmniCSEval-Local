@@ -1,0 +1,16 @@
+{
+  "summary": "Patient Jack Armani reports experiencing sudden symptoms this morning, including inability to move his left arm, tingling on the left side of his face, difficulty swallowing, and altered speech. The symptoms began approximately an hour after waking up. He denies prior similar incidents or unusual sleep positions. No visible discoloration or coldness in the affected arm. Mild tingling on the left side of his face and slight swallowing difficulties were noted. Doctor Deen Mirza suspects possible stroke symptoms. Given Jack’s history of type 2 diabetes, high blood pressure, and prior smoking, the doctor arranges an immediate ambulance call. Patient is instructed to remain in the hallway with the front door unlocked for ambulance access. The ambulance will transport Jack to the local A&E for stroke assessment. Doctor remains on the line to ensure safe arrival.",
+  "summ_sents": [
+    "Patient Jack Armani reports experiencing sudden symptoms this morning, including inability to move his left arm, tingling on the left side of his face, difficulty swallowing, and altered speech",
+    "The symptoms began approximately an hour after waking up",
+    "He denies prior similar incidents or unusual sleep positions",
+    "No visible discoloration or coldness in the affected arm",
+    "Mild tingling on the left side of his face and slight swallowing difficulties were noted",
+    "Doctor Deen Mirza suspects possible stroke symptoms",
+    "Given Jack’s history of type 2 diabetes, high blood pressure, and prior smoking, the doctor arranges an immediate ambulance call",
+    "Patient is instructed to remain in the hallway with the front door unlocked for ambulance access",
+    "The ambulance will transport Jack to the local A&E for stroke assessment",
+    "Doctor remains on the line to ensure safe arrival",
+    ""
+  ]
+}

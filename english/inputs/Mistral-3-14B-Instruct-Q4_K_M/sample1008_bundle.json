@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 criticizes the quality of a video filmed by their friend Lenny, calling it unclear with poor scene transitions and terrible lighting. Person2 defends the video slightly, acknowledging its rough quality but admitting Lenny did a decent job. Person1 further points out audio issues, including missing sound in sections and inconsistent volume. Person2 agrees with the flaws but hopes Lenny will improve in the future.",
+  "summ_sents": [
+    "Person1 criticizes the quality of a video filmed by their friend Lenny, calling it unclear with poor scene transitions and terrible lighting",
+    "Person2 defends the video slightly, acknowledging its rough quality but admitting Lenny did a decent job",
+    "Person1 further points out audio issues, including missing sound in sections and inconsistent volume",
+    "Person2 agrees with the flaws but hopes Lenny will improve in the future",
+    ""
+  ]
+}

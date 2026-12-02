@@ -1,0 +1,13 @@
+{
+  "summary": "A customer contacted @AmazonHelp regarding an incorrectly delivered Amazon parcel, which was left at their neighbour’s address (number 70) instead of the requested neighbour’s (number 26), despite the customer being home. The customer was frustrated as the courier did not knock on their door or leave a note about the attempted delivery. They also received an email confirming the incorrect delivery address. The agent asked for the carrier’s name and inquired about previous successful deliveries to the address. The customer responded they were unaware of the carrier’s identity and expressed confusion over the lack of communication. The agent documented the feedback and provided a link for further assistance. The customer acknowledged the feedback link and the agent closed the conversation with a polite note.",
+  "summ_sents": [
+    "A customer contacted @AmazonHelp regarding an incorrectly delivered Amazon parcel, which was left at their neighbour’s address (number 70) instead of the requested neighbour’s (number 26), despite the customer being home",
+    "The customer was frustrated as the courier did not knock on their door or leave a note about the attempted delivery",
+    "They also received an email confirming the incorrect delivery address",
+    "The agent asked for the carrier’s name and inquired about previous successful deliveries to the address",
+    "The customer responded they were unaware of the carrier’s identity and expressed confusion over the lack of communication",
+    "The agent documented the feedback and provided a link for further assistance",
+    "The customer acknowledged the feedback link and the agent closed the conversation with a polite note",
+    ""
+  ]
+}

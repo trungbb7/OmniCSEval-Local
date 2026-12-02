@@ -1,0 +1,10 @@
+{
+  "summary": "The user plans a trip to Cambridge and inquires about accommodation in the city center without a specific price range in mind, mentioning the Alexander Bed & Breakfast as a reference. The user books a guesthouse (Alexander Bed & Breakfast) for 7 people for 2 nights starting Thursday, receiving a reference number (WW2TM0V8). Later, the user asks about trains from Cambridge to Ely for a Saturday departure, needing one arriving by 19:45. The latest train (TR1469) arrives at 18:07, costing £3.52, but the user declines booking and only requests the cost.",
+  "summ_sents": [
+    "The user plans a trip to Cambridge and inquires about accommodation in the city center without a specific price range in mind, mentioning the Alexander Bed & Breakfast as a reference",
+    "The user books a guesthouse (Alexander Bed & Breakfast) for 7 people for 2 nights starting Thursday, receiving a reference number (WW2TM0V8)",
+    "Later, the user asks about trains from Cambridge to Ely for a Saturday departure, needing one arriving by 19:45",
+    "The latest train (TR1469) arrives at 18:07, costing £3.52, but the user declines booking and only requests the cost",
+    ""
+  ]
+}

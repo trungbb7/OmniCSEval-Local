@@ -1,0 +1,15 @@
+{
+  "summary": "User inquired about fine dining restaurants in Cambridge serving Catalan cuisine. No Catalan fine dining options were found in the city center or the expensive price range. Explored British fine dining options. Booked a reservation for 3 people at the Cambridge Chop House for Monday at 11:45. Received reservation reference number: **B7I50S2K**. Requested train information from Cambridge to London Kings Cross. Explored early morning options (05:00). Later requested options by 11:00. Found a train departing at 11:00 arriving by 12:00, costing £23.60 with a 51-minute travel time.",
+  "summ_sents": [
+    "User inquired about fine dining restaurants in Cambridge serving Catalan cuisine",
+    "No Catalan fine dining options were found in the city center or the expensive price range",
+    "Explored British fine dining options",
+    "Booked a reservation for 3 people at the Cambridge Chop House for Monday at 11:45",
+    "Received reservation reference number: **B7I50S2K**",
+    "Requested train information from Cambridge to London Kings Cross",
+    "Explored early morning options (05:00)",
+    "Later requested options by 11:00",
+    "Found a train departing at 11:00 arriving by 12:00, costing £23.60 with a 51-minute travel time",
+    ""
+  ]
+}

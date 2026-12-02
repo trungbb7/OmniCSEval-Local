@@ -1,0 +1,17 @@
+{
+  "summary": "A 27-year-old female patient, Rebecca, presents with new-onset right knee pain that began after increasing her swimming routine, specifically during breaststroke laps. Her symptoms include pain after a few laps, initially manageable with 10 laps but worsening over the month. The pain is localized to the right knee and has no associated trauma or injury history. She has a history of carpal tunnel release, chronic back pain (currently well-controlled), and depression (stable on medication). The doctor performs a physical exam and notes patellar pain during patellar inhibition, ruling out joint swelling. X-ray shows no abnormalities. The doctor diagnoses chondromalacia patellae due to overuse from swimming. Treatment includes anti-inflammatory medication (600 mg ibuprofen four times daily), straight-leg raising exercises, and avoidance of high-impact knee activities. Recommendations include switching to non-breaststroke strokes or taking breaks if pain persists. Follow-up advised if symptoms do not improve within two weeks. Chronic back pain and depression remain stable, with no changes to current management.",
+  "summ_sents": [
+    "A 27-year-old female patient, Rebecca, presents with new-onset right knee pain that began after increasing her swimming routine, specifically during breaststroke laps",
+    "Her symptoms include pain after a few laps, initially manageable with 10 laps but worsening over the month",
+    "The pain is localized to the right knee and has no associated trauma or injury history",
+    "She has a history of carpal tunnel release, chronic back pain (currently well-controlled), and depression (stable on medication)",
+    "The doctor performs a physical exam and notes patellar pain during patellar inhibition, ruling out joint swelling",
+    "X-ray shows no abnormalities",
+    "The doctor diagnoses chondromalacia patellae due to overuse from swimming",
+    "Treatment includes anti-inflammatory medication (600 mg ibuprofen four times daily), straight-leg raising exercises, and avoidance of high-impact knee activities",
+    "Recommendations include switching to non-breaststroke strokes or taking breaks if pain persists",
+    "Follow-up advised if symptoms do not improve within two weeks",
+    "Chronic back pain and depression remain stable, with no changes to current management",
+    ""
+  ]
+}

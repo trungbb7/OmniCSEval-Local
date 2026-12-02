@@ -1,0 +1,14 @@
+{
+  "summary": "Dr Brenda examines patient Joshua who reports a two-week history of intermittent right flank pain radiating to his groin, aggravated by activity and hydration levels, with a pain score of 1–4 out of 10. Joshua confirms no urinary pain, blood in urine, nausea, or vomiting but notes one episode of pain radiating to his testicle. He has taken ibuprofen for relief and has a family history of kidney stones, having passed stones before and undergone surgery. Physical exam reveals CVA tenderness on the right side, and a CT scan shows a 0.5 cm stone in the proximal right ureter with no signs of obstruction or kidney swelling. Dr Brenda advises continued fluid intake, ibuprofen, and a tramadol prescription for breakthrough pain. She orders a BMP, urinalysis, and urine culture to rule out infection and schedules a follow-up in 1–2 weeks. If the stone persists, lithotripsy may be considered. Joshua confirms understanding and leaves with the prescription.",
+  "summ_sents": [
+    "Dr Brenda examines patient Joshua who reports a two-week history of intermittent right flank pain radiating to his groin, aggravated by activity and hydration levels, with a pain score of 1–4 out of 10",
+    "Joshua confirms no urinary pain, blood in urine, nausea, or vomiting but notes one episode of pain radiating to his testicle",
+    "He has taken ibuprofen for relief and has a family history of kidney stones, having passed stones before and undergone surgery",
+    "Physical exam reveals CVA tenderness on the right side, and a CT scan shows a 0.5 cm stone in the proximal right ureter with no signs of obstruction or kidney swelling",
+    "Dr Brenda advises continued fluid intake, ibuprofen, and a tramadol prescription for breakthrough pain",
+    "She orders a BMP, urinalysis, and urine culture to rule out infection and schedules a follow-up in 1–2 weeks",
+    "If the stone persists, lithotripsy may be considered",
+    "Joshua confirms understanding and leaves with the prescription",
+    ""
+  ]
+}

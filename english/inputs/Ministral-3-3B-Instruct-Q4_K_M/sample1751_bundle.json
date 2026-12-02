@@ -1,0 +1,17 @@
+{
+  "summary": "The patient, Sean, reported experiencing persistent left-sided lower back pain following a microdiscectomy surgery in November 2022. He had been highly dosed on gabapentin, which he struggled to withdraw from. His symptoms included nerve pain radiating down the left leg, exacerbated by bending over and random occurrences. Physical exam revealed pain with palpation on the left L5 area and during weight-bearing, with no pain on the right side during palpation. X-rays showed healed surgical site without fractures. The doctor diagnosed a muscle pull due to spinal misalignment. Prescribed physical therapy (already attended). Recommended meloxicam instead of ibuprofen for pain management. Referral to pain management for non-narcotic alternatives. Allowed demerol but discouraged Vicodin. No other concerns mentioned.",
+  "summ_sents": [
+    "The patient, Sean, reported experiencing persistent left-sided lower back pain following a microdiscectomy surgery in November 2022",
+    "He had been highly dosed on gabapentin, which he struggled to withdraw from",
+    "His symptoms included nerve pain radiating down the left leg, exacerbated by bending over and random occurrences",
+    "Physical exam revealed pain with palpation on the left L5 area and during weight-bearing, with no pain on the right side during palpation",
+    "X-rays showed healed surgical site without fractures",
+    "The doctor diagnosed a muscle pull due to spinal misalignment",
+    "Prescribed physical therapy (already attended)",
+    "Recommended meloxicam instead of ibuprofen for pain management",
+    "Referral to pain management for non-narcotic alternatives",
+    "Allowed demerol but discouraged Vicodin",
+    "No other concerns mentioned",
+    ""
+  ]
+}

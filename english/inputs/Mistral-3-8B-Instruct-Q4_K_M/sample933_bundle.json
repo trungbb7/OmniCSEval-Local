@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation is a meeting among researchers discussing various aspects of speech recognition and noise reduction techniques. During the meeting, Graduate Student C discusses their work on mean subtraction for speech recognition, highlighting issues with training and testing mismatches and the impact of window length on performance. Professor D and others provide insights on practical applications and the trade-offs between latency and performance. Graduate Student B presents results on noise estimation and its impact on speech recognition accuracy, noting that noise estimation works better for stationary noise like car noise but struggles with non-stationary noises. Professor G and others discuss the challenges of noise reduction techniques, particularly spectral subtraction, and suggest potential improvements. Graduate Student E talks about their VAD (Voice Activity Detection) system, which uses a neural network to estimate silence probabilities, and discusses the performance differences between close-talking and distant microphones. Graduate Student A mentions their proposal for a new speech recognition approach using multi-band ideas and phonetic features. Graduate Student H shares their findings on VTS (Voice Training System) experiments, noting that using clean LDA filters improves results. The group discusses the importance of focusing on mismatched conditions for performance improvements and the need for comprehensive reporting and documentation. The meeting concludes with administrative tasks, such as filling out digit forms and planning for future presentations and reports.",
+  "summ_sents": [
+    "The conversation is a meeting among researchers discussing various aspects of speech recognition and noise reduction techniques",
+    "During the meeting, Graduate Student C discusses their work on mean subtraction for speech recognition, highlighting issues with training and testing mismatches and the impact of window length on performance",
+    "Professor D and others provide insights on practical applications and the trade-offs between latency and performance",
+    "Graduate Student B presents results on noise estimation and its impact on speech recognition accuracy, noting that noise estimation works better for stationary noise like car noise but struggles with non-stationary noises",
+    "Professor G and others discuss the challenges of noise reduction techniques, particularly spectral subtraction, and suggest potential improvements",
+    "Graduate Student E talks about their VAD (Voice Activity Detection) system, which uses a neural network to estimate silence probabilities, and discusses the performance differences between close-talking and distant microphones",
+    "Graduate Student A mentions their proposal for a new speech recognition approach using multi-band ideas and phonetic features",
+    "Graduate Student H shares their findings on VTS (Voice Training System) experiments, noting that using clean LDA filters improves results",
+    "The group discusses the importance of focusing on mismatched conditions for performance improvements and the need for comprehensive reporting and documentation",
+    "The meeting concludes with administrative tasks, such as filling out digit forms and planning for future presentations and reports",
+    ""
+  ]
+}

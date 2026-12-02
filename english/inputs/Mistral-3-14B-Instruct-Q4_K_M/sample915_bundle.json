@@ -1,0 +1,12 @@
+{
+  "summary": "An 86-year-old female patient discusses her persistent lower back and buttock pain, which she has had for several months despite conservative treatment with rest and anti-inflammatories. She mentions having a known L5 compression fracture with incomplete healing, as shown in her recent CT scan. The doctor suggests a **bilateral L5 kyphoplasty**, a minimally invasive outpatient procedure performed under general anesthesia. The patient expresses concern about infection risks, to which the doctor assures her the risk is historically less than 1% due to antibiotic use. The patient confirms she has no bladder or bowel control issues, wears a brace/corset, and reports no body weakness. She agrees to proceed with the procedure due to her ongoing severe pain.",
+  "summ_sents": [
+    "An 86-year-old female patient discusses her persistent lower back and buttock pain, which she has had for several months despite conservative treatment with rest and anti-inflammatories",
+    "She mentions having a known L5 compression fracture with incomplete healing, as shown in her recent CT scan",
+    "The doctor suggests a **bilateral L5 kyphoplasty**, a minimally invasive outpatient procedure performed under general anesthesia",
+    "The patient expresses concern about infection risks, to which the doctor assures her the risk is historically less than 1% due to antibiotic use",
+    "The patient confirms she has no bladder or bowel control issues, wears a brace/corset, and reports no body weakness",
+    "She agrees to proceed with the procedure due to her ongoing severe pain",
+    ""
+  ]
+}

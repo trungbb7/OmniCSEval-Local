@@ -1,0 +1,13 @@
+{
+  "summary": "Customer expressed frustration with Adobe software updates, specifically mentioning issues with Illustrator and Dreamweaver, including loss of settings and compatibility problems with their Ubee pressure-sensitive pen on a Windows 10 system. AdobeCare agent acknowledged the complaints and initiated troubleshooting. Customer confirmed they attempted to recover settings before the update. Agent suggested importing old settings during the update and verified the issue with Illustrator. Agent advised checking for pending driver updates for the Ubee pen and testing with a regular mouse/trackpad to isolate the problem. Customer provided details about their setup (Ubee pen, Windows 10). Agent looped in experts for further review of both Illustrator and Dreamweaver issues.",
+  "summ_sents": [
+    "Customer expressed frustration with Adobe software updates, specifically mentioning issues with Illustrator and Dreamweaver, including loss of settings and compatibility problems with their Ubee pressure-sensitive pen on a Windows 10 system",
+    "AdobeCare agent acknowledged the complaints and initiated troubleshooting",
+    "Customer confirmed they attempted to recover settings before the update",
+    "Agent suggested importing old settings during the update and verified the issue with Illustrator",
+    "Agent advised checking for pending driver updates for the Ubee pen and testing with a regular mouse/trackpad to isolate the problem",
+    "Customer provided details about their setup (Ubee pen, Windows 10)",
+    "Agent looped in experts for further review of both Illustrator and Dreamweaver issues",
+    ""
+  ]
+}

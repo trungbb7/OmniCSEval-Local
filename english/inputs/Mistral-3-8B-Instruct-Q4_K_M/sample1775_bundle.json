@@ -1,0 +1,12 @@
+{
+  "summary": "Customer @Dante complains to @Tesco about misleading pricing at the Cowbridge Road East Metro store in Cardiff, noting that the price tag on a product says £4 for chicken, but a different, more expensive chicken is on the shelf. The agent @Olivia clarifies that the label is for a different product and asks if the other product was underneath. Dante confirms the products were not the same and clarifies it was misleading. Agent @Amanda follows up to confirm if the customer visited the Metro or Express store. Dante specifies it was the Metro store. Agent @Lee confirms the Metro store has resolved the issue and offers further assistance if needed.",
+  "summ_sents": [
+    "Customer @Dante complains to @Tesco about misleading pricing at the Cowbridge Road East Metro store in Cardiff, noting that the price tag on a product says £4 for chicken, but a different, more expensive chicken is on the shelf",
+    "The agent @Olivia clarifies that the label is for a different product and asks if the other product was underneath",
+    "Dante confirms the products were not the same and clarifies it was misleading",
+    "Agent @Amanda follows up to confirm if the customer visited the Metro or Express store",
+    "Dante specifies it was the Metro store",
+    "Agent @Lee confirms the Metro store has resolved the issue and offers further assistance if needed",
+    ""
+  ]
+}

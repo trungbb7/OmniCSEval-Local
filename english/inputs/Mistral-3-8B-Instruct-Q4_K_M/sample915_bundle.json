@@ -1,0 +1,13 @@
+{
+  "summary": "An **86-year-old female patient** with a **healed but incomplete L5 compression fracture** and **persistent lower back/buttock pain** for months discusses her condition with a doctor. The patient has been managing symptoms conservatively with **rest and anti-inflammatory medications**, but **no improvement** has been observed. The doctor confirms the **CT scan findings**—**sclerosis and incomplete healing** of the fracture. The doctor recommends a **bilateral L5 kyphoplasty**, a **minimally invasive outpatient procedure** to address the issue. The patient inquires about risks, specifically **infection**, which the doctor states is **historically less than 1%** due to **pre-procedure antibiotics**. The patient confirms she is **fully awake and aware**, has **no bladder/bowel control issues**, wears a **brace/corset**, and reports **no muscle weakness**. The patient expresses strong interest in proceeding with the procedure to **relieve her chronic pain**. The doctor confirms the patient is a suitable candidate and proceeds with final checks before scheduling",
+  "summ_sents": [
+    "An **86-year-old female patient** with a **healed but incomplete L5 compression fracture** and **persistent lower back/buttock pain** for months discusses her condition with a doctor",
+    "The patient has been managing symptoms conservatively with **rest and anti-inflammatory medications**, but **no improvement** has been observed",
+    "The doctor confirms the **CT scan findings**—**sclerosis and incomplete healing** of the fracture",
+    "The doctor recommends a **bilateral L5 kyphoplasty**, a **minimally invasive outpatient procedure** to address the issue",
+    "The patient inquires about risks, specifically **infection**, which the doctor states is **historically less than 1%** due to **pre-procedure antibiotics**",
+    "The patient confirms she is **fully awake and aware**, has **no bladder/bowel control issues**, wears a **brace/corset**, and reports **no muscle weakness**",
+    "The patient expresses strong interest in proceeding with the procedure to **relieve her chronic pain**",
+    "The doctor confirms the patient is a suitable candidate and proceeds with final checks before scheduling"
+  ]
+}

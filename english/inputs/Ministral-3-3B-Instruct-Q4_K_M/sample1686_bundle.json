@@ -1,0 +1,14 @@
+{
+  "summary": "CNN's segment covered several key news points during the conversation with Richard Quest and guests:. The U.S. Treasury mistakenly sent over $1.4 billion in stimulus checks to over a million deceased Americans, based on 2018 and 2019 tax returns, without verifying recipients' eligibility. Julia Chatterley discussed the U.S. economic challenges, including the need for further stimulus to address unemployment (20 million claims), state budget deficits, and the upcoming expiration of extended unemployment benefits in July. The IMF warned of a deeper and longer-lasting recession due to COVID-19, while the U.S. government was still considering additional relief measures. Europe faced a resurgence in COVID-19 cases, with the WHO warning of potential strain on healthcare systems. The Langham Hotel in London reopening on July 4th with COVID-19 safety protocols, including temperature checks and sanitization. Bob Van Den Oord, the hotel’s managing director, emphasized re-engaging with guests through special packages and training staff to adapt to guest preferences, including self-service options. Pakistan’s flagship airline faced scrutiny after discovering that nearly a third of its pilots had fake licenses.",
+  "summ_sents": [
+    "CNN's segment covered several key news points during the conversation with Richard Quest and guests:",
+    "The U.S. Treasury mistakenly sent over $1.4 billion in stimulus checks to over a million deceased Americans, based on 2018 and 2019 tax returns, without verifying recipients' eligibility",
+    "Julia Chatterley discussed the U.S. economic challenges, including the need for further stimulus to address unemployment (20 million claims), state budget deficits, and the upcoming expiration of extended unemployment benefits in July",
+    "The IMF warned of a deeper and longer-lasting recession due to COVID-19, while the U.S. government was still considering additional relief measures",
+    "Europe faced a resurgence in COVID-19 cases, with the WHO warning of potential strain on healthcare systems",
+    "The Langham Hotel in London reopening on July 4th with COVID-19 safety protocols, including temperature checks and sanitization",
+    "Bob Van Den Oord, the hotel’s managing director, emphasized re-engaging with guests through special packages and training staff to adapt to guest preferences, including self-service options",
+    "Pakistan’s flagship airline faced scrutiny after discovering that nearly a third of its pilots had fake licenses",
+    ""
+  ]
+}

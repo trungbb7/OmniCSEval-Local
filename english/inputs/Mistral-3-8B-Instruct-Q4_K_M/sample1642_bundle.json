@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor Sanchez meets Abigail, a runner, who reports persistent right knee pain that worsens with running and activity but improves with ice and ibuprofen. Abigail’s primary care doctor referred her for further evaluation. Doctor Sanchez examines Abigail and notes a slight effusion (fluid) in the right knee, with pain localized to the outer side. Abigail’s left knee feels normal, and there’s no redness or swelling. Her blood pressure, heart rate, and lung/heart sounds are all within normal ranges. Doctor Sanchez diagnoses Abigail with an overuse knee sprain. X-rays show no fractures or signs of arthritis. Doctor Sanchez prescribes two Tylenol (500 mg) and two ibuprofen (200 mg) tablets three times daily for pain and inflammation. Abigail is advised to stop running for two weeks but can continue light exercises like weightlifting and squats. Doctor Sanchez orders physical therapy to strengthen her legs and provide tailored exercises. Follow-up appointment is scheduled in two weeks to assess progress. Abigail asks if she can continue lifting weights and doing squats, to which Doctor Sanchez responds affirmatively, recommending physical therapy first. Abigail has no further questions and agrees to the plan.",
+  "summ_sents": [
+    "Doctor Sanchez meets Abigail, a runner, who reports persistent right knee pain that worsens with running and activity but improves with ice and ibuprofen",
+    "Abigail’s primary care doctor referred her for further evaluation",
+    "Doctor Sanchez examines Abigail and notes a slight effusion (fluid) in the right knee, with pain localized to the outer side",
+    "Abigail’s left knee feels normal, and there’s no redness or swelling",
+    "Her blood pressure, heart rate, and lung/heart sounds are all within normal ranges",
+    "Doctor Sanchez diagnoses Abigail with an overuse knee sprain",
+    "X-rays show no fractures or signs of arthritis",
+    "Doctor Sanchez prescribes two Tylenol (500 mg) and two ibuprofen (200 mg) tablets three times daily for pain and inflammation",
+    "Abigail is advised to stop running for two weeks but can continue light exercises like weightlifting and squats",
+    "Doctor Sanchez orders physical therapy to strengthen her legs and provide tailored exercises",
+    "Follow-up appointment is scheduled in two weeks to assess progress",
+    "Abigail asks if she can continue lifting weights and doing squats, to which Doctor Sanchez responds affirmatively, recommending physical therapy first",
+    "Abigail has no further questions and agrees to the plan",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "A mother brings her one-year-old daughter, who is a new patient, to the dermatology office. She reports the child has atopic eczema. The previous clinic (ABC Practice) diagnosed her condition and prescribed Elidel cream, applied twice daily for six months. However, the medication has become ineffective. The mother now uses Johnson’s Baby oil, which she identifies by a picture. The doctor notes the child appears well-developed and healthy. They proceed to evaluate additional treatment options for her rashes.",
+  "summ_sents": [
+    "A mother brings her one-year-old daughter, who is a new patient, to the dermatology office",
+    "She reports the child has atopic eczema",
+    "The previous clinic (ABC Practice) diagnosed her condition and prescribed Elidel cream, applied twice daily for six months",
+    "However, the medication has become ineffective",
+    "The mother now uses Johnson’s Baby oil, which she identifies by a picture",
+    "The doctor notes the child appears well-developed and healthy",
+    "They proceed to evaluate additional treatment options for her rashes",
+    ""
+  ]
+}

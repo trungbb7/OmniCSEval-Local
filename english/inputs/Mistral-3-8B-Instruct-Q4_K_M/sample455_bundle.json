@@ -1,0 +1,12 @@
+{
+  "summary": "The user begins by searching for a **2-star hotel** with **free Wi-Fi** (parking not required) and is presented with three options: **The Ashley Hotel**, **Express by Holiday Inn Cambridge**, and **Lovell Lodge**. They express interest in **The Ashley Hotel** (north location, free Wi-Fi and parking) and requests its **postcode (CB41ER)** and **phone number (01223350059)**. The user then inquires about **Korean restaurants** in the city centre and is informed about **Little Seoul** (expensive, located at **108 Regent Street, CB21DP**). After declining an automated booking, they request **contact details** (phone: **01223308681**). The user later **books a table for 2 at 19:45 on Saturday** at Little Seoul, receiving a **reservation reference (4YCRSK69)**. Finally, they arrange a **taxi** for Saturday, specifying a **black BMW pickup** (driver’s number: **07757418590**) to arrive by **19:45**.",
+  "summ_sents": [
+    "The user begins by searching for a **2-star hotel** with **free Wi-Fi** (parking not required) and is presented with three options: **The Ashley Hotel**, **Express by Holiday Inn Cambridge**, and **Lovell Lodge**",
+    "They express interest in **The Ashley Hotel** (north location, free Wi-Fi and parking) and requests its **postcode (CB41ER)** and **phone number (01223350059)**",
+    "The user then inquires about **Korean restaurants** in the city centre and is informed about **Little Seoul** (expensive, located at **108 Regent Street, CB21DP**)",
+    "After declining an automated booking, they request **contact details** (phone: **01223308681**)",
+    "The user later **books a table for 2 at 19:45 on Saturday** at Little Seoul, receiving a **reservation reference (4YCRSK69)**",
+    "Finally, they arrange a **taxi** for Saturday, specifying a **black BMW pickup** (driver’s number: **07757418590**) to arrive by **19:45**",
+    ""
+  ]
+}

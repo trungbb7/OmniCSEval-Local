@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# decides to proactively inquire about their interview results. #Person2# agrees and suggests sending a polite email inquiry instead of a formal letter. They agree that email is convenient and fast. #Person2# emphasizes politeness and brevity in the inquiry, suggesting around 100 words. #Person2# advises #Person1# to monitor their email closely for any response. #Person1# acknowledges understanding the process.",
+  "summ_sents": [
+    "#Person1# decides to proactively inquire about their interview results",
+    "#Person2# agrees and suggests sending a polite email inquiry instead of a formal letter",
+    "They agree that email is convenient and fast",
+    "#Person2# emphasizes politeness and brevity in the inquiry, suggesting around 100 words",
+    "#Person2# advises #Person1# to monitor their email closely for any response",
+    "#Person1# acknowledges understanding the process",
+    ""
+  ]
+}

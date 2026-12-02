@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a train from Stansted Airport to Cambridge on Saturday after 17:00. Assistant initially suggests **TR4194** (05:24 departure) but clarifies it’s too early. User confirms **TR5953** (17:24 departure) works perfectly. Assistant confirms the cost is **£8.08 per person** and travel time is **28 minutes**. User thanks and ends the conversation.",
+  "summ_sents": [
+    "User requests a train from Stansted Airport to Cambridge on Saturday after 17:00",
+    "Assistant initially suggests **TR4194** (05:24 departure) but clarifies it’s too early",
+    "User confirms **TR5953** (17:24 departure) works perfectly",
+    "Assistant confirms the cost is **£8.08 per person** and travel time is **28 minutes**",
+    "User thanks and ends the conversation",
+    ""
+  ]
+}

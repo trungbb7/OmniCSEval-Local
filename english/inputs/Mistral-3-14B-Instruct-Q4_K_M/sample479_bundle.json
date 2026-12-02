@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 apologizes for the oversight in not recording Person2’s dinner reservation, blaming it on a new staff member’s mistake. Person2 angrily insists the error could jeopardize an important business partnership and demands to be accommodated despite the restaurant being fully booked. Person1 firmly refuses, suggesting Person2 call guests and find another venue. Person2 reluctantly accepts a last-resort offer to be seated in the hall, calling it better than nothing.",
+  "summ_sents": [
+    "Person1 apologizes for the oversight in not recording Person2’s dinner reservation, blaming it on a new staff member’s mistake",
+    "Person2 angrily insists the error could jeopardize an important business partnership and demands to be accommodated despite the restaurant being fully booked",
+    "Person1 firmly refuses, suggesting Person2 call guests and find another venue",
+    "Person2 reluctantly accepts a last-resort offer to be seated in the hall, calling it better than nothing",
+    ""
+  ]
+}

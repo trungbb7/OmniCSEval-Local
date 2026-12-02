@@ -1,0 +1,19 @@
+{
+  "summary": "The team holds their final project meeting to discuss and finalize the design of a remote control. The Project Manager introduces the agenda, which includes a prototype presentation, evaluation criteria setup, financial review, and project evaluation. The Industrial Designer presents a prototype with 17 buttons including on/off, mute, volume, channel selectors, help, number buttons, teletext, and subtitles. Marketing raises concerns about the complexity and usability, especially for elderly users. The Project Manager highlights the budget constraint of 12.5 Euros per remote. The team discusses cost-saving measures, such as removing the mute and help buttons, integrating volume and channel controls, and using a scroll wheel for number inputs. They decide to reduce the buttons to five, including a scroll wheel, and keep the LCD display. The team evaluates the design against criteria like fancy look, innovativeness, usability, functionality, cost, target group fit, and recognizability. The design scores 41 out of 49, or around 84%. The Project Manager leads a project evaluation, noting that financial constraints limited creativity and that the finance discussion should have occurred earlier. The team agrees that the smart-board was cumbersome and suggests using a flip-over or digital tools for future meetings. Marketing suggests targeting younger users with customizable covers. The Project Manager mentions a final presentation and questionnaire before concluding the meeting.",
+  "summ_sents": [
+    "The team holds their final project meeting to discuss and finalize the design of a remote control",
+    "The Project Manager introduces the agenda, which includes a prototype presentation, evaluation criteria setup, financial review, and project evaluation",
+    "The Industrial Designer presents a prototype with 17 buttons including on/off, mute, volume, channel selectors, help, number buttons, teletext, and subtitles",
+    "Marketing raises concerns about the complexity and usability, especially for elderly users",
+    "The Project Manager highlights the budget constraint of 12.5 Euros per remote",
+    "The team discusses cost-saving measures, such as removing the mute and help buttons, integrating volume and channel controls, and using a scroll wheel for number inputs",
+    "They decide to reduce the buttons to five, including a scroll wheel, and keep the LCD display",
+    "The team evaluates the design against criteria like fancy look, innovativeness, usability, functionality, cost, target group fit, and recognizability",
+    "The design scores 41 out of 49, or around 84%",
+    "The Project Manager leads a project evaluation, noting that financial constraints limited creativity and that the finance discussion should have occurred earlier",
+    "The team agrees that the smart-board was cumbersome and suggests using a flip-over or digital tools for future meetings",
+    "Marketing suggests targeting younger users with customizable covers",
+    "The Project Manager mentions a final presentation and questionnaire before concluding the meeting",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "The team holds a second meeting to discuss the design and functionality of a new remote control for televisions. The Project Manager outlines the meeting’s goals: presenting individual work and deciding on the remote’s design and functionality. The Industrial Designer presents a working design proposal. He suggests using a battery-powered remote with two programmable chips (one for software functionalities and one for communication via infrared) and an FPGA (Field-Programmable Gate Array) for ease of programming. The team discusses the feasibility of using Bluetooth and decides to stick with infrared communication. The Industrial Designer mentions the remote will be compact and rechargeable. The User Interface Designer presents a user-friendly design with minimal buttons and navigation on the TV screen. They propose using XML to access TV programs and discuss speech recognition for channel selection. The Marketing team shares feedback from user surveys. Key features highlighted include a speech interface for limited commands (like channel numbers), a slim and affordable design, and multilingual teletext support. The team decides to exclude lighting adaptive options for this project. They also discuss anticipating future functionalities, such as internet access via TVs. The meeting concludes with a lunch break and plans to reconvene afterward.",
+  "summ_sents": [
+    "The team holds a second meeting to discuss the design and functionality of a new remote control for televisions",
+    "The Project Manager outlines the meeting’s goals: presenting individual work and deciding on the remote’s design and functionality",
+    "The Industrial Designer presents a working design proposal",
+    "He suggests using a battery-powered remote with two programmable chips (one for software functionalities and one for communication via infrared) and an FPGA (Field-Programmable Gate Array) for ease of programming",
+    "The team discusses the feasibility of using Bluetooth and decides to stick with infrared communication",
+    "The Industrial Designer mentions the remote will be compact and rechargeable",
+    "The User Interface Designer presents a user-friendly design with minimal buttons and navigation on the TV screen",
+    "They propose using XML to access TV programs and discuss speech recognition for channel selection",
+    "The Marketing team shares feedback from user surveys",
+    "Key features highlighted include a speech interface for limited commands (like channel numbers), a slim and affordable design, and multilingual teletext support",
+    "The team decides to exclude lighting adaptive options for this project",
+    "They also discuss anticipating future functionalities, such as internet access via TVs",
+    "The meeting concludes with a lunch break and plans to reconvene afterward",
+    ""
+  ]
+}

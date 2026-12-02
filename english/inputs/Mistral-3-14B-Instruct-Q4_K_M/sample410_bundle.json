@@ -1,0 +1,21 @@
+{
+  "summary": "A team consisting of a Project Manager, Marketing, User Interface, and Industrial Designer discuss the development of a new remote control prototype. The team reviews the design, which includes a black color scheme, LCD display, rubber grip, and a single-curve design for ergonomics. They face budget constraints, forcing them to switch from a double-curved rubber design to a plastic casing. The LCD display and advanced chip are retained despite cost concerns. The team evaluates the prototype against marketing criteria, scoring it moderately. Key features include a joystick, two buttons, and a yellow color for visibility. The locator function for finding lost remotes is dropped due to budget. The team discusses the trade-offs between cost and functionality, such as the loss of articulation and rubber grip. Marketing highlights the importance of fashion trends, suggesting fruit/vegetable-inspired colors like yellow. The team agrees to proceed with a single-curve plastic design with a yellow case. They score the prototype’s performance on various criteria, averaging a moderate rating. Concerns are raised about the target audience, with the product potentially appealing more to tech-savvy users than the general public. The team reflects on the project’s constraints, noting that a larger budget would have allowed for more creative and functional features. They suggest testing mock-ups of different versions to gauge consumer response. The meeting concludes with a final report to be written, and the team expresses gratitude for their participation.",
+  "summ_sents": [
+    "A team consisting of a Project Manager, Marketing, User Interface, and Industrial Designer discuss the development of a new remote control prototype",
+    "The team reviews the design, which includes a black color scheme, LCD display, rubber grip, and a single-curve design for ergonomics",
+    "They face budget constraints, forcing them to switch from a double-curved rubber design to a plastic casing",
+    "The LCD display and advanced chip are retained despite cost concerns",
+    "The team evaluates the prototype against marketing criteria, scoring it moderately",
+    "Key features include a joystick, two buttons, and a yellow color for visibility",
+    "The locator function for finding lost remotes is dropped due to budget",
+    "The team discusses the trade-offs between cost and functionality, such as the loss of articulation and rubber grip",
+    "Marketing highlights the importance of fashion trends, suggesting fruit/vegetable-inspired colors like yellow",
+    "The team agrees to proceed with a single-curve plastic design with a yellow case",
+    "They score the prototype’s performance on various criteria, averaging a moderate rating",
+    "Concerns are raised about the target audience, with the product potentially appealing more to tech-savvy users than the general public",
+    "The team reflects on the project’s constraints, noting that a larger budget would have allowed for more creative and functional features",
+    "They suggest testing mock-ups of different versions to gauge consumer response",
+    "The meeting concludes with a final report to be written, and the team expresses gratitude for their participation",
+    ""
+  ]
+}

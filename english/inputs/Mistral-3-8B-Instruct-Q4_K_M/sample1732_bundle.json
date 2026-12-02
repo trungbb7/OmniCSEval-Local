@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor introduces himself to Anna and begins by discussing her medical history, including arthritis, gout, and reflux, noting it has been about six months since their last visit. Anna reports improvement in her arthritis due to Pilates and weightlifting, with reduced joint pain and increased walking distance to about a mile and a half daily. She mentions successful physical therapy for her right knee. Regarding gout, Anna states she had an episode two months ago in her right big toe but is currently doing well on allopurinol with no further flare-ups. For reflux, Anna acknowledges dietary modifications but still experiences vomiting, abdominal pain, and bloating. Doctor notes nausea, vomiting, and abdominal distension during the review of systems. Physical exam reveals tenderness in the right upper quadrant (possibly gallbladder-related) and some knee effusion. Labs and imaging show no fractures but confirm arthritis in the knee. Doctor’s plan includes a right upper quadrant ultrasound to rule out gallstones, continuing omeprazole and dietary modifications for reflux, and continuing allopurinol for gout. Anna has no further questions.",
+  "summ_sents": [
+    "Doctor introduces himself to Anna and begins by discussing her medical history, including arthritis, gout, and reflux, noting it has been about six months since their last visit",
+    "Anna reports improvement in her arthritis due to Pilates and weightlifting, with reduced joint pain and increased walking distance to about a mile and a half daily",
+    "She mentions successful physical therapy for her right knee",
+    "Regarding gout, Anna states she had an episode two months ago in her right big toe but is currently doing well on allopurinol with no further flare-ups",
+    "For reflux, Anna acknowledges dietary modifications but still experiences vomiting, abdominal pain, and bloating",
+    "Doctor notes nausea, vomiting, and abdominal distension during the review of systems",
+    "Physical exam reveals tenderness in the right upper quadrant (possibly gallbladder-related) and some knee effusion",
+    "Labs and imaging show no fractures but confirm arthritis in the knee",
+    "Doctor’s plan includes a right upper quadrant ultrasound to rule out gallstones, continuing omeprazole and dietary modifications for reflux, and continuing allopurinol for gout",
+    "Anna has no further questions",
+    ""
+  ]
+}

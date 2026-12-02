@@ -1,0 +1,15 @@
+{
+  "summary": "A patient named Wayne reports persistent left shoulder pain of approximately three weeks duration, exacerbated by movement and pressure, particularly when lying on the affected side or lifting objects. The pain is constant and improves slightly with Tylenol but remains noticeable. Wayne admits to recent heavy physical activity in the basement (likely renovating for a man cave) but cannot pinpoint a specific injury. Wayne has occasional minor aches and pains but has never experienced similar issues before. During the physical exam, Wayne shows limited active and passive range of motion in the left shoulder, with tenderness at the greater tuberosity of the humerus. Neurovascular exam reveals intact sensation and normal capillary refill. X-ray confirms no fractures. Doctor diagnoses rotator cuff tendinopathy and orders an MRI and six to eight weeks of physical therapy. Additional options include a steroid injection if symptoms persist. Wayne is advised to continue Tylenol as needed and scheduled for follow-up.",
+  "summ_sents": [
+    "A patient named Wayne reports persistent left shoulder pain of approximately three weeks duration, exacerbated by movement and pressure, particularly when lying on the affected side or lifting objects. The pain is constant and improves slightly with Tylenol but remains noticeable",
+    "Wayne admits to recent heavy physical activity in the basement (likely renovating for a man cave) but cannot pinpoint a specific injury",
+    "Wayne has occasional minor aches and pains but has never experienced similar issues before",
+    "During the physical exam, Wayne shows limited active and passive range of motion in the left shoulder, with tenderness at the greater tuberosity of the humerus",
+    "Neurovascular exam reveals intact sensation and normal capillary refill",
+    "X-ray confirms no fractures",
+    "Doctor diagnoses rotator cuff tendinopathy and orders an MRI and six to eight weeks of physical therapy",
+    "Additional options include a steroid injection if symptoms persist",
+    "Wayne is advised to continue Tylenol as needed and scheduled for follow-up",
+    ""
+  ]
+}

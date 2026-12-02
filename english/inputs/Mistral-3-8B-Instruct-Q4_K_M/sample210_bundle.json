@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 questions whether the bus is heading to the correct destination, while Person2 is unsure if the bus goes to Altadena, despite claiming confidence. Person1 expresses frustration as they realize they’ve been on the bus for a long time without reaching Altadena. Person2 confirms they’re in Temple City, not Altadena, and decides to figure out how to return home. Person1 decides to take charge next time by checking the bus details independently. Person2 realizes they now know which bus to take back.",
+  "summ_sents": [
+    "Person1 questions whether the bus is heading to the correct destination, while Person2 is unsure if the bus goes to Altadena, despite claiming confidence",
+    "Person1 expresses frustration as they realize they’ve been on the bus for a long time without reaching Altadena",
+    "Person2 confirms they’re in Temple City, not Altadena, and decides to figure out how to return home",
+    "Person1 decides to take charge next time by checking the bus details independently",
+    "Person2 realizes they now know which bus to take back."
+  ]
+}

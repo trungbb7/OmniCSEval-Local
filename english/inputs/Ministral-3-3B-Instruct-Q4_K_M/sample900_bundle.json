@@ -1,0 +1,15 @@
+{
+  "summary": "A 59-year-old patient reports experiencing progressive numbness, weakness, and coldness in both legs for about three weeks. The numbness initially started at the trunk and spread downward. Weakness and difficulty walking, particularly with stairs, prompted the use of a cane five days prior. The patient also mentions chronic shortness of breath that appears to be worsening. Lightheadedness upon standing for the past two days. No bowel or bladder control issues, but constipation and a lack of bowel movement for three days. Last urination was about 24 hours prior. The patient was previously seen in the ER one week ago, diagnosed with progressive sensory and motor deficits in both legs. No back or neck pain was reported.",
+  "summ_sents": [
+    "A 59-year-old patient reports experiencing progressive numbness, weakness, and coldness in both legs for about three weeks",
+    "The numbness initially started at the trunk and spread downward",
+    "Weakness and difficulty walking, particularly with stairs, prompted the use of a cane five days prior",
+    "The patient also mentions chronic shortness of breath that appears to be worsening",
+    "Lightheadedness upon standing for the past two days",
+    "No bowel or bladder control issues, but constipation and a lack of bowel movement for three days",
+    "Last urination was about 24 hours prior",
+    "The patient was previously seen in the ER one week ago, diagnosed with progressive sensory and motor deficits in both legs",
+    "No back or neck pain was reported",
+    ""
+  ]
+}

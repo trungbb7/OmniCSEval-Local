@@ -1,0 +1,9 @@
+{
+  "summary": "Doctor asks the patient about their gender identity, to which the patient responds they identify as female. Doctor inquires about prior knee surgery, and the patient confirms they had an ACL reconstruction in March 2008, followed by a revision in December of the same year. The doctor then asks about upper body surgery history, and the patient mentions they had surgery on their arm when they were six.",
+  "summ_sents": [
+    "Doctor asks the patient about their gender identity, to which the patient responds they identify as female",
+    "Doctor inquires about prior knee surgery, and the patient confirms they had an ACL reconstruction in March 2008, followed by a revision in December of the same year",
+    "The doctor then asks about upper body surgery history, and the patient mentions they had surgery on their arm when they were six",
+    ""
+  ]
+}

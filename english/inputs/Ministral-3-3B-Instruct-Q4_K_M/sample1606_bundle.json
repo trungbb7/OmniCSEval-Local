@@ -1,0 +1,12 @@
+{
+  "summary": "A customer with Spectrum Live TV and Spectrum Internet services is unable to cast content from their app to a Chromecast device on their TV. The issue arises despite both devices being connected to the home network. Initially, the agent suggested checking the 'Settings > Display > Cast' option, but the customer reported no such option. Upon further inquiry, the agent asked if the customer was streaming directly to the TV or using a Chromecast. The customer attempted a full system reboot (modem, app logout) but still did not see the casting option. The agent escalated the issue, prompting the customer to DM the service address and phone number for further assistance.",
+  "summ_sents": [
+    "A customer with Spectrum Live TV and Spectrum Internet services is unable to cast content from their app to a Chromecast device on their TV",
+    "The issue arises despite both devices being connected to the home network",
+    "Initially, the agent suggested checking the 'Settings > Display > Cast' option, but the customer reported no such option",
+    "Upon further inquiry, the agent asked if the customer was streaming directly to the TV or using a Chromecast",
+    "The customer attempted a full system reboot (modem, app logout) but still did not see the casting option",
+    "The agent escalated the issue, prompting the customer to DM the service address and phone number for further assistance",
+    ""
+  ]
+}

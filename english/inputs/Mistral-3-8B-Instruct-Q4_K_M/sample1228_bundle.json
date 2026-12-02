@@ -1,0 +1,11 @@
+{
+  "summary": "#Person2# describes strange noises coming from their car, particularly when slowing down, suggesting potential wheel or brake issues. #Person1# suggests the noises indicate brake problems and advises against driving the car immediately. #Person2# wants the car back that afternoon to attend a show. #Person1# insists on not returning the car due to safety concerns and mentions needing to order parts, which may arrive by afternoon or early the next morning. #Person2# agrees to return the car in the morning and considers taking public transportation instead.",
+  "summ_sents": [
+    "#Person2# describes strange noises coming from their car, particularly when slowing down, suggesting potential wheel or brake issues",
+    "#Person1# suggests the noises indicate brake problems and advises against driving the car immediately",
+    "#Person2# wants the car back that afternoon to attend a show",
+    "#Person1# insists on not returning the car due to safety concerns and mentions needing to order parts, which may arrive by afternoon or early the next morning",
+    "#Person2# agrees to return the car in the morning and considers taking public transportation instead",
+    ""
+  ]
+}

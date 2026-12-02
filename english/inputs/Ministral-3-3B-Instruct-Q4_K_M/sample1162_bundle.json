@@ -1,0 +1,12 @@
+{
+  "summary": "Customer reported recurring internet outages after Verizon reset the router twice. Agent confirmed both lights on the router were white (internet and globe lights). Customer confirmed they reset the battery backup box, which temporarily restored service for an hour. However, the internet service intermittently failed again. Customer expressed hope for a stable resolution. Agent offered further assistance if needed.",
+  "summ_sents": [
+    "Customer reported recurring internet outages after Verizon reset the router twice",
+    "Agent confirmed both lights on the router were white (internet and globe lights)",
+    "Customer confirmed they reset the battery backup box, which temporarily restored service for an hour",
+    "However, the internet service intermittently failed again",
+    "Customer expressed hope for a stable resolution",
+    "Agent offered further assistance if needed",
+    ""
+  ]
+}

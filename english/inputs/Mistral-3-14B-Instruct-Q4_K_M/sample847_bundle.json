@@ -1,0 +1,13 @@
+{
+  "summary": "A patient describes recurring episodes of dizziness and lightheadedness that began after a dental visit in May of the previous year. The first episode occurred while driving home, lasting about two to three minutes. A second episode happened in November during breakfast, causing nausea, vomiting, and exhaustion, followed by a two-hour nap to recover. Both dizzy episodes lasted roughly two to three minutes. Additionally, the patient experienced numbness in their right arm for four to five hours in January. No slurred speech, trouble swallowing, continuing weakness, headaches, visual changes, or ongoing vertigo/lightheadedness were reported. The patient is right-handed.",
+  "summ_sents": [
+    "A patient describes recurring episodes of dizziness and lightheadedness that began after a dental visit in May of the previous year",
+    "The first episode occurred while driving home, lasting about two to three minutes",
+    "A second episode happened in November during breakfast, causing nausea, vomiting, and exhaustion, followed by a two-hour nap to recover",
+    "Both dizzy episodes lasted roughly two to three minutes",
+    "Additionally, the patient experienced numbness in their right arm for four to five hours in January",
+    "No slurred speech, trouble swallowing, continuing weakness, headaches, visual changes, or ongoing vertigo/lightheadedness were reported",
+    "The patient is right-handed",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "#Person2# expresses interest in renting a shared accommodation near the University for three students. #Person1# suggests options: a 2-bedroom house in Newton (too small for separate rooms). a 3-bedroom flat near the University at $400/week (too expensive). a 3-bedroom house far from the University at $240/week (rejected due to distance). #Person2# decides to explore the last option.",
+  "summ_sents": [
+    "#Person2# expresses interest in renting a shared accommodation near the University for three students",
+    "#Person1# suggests options: a 2-bedroom house in Newton (too small for separate rooms)",
+    "a 3-bedroom flat near the University at $400/week (too expensive)",
+    "a 3-bedroom house far from the University at $240/week (rejected due to distance)",
+    "#Person2# decides to explore the last option",
+    ""
+  ]
+}

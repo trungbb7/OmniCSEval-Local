@@ -1,0 +1,18 @@
+{
+  "summary": "The conversation involves a group of researchers discussing various aspects of their ongoing project involving speech recognition and analysis of meeting recordings. They address technical issues such as system crashes, data collection, and transcription. Grad G mentions that repeatedly starting and stopping the system causes crashes, so they will avoid doing that. Postdoc B highlights a method for mapping locations without requiring names repeatedly. The group discusses the use of transcripts for identifying inference structures and potential collaborations with external researchers. They debate the use of names in transcripts, considering privacy and sensitivity. Professor E suggests focusing on research topics rather than procedural matters during meetings. PhD D presents findings on acoustic events, including overlaps and nonspeech sounds, noting a high number of overlaps in a short period. The team discusses the feasibility of using close-talking mikes for detecting overlaps and the potential for automatic detection methods. They also discuss data collection strategies, including recording more meetings and exploring collaborations with radio stations for additional data. The group decides to focus on collecting more data and refining their methods for detecting overlaps and other acoustic events. They plan to continue recording meetings and explore ways to increase the amount of data available for analysis.",
+  "summ_sents": [
+    "The conversation involves a group of researchers discussing various aspects of their ongoing project involving speech recognition and analysis of meeting recordings",
+    "They address technical issues such as system crashes, data collection, and transcription",
+    "Grad G mentions that repeatedly starting and stopping the system causes crashes, so they will avoid doing that",
+    "Postdoc B highlights a method for mapping locations without requiring names repeatedly",
+    "The group discusses the use of transcripts for identifying inference structures and potential collaborations with external researchers",
+    "They debate the use of names in transcripts, considering privacy and sensitivity",
+    "Professor E suggests focusing on research topics rather than procedural matters during meetings",
+    "PhD D presents findings on acoustic events, including overlaps and nonspeech sounds, noting a high number of overlaps in a short period",
+    "The team discusses the feasibility of using close-talking mikes for detecting overlaps and the potential for automatic detection methods",
+    "They also discuss data collection strategies, including recording more meetings and exploring collaborations with radio stations for additional data",
+    "The group decides to focus on collecting more data and refining their methods for detecting overlaps and other acoustic events",
+    "They plan to continue recording meetings and explore ways to increase the amount of data available for analysis",
+    ""
+  ]
+}

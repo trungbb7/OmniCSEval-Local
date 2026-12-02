@@ -1,0 +1,16 @@
+{
+  "summary": "Patient Maria presents with severe symptoms including a sudden-onset, left-sided headache behind the eye, blurred vision with zigzag lines, nausea, vomiting twice, and persistent dizziness. She reports the headache started around four hours prior, worsened quickly, and was rated around 6/10 (comparable to her past kidney stone pain). She took paracetamol but it did not relieve the pain. Maria has no prior history of similar headaches. Her family history includes migraines and hypothyroidism. Doctor Kumar assesses her symptoms, considering potential migraines due to one-sided pain, visual disturbances, nausea, and vomiting. He advises trying ibuprofen with an anti-nausea medication, sugary drinks (e.g., Coke) as a temporary treatment. If symptoms improve before her scheduled appointment, she can cancel. Otherwise, she should follow up promptly for a neurological assessment to rule out serious conditions like a brain tumor or stroke. Maria expresses concern about possible serious conditions but agrees with the plan.",
+  "summ_sents": [
+    "Patient Maria presents with severe symptoms including a sudden-onset, left-sided headache behind the eye, blurred vision with zigzag lines, nausea, vomiting twice, and persistent dizziness",
+    "She reports the headache started around four hours prior, worsened quickly, and was rated around 6/10 (comparable to her past kidney stone pain)",
+    "She took paracetamol but it did not relieve the pain",
+    "Maria has no prior history of similar headaches",
+    "Her family history includes migraines and hypothyroidism",
+    "Doctor Kumar assesses her symptoms, considering potential migraines due to one-sided pain, visual disturbances, nausea, and vomiting",
+    "He advises trying ibuprofen with an anti-nausea medication, sugary drinks (e.g., Coke) as a temporary treatment",
+    "If symptoms improve before her scheduled appointment, she can cancel",
+    "Otherwise, she should follow up promptly for a neurological assessment to rule out serious conditions like a brain tumor or stroke",
+    "Maria expresses concern about possible serious conditions but agrees with the plan",
+    ""
+  ]
+}

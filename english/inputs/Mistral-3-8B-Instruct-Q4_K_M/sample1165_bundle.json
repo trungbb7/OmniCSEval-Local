@@ -1,0 +1,13 @@
+{
+  "summary": "An 84-year-old female patient visits the doctor following a fall on her driveway where she hit a rock on her left side. She reports experiencing a rapid, irregular heartbeat immediately after the fall, describing it as feeling like her heart was pounding extremely fast and ready to burst, but this sensation subsided afterward. The patient has a history of multiple heart conditions including high blood pressure, severe tricuspid regurgitation, mild pulmonary hypertension, mild aortic stenosis, and previously moderate mitral regurgitation. In the emergency room, her heart rate was found to be very high (rapid atrial tachyarrhythmia), and she was administered Cardizem, which stabilized her heart rate to the fifties. Her electrocardiogram (ECG) showed irregular heartbeats and potential pacemaker issues. Recent blood tests revealed a potassium level of 3.1. The patient denies any chest pain or discomfort, both before and after the fall, and reports no issues with shortness of breath or difficulty walking/climbing stairs. The doctor plans to check for atrial fibrillation, an irregular heartbeat, following the fall.",
+  "summ_sents": [
+    "An 84-year-old female patient visits the doctor following a fall on her driveway where she hit a rock on her left side. She reports experiencing a rapid, irregular heartbeat immediately after the fall, describing it as feeling like her heart was pounding extremely fast and ready to burst, but this sensation subsided afterward",
+    "The patient has a history of multiple heart conditions including high blood pressure, severe tricuspid regurgitation, mild pulmonary hypertension, mild aortic stenosis, and previously moderate mitral regurgitation",
+    "In the emergency room, her heart rate was found to be very high (rapid atrial tachyarrhythmia), and she was administered Cardizem, which stabilized her heart rate to the fifties",
+    "Her electrocardiogram (ECG) showed irregular heartbeats and potential pacemaker issues",
+    "Recent blood tests revealed a potassium level of 3.1",
+    "The patient denies any chest pain or discomfort, both before and after the fall, and reports no issues with shortness of breath or difficulty walking/climbing stairs",
+    "The doctor plans to check for atrial fibrillation, an irregular heartbeat, following the fall",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor initiates a follow-up visit with Alexander, a 62-year-old male with a history of reflux, to assess his chronic condition. The patient expresses gratitude for the protonix prescription, noting significant improvement in his reflux symptoms and overall comfort. He reports eating freely without discomfort and successfully transitioning from caffeine to green tea, which has reduced his symptoms. Alexander mentions a positive impact on his attitude and job performance. The doctor confirms Alexander’s lack of current symptoms like chest pain, shortness of breath, or nausea. During the physical exam, Alexander’s vitals are found to be good, though mild 1+ pitting edema is noted in his lower extremities, possibly due to standing all day. The doctor reviews the previous endoscopy results, which showed mild gastritis, now improved with protonix. The doctor’s plan involves continuing protonix 40 mg daily and maintaining dietary modifications. Alexander has no questions and the nurse will follow up for further checks.",
+  "summ_sents": [
+    "The doctor initiates a follow-up visit with Alexander, a 62-year-old male with a history of reflux, to assess his chronic condition",
+    "The patient expresses gratitude for the protonix prescription, noting significant improvement in his reflux symptoms and overall comfort",
+    "He reports eating freely without discomfort and successfully transitioning from caffeine to green tea, which has reduced his symptoms",
+    "Alexander mentions a positive impact on his attitude and job performance",
+    "The doctor confirms Alexander’s lack of current symptoms like chest pain, shortness of breath, or nausea",
+    "During the physical exam, Alexander’s vitals are found to be good, though mild 1+ pitting edema is noted in his lower extremities, possibly due to standing all day",
+    "The doctor reviews the previous endoscopy results, which showed mild gastritis, now improved with protonix",
+    "The doctor’s plan involves continuing protonix 40 mg daily and maintaining dietary modifications",
+    "Alexander has no questions and the nurse will follow up for further checks",
+    ""
+  ]
+}

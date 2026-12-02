@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor greets the patient and inquires about her well-being, confirming their previous visit. The patient expresses discomfort with being in the nursing home but appreciates the staff’s kindness. The doctor learns from the guest clinician that the patient fell about a month ago and has experienced recent difficulties with walking, including sudden leg weakness upon waking one morning. The patient admits to occasional bathroom incidents, though she is unaware of one recent occurrence where she had a bowel movement in the sink. The patient reports eating about half of her meals but has lost a few pounds. She denies experiencing diarrhea or loose stools. The patient mentions a lack of energy and disinterest in participating in activities, expressing curiosity about nutritional supplements like Ensure.",
+  "summ_sents": [
+    "The doctor greets the patient and inquires about her well-being, confirming their previous visit",
+    "The patient expresses discomfort with being in the nursing home but appreciates the staff’s kindness",
+    "The doctor learns from the guest clinician that the patient fell about a month ago and has experienced recent difficulties with walking, including sudden leg weakness upon waking one morning",
+    "The patient admits to occasional bathroom incidents, though she is unaware of one recent occurrence where she had a bowel movement in the sink",
+    "The patient reports eating about half of her meals but has lost a few pounds",
+    "She denies experiencing diarrhea or loose stools",
+    "The patient mentions a lack of energy and disinterest in participating in activities, expressing curiosity about nutritional supplements like Ensure",
+    ""
+  ]
+}

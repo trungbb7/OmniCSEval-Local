@@ -1,0 +1,18 @@
+{
+  "summary": "The conversation revolves around a **PhD research project** focused on speech processing, specifically addressing noise suppression and speech re-synthesis for the Aurora task. The team had a meeting with Hynek to discuss project direction and freezing certain features. Key updates included noise suppression using Wiener filtering on FFT bins and a new VAD (Voice Activity Detection) and feature network. Code updates were pushed together and tested via CVS, though remote access via SSH was not actively used at OGI. The current system, after evaluation, ranked second institutionally, with close competition from other teams. The Aurora task involves noise suppression followed by spectral processing (mel filter banks, log operations, LDA filtering, downsampling, DCT, online normalization, upsampling, and frame dropping). Plans include adding a second stream (e.g., mel spectrum) for robustness, improving the VAD, and integrating a neural network. The Wall Street Journal evaluation task, with training/testing on noisy data, is upcoming. The team discussed potential feature modifications for this task. The conversation also touched on clustering phonetic patterns for intermediate categories, with a focus on discriminative clustering to improve robustness. Professor B emphasized the need for top-down reinforcement (e.g., word error rate) to guide clustering. The team plans to explore this approach to refine phoneme-based models for better word recognition in noisy conditions.",
+  "summ_sents": [
+    "The conversation revolves around a **PhD research project** focused on speech processing, specifically addressing noise suppression and speech re-synthesis for the Aurora task",
+    "The team had a meeting with Hynek to discuss project direction and freezing certain features",
+    "Key updates included noise suppression using Wiener filtering on FFT bins and a new VAD (Voice Activity Detection) and feature network",
+    "Code updates were pushed together and tested via CVS, though remote access via SSH was not actively used at OGI",
+    "The current system, after evaluation, ranked second institutionally, with close competition from other teams",
+    "The Aurora task involves noise suppression followed by spectral processing (mel filter banks, log operations, LDA filtering, downsampling, DCT, online normalization, upsampling, and frame dropping)",
+    "Plans include adding a second stream (e.g., mel spectrum) for robustness, improving the VAD, and integrating a neural network",
+    "The Wall Street Journal evaluation task, with training/testing on noisy data, is upcoming",
+    "The team discussed potential feature modifications for this task",
+    "The conversation also touched on clustering phonetic patterns for intermediate categories, with a focus on discriminative clustering to improve robustness",
+    "Professor B emphasized the need for top-down reinforcement (e.g., word error rate) to guide clustering",
+    "The team plans to explore this approach to refine phoneme-based models for better word recognition in noisy conditions",
+    ""
+  ]
+}

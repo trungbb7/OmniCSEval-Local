@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor initiates a routine follow-up visit with Joseph, a 59-year-old male, discussing his chronic conditions: depression, asthma, and diabetes. Joseph reports managing his depression with some fluctuations, experiencing worsened asthma due to a severe pollen season, and maintaining control over his diabetes despite dietary lapses during travel for his kids’ sports tournaments. Joseph mentions feeling lightheaded and dizzy during physical activity, attributing it to heat and fatigue. He uses his inhaler only when temperatures exceed 85 degrees and exercises regularly with cycling. Joseph has tapered off his Prozac (20mg) due to perceived improvement but still struggles with depression. During the physical exam, the doctor notes faint bilateral expiratory wheezing but otherwise finds no significant abnormalities. Test results show good pulmonary function tests (PFTs), slightly elevated hemoglobin A1c indicating poor blood sugar control, and a normal chest X-ray. The doctor’s plan includes increasing metformin to 1,000 mg twice daily for diabetes, continuing albuterol as needed for asthma, adding Symbicort (two puffs twice daily during summer) for asthma prevention, and starting Zoloft (25 mg once daily) for depression. The nurse will finalize the prescriptions and instructions.",
+  "summ_sents": [
+    "The doctor initiates a routine follow-up visit with Joseph, a 59-year-old male, discussing his chronic conditions: depression, asthma, and diabetes",
+    "Joseph reports managing his depression with some fluctuations, experiencing worsened asthma due to a severe pollen season, and maintaining control over his diabetes despite dietary lapses during travel for his kids’ sports tournaments",
+    "Joseph mentions feeling lightheaded and dizzy during physical activity, attributing it to heat and fatigue",
+    "He uses his inhaler only when temperatures exceed 85 degrees and exercises regularly with cycling",
+    "Joseph has tapered off his Prozac (20mg) due to perceived improvement but still struggles with depression",
+    "During the physical exam, the doctor notes faint bilateral expiratory wheezing but otherwise finds no significant abnormalities",
+    "Test results show good pulmonary function tests (PFTs), slightly elevated hemoglobin A1c indicating poor blood sugar control, and a normal chest X-ray",
+    "The doctor’s plan includes increasing metformin to 1,000 mg twice daily for diabetes, continuing albuterol as needed for asthma, adding Symbicort (two puffs twice daily during summer) for asthma prevention, and starting Zoloft (25 mg once daily) for depression",
+    "The nurse will finalize the prescriptions and instructions",
+    ""
+  ]
+}

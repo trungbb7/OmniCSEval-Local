@@ -1,0 +1,15 @@
+{
+  "summary": "CNN reports the U.S. coronavirus death toll surpasses 180,000 with over 5.8 million cases, while another 1 million Americans file for unemployment last week. CDC guidance on asymptomatic testing is revised amid controversy, with Gov. Andrew Cuomo accusing the White House of political propaganda. White House Chief of Staff Marc Short claims the change is due to testing backlogs, though labs report no current backlogs. Dr. Sanjay Gupta highlights that 40% of infected individuals are asymptomatic yet account for 50% of virus spread. Many governors and medical associations criticize the revised guidelines, emphasizing the need for more testing to control the pandemic. The FDA authorizes a new $5, 15-minute antigen test from Abbott Laboratories, capable of producing 50 million tests monthly by October and 100 million by November. The test requires no lab machinery and has 97% sensitivity. Meanwhile, North Dakota reports record cases linked to the Sturgis motorcycle rally, with 56% of cases being asymptomatic. USC in Los Angeles reports over 100 new cases in three days, warning even small gatherings like board games can become super-spreader events.",
+  "summ_sents": [
+    "CNN reports the U.S. coronavirus death toll surpasses 180,000 with over 5.8 million cases, while another 1 million Americans file for unemployment last week",
+    "CDC guidance on asymptomatic testing is revised amid controversy, with Gov. Andrew Cuomo accusing the White House of political propaganda",
+    "White House Chief of Staff Marc Short claims the change is due to testing backlogs, though labs report no current backlogs",
+    "Dr. Sanjay Gupta highlights that 40% of infected individuals are asymptomatic yet account for 50% of virus spread",
+    "Many governors and medical associations criticize the revised guidelines, emphasizing the need for more testing to control the pandemic",
+    "The FDA authorizes a new $5, 15-minute antigen test from Abbott Laboratories, capable of producing 50 million tests monthly by October and 100 million by November",
+    "The test requires no lab machinery and has 97% sensitivity",
+    "Meanwhile, North Dakota reports record cases linked to the Sturgis motorcycle rally, with 56% of cases being asymptomatic",
+    "USC in Los Angeles reports over 100 new cases in three days, warning even small gatherings like board games can become super-spreader events",
+    ""
+  ]
+}

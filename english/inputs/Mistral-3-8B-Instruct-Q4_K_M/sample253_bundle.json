@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor, Dax, begins the appointment by introducing himself to Brian, a 58-year-old male with a history of congestive heart failure and hypertension, who is seeking follow-up for his chronic conditions. Brian reports feeling fatigued, lightheaded, and bloated for about five weeks, attributing it partly to seasonal changes and recent home renovation projects that disrupted his diet. He mentions occasional shortness of breath during exertion, slight chest cramps, and a mild cough, possibly due to seasonal changes. Despite these issues, he has been generally compliant with his diet and medication regimens. During the physical exam, Dax notes jugular venous distention, a systolic ejection murmur, fine crackles in the lungs bilaterally, and 1+ pitting edema in the lower extremities. The chest X-ray reveals fluid in the lungs, and the echocardiogram shows reduced heart pumping function at 45% and mitral regurgitation. Dax diagnoses fluid retention due to worsening congestive heart failure and decides to increase Brian’s Lasix dosage to 80 mg daily. He instructs Brian to monitor his weight daily, report any weight gain or worsening symptoms, and schedule another echocardiogram. For hypertension management, Dax confirms Brian’s lisinopril regimen is adequate and advises continued home blood pressure monitoring. Dax plans to follow up with Brian after receiving the echocardiogram results.",
+  "summ_sents": [
+    "The doctor, Dax, begins the appointment by introducing himself to Brian, a 58-year-old male with a history of congestive heart failure and hypertension, who is seeking follow-up for his chronic conditions",
+    "Brian reports feeling fatigued, lightheaded, and bloated for about five weeks, attributing it partly to seasonal changes and recent home renovation projects that disrupted his diet",
+    "He mentions occasional shortness of breath during exertion, slight chest cramps, and a mild cough, possibly due to seasonal changes",
+    "Despite these issues, he has been generally compliant with his diet and medication regimens",
+    "During the physical exam, Dax notes jugular venous distention, a systolic ejection murmur, fine crackles in the lungs bilaterally, and 1+ pitting edema in the lower extremities",
+    "The chest X-ray reveals fluid in the lungs, and the echocardiogram shows reduced heart pumping function at 45% and mitral regurgitation",
+    "Dax diagnoses fluid retention due to worsening congestive heart failure and decides to increase Brian’s Lasix dosage to 80 mg daily",
+    "He instructs Brian to monitor his weight daily, report any weight gain or worsening symptoms, and schedule another echocardiogram",
+    "For hypertension management, Dax confirms Brian’s lisinopril regimen is adequate and advises continued home blood pressure monitoring",
+    "Dax plans to follow up with Brian after receiving the echocardiogram results",
+    ""
+  ]
+}

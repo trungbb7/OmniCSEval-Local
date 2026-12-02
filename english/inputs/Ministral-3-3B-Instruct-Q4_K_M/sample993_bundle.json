@@ -1,0 +1,13 @@
+{
+  "summary": "A customer reported an issue with Spotify where the description of their music tracks appeared incorrect. The customer provided links to the problematic tracks. They used iOS 10.2 with Spotify version 8.4.22.515. The agent suggested troubleshooting steps, including logging out, restarting the device, and logging back in. The customer declined this due to concerns about forgetting their password and their premium subscription expiring. The agent recommended reinstalling Spotify, warning that this would delete downloaded content. The customer was directed to follow the reinstallation steps via a provided link.",
+  "summ_sents": [
+    "A customer reported an issue with Spotify where the description of their music tracks appeared incorrect",
+    "The customer provided links to the problematic tracks",
+    "They used iOS 10.2 with Spotify version 8.4.22.515",
+    "The agent suggested troubleshooting steps, including logging out, restarting the device, and logging back in",
+    "The customer declined this due to concerns about forgetting their password and their premium subscription expiring",
+    "The agent recommended reinstalling Spotify, warning that this would delete downloaded content",
+    "The customer was directed to follow the reinstallation steps via a provided link",
+    ""
+  ]
+}

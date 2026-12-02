@@ -1,0 +1,14 @@
+{
+  "summary": "A 14-year-old patient visits the doctor complaining of severe left knee pain that has persisted since 2007. The patient’s mother shares that they consulted an orthopedist in November 2007, who diagnosed **left patellar chondromalacia** via MRI and recommended **physical therapy (PT)** with **patellar tracking exercises**. The patient has been wearing a brace as advised but reports that PT worsened her pain. The doctor explains that most patients improve with PT but acknowledges the patient’s severe pain. Since surgery is typically avoided for six months unless necessary, the doctor suggests a **lateral capsular release**—a minimally invasive outpatient procedure to realign the kneecap. The surgery carries risks like infection (<1%), bleeding, altered sensation, motion issues, or persistent pain. The patient and family agree to proceed, as the patient wants to return to playing soccer. Post-surgery, PT will still be required for recovery.",
+  "summ_sents": [
+    "A 14-year-old patient visits the doctor complaining of severe left knee pain that has persisted since 2007",
+    "The patient’s mother shares that they consulted an orthopedist in November 2007, who diagnosed **left patellar chondromalacia** via MRI and recommended **physical therapy (PT)** with **patellar tracking exercises**",
+    "The patient has been wearing a brace as advised but reports that PT worsened her pain",
+    "The doctor explains that most patients improve with PT but acknowledges the patient’s severe pain",
+    "Since surgery is typically avoided for six months unless necessary, the doctor suggests a **lateral capsular release**—a minimally invasive outpatient procedure to realign the kneecap",
+    "The surgery carries risks like infection (<1%), bleeding, altered sensation, motion issues, or persistent pain",
+    "The patient and family agree to proceed, as the patient wants to return to playing soccer",
+    "Post-surgery, PT will still be required for recovery",
+    ""
+  ]
+}

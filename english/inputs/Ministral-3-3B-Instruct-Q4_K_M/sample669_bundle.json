@@ -1,0 +1,18 @@
+{
+  "summary": "The Mars colony at Olympus faces severe challenges during a prolonged global dust storm, which disrupts power, infrastructure, and daily operations. The storm, lasting months, severely limits solar energy generation, forcing reliance on backup systems and rationing. Initially, the colony’s expansion plans were ambitious, but the storm and technical failures—including the loss of nuclear reactor redundancy—compromise their survival. Crew members like Paul Richardson and Leslie Richardson grapple with psychological strain, isolation, and the weight of failed missions. Paul’s emotional distress and Leslie’s guilt over past mistakes highlight the human toll of confinement and failure. Meanwhile, the colony’s leadership debates priorities: Joon Seung warns against overstretching resources, while Ed Grann insists on rapid expansion for profit and prestige. Critical systems degrade, including climate recycling and power distribution, forcing desperate measures like rationing and emergency repairs. Robert Foucault’s risky repair mission to fix a junction box between power stations is nearly fatal, but he succeeds. The storm’s relentless winds and dust storms create near-total darkness, forcing EVA cancellations and heightened safety protocols. When the storm finally breaks, power is restored, but a catastrophic greenhouse breach forces an emergency evacuation. Paul Richardson’s death in the incident underscores the colony’s vulnerability and the psychological fractures within the crew. The narrative underscores the harsh realities of Mars colonization: technological limitations, psychological resilience, and the fragility of human endurance in extreme environments.",
+  "summ_sents": [
+    "The Mars colony at Olympus faces severe challenges during a prolonged global dust storm, which disrupts power, infrastructure, and daily operations",
+    "The storm, lasting months, severely limits solar energy generation, forcing reliance on backup systems and rationing",
+    "Initially, the colony’s expansion plans were ambitious, but the storm and technical failures—including the loss of nuclear reactor redundancy—compromise their survival",
+    "Crew members like Paul Richardson and Leslie Richardson grapple with psychological strain, isolation, and the weight of failed missions",
+    "Paul’s emotional distress and Leslie’s guilt over past mistakes highlight the human toll of confinement and failure",
+    "Meanwhile, the colony’s leadership debates priorities: Joon Seung warns against overstretching resources, while Ed Grann insists on rapid expansion for profit and prestige",
+    "Critical systems degrade, including climate recycling and power distribution, forcing desperate measures like rationing and emergency repairs",
+    "Robert Foucault’s risky repair mission to fix a junction box between power stations is nearly fatal, but he succeeds",
+    "The storm’s relentless winds and dust storms create near-total darkness, forcing EVA cancellations and heightened safety protocols",
+    "When the storm finally breaks, power is restored, but a catastrophic greenhouse breach forces an emergency evacuation",
+    "Paul Richardson’s death in the incident underscores the colony’s vulnerability and the psychological fractures within the crew",
+    "The narrative underscores the harsh realities of Mars colonization: technological limitations, psychological resilience, and the fragility of human endurance in extreme environments",
+    ""
+  ]
+}

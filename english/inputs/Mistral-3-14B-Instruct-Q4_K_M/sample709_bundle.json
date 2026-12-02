@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor begins consultation with Vincent, a 56-year-old male, who presents with abnormal lab findings including low hemoglobin (8.2). Vincent reports feeling lightheaded but denies bleeding, significant weight loss, abdominal pain, fever, chills, or coughs. He mentions a slight decrease in appetite and occasional nausea, especially when sitting in the back of a car. Vincent’s knee replacement and past benign lung biopsy are noted as stable. Physical exam shows no distress, clear lungs, and tenderness in the right lower quadrant of the abdomen. Labs reveal gastritis and a small polyp with pending biopsy results. Doctor prescribes Protonix (40 mg daily) to manage gastritis and advises reducing caffeine, ibuprofen, and alcohol. Vincent agrees to limit coffee to one 8-ounce cup per day. Follow-up CBC and appointment in two weeks are scheduled. Doctor finalizes notes and instructs the nurse to assist with further steps.",
+  "summ_sents": [
+    "Doctor begins consultation with Vincent, a 56-year-old male, who presents with abnormal lab findings including low hemoglobin (8.2)",
+    "Vincent reports feeling lightheaded but denies bleeding, significant weight loss, abdominal pain, fever, chills, or coughs",
+    "He mentions a slight decrease in appetite and occasional nausea, especially when sitting in the back of a car",
+    "Vincent’s knee replacement and past benign lung biopsy are noted as stable",
+    "Physical exam shows no distress, clear lungs, and tenderness in the right lower quadrant of the abdomen",
+    "Labs reveal gastritis and a small polyp with pending biopsy results",
+    "Doctor prescribes Protonix (40 mg daily) to manage gastritis and advises reducing caffeine, ibuprofen, and alcohol",
+    "Vincent agrees to limit coffee to one 8-ounce cup per day",
+    "Follow-up CBC and appointment in two weeks are scheduled",
+    "Doctor finalizes notes and instructs the nurse to assist with further steps",
+    ""
+  ]
+}

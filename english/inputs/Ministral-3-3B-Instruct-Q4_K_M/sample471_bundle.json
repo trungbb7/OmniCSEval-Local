@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# expresses interest in purchasing a refrigerator and inquires if payment must be made in cash. #Person2# offers an easy-payment plan: one-third down and the balance in six months. #Person1# agrees and requests details. #Person2# suggests sitting down and calls the credit manager. Upon confirming, #Person2# mentions that for hire purchase, references are typically required. #Person1# prefers not to involve their employer but suggests their bank could provide a reference. #Person2# confirms that a simple letter from the bank would suffice.",
+  "summ_sents": [
+    "#Person1# expresses interest in purchasing a refrigerator and inquires if payment must be made in cash",
+    "#Person2# offers an easy-payment plan: one-third down and the balance in six months",
+    "#Person1# agrees and requests details",
+    "#Person2# suggests sitting down and calls the credit manager",
+    "Upon confirming, #Person2# mentions that for hire purchase, references are typically required",
+    "#Person1# prefers not to involve their employer but suggests their bank could provide a reference",
+    "#Person2# confirms that a simple letter from the bank would suffice",
+    ""
+  ]
+}

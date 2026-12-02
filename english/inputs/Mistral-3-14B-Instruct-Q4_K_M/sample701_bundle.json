@@ -1,0 +1,18 @@
+{
+  "summary": "Person1 asks Person2 if they believe in UFOs. Person2 responds affirmatively, explaining that UFOs could be space vehicles from other planets and that human space shuttles are technically UFOs. Person1 admits they hadn’t considered that perspective before. Person2 mentions having seen doctored-looking UFO photos in America. Person1 inquires about the possibility of life on other planets. Person2 expresses belief in extraterrestrial life due to the vastness of the universe. Person1 asks if intelligent life might be trying to contact humans. Person2 denies it but notes that humans are actively trying to reach out. Person1 agrees. Person2 suggests that governments are searching for habitable planets for future human survival due to global warming. Person1 questions whether global warming will eventually destroy Earth. Person2 acknowledges evidence supporting this but believes it won’t happen soon.",
+  "summ_sents": [
+    "Person1 asks Person2 if they believe in UFOs",
+    "Person2 responds affirmatively, explaining that UFOs could be space vehicles from other planets and that human space shuttles are technically UFOs",
+    "Person1 admits they hadn’t considered that perspective before",
+    "Person2 mentions having seen doctored-looking UFO photos in America",
+    "Person1 inquires about the possibility of life on other planets",
+    "Person2 expresses belief in extraterrestrial life due to the vastness of the universe",
+    "Person1 asks if intelligent life might be trying to contact humans",
+    "Person2 denies it but notes that humans are actively trying to reach out",
+    "Person1 agrees",
+    "Person2 suggests that governments are searching for habitable planets for future human survival due to global warming",
+    "Person1 questions whether global warming will eventually destroy Earth",
+    "Person2 acknowledges evidence supporting this but believes it won’t happen soon",
+    ""
+  ]
+}

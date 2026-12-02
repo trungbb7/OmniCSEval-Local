@@ -1,0 +1,11 @@
+{
+  "summary": "User recalls visiting a place called Cow Pizza Kitchen and Bar as a child and asks if it’s still around, to which the assistant confirms its location at Corn Exchange Street. User books a table for five at 16:45 on Wednesday, receiving a reference number (JGNHU2IV) and a 15-minute reservation. User requests train assistance to London King’s Cross, specifying a Monday departure and arrival by 8 AM. Assistant suggests train TR2289 (leaving Cambridge at 07:00, arriving at 07:51) with a fare of £23.60. User confirms the booking details and thanks the assistant. Conversation ends",
+  "summ_sents": [
+    "User recalls visiting a place called Cow Pizza Kitchen and Bar as a child and asks if it’s still around, to which the assistant confirms its location at Corn Exchange Street",
+    "User books a table for five at 16:45 on Wednesday, receiving a reference number (JGNHU2IV) and a 15-minute reservation",
+    "User requests train assistance to London King’s Cross, specifying a Monday departure and arrival by 8 AM",
+    "Assistant suggests train TR2289 (leaving Cambridge at 07:00, arriving at 07:51) with a fare of £23.60",
+    "User confirms the booking details and thanks the assistant",
+    "Conversation ends"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor meets with Christina, a patient with a **nonhealing foot ulcer** for about a year, linked to her **type 2 diabetes** and **neuropathy**. The ulcer initially appeared as a blister, became infected, and did not improve despite prior antibiotic treatment (Keflex) five months ago. Christina reports increased drainage and fatigue but no pain or fever. The doctor examines the ulcer, finding a **1x2 cm circular wound** with yellow slough and minimal granulation tissue, no signs of infection or bone exposure. The doctor orders an **ABI (ankle-brachial index)** to assess blood flow, plans a **debridement** to remove dead tissue, and prescribes **collagenase ointment** for daily application. A **surgical shoe** is recommended to reduce pressure on the wound. The doctor advises Christina to avoid excessive walking and pressure on the ulcer, especially during her upcoming weekend plans at the zoo. Follow-up is scheduled in two weeks. The doctor also emphasizes the need to improve her diabetes control, given her high A1c (10) and blood sugar levels in the 200s.",
+  "summ_sents": [
+    "The doctor meets with Christina, a patient with a **nonhealing foot ulcer** for about a year, linked to her **type 2 diabetes** and **neuropathy**",
+    "The ulcer initially appeared as a blister, became infected, and did not improve despite prior antibiotic treatment (Keflex) five months ago",
+    "Christina reports increased drainage and fatigue but no pain or fever",
+    "The doctor examines the ulcer, finding a **1x2 cm circular wound** with yellow slough and minimal granulation tissue, no signs of infection or bone exposure",
+    "The doctor orders an **ABI (ankle-brachial index)** to assess blood flow, plans a **debridement** to remove dead tissue, and prescribes **collagenase ointment** for daily application",
+    "A **surgical shoe** is recommended to reduce pressure on the wound",
+    "The doctor advises Christina to avoid excessive walking and pressure on the ulcer, especially during her upcoming weekend plans at the zoo",
+    "Follow-up is scheduled in two weeks",
+    "The doctor also emphasizes the need to improve her diabetes control, given her high A1c (10) and blood sugar levels in the 200s",
+    ""
+  ]
+}

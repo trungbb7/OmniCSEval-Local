@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor Jacob initiates the consultation by confirming Michael John’s details (name, date of birth, and address) and ensuring a secure, confidential conversation. Michael reports experiencing diarrhea for about three days, with no recent travel or dietary changes that could explain it. He mentions occasional abdominal pain and vomiting once, but no blood or mucus in the stool. Michael also notes a slight fever and reduced appetite. He has a history of asthma (using a yellow inhaler labeled 'Lexapro') and his father died of bowel cancer at age 62. Doctor Jacob advises Michael to follow a soft diet (e.g., crackers, toast, jam) and avoid dairy, meat, eggs, and fish while managing diarrhea. Yogurt is recommended for gut bacteria recovery. Michael should monitor for worsening symptoms, such as diarrhea lasting over a week, passing blood, or frequent bowel movements (more than 8 times a day), which could indicate dehydration. Doctor Jacob suggests using Dioralyte to replenish lost salts. The conversation is recorded in Michael’s app for future reference. Michael expresses no further questions and the consultation concludes.",
+  "summ_sents": [
+    "Doctor Jacob initiates the consultation by confirming Michael John’s details (name, date of birth, and address) and ensuring a secure, confidential conversation",
+    "Michael reports experiencing diarrhea for about three days, with no recent travel or dietary changes that could explain it",
+    "He mentions occasional abdominal pain and vomiting once, but no blood or mucus in the stool",
+    "Michael also notes a slight fever and reduced appetite",
+    "He has a history of asthma (using a yellow inhaler labeled 'Lexapro') and his father died of bowel cancer at age 62",
+    "Doctor Jacob advises Michael to follow a soft diet (e.g., crackers, toast, jam) and avoid dairy, meat, eggs, and fish while managing diarrhea",
+    "Yogurt is recommended for gut bacteria recovery",
+    "Michael should monitor for worsening symptoms, such as diarrhea lasting over a week, passing blood, or frequent bowel movements (more than 8 times a day), which could indicate dehydration",
+    "Doctor Jacob suggests using Dioralyte to replenish lost salts",
+    "The conversation is recorded in Michael’s app for future reference",
+    "Michael expresses no further questions and the consultation concludes",
+    ""
+  ]
+}

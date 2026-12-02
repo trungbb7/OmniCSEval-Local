@@ -1,0 +1,10 @@
+{
+  "summary": "A patient visits a doctor reporting a rash on their upper arms and torso that started about a day or two ago. The rash is accompanied by significant itchiness. The doctor asks about symptoms like shortness of breath, wheezing, swelling of lips/tongue/throat, nausea, or headaches, all of which the patient denies. The patient confirms they haven’t applied any treatments to the rash, assuming it would resolve on its own.",
+  "summ_sents": [
+    "A patient visits a doctor reporting a rash on their upper arms and torso that started about a day or two ago",
+    "The rash is accompanied by significant itchiness",
+    "The doctor asks about symptoms like shortness of breath, wheezing, swelling of lips/tongue/throat, nausea, or headaches, all of which the patient denies",
+    "The patient confirms they haven’t applied any treatments to the rash, assuming it would resolve on its own",
+    ""
+  ]
+}

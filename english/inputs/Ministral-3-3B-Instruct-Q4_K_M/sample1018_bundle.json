@@ -1,0 +1,16 @@
+{
+  "summary": "A 59-year-old male, Joseph, presents for a routine follow-up discussing chronic conditions including depression, asthma, and diabetes. His depression is managed intermittently with occasional self-weaning from Prozac, and he expresses willingness to adjust medication.. His asthma symptoms are exacerbated by pollen season, prompting use of an inhaler above 85°F.. He reports occasional lightheadedness and shortness of breath, particularly during physical exertion or heat, but attributes it to fatigue and heat.. His knees show mild discomfort from physical activity.. His diabetes management has been challenging due to travel and irregular eating habits, leading to elevated blood sugar levels.. His physical exam reveals no acute distress, with mild expiratory wheezing and regular heart rhythm.. Key findings include elevated A1c prompting increased metformin dosage (1000 mg twice daily).. Asthma management includes continued albuterol use and addition of Symbicort (2 puffs twice daily during summer).. Depression management shifts to Zoloft 25 mg daily.. Joseph agrees to these changes and plans to resume dietary control..",
+  "summ_sents": [
+    "A 59-year-old male, Joseph, presents for a routine follow-up discussing chronic conditions including depression, asthma, and diabetes. His depression is managed intermittently with occasional self-weaning from Prozac, and he expresses willingness to adjust medication",
+    ". His asthma symptoms are exacerbated by pollen season, prompting use of an inhaler above 85°F",
+    ". He reports occasional lightheadedness and shortness of breath, particularly during physical exertion or heat, but attributes it to fatigue and heat",
+    ". His knees show mild discomfort from physical activity",
+    ". His diabetes management has been challenging due to travel and irregular eating habits, leading to elevated blood sugar levels",
+    ". His physical exam reveals no acute distress, with mild expiratory wheezing and regular heart rhythm",
+    ". Key findings include elevated A1c prompting increased metformin dosage (1000 mg twice daily)",
+    ". Asthma management includes continued albuterol use and addition of Symbicort (2 puffs twice daily during summer)",
+    ". Depression management shifts to Zoloft 25 mg daily",
+    ". Joseph agrees to these changes and plans to resume dietary control",
+    "."
+  ]
+}

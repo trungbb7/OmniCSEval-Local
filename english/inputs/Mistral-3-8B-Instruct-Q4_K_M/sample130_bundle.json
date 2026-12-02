@@ -1,0 +1,20 @@
+{
+  "summary": "A group of graduate students and a professor discuss a thesis proposal and related research on language understanding, construal, and metaphor/metonymy in a tourism context. The meeting starts with informal chatter about comfort and a frustrating meeting. Grad C (a graduate student) begins discussing their thesis proposal, which focuses on building a probabilistic relational model for construal in the tourism domain. They mention the use of ontology, situation, user, and discourse models to instantiate elements in the model. Grad C highlights their progress, including a tablet-based parser and generation outputter, and mentions Fey’s work on synthesis. Grad F and others discuss minor issues like spelling errors and missing copies of documents. Grad C plans to present their work at EML and mentions a meeting with Wolfgang Wahlster. The group discusses the importance of construal in language understanding, particularly in handling metaphor and metonymy. They explore examples like 'in the bus' vs 'on the bus' and 'out of film' to illustrate construal. Grad A and Grad F suggest using more straightforward examples like 'Where is the castle?' to demonstrate construal. Grad C mentions their analysis of metonymy and polysemy in the Heidelberg database, finding limited instances. The conversation shifts to the construction of a DNA-shaped building in Leipzig, sparking humorous and off-topic discussions. The group agrees to provide feedback electronically on Grad C’s thesis proposal. Grad D humorously references a 'buzzer' analogy from 'The Simpsons' for feedback. The meeting concludes with plans for further discussion and feedback.",
+  "summ_sents": [
+    "A group of graduate students and a professor discuss a thesis proposal and related research on language understanding, construal, and metaphor/metonymy in a tourism context",
+    "The meeting starts with informal chatter about comfort and a frustrating meeting",
+    "Grad C (a graduate student) begins discussing their thesis proposal, which focuses on building a probabilistic relational model for construal in the tourism domain",
+    "They mention the use of ontology, situation, user, and discourse models to instantiate elements in the model",
+    "Grad C highlights their progress, including a tablet-based parser and generation outputter, and mentions Fey’s work on synthesis",
+    "Grad F and others discuss minor issues like spelling errors and missing copies of documents",
+    "Grad C plans to present their work at EML and mentions a meeting with Wolfgang Wahlster",
+    "The group discusses the importance of construal in language understanding, particularly in handling metaphor and metonymy",
+    "They explore examples like 'in the bus' vs 'on the bus' and 'out of film' to illustrate construal",
+    "Grad A and Grad F suggest using more straightforward examples like 'Where is the castle?' to demonstrate construal",
+    "Grad C mentions their analysis of metonymy and polysemy in the Heidelberg database, finding limited instances",
+    "The conversation shifts to the construction of a DNA-shaped building in Leipzig, sparking humorous and off-topic discussions",
+    "The group agrees to provide feedback electronically on Grad C’s thesis proposal",
+    "Grad D humorously references a 'buzzer' analogy from 'The Simpsons' for feedback",
+    "The meeting concludes with plans for further discussion and feedback."
+  ]
+}

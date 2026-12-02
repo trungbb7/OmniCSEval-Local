@@ -1,0 +1,19 @@
+{
+  "summary": "A patient, Jack, reported experiencing neck pain following a car accident a week prior, where his neck and head moved forward abruptly during impact. The pain is severe on a scale of seven, intermittent, and worsens with neck movement. It primarily affects the back of the neck, with no radiation to the upper back or shoulders. Occasional headaches were noted but no hearing or visual disturbances. Jack had previously played football without neck issues. He avoided the emergency room due to cost concerns. Physical exam revealed pain on palpation, flexion, extension, rotation, and lateral bending of the neck. Doctor diagnosed neck strain (whiplash). Prescribed Motrin (600 mg every 6–8 hours) and Flexeril (10 mg every 12 hours as needed). Ordered an MRI to rule out concussion or nerve impingement. Recommended conservative management, physical rehabilitation, or chiropractic care if MRI confirms no fractures. Patient expressed skepticism about chiropractors but agreed to options. Doctor emphasized conservative movement and avoiding neck strain.",
+  "summ_sents": [
+    "A patient, Jack, reported experiencing neck pain following a car accident a week prior, where his neck and head moved forward abruptly during impact",
+    "The pain is severe on a scale of seven, intermittent, and worsens with neck movement",
+    "It primarily affects the back of the neck, with no radiation to the upper back or shoulders",
+    "Occasional headaches were noted but no hearing or visual disturbances",
+    "Jack had previously played football without neck issues",
+    "He avoided the emergency room due to cost concerns",
+    "Physical exam revealed pain on palpation, flexion, extension, rotation, and lateral bending of the neck",
+    "Doctor diagnosed neck strain (whiplash)",
+    "Prescribed Motrin (600 mg every 6–8 hours) and Flexeril (10 mg every 12 hours as needed)",
+    "Ordered an MRI to rule out concussion or nerve impingement",
+    "Recommended conservative management, physical rehabilitation, or chiropractic care if MRI confirms no fractures",
+    "Patient expressed skepticism about chiropractors but agreed to options",
+    "Doctor emphasized conservative movement and avoiding neck strain",
+    ""
+  ]
+}

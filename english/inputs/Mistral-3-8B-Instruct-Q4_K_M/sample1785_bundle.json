@@ -1,0 +1,13 @@
+{
+  "summary": "The conversation revolves around a team meeting for a project involving the redesign of a remote control. Key points include technical difficulties faced by the Industrial Designer with their computer, specifically a reduced screen size and a self-destruct button issue on the projector. The team discusses the newsflash about the project, which was only shared with the Project Manager initially, causing confusion and delays. The Marketing team presents findings on user preferences for remote controls, highlighting issues like unattractive design, usability problems, and outdated features like teletext. The User Interface team proposes a design with a combination of basic and advanced functions, including an LCD screen for advanced settings and speech recognition for younger users. The group decides to focus on a target audience below forty years old, aiming for a balance between functionality and fashionable design. They discuss the layout of the remote control, including the placement of buttons, screen, microphone, and corporate logo. The team agrees on the need for a menu system with navigation buttons, confirmation buttons, and LED indicators for active functions. The meeting ends with a lunch break, and the team plans to organize their notes and continue discussions later.",
+  "summ_sents": [
+    "The conversation revolves around a team meeting for a project involving the redesign of a remote control. Key points include technical difficulties faced by the Industrial Designer with their computer, specifically a reduced screen size and a self-destruct button issue on the projector. The team discusses the newsflash about the project, which was only shared with the Project Manager initially, causing confusion and delays",
+    "The Marketing team presents findings on user preferences for remote controls, highlighting issues like unattractive design, usability problems, and outdated features like teletext",
+    "The User Interface team proposes a design with a combination of basic and advanced functions, including an LCD screen for advanced settings and speech recognition for younger users",
+    "The group decides to focus on a target audience below forty years old, aiming for a balance between functionality and fashionable design",
+    "They discuss the layout of the remote control, including the placement of buttons, screen, microphone, and corporate logo",
+    "The team agrees on the need for a menu system with navigation buttons, confirmation buttons, and LED indicators for active functions",
+    "The meeting ends with a lunch break, and the team plans to organize their notes and continue discussions later",
+    ""
+  ]
+}

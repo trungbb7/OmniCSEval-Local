@@ -1,0 +1,17 @@
+{
+  "summary": "During his final Senate testimony, FBI Director Robert Mueller addressed two key topics. The FBI has begun deploying unarmed drones for surveillance, though he emphasized their use is rare and typically tied to specific incidents. For example, drones were used in the abduction of a five-year-old boy in Alabama. Mueller noted the bureau is developing a policy for drone surveillance. Senator Charles Grassley pressed Mueller about drone usage, and Mueller confirmed its existence for surveillance purposes. Senator Dianne Feinstein expressed concern over the lack of regulations for drones, calling them a significant privacy threat. She contrasted this with NSA phone record collection, which she deemed less concerning. Meanwhile, bipartisan lawmakers pushed for stricter rules on NSA dragnet data collection. Mueller cautioned that transparency in surveillance could pose risks. He argued that intercepting communications is crucial for preventing terrorism. If Congress alters laws, the FBI would comply, but transparency may have trade-offs.",
+  "summ_sents": [
+    "During his final Senate testimony, FBI Director Robert Mueller addressed two key topics",
+    "The FBI has begun deploying unarmed drones for surveillance, though he emphasized their use is rare and typically tied to specific incidents",
+    "For example, drones were used in the abduction of a five-year-old boy in Alabama",
+    "Mueller noted the bureau is developing a policy for drone surveillance",
+    "Senator Charles Grassley pressed Mueller about drone usage, and Mueller confirmed its existence for surveillance purposes",
+    "Senator Dianne Feinstein expressed concern over the lack of regulations for drones, calling them a significant privacy threat",
+    "She contrasted this with NSA phone record collection, which she deemed less concerning",
+    "Meanwhile, bipartisan lawmakers pushed for stricter rules on NSA dragnet data collection",
+    "Mueller cautioned that transparency in surveillance could pose risks",
+    "He argued that intercepting communications is crucial for preventing terrorism",
+    "If Congress alters laws, the FBI would comply, but transparency may have trade-offs",
+    ""
+  ]
+}

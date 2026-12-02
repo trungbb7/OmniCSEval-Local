@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor welcomes the patient back for an impairment rating exam focusing on her right shoulder injury, which occurred on January 1, 2002, while she was working as a CNA at a Veteran’s House during a patient transfer. The patient is a 31-year-old, white female, right-hand dominant, with no prior shoulder injuries or chronic health problems, and currently unable to return to work. She has undergone multiple treatments including physical therapy and a subacromion decompression in November 2002, with limited relief. Doctor Lin diagnosed her with a right superficial radial neuritis and brachial plexopathy, followed by an EMG test that suggested right suprascapular neuropathy or a possible C5 radiculopathy. An MRI of the cervical spine was negative for disk herniation, leading to a suprascapular nerve decompression in December 2003. Despite these interventions, she continued to experience pain and required nerve blocks in both the front and back of her shoulder. The patient’s treatment course has been extensive and ongoing.",
+  "summ_sents": [
+    "The doctor welcomes the patient back for an impairment rating exam focusing on her right shoulder injury, which occurred on January 1, 2002, while she was working as a CNA at a Veteran’s House during a patient transfer",
+    "The patient is a 31-year-old, white female, right-hand dominant, with no prior shoulder injuries or chronic health problems, and currently unable to return to work",
+    "She has undergone multiple treatments including physical therapy and a subacromion decompression in November 2002, with limited relief",
+    "Doctor Lin diagnosed her with a right superficial radial neuritis and brachial plexopathy, followed by an EMG test that suggested right suprascapular neuropathy or a possible C5 radiculopathy",
+    "An MRI of the cervical spine was negative for disk herniation, leading to a suprascapular nerve decompression in December 2003",
+    "Despite these interventions, she continued to experience pain and required nerve blocks in both the front and back of her shoulder",
+    "The patient’s treatment course has been extensive and ongoing",
+    ""
+  ]
+}

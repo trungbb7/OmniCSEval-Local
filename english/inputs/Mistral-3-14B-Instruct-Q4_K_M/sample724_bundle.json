@@ -1,0 +1,21 @@
+{
+  "summary": "Grad B, Grad C, Grad D, and Grad A discuss the design and implementation of a Bayesian network (Bayes-net) for processing situational queries like 'Where is X?'. They outline an XML schema to define possible inputs, including situation nodes like Location, Hotel, Car, Restroom, Riots, Fairs, Strikes, or Disasters. The goal is to capture the current state of entities and feed this into the Bayes-net to derive posterior probabilities for decision nodes like Go-there, Info-on, and Location. Grad C questions how to interpret the output, especially when multiple nodes have significant probabilities. Grad B suggests pruning irrelevant nodes and using a secondary mechanism to determine the most relevant decision based on the input. Grad A and Grad C discuss the feasibility of creating a node for every possible question or construction, noting that it’s manageable due to the finite nature of constructions. They agree that the system will need to handle a finite set of constructions, with a construction parser mapping inputs to appropriate nodes. Grad B mentions that they will use dummy values for now, as discourse input is not yet integrated. They plan to meet again next Tuesday to finalize the Bayes-net and discuss interfaces with ontology and discourse modules. Grad C expresses confusion about Hugin software for probability input, and Grad B confirms they’ll meet again this week to finalize the network. Grad B also mentions Jerry’s upcoming trip to Italy and plans to surprise him upon his return. Grad C humorously suggests doing no work while Jerry is away. Grad B clarifies that they’ll meet on Thursday to continue working on the Bayes-net. Grad C and Grad A discuss the theoretical limits of constructions, noting that while theoretically infinite, practical constraints make it finite. Grad B concludes by asking everyone to turn off their microphones to avoid recording issues.",
+  "summ_sents": [
+    "Grad B, Grad C, Grad D, and Grad A discuss the design and implementation of a Bayesian network (Bayes-net) for processing situational queries like 'Where is X?'",
+    "They outline an XML schema to define possible inputs, including situation nodes like Location, Hotel, Car, Restroom, Riots, Fairs, Strikes, or Disasters",
+    "The goal is to capture the current state of entities and feed this into the Bayes-net to derive posterior probabilities for decision nodes like Go-there, Info-on, and Location",
+    "Grad C questions how to interpret the output, especially when multiple nodes have significant probabilities",
+    "Grad B suggests pruning irrelevant nodes and using a secondary mechanism to determine the most relevant decision based on the input",
+    "Grad A and Grad C discuss the feasibility of creating a node for every possible question or construction, noting that it’s manageable due to the finite nature of constructions",
+    "They agree that the system will need to handle a finite set of constructions, with a construction parser mapping inputs to appropriate nodes",
+    "Grad B mentions that they will use dummy values for now, as discourse input is not yet integrated",
+    "They plan to meet again next Tuesday to finalize the Bayes-net and discuss interfaces with ontology and discourse modules",
+    "Grad C expresses confusion about Hugin software for probability input, and Grad B confirms they’ll meet again this week to finalize the network",
+    "Grad B also mentions Jerry’s upcoming trip to Italy and plans to surprise him upon his return",
+    "Grad C humorously suggests doing no work while Jerry is away",
+    "Grad B clarifies that they’ll meet on Thursday to continue working on the Bayes-net",
+    "Grad C and Grad A discuss the theoretical limits of constructions, noting that while theoretically infinite, practical constraints make it finite",
+    "Grad B concludes by asking everyone to turn off their microphones to avoid recording issues",
+    ""
+  ]
+}

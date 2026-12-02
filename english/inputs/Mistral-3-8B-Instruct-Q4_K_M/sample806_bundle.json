@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation revolves around a project to design a remote control, focusing on its detailed design, financial constraints, and final evaluation. Here’s a structured summary of the key points. The team discusses the final design of a remote control, agreeing on rubber material, a curved shape, and a yellow and black color scheme. The project manager reveals financial constraints, noting that the current design exceeds the budget of €12.50 per unit. To stay within budget, the team decides to remove speech recognition and the special yellow color, keeping only black and grey as base colors. The L_C_D_ display is retained due to higher customer preference. The team evaluates the product using a scale, achieving an average score of 2.7. They discuss the importance of better communication and information sharing among team members. The team decides on a product name, settling on 'Triple R' (Real Reaction). The project manager is tasked with writing the final report, while the industrial designer and user interface team are asked to draw a final design picture for the report. The meeting concludes with a focus on celebrating the project’s completion within budget constraints.",
+  "summ_sents": [
+    "The conversation revolves around a project to design a remote control, focusing on its detailed design, financial constraints, and final evaluation. Here’s a structured summary of the key points",
+    "The team discusses the final design of a remote control, agreeing on rubber material, a curved shape, and a yellow and black color scheme",
+    "The project manager reveals financial constraints, noting that the current design exceeds the budget of €12.50 per unit",
+    "To stay within budget, the team decides to remove speech recognition and the special yellow color, keeping only black and grey as base colors",
+    "The L_C_D_ display is retained due to higher customer preference",
+    "The team evaluates the product using a scale, achieving an average score of 2.7",
+    "They discuss the importance of better communication and information sharing among team members",
+    "The team decides on a product name, settling on 'Triple R' (Real Reaction)",
+    "The project manager is tasked with writing the final report, while the industrial designer and user interface team are asked to draw a final design picture for the report",
+    "The meeting concludes with a focus on celebrating the project’s completion within budget constraints",
+    ""
+  ]
+}

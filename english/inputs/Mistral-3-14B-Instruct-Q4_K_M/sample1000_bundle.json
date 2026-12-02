@@ -1,0 +1,20 @@
+{
+  "summary": "A team meeting is held to discuss the design and requirements of a new remote control. The Project Manager outlines the meeting structure, including reviewing past minutes, updates from team members, new product requirements, and decision-making. The Industrial Designer struggles to locate his presentation on the remote control’s working design but eventually retrieves it. He explains the remote control’s internal components, emphasizing its complexity and cost considerations. Key points include using a single long-lasting battery, plastic construction, minimal buttons, and a menu button for newer televisions. The idea of interchangeable covers like Nokia phones is proposed but dismissed due to potential cost and low profitability. The User Interface Designer discusses the remote control’s technical functions, focusing on basic operations like power, channel switching, and volume control. Marketing presents findings from a usability lab-test with 100 participants, highlighting frustrations with current remote controls, preferences for simplicity, and market segmentation. The younger demographic (16-45) is more interested in advanced features like LCD screens and speech recognition, while the older group (46-65) prefers simplicity. The Project Manager sets new product requirements: teletext is no longer needed due to internet availability, the remote control is for televisions only, the target age group is under 40, and corporate colors/slogans must be included. The team discusses necessary controls, agreeing on power, channel (0-9), volume, and menu buttons. A mute button is also considered. The Project Manager confirms that the next phase will focus on conceptual design, and the meeting concludes with a lunch break. Individual action items are sent via email.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design and requirements of a new remote control",
+    "The Project Manager outlines the meeting structure, including reviewing past minutes, updates from team members, new product requirements, and decision-making",
+    "The Industrial Designer struggles to locate his presentation on the remote control’s working design but eventually retrieves it",
+    "He explains the remote control’s internal components, emphasizing its complexity and cost considerations",
+    "Key points include using a single long-lasting battery, plastic construction, minimal buttons, and a menu button for newer televisions",
+    "The idea of interchangeable covers like Nokia phones is proposed but dismissed due to potential cost and low profitability",
+    "The User Interface Designer discusses the remote control’s technical functions, focusing on basic operations like power, channel switching, and volume control",
+    "Marketing presents findings from a usability lab-test with 100 participants, highlighting frustrations with current remote controls, preferences for simplicity, and market segmentation",
+    "The younger demographic (16-45) is more interested in advanced features like LCD screens and speech recognition, while the older group (46-65) prefers simplicity",
+    "The Project Manager sets new product requirements: teletext is no longer needed due to internet availability, the remote control is for televisions only, the target age group is under 40, and corporate colors/slogans must be included",
+    "The team discusses necessary controls, agreeing on power, channel (0-9), volume, and menu buttons",
+    "A mute button is also considered",
+    "The Project Manager confirms that the next phase will focus on conceptual design, and the meeting concludes with a lunch break",
+    "Individual action items are sent via email",
+    ""
+  ]
+}

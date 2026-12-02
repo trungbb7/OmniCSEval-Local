@@ -1,0 +1,11 @@
+{
+  "summary": "A user requests a train from Cambridge to Birmingham New Street for Tuesday evening (20:01 departure, 22:44 arrival). The booking for **TR6319** is confirmed with a total fee of 225.3 GBP (reference: VMZ1Y1EA). The user also inquires about a hotel with free Wi-Fi and a 2-star rating. Three options are provided: two moderately priced hotels in the north and one expensive hotel in the east (**Express by Holiday Inn Cambridge**). The user declines booking the hotel and confirms they are done with assistance.",
+  "summ_sents": [
+    "A user requests a train from Cambridge to Birmingham New Street for Tuesday evening (20:01 departure, 22:44 arrival)",
+    "The booking for **TR6319** is confirmed with a total fee of 225.3 GBP (reference: VMZ1Y1EA)",
+    "The user also inquires about a hotel with free Wi-Fi and a 2-star rating",
+    "Three options are provided: two moderately priced hotels in the north and one expensive hotel in the east (**Express by Holiday Inn Cambridge**)",
+    "The user declines booking the hotel and confirms they are done with assistance",
+    ""
+  ]
+}

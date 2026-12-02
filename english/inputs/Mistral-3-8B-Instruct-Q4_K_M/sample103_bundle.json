@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor inquires about the timeline since the patient's procedure, which was a percutaneous screw fixation for a Schatzker I tibial plateau fracture and nonoperative management of toe fractures (second and fifth toes) about four months ago. The patient confirms the procedure details and requests to see X-rays of the toe fractures, noting pain at the metatarsal heads. The patient shares positive updates, such as moving back home from a nursing home and no current pain. The patient mentions attending physical therapy (PT) 2-3 times weekly and reports no signs of infection or fever symptoms. The patient describes tingling in both feet, possibly related to pre-existing spinal stenosis and neuropathy, which the doctor attributes to these conditions.",
+  "summ_sents": [
+    "The doctor inquires about the timeline since the patient's procedure, which was a percutaneous screw fixation for a Schatzker I tibial plateau fracture and nonoperative management of toe fractures (second and fifth toes) about four months ago",
+    "The patient confirms the procedure details and requests to see X-rays of the toe fractures, noting pain at the metatarsal heads",
+    "The patient shares positive updates, such as moving back home from a nursing home and no current pain",
+    "The patient mentions attending physical therapy (PT) 2-3 times weekly and reports no signs of infection or fever symptoms",
+    "The patient describes tingling in both feet, possibly related to pre-existing spinal stenosis and neuropathy, which the doctor attributes to these conditions",
+    ""
+  ]
+}

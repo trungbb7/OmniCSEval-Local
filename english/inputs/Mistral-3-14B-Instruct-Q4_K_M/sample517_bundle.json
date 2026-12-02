@@ -1,0 +1,20 @@
+{
+  "summary": "Sophia visits a doctor due to persistent knee pain lasting six months with no specific initial cause. She describes a deep, achy pain behind her kneecaps, accompanied by creaking sounds, and worsening pain when transitioning from seated to standing, after prolonged TV watching, or climbing stairs. Pain improves with rest. Sophia has tried ice, ACE bandages, and occasional ibuprofen/Aleve but prefers avoiding medications. She used to run 5-6 miles daily but now struggles to complete half a mile due to pain. No swelling, redness, or prior knee injuries are reported. The doctor performs a physical exam, noting tenderness in the bilateral retinaculum and a positive patellar grind test. Strength tests show 3/5 abduction bilaterally, with other muscle strengths normal. Neuro exam and reflexes are symmetrical. X-rays show no fractures or osteoarthritis. The doctor diagnoses Sophia with patellofemoral pain syndrome, a common condition affecting the kneecap’s movement. Treatment includes continuing anti-inflammatory meds as needed and starting physical therapy to improve strength, mobility, and correct running mechanics. The doctor advises avoiding running for now but sets a goal to gradually reintroduce it. Sophia asks about resuming running soon, and the doctor confirms it’s a treatment goal but emphasizes taking it easy initially.",
+  "summ_sents": [
+    "Sophia visits a doctor due to persistent knee pain lasting six months with no specific initial cause",
+    "She describes a deep, achy pain behind her kneecaps, accompanied by creaking sounds, and worsening pain when transitioning from seated to standing, after prolonged TV watching, or climbing stairs",
+    "Pain improves with rest",
+    "Sophia has tried ice, ACE bandages, and occasional ibuprofen/Aleve but prefers avoiding medications",
+    "She used to run 5-6 miles daily but now struggles to complete half a mile due to pain",
+    "No swelling, redness, or prior knee injuries are reported",
+    "The doctor performs a physical exam, noting tenderness in the bilateral retinaculum and a positive patellar grind test",
+    "Strength tests show 3/5 abduction bilaterally, with other muscle strengths normal",
+    "Neuro exam and reflexes are symmetrical",
+    "X-rays show no fractures or osteoarthritis",
+    "The doctor diagnoses Sophia with patellofemoral pain syndrome, a common condition affecting the kneecap’s movement",
+    "Treatment includes continuing anti-inflammatory meds as needed and starting physical therapy to improve strength, mobility, and correct running mechanics",
+    "The doctor advises avoiding running for now but sets a goal to gradually reintroduce it",
+    "Sophia asks about resuming running soon, and the doctor confirms it’s a treatment goal but emphasizes taking it easy initially",
+    ""
+  ]
+}

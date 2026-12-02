@@ -1,0 +1,14 @@
+{
+  "summary": "Customer contacted Sprint to upgrade their iPhone online but encountered a small crack. Agent asked if the customer had TEP insurance. Customer confirmed they did not. Agent suggested returning the device for assessment, noting a damaged device fee would apply. Customer clarified it was a purchased (not leased) device renewed two years prior. Agent inquired if the customer was considering a trade-in promotion. Customer expressed interest in trading in their iPhone 6s for an iPhone 8+. Agent informed they could not accept the device due to its cracked condition, as trade-in requirements prohibit any damage.",
+  "summ_sents": [
+    "Customer contacted Sprint to upgrade their iPhone online but encountered a small crack",
+    "Agent asked if the customer had TEP insurance",
+    "Customer confirmed they did not",
+    "Agent suggested returning the device for assessment, noting a damaged device fee would apply",
+    "Customer clarified it was a purchased (not leased) device renewed two years prior",
+    "Agent inquired if the customer was considering a trade-in promotion",
+    "Customer expressed interest in trading in their iPhone 6s for an iPhone 8+",
+    "Agent informed they could not accept the device due to its cracked condition, as trade-in requirements prohibit any damage",
+    ""
+  ]
+}

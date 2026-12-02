@@ -1,0 +1,16 @@
+{
+  "summary": "A doctor examines Christina, a patient with a nonhealing foot ulcer present for about a year. The ulcer initially started as a blister that became infected, and though she took antibiotics (Keflex) five months ago, it has not healed. Christina reports no pain but has reduced sensation in her foot due to diabetic neuropathy. She has noticed increased drainage and fatigue recently. Her blood sugar levels remain high (around 200s), with an A1c of 10, despite some improvement. The doctor examines the ulcer, noting a 1 x 2 cm wound with yellow slough and minimal granulation tissue, but no signs of bone infection, necrosis, or cellulitis. The doctor plans to perform an ankle-brachial index (ABI) test to assess blood flow, debride the wound in-office, and prescribe collagenase ointment for daily use. A surgical shoe is recommended to reduce pressure on the ulcer, especially since Christina plans to walk around at the zoo this weekend. Follow-up in two weeks is scheduled to reassess the wound. Christina expresses no further questions.",
+  "summ_sents": [
+    "A doctor examines Christina, a patient with a nonhealing foot ulcer present for about a year",
+    "The ulcer initially started as a blister that became infected, and though she took antibiotics (Keflex) five months ago, it has not healed",
+    "Christina reports no pain but has reduced sensation in her foot due to diabetic neuropathy",
+    "She has noticed increased drainage and fatigue recently",
+    "Her blood sugar levels remain high (around 200s), with an A1c of 10, despite some improvement",
+    "The doctor examines the ulcer, noting a 1 x 2 cm wound with yellow slough and minimal granulation tissue, but no signs of bone infection, necrosis, or cellulitis",
+    "The doctor plans to perform an ankle-brachial index (ABI) test to assess blood flow, debride the wound in-office, and prescribe collagenase ointment for daily use",
+    "A surgical shoe is recommended to reduce pressure on the ulcer, especially since Christina plans to walk around at the zoo this weekend",
+    "Follow-up in two weeks is scheduled to reassess the wound",
+    "Christina expresses no further questions",
+    ""
+  ]
+}

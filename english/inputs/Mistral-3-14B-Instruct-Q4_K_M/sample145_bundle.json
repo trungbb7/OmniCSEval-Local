@@ -1,0 +1,15 @@
+{
+  "summary": "Jerry, a 45-year-old male, visits Dr. Michael with an ankle injury sustained while playing basketball with his 10-year-old son Sean. During the game, Jerry attempted a shot, landed awkwardly, and twisted his ankle, resulting in pain, bruising, swelling on the outside, and instability. He struggles to walk normally and fears further injury, as he recently resumed working out and coaching Sean’s basketball team, which starts in April. Jerry mentions Sean’s enthusiasm for basketball, inspired by Steph Curry, despite his small size. The doctor examines Jerry’s ankle, noting tenderness, swelling, and instability, and reviews an X-ray revealing a displaced lateral malleolus fracture (Weber C type). Surgery with plates and screws is recommended due to the fracture’s unstable location. Jerry will need crutches and a three-month recovery period, but he can continue coaching. The doctor prescribes meloxicam, advises icing, and elevating the ankle, which Jerry can manage since he works from home. Jerry expresses concern about household tasks, like walking his dogs, but the doctor reassures him and offers support.",
+  "summ_sents": [
+    "Jerry, a 45-year-old male, visits Dr. Michael with an ankle injury sustained while playing basketball with his 10-year-old son Sean",
+    "During the game, Jerry attempted a shot, landed awkwardly, and twisted his ankle, resulting in pain, bruising, swelling on the outside, and instability",
+    "He struggles to walk normally and fears further injury, as he recently resumed working out and coaching Sean’s basketball team, which starts in April",
+    "Jerry mentions Sean’s enthusiasm for basketball, inspired by Steph Curry, despite his small size",
+    "The doctor examines Jerry’s ankle, noting tenderness, swelling, and instability, and reviews an X-ray revealing a displaced lateral malleolus fracture (Weber C type)",
+    "Surgery with plates and screws is recommended due to the fracture’s unstable location",
+    "Jerry will need crutches and a three-month recovery period, but he can continue coaching",
+    "The doctor prescribes meloxicam, advises icing, and elevating the ankle, which Jerry can manage since he works from home",
+    "Jerry expresses concern about household tasks, like walking his dogs, but the doctor reassures him and offers support",
+    ""
+  ]
+}

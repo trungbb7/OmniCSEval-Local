@@ -1,0 +1,11 @@
+{
+  "summary": "Customer reports issues with Siri randomly activating and music (Apple Music/Spotify) stopping unexpectedly only when using wired Apple headphones. Agent asks if the problem persists without headphones, to which the customer confirms it does not. Agent suggests restarting the iPhone, but the issue remains. Agent requests testing with a different pair of headphones to isolate the problem. Customer is instructed to DM the answer for further assistance.",
+  "summ_sents": [
+    "Customer reports issues with Siri randomly activating and music (Apple Music/Spotify) stopping unexpectedly only when using wired Apple headphones",
+    "Agent asks if the problem persists without headphones, to which the customer confirms it does not",
+    "Agent suggests restarting the iPhone, but the issue remains",
+    "Agent requests testing with a different pair of headphones to isolate the problem",
+    "Customer is instructed to DM the answer for further assistance",
+    ""
+  ]
+}

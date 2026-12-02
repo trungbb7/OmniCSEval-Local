@@ -1,0 +1,20 @@
+{
+  "summary": "Patient Michelle reports a recent skiing injury to her right knee during a fall while coming off a lift in Vermont. The injury caused immediate pain, swelling, and inability to bear weight. She was taken down by ski patrol and required crutches. Key symptoms include lateral knee pain, reduced flexion/extension, and a feeling of instability (like the knee buckling). No numbness or tingling in toes, but limited straightening ability. She is generally healthy with no prior conditions like hypertension or diabetes. Active lifestyle includes chasing her twins and occasional skiing. Doctor’s assessment: Suspected ACL tear (no bony abnormalities on X-ray). Ordered MRI for further evaluation. Prescribed ibuprofen (600–800 mg every 8 hours as needed). Recommended knee brace for support. Plans to monitor recovery and discuss surgical options (e.g., graft type) if needed. Patient expresses willingness to return to running eventually but is currently inactive due to injury. Follow-up scheduled soon.",
+  "summ_sents": [
+    "Patient Michelle reports a recent skiing injury to her right knee during a fall while coming off a lift in Vermont",
+    "The injury caused immediate pain, swelling, and inability to bear weight",
+    "She was taken down by ski patrol and required crutches",
+    "Key symptoms include lateral knee pain, reduced flexion/extension, and a feeling of instability (like the knee buckling)",
+    "No numbness or tingling in toes, but limited straightening ability",
+    "She is generally healthy with no prior conditions like hypertension or diabetes",
+    "Active lifestyle includes chasing her twins and occasional skiing",
+    "Doctor’s assessment: Suspected ACL tear (no bony abnormalities on X-ray)",
+    "Ordered MRI for further evaluation",
+    "Prescribed ibuprofen (600–800 mg every 8 hours as needed)",
+    "Recommended knee brace for support",
+    "Plans to monitor recovery and discuss surgical options (e.g., graft type) if needed",
+    "Patient expresses willingness to return to running eventually but is currently inactive due to injury",
+    "Follow-up scheduled soon",
+    ""
+  ]
+}

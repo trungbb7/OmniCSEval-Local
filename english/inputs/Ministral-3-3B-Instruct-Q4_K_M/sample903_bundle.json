@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor inquires about a patient who is a vegetarian with high cholesterol and on medication to manage it. The patient reports having recently changed their diet after receiving a letter about elevated blood fat levels. They eliminated common high-fat foods like cappuccino, quiche, crescents, candy, and vending machine snacks. The patient now brings lunch to work about three to four times a week. They exercise regularly, engaging in activities like swimming, biking, running, and weightlifting six to seven days a week. Workouts typically last between one and a half to two and a half hours daily. They are training for a triathlon. The patient is currently losing weight.",
+  "summ_sents": [
+    "A doctor inquires about a patient who is a vegetarian with high cholesterol and on medication to manage it",
+    "The patient reports having recently changed their diet after receiving a letter about elevated blood fat levels",
+    "They eliminated common high-fat foods like cappuccino, quiche, crescents, candy, and vending machine snacks",
+    "The patient now brings lunch to work about three to four times a week",
+    "They exercise regularly, engaging in activities like swimming, biking, running, and weightlifting six to seven days a week",
+    "Workouts typically last between one and a half to two and a half hours daily",
+    "They are training for a triathlon",
+    "The patient is currently losing weight",
+    ""
+  ]
+}

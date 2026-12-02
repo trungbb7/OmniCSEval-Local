@@ -1,0 +1,11 @@
+{
+  "summary": "A customer, Masood, was advised to disembark from the **17.15 train from Manchester** due to a major incident after it had already departed. The customer was then directed to take the **242596 train from Manchester to Leeds** followed by the **120576 train to King’s Cross**. However, the customer was traveling to Stoke on Trent. The agent suggested the **18:15 or 18:35 train from King’s Cross to Stoke**. The customer noted multiple delays this week.",
+  "summ_sents": [
+    "A customer, Masood, was advised to disembark from the **17.15 train from Manchester** due to a major incident after it had already departed",
+    "The customer was then directed to take the **242596 train from Manchester to Leeds** followed by the **120576 train to King’s Cross**",
+    "However, the customer was traveling to Stoke on Trent",
+    "The agent suggested the **18:15 or 18:35 train from King’s Cross to Stoke**",
+    "The customer noted multiple delays this week",
+    ""
+  ]
+}

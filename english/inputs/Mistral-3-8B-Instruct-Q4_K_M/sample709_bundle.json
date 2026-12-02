@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor initiates a conversation with Vincent, a 56-year-old male, who presents with abnormal lab findings, specifically a low hemoglobin level (8.2) detected during an ER visit. Vincent reports experiencing lightheadedness but denies significant bleeding, weight loss, abdominal pain, fever, or cough. He mentions a slight decrease in appetite and occasional nausea, particularly when sitting in the back of a car. Vincent’s knee replacement from last year is progressing well without issues. His previous scare with potential lung cancer was ruled out as benign. During the physical exam, the doctor notes tenderness in Vincent’s right lower abdomen but finds no edema in his lower extremities. Vincent’s endoscopy revealed gastritis and a small polyp, with biopsy results pending. The doctor prescribes Protonix (40 mg once daily) to manage gastritis and advises reducing caffeine, avoiding ibuprofen, and limiting alcohol. Vincent agrees to these recommendations and schedules a follow-up in a couple of weeks. The doctor orders another complete blood count (CBC) and finalizes the medical note.",
+  "summ_sents": [
+    "The doctor initiates a conversation with Vincent, a 56-year-old male, who presents with abnormal lab findings, specifically a low hemoglobin level (8.2) detected during an ER visit",
+    "Vincent reports experiencing lightheadedness but denies significant bleeding, weight loss, abdominal pain, fever, or cough",
+    "He mentions a slight decrease in appetite and occasional nausea, particularly when sitting in the back of a car",
+    "Vincent’s knee replacement from last year is progressing well without issues",
+    "His previous scare with potential lung cancer was ruled out as benign",
+    "During the physical exam, the doctor notes tenderness in Vincent’s right lower abdomen but finds no edema in his lower extremities",
+    "Vincent’s endoscopy revealed gastritis and a small polyp, with biopsy results pending",
+    "The doctor prescribes Protonix (40 mg once daily) to manage gastritis and advises reducing caffeine, avoiding ibuprofen, and limiting alcohol",
+    "Vincent agrees to these recommendations and schedules a follow-up in a couple of weeks",
+    "The doctor orders another complete blood count (CBC) and finalizes the medical note",
+    ""
+  ]
+}

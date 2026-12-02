@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation revolves around several key topics related to speech recognition, transcription, and data processing for meetings, particularly focusing on the Meeting Recorder project. The group discusses the use of brackets in transcription, with curly brackets being agreed upon for certain annotations. They also talk about handling audio artifacts like zeros and background noise, deciding to keep microphones on for consistent noise floors. Professor F mentions a paper by PhD G about overlap in conversations, noting that multi-party meetings have more overlap than two-party calls. The group discusses the implications of these findings and the potential for using backchannels and pauses to predict interruptions. PhD G presents results from a paper on overlap and its effects on speech recognition performance, showing that recognizing foreground speech separately improves accuracy. They also discuss the process of preparing data for IBM transcription, including handling overlapping speech, background noise, and channel-specific issues like lapel mike problems. Postdoc C proposes a method to focus on dominant speakers for transcription, reducing manual adjustments. The group decides to send a sample of processed data to IBM for transcription, with plans to review and correct the results afterward. They discuss handling specific issues like laptop sounds and background noise, deciding to send everything to IBM and address issues upon return. The meeting concludes with a digits exercise to test audio recording quality.",
+  "summ_sents": [
+    "The conversation revolves around several key topics related to speech recognition, transcription, and data processing for meetings, particularly focusing on the Meeting Recorder project",
+    "The group discusses the use of brackets in transcription, with curly brackets being agreed upon for certain annotations",
+    "They also talk about handling audio artifacts like zeros and background noise, deciding to keep microphones on for consistent noise floors",
+    "Professor F mentions a paper by PhD G about overlap in conversations, noting that multi-party meetings have more overlap than two-party calls",
+    "The group discusses the implications of these findings and the potential for using backchannels and pauses to predict interruptions",
+    "PhD G presents results from a paper on overlap and its effects on speech recognition performance, showing that recognizing foreground speech separately improves accuracy",
+    "They also discuss the process of preparing data for IBM transcription, including handling overlapping speech, background noise, and channel-specific issues like lapel mike problems",
+    "Postdoc C proposes a method to focus on dominant speakers for transcription, reducing manual adjustments",
+    "The group decides to send a sample of processed data to IBM for transcription, with plans to review and correct the results afterward",
+    "They discuss handling specific issues like laptop sounds and background noise, deciding to send everything to IBM and address issues upon return",
+    "The meeting concludes with a digits exercise to test audio recording quality",
+    ""
+  ]
+}

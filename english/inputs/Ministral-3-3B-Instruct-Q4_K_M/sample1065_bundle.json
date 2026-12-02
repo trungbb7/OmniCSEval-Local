@@ -1,0 +1,17 @@
+{
+  "summary": "A patient, Dennis, visits the doctor for heel pain during triathlon training. The pain is localized to the right heel and calf, worsening after workouts, upon waking, and after prolonged sitting. He trains aggressively five days a week: running 10 kilometers, cycling 45–60 minutes, and swimming 30–60 minutes. He does not stretch before or after workouts. The doctor diagnoses Achilles tendinitis due to overuse. Recommended immediate steps include: stopping training for 1–2 weeks. Taking ibuprofen (3 tablets every 6 hours) for inflammation relief. Scheduling physical therapy for stretching and strengthening exercises. Follow-up in 7–10 days. No x-ray initially, but further evaluation if pain persists. The doctor briefly shifts to discussing sports, mentioning Pittsburgh Penguins hockey.",
+  "summ_sents": [
+    "A patient, Dennis, visits the doctor for heel pain during triathlon training",
+    "The pain is localized to the right heel and calf, worsening after workouts, upon waking, and after prolonged sitting",
+    "He trains aggressively five days a week: running 10 kilometers, cycling 45–60 minutes, and swimming 30–60 minutes",
+    "He does not stretch before or after workouts",
+    "The doctor diagnoses Achilles tendinitis due to overuse",
+    "Recommended immediate steps include: stopping training for 1–2 weeks",
+    "Taking ibuprofen (3 tablets every 6 hours) for inflammation relief",
+    "Scheduling physical therapy for stretching and strengthening exercises",
+    "Follow-up in 7–10 days",
+    "No x-ray initially, but further evaluation if pain persists",
+    "The doctor briefly shifts to discussing sports, mentioning Pittsburgh Penguins hockey",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A group of researchers and professors discuss various aspects of a project involving meeting recordings, data collection, and the development of a system called Meeting Recorder. They start by addressing discomfort with headphones and discuss the use of CrossPads for note-taking during meetings. The group decides to try using CrossPads to collect more information for user interface design. They also discuss the importance of capturing visual information, such as board content and spatial positioning of participants, with suggestions to use digital cameras for this purpose. The conversation shifts to how to generate summaries and queries from meeting data. They propose asking participants to provide oral summaries or write down interesting points they learned. The group agrees to try these methods and see what results they get. They also discuss the challenges of generating queries automatically and decide to start with keyword-based queries. Action items are assigned, including sending emails to gather data, setting up mailing lists, and ensuring the recording equipment is functional. They discuss the need for diverse meeting types to capture various interaction styles. The group concludes by sharing interesting points from the meeting and discussing the dynamics of group interactions. Finally, they wrap up by turning off recording equipment and ending the meeting.",
+  "summ_sents": [
+    "A group of researchers and professors discuss various aspects of a project involving meeting recordings, data collection, and the development of a system called Meeting Recorder",
+    "They start by addressing discomfort with headphones and discuss the use of CrossPads for note-taking during meetings",
+    "The group decides to try using CrossPads to collect more information for user interface design",
+    "They also discuss the importance of capturing visual information, such as board content and spatial positioning of participants, with suggestions to use digital cameras for this purpose",
+    "The conversation shifts to how to generate summaries and queries from meeting data",
+    "They propose asking participants to provide oral summaries or write down interesting points they learned",
+    "The group agrees to try these methods and see what results they get",
+    "They also discuss the challenges of generating queries automatically and decide to start with keyword-based queries",
+    "Action items are assigned, including sending emails to gather data, setting up mailing lists, and ensuring the recording equipment is functional",
+    "They discuss the need for diverse meeting types to capture various interaction styles",
+    "The group concludes by sharing interesting points from the meeting and discussing the dynamics of group interactions",
+    "Finally, they wrap up by turning off recording equipment and ending the meeting",
+    ""
+  ]
+}

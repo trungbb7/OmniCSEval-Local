@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Justin inquires why his First Class upgrade request was not automatically added for his flight from **SEA to MSP** (H5C7JU) despite being selected in his profile preferences, only showing for **MSP to DCA**. Agent confirms the upgrade was initially missed and adds him to the First Class waitlist for **MSP to DCA**. Justin clarifies he only sees the upgrade listed for the final leg to **DCA**, not for **SEA to MSP**. Agent acknowledges uncertainty about why the preference didn’t auto-populate and checks the status for **SEA to MSP**. Justin asks again if he’s on the First Class upgrade list for **SEA to MSP**. Agent begins researching the issue.",
+  "summ_sents": [
+    "Customer Justin inquires why his First Class upgrade request was not automatically added for his flight from **SEA to MSP** (H5C7JU) despite being selected in his profile preferences, only showing for **MSP to DCA**",
+    "Agent confirms the upgrade was initially missed and adds him to the First Class waitlist for **MSP to DCA**",
+    "Justin clarifies he only sees the upgrade listed for the final leg to **DCA**, not for **SEA to MSP**",
+    "Agent acknowledges uncertainty about why the preference didn’t auto-populate and checks the status for **SEA to MSP**",
+    "Justin asks again if he’s on the First Class upgrade list for **SEA to MSP**",
+    "Agent begins researching the issue."
+  ]
+}

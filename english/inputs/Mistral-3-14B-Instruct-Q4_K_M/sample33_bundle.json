@@ -1,0 +1,24 @@
+{
+  "summary": "Barbara, a 39-year-old graphics designer, contacts Doctor Smith from Babylon Health to discuss severe diarrhoea, vomiting, fever, and abdominal pain she’s experienced for three days. She lives at 50 Avenue with her brother and mum, and her brother and others at school have similar symptoms. Barbara describes her diarrhoea as initially watery but now loose, with frequent trips to the toilet (at least four today). She’s been vomiting everything she consumes, including liquids, with her last episode two hours prior to the call. She feels feverish but hasn’t checked her temperature. Her urine output is normal, though she hasn’t noticed its color. She has no blood in stool or urine, no rash, and no prior history of similar episodes. Her bowels are normally regular. She suspects exposure to an infection due to her brother’s symptoms. She experiences sharp abdominal pain near her navel, which worsens with the urge to defecate. She takes vitamin D daily and occasionally uses ibuprofen for menstrual cramps. Her last period was two weeks ago, and she isn’t on contraception or sexually active. She tried oral rehydration salts (ORS) three times daily for two days but feels no improvement. Doctor Smith suspects infectious gastroenteritis, possibly viral, and advises urgent testing for bacterial infection via a stool sample. He emphasizes the need to prevent dehydration by sipping ORS and avoiding food/drinks that may worsen symptoms. Barbara agrees to book an urgent clinic appointment for testing and hydration assessment. If symptoms worsen, she should seek emergency care. Doctor Smith instructs her to sip small amounts of ORS and consume bland foods like toast.",
+  "summ_sents": [
+    "Barbara, a 39-year-old graphics designer, contacts Doctor Smith from Babylon Health to discuss severe diarrhoea, vomiting, fever, and abdominal pain she’s experienced for three days",
+    "She lives at 50 Avenue with her brother and mum, and her brother and others at school have similar symptoms",
+    "Barbara describes her diarrhoea as initially watery but now loose, with frequent trips to the toilet (at least four today)",
+    "She’s been vomiting everything she consumes, including liquids, with her last episode two hours prior to the call",
+    "She feels feverish but hasn’t checked her temperature",
+    "Her urine output is normal, though she hasn’t noticed its color",
+    "She has no blood in stool or urine, no rash, and no prior history of similar episodes",
+    "Her bowels are normally regular",
+    "She suspects exposure to an infection due to her brother’s symptoms",
+    "She experiences sharp abdominal pain near her navel, which worsens with the urge to defecate",
+    "She takes vitamin D daily and occasionally uses ibuprofen for menstrual cramps",
+    "Her last period was two weeks ago, and she isn’t on contraception or sexually active",
+    "She tried oral rehydration salts (ORS) three times daily for two days but feels no improvement",
+    "Doctor Smith suspects infectious gastroenteritis, possibly viral, and advises urgent testing for bacterial infection via a stool sample",
+    "He emphasizes the need to prevent dehydration by sipping ORS and avoiding food/drinks that may worsen symptoms",
+    "Barbara agrees to book an urgent clinic appointment for testing and hydration assessment",
+    "If symptoms worsen, she should seek emergency care",
+    "Doctor Smith instructs her to sip small amounts of ORS and consume bland foods like toast",
+    ""
+  ]
+}

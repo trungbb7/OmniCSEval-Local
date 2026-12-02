@@ -1,0 +1,10 @@
+{
+  "summary": "A customer (@115890) reached out to @DellCares regarding a Windows update issue that severely impacted their Dell computer and monitor, locking their desktop. The Dell support agent (@481928) initially suggested contacting Microsoft for Windows-related problems, as Dell’s support is limited to hardware functionality. The customer later clarified that the issue was caused by malicious programs, which they were resolving on their own. The support case was temporarily archived, and the agent offered further assistance if needed.",
+  "summ_sents": [
+    "A customer (@115890) reached out to @DellCares regarding a Windows update issue that severely impacted their Dell computer and monitor, locking their desktop",
+    "The Dell support agent (@481928) initially suggested contacting Microsoft for Windows-related problems, as Dell’s support is limited to hardware functionality",
+    "The customer later clarified that the issue was caused by malicious programs, which they were resolving on their own",
+    "The support case was temporarily archived, and the agent offered further assistance if needed",
+    ""
+  ]
+}

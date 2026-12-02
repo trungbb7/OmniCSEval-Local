@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports frequent random disconnections from Cox internet service, lasting up to 30 seconds. The modem’s lights occasionally go out. Despite multiple visits from technicians, the issue persists. The modem is plugged directly into the wall without a surge protector. The customer has already tried power cycling and other troubleshooting steps. The agent schedules a technician visit and requests the customer’s availability and a contact number via direct message.",
+  "summ_sents": [
+    "A customer reports frequent random disconnections from Cox internet service, lasting up to 30 seconds",
+    "The modem’s lights occasionally go out",
+    "Despite multiple visits from technicians, the issue persists",
+    "The modem is plugged directly into the wall without a surge protector",
+    "The customer has already tried power cycling and other troubleshooting steps",
+    "The agent schedules a technician visit and requests the customer’s availability and a contact number via direct message",
+    ""
+  ]
+}

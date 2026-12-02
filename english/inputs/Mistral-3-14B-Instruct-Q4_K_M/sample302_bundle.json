@@ -1,0 +1,15 @@
+{
+  "summary": "User inquires about moderately priced hotels with free parking. Assistant suggests options and asks for preferred area. User specifies no preference but wants a 3-star hotel in a nice area. Assistant confirms a booking for 7 people over 5 nights starting Thursday and provides reference number **B6H2PD8G**. User then asks for an Italian restaurant recommendation. Assistant provides five options and asks for preferred location. User approves suggestion and requests a table booking at **Prezzo** in the west. Assistant clarifies **Prezzo**’s location (west) and provides postcode **CB3 0AD**. User confirms this is all the needed info.",
+  "summ_sents": [
+    "User inquires about moderately priced hotels with free parking",
+    "Assistant suggests options and asks for preferred area",
+    "User specifies no preference but wants a 3-star hotel in a nice area",
+    "Assistant confirms a booking for 7 people over 5 nights starting Thursday and provides reference number **B6H2PD8G**",
+    "User then asks for an Italian restaurant recommendation",
+    "Assistant provides five options and asks for preferred location",
+    "User approves suggestion and requests a table booking at **Prezzo** in the west",
+    "Assistant clarifies **Prezzo**’s location (west) and provides postcode **CB3 0AD**",
+    "User confirms this is all the needed info",
+    ""
+  ]
+}

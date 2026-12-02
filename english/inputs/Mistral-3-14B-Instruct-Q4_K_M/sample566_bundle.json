@@ -1,0 +1,13 @@
+{
+  "summary": "User asks for help booking a train ticket from Cambridge to Kings Lynn. Assistant provides available options and confirms booking for 3 people on train TR6088 leaving at 09:11 on Sunday, arriving by 09:58. Reference number provided is 1Q8ZXL5S with a total cost of 23.52 GBP payable at the station. User then requests dining recommendations in the east part of Cambridge at moderate prices. Assistant suggests 3 options: 2 Indian and 1 Italian. User selects the Italian option and receives details for Pizza Hut Fen Ditton, including location, phone number (01223323737), and moderate pricing. User confirms all needs are met.",
+  "summ_sents": [
+    "User asks for help booking a train ticket from Cambridge to Kings Lynn",
+    "Assistant provides available options and confirms booking for 3 people on train TR6088 leaving at 09:11 on Sunday, arriving by 09:58",
+    "Reference number provided is 1Q8ZXL5S with a total cost of 23.52 GBP payable at the station",
+    "User then requests dining recommendations in the east part of Cambridge at moderate prices",
+    "Assistant suggests 3 options: 2 Indian and 1 Italian",
+    "User selects the Italian option and receives details for Pizza Hut Fen Ditton, including location, phone number (01223323737), and moderate pricing",
+    "User confirms all needs are met",
+    ""
+  ]
+}

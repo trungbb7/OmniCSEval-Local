@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor introduces Christine to Dax, a 63-year-old female patient, and reviews her medical history, including hypertension, past depression, and a carpal tunnel release surgery two years ago. Christine reports feeling well overall, with improved depression management through medication and therapy, and adequate sleep. She mentions fluctuating blood pressure readings, stress from work, and a diet consisting mostly of frozen meals. The doctor performs a physical exam, finding no abnormalities. Labs are normal, but her blood pressure is elevated. The doctor decides to increase Christine’s lisinopril dosage to 10 mg daily and schedules a follow-up in a month. The doctor confirms her depression treatment is effective and her carpal tunnel recovery is progressing well. Christine has no further concerns. The doctor finalizes the report and concludes the visit.",
+  "summ_sents": [
+    "The doctor introduces Christine to Dax, a 63-year-old female patient, and reviews her medical history, including hypertension, past depression, and a carpal tunnel release surgery two years ago",
+    "Christine reports feeling well overall, with improved depression management through medication and therapy, and adequate sleep",
+    "She mentions fluctuating blood pressure readings, stress from work, and a diet consisting mostly of frozen meals",
+    "The doctor performs a physical exam, finding no abnormalities",
+    "Labs are normal, but her blood pressure is elevated",
+    "The doctor decides to increase Christine’s lisinopril dosage to 10 mg daily and schedules a follow-up in a month",
+    "The doctor confirms her depression treatment is effective and her carpal tunnel recovery is progressing well",
+    "Christine has no further concerns",
+    "The doctor finalizes the report and concludes the visit",
+    ""
+  ]
+}

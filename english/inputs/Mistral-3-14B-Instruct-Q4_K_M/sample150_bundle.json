@@ -1,0 +1,20 @@
+{
+  "summary": "CNN NEWSROOM anchor Natalie Allen opens with updates on multiple global and national stories. Belgium is mourning after terror attacks, with a death toll revised to 28 victims (excluding attackers). Authorities charged a suspect, dubbed 'fatal fee,' with terrorist murder, though details remain unclear. An American couple, Justin and Stephanie Shults, and a 20-year-old Mormon missionary, Joseph Empey, were among the victims. Empey survived with severe injuries and is being treated in Brussels, while his family remains by his side. Meanwhile, in Northern Iraq, families flee as the government advances against ISIS, with humanitarian aid provided. Nigeria sends parents to Cameroon to identify two female suicide bombers linked to Boko Haram, who were stopped before attacking. In U.S. politics, Bernie Sanders wins Democratic caucuses in Washington and Alaska, securing 72% and 80% of delegates respectively. Sanders trails Hillary Clinton in national delegate counts (988 to her 1700+). High voter turnout played a key role in Sanders’ victories. Corporations like Disney, Marvel, and the NFL threaten boycotts against Georgia and North Carolina over anti-LGBT legislation. The laws restrict transgender bathroom access and religious liberty protections, sparking protests and potential economic losses. Pope Francis celebrates Easter in Vatican City amid heightened security following Brussels attacks. California Chrome becomes America’s highest-earning racehorse after winning the Dubai World Cup.",
+  "summ_sents": [
+    "CNN NEWSROOM anchor Natalie Allen opens with updates on multiple global and national stories",
+    "Belgium is mourning after terror attacks, with a death toll revised to 28 victims (excluding attackers)",
+    "Authorities charged a suspect, dubbed 'fatal fee,' with terrorist murder, though details remain unclear",
+    "An American couple, Justin and Stephanie Shults, and a 20-year-old Mormon missionary, Joseph Empey, were among the victims",
+    "Empey survived with severe injuries and is being treated in Brussels, while his family remains by his side",
+    "Meanwhile, in Northern Iraq, families flee as the government advances against ISIS, with humanitarian aid provided",
+    "Nigeria sends parents to Cameroon to identify two female suicide bombers linked to Boko Haram, who were stopped before attacking",
+    "In U.S. politics, Bernie Sanders wins Democratic caucuses in Washington and Alaska, securing 72% and 80% of delegates respectively",
+    "Sanders trails Hillary Clinton in national delegate counts (988 to her 1700+)",
+    "High voter turnout played a key role in Sanders’ victories",
+    "Corporations like Disney, Marvel, and the NFL threaten boycotts against Georgia and North Carolina over anti-LGBT legislation",
+    "The laws restrict transgender bathroom access and religious liberty protections, sparking protests and potential economic losses",
+    "Pope Francis celebrates Easter in Vatican City amid heightened security following Brussels attacks",
+    "California Chrome becomes America’s highest-earning racehorse after winning the Dubai World Cup",
+    ""
+  ]
+}

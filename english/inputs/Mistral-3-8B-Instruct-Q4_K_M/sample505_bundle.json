@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor greets Roy and begins discussing his medical history with Dax (the AI assistant). Roy reports a stressful period due to onboarding new employees and being short-staffed, along with recent weight gain from vacationing and poor diet. The doctor notes Roy’s history of depression, hypertension, and current treatment with Zoloft (50mg daily) and Lisinopril (5mg daily). Roy mentions occasional sleep issues but no suicidal thoughts. During the physical exam, Roy’s lungs, heart, and extremities are found to be normal, though he has gained some weight. The doctor advises Roy to improve his diet and continues his current medications without changes. Roy requests a Zoloft refill, which the doctor authorizes. The doctor schedules follow-ups in one month and three months, with a focus on monitoring blood pressure and A1C levels. Roy is instructed to return for further evaluation.",
+  "summ_sents": [
+    "The doctor greets Roy and begins discussing his medical history with Dax (the AI assistant)",
+    "Roy reports a stressful period due to onboarding new employees and being short-staffed, along with recent weight gain from vacationing and poor diet",
+    "The doctor notes Roy’s history of depression, hypertension, and current treatment with Zoloft (50mg daily) and Lisinopril (5mg daily)",
+    "Roy mentions occasional sleep issues but no suicidal thoughts",
+    "During the physical exam, Roy’s lungs, heart, and extremities are found to be normal, though he has gained some weight",
+    "The doctor advises Roy to improve his diet and continues his current medications without changes",
+    "Roy requests a Zoloft refill, which the doctor authorizes",
+    "The doctor schedules follow-ups in one month and three months, with a focus on monitoring blood pressure and A1C levels",
+    "Roy is instructed to return for further evaluation",
+    ""
+  ]
+}

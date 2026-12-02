@@ -1,0 +1,9 @@
+{
+  "summary": "User requests help booking a table for 2 people at **Kohinoor** at **16:45 on Thursday**, which is successfully reserved for **15 minutes** with reference number **X9AVZ8EI**. User also asks for a **Thursday train** from **Ely to Cambridge** by **13:00** for **2 people**, which is booked with reference number **PWSVK4XQ**. Both bookings are confirmed, and the user thanks the assistant before ending the conversation.",
+  "summ_sents": [
+    "User requests help booking a table for 2 people at **Kohinoor** at **16:45 on Thursday**, which is successfully reserved for **15 minutes** with reference number **X9AVZ8EI**",
+    "User also asks for a **Thursday train** from **Ely to Cambridge** by **13:00** for **2 people**, which is booked with reference number **PWSVK4XQ**",
+    "Both bookings are confirmed, and the user thanks the assistant before ending the conversation",
+    ""
+  ]
+}

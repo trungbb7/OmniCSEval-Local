@@ -1,0 +1,10 @@
+{
+  "summary": "A frustrated guest (#Person2#) insists on being accommodated for a dinner reservation despite the host (#Person1#) stating there is no available room due to an oversight by a new staff member. Person2# insists the reservation was for important business associates and demands immediate action. Person1# apologizes and suggests finding another restaurant, but Person2# insists on being seated in the hall instead of losing the opportunity. Person2# ultimately accepts the hall as a temporary solution.",
+  "summ_sents": [
+    "A frustrated guest (#Person2#) insists on being accommodated for a dinner reservation despite the host (#Person1#) stating there is no available room due to an oversight by a new staff member",
+    "Person2# insists the reservation was for important business associates and demands immediate action",
+    "Person1# apologizes and suggests finding another restaurant, but Person2# insists on being seated in the hall instead of losing the opportunity",
+    "Person2# ultimately accepts the hall as a temporary solution",
+    ""
+  ]
+}

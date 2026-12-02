@@ -1,0 +1,15 @@
+{
+  "summary": "A group of researchers and professors discuss various technical aspects of speech recognition and transcription projects, including channel settings, microphone usage, and audio quality adjustments. They address issues with transcription, such as digit recording and beep markers for clarity. The conversation covers progress on vocal tract length normalization (VTLN) and the performance improvements of PLP features. They discuss the use of tandem systems and principal component analysis (PCA) for feature reduction. The team also deliberates on the approval process for transcriptions and the distribution of meeting data. The meeting touches on the status of transcription projects, hiring new transcribers, and the timeline for completing tasks before the upcoming DARPA meeting in July. They discuss the use of segmentation for speech recognition and the potential for further improvements in error rates. The group decides to proceed with recording digits together for practice. The conversation ends with plans to continue experiments and address outstanding issues before the deadline.",
+  "summ_sents": [
+    "A group of researchers and professors discuss various technical aspects of speech recognition and transcription projects, including channel settings, microphone usage, and audio quality adjustments",
+    "They address issues with transcription, such as digit recording and beep markers for clarity",
+    "The conversation covers progress on vocal tract length normalization (VTLN) and the performance improvements of PLP features",
+    "They discuss the use of tandem systems and principal component analysis (PCA) for feature reduction",
+    "The team also deliberates on the approval process for transcriptions and the distribution of meeting data",
+    "The meeting touches on the status of transcription projects, hiring new transcribers, and the timeline for completing tasks before the upcoming DARPA meeting in July",
+    "They discuss the use of segmentation for speech recognition and the potential for further improvements in error rates",
+    "The group decides to proceed with recording digits together for practice",
+    "The conversation ends with plans to continue experiments and address outstanding issues before the deadline",
+    ""
+  ]
+}

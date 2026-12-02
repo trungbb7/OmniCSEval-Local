@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Darren reports issues accessing Virgin Trains WiFi start page, as the usual BBC News method no longer works. Agent provides a link (https://t.co/1JEOSVPtGN) but the customer receives a 'Server cannot be found' error. Agent suggests forgetting the network in settings and reconnecting, then trying the link again. Customer confirms the issue persists initially but eventually connects after multiple attempts. Agent apologizes and wishes the customer a good journey.",
+  "summ_sents": [
+    "Customer Darren reports issues accessing Virgin Trains WiFi start page, as the usual BBC News method no longer works",
+    "Agent provides a link (https://t.co/1JEOSVPtGN) but the customer receives a 'Server cannot be found' error",
+    "Agent suggests forgetting the network in settings and reconnecting, then trying the link again",
+    "Customer confirms the issue persists initially but eventually connects after multiple attempts",
+    "Agent apologizes and wishes the customer a good journey",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "Benny inquires about how ProtonMail works, and Darcy explains it’s an end-to-end encrypted email service where encrypted RSA keys are generated for each message. One key remains on the sender’s device, while the other is sent to the recipient. Cory and Benny admit confusion. Darcy then demonstrates it with a video, making it clearer. Benny asks if only he and the recipient can read messages, to which Darcy confirms no one else—not internet providers, service providers, hackers, or governments—can access them. Cory questions the need for such privacy, to which Darcy humorously asks if he has photos he’s ashamed of. Cory admits he might.",
+  "summ_sents": [
+    "Benny inquires about how ProtonMail works, and Darcy explains it’s an end-to-end encrypted email service where encrypted RSA keys are generated for each message",
+    "One key remains on the sender’s device, while the other is sent to the recipient",
+    "Cory and Benny admit confusion",
+    "Darcy then demonstrates it with a video, making it clearer",
+    "Benny asks if only he and the recipient can read messages, to which Darcy confirms no one else—not internet providers, service providers, hackers, or governments—can access them",
+    "Cory questions the need for such privacy, to which Darcy humorously asks if he has photos he’s ashamed of",
+    "Cory admits he might",
+    ""
+  ]
+}

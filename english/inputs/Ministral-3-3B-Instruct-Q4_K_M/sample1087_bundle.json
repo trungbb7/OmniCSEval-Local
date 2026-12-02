@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation between Doctor Elizabeth and Patient involves an annual exam for Elizabeth, a 66-year-old female with a past medical history of depression and hypertension. The patient reports feeling well, mentioning positive life events like vaccination progress, visiting grandchildren, and attending more social gatherings. Doctor highlights past telehealth communication but is relieved to see Elizabeth in person. Doctor inquires about Elizabeth’s depression management, noting she attends weekly therapy (mostly virtual but transitioning to in-person). Patient shares she has a strong support system with her husband and nearby children. Doctor confirms Elizabeth’s blood pressure is well-managed with the lisinopril she takes daily. Physical exam reveals a stable systolic ejection murmur, trace bilateral lower extremity edema (suggesting dietary monitoring), and clear lungs. Doctor notes no new symptoms like chest pain, shortness of breath, or nausea. Doctor’s assessment: No immediate need for depression medication. Plan includes continuing lisinopril 20mg daily, monitoring blood pressure, scheduling a mammogram, and confirming medication timing (can be taken together). Patient asks if timing matters, and Doctor clarifies setting an alarm is sufficient.",
+  "summ_sents": [
+    "The conversation between Doctor Elizabeth and Patient involves an annual exam for Elizabeth, a 66-year-old female with a past medical history of depression and hypertension",
+    "The patient reports feeling well, mentioning positive life events like vaccination progress, visiting grandchildren, and attending more social gatherings",
+    "Doctor highlights past telehealth communication but is relieved to see Elizabeth in person",
+    "Doctor inquires about Elizabeth’s depression management, noting she attends weekly therapy (mostly virtual but transitioning to in-person)",
+    "Patient shares she has a strong support system with her husband and nearby children",
+    "Doctor confirms Elizabeth’s blood pressure is well-managed with the lisinopril she takes daily",
+    "Physical exam reveals a stable systolic ejection murmur, trace bilateral lower extremity edema (suggesting dietary monitoring), and clear lungs",
+    "Doctor notes no new symptoms like chest pain, shortness of breath, or nausea",
+    "Doctor’s assessment: No immediate need for depression medication",
+    "Plan includes continuing lisinopril 20mg daily, monitoring blood pressure, scheduling a mammogram, and confirming medication timing (can be taken together)",
+    "Patient asks if timing matters, and Doctor clarifies setting an alarm is sufficient",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# introduces #Person2# to the office block, highlighting administrative departments and the R&D section located downstairs. #Person2# asks about annual R&D expenditure. #Person1# responds it is about 3-4% of gross sales. #Person2# inquires about the building opposite, which #Person1# identifies as the warehouse for faster-moving stock. #Person2# asks about order delivery time, which #Person1# notes depends on order size and item selection.",
+  "summ_sents": [
+    "#Person1# introduces #Person2# to the office block, highlighting administrative departments and the R&D section located downstairs",
+    "#Person2# asks about annual R&D expenditure",
+    "#Person1# responds it is about 3-4% of gross sales",
+    "#Person2# inquires about the building opposite, which #Person1# identifies as the warehouse for faster-moving stock",
+    "#Person2# asks about order delivery time, which #Person1# notes depends on order size and item selection",
+    ""
+  ]
+}

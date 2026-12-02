@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacted Amazon Help regarding unauthorized charges on their debit card for unused services, claiming money was taken from one card but incorrectly refunded to another. The customer expressed frustration over the lack of proper communication and resolution, including being abruptly disconnected during the chat. The agent initially apologized and requested details about the conversation but struggled to resolve the issue via chat. The customer repeatedly requested a supervisor or management intervention, emphasizing they had screenshots and emails as proof. The agent repeatedly suggested contacting Amazon via a phone link, which the customer had already tried twice. The customer demanded a more direct escalation to a supervisor or management to address the issue.",
+  "summ_sents": [
+    "A customer contacted Amazon Help regarding unauthorized charges on their debit card for unused services, claiming money was taken from one card but incorrectly refunded to another",
+    "The customer expressed frustration over the lack of proper communication and resolution, including being abruptly disconnected during the chat",
+    "The agent initially apologized and requested details about the conversation but struggled to resolve the issue via chat",
+    "The customer repeatedly requested a supervisor or management intervention, emphasizing they had screenshots and emails as proof",
+    "The agent repeatedly suggested contacting Amazon via a phone link, which the customer had already tried twice",
+    "The customer demanded a more direct escalation to a supervisor or management to address the issue",
+    ""
+  ]
+}

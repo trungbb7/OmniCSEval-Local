@@ -1,0 +1,13 @@
+{
+  "summary": "User seeks a luxury hotel with free parking and Wi-Fi. Assistant suggests **Express by Holiday Inn Cambridge**. User confirms the booking for **2 people, 4 nights starting Monday**. Booking is successful with reference number **RKEFYHM0**. User also requests info on **Milton Country Park**, a park located at **Milton, Cambridge (CB4 6AZ)**. Assistant provides the location and confirms it as a park. User ends the conversation, thanking the assistant.",
+  "summ_sents": [
+    "User seeks a luxury hotel with free parking and Wi-Fi",
+    "Assistant suggests **Express by Holiday Inn Cambridge**",
+    "User confirms the booking for **2 people, 4 nights starting Monday**",
+    "Booking is successful with reference number **RKEFYHM0**",
+    "User also requests info on **Milton Country Park**, a park located at **Milton, Cambridge (CB4 6AZ)**",
+    "Assistant provides the location and confirms it as a park",
+    "User ends the conversation, thanking the assistant",
+    ""
+  ]
+}

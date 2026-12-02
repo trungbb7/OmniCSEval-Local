@@ -1,0 +1,15 @@
+{
+  "summary": "Customer Candace reports an issue with uploading music on Google Play Music. Agent asks for more details. Customer expresses confusion and asks for help. Agent requests a screenshot of the issue. Customer inquires about supported file formats (MP3 vs MP4). Agent confirms MP3 and other formats are supported and provides a link for more info. Customer resolves the issue and thanks the agent. Agent expresses willingness to help in the future. Conversation ends on a positive note.",
+  "summ_sents": [
+    "Customer Candace reports an issue with uploading music on Google Play Music",
+    "Agent asks for more details",
+    "Customer expresses confusion and asks for help",
+    "Agent requests a screenshot of the issue",
+    "Customer inquires about supported file formats (MP3 vs MP4)",
+    "Agent confirms MP3 and other formats are supported and provides a link for more info",
+    "Customer resolves the issue and thanks the agent",
+    "Agent expresses willingness to help in the future",
+    "Conversation ends on a positive note",
+    ""
+  ]
+}

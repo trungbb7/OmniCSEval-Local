@@ -1,0 +1,17 @@
+{
+  "summary": "CNN's *Newsroom* covered several key developments during the segment, including the following major topics:. The U.S. presidential race saw renewed tension with the FBI’s recent discovery of e-mails from Hillary Clinton’s aide, Huma Abedin, during an unrelated investigation into Anthony Weiner. Trump exploited the revelation in a tweet from 2015, claiming it vindicated his instincts about Clinton’s emails. Clinton criticized Comey’s timing, arguing the timing was inappropriate before the election. Polls showed a narrowing gap between Trump and Clinton, with Trump needing critical battleground states (e.g., New Hampshire, Maine) to secure 270 electoral votes. Spain’s political deadlock ended with Mariano Rajoy’s reelection as prime minister, though he governs with a slim majority. ISIS reportedly executed 75 Iraqi officers in Mosul, while Iraqi forces advanced toward the city. Syrian civil war continued with reports of government-backed forces attacking Aleppo. Severe flooding in Egypt killed 26 people and injured 72, with widespread damage reported. Severe weather across Europe included heavy storms in Greece and Italy, with potential for downed trees and wind damage. Halloween-themed events in Germany featured a zombie walk in Berlin, blending spooky entertainment with local culture.",
+  "summ_sents": [
+    "CNN's *Newsroom* covered several key developments during the segment, including the following major topics:",
+    "The U.S. presidential race saw renewed tension with the FBI’s recent discovery of e-mails from Hillary Clinton’s aide, Huma Abedin, during an unrelated investigation into Anthony Weiner",
+    "Trump exploited the revelation in a tweet from 2015, claiming it vindicated his instincts about Clinton’s emails",
+    "Clinton criticized Comey’s timing, arguing the timing was inappropriate before the election",
+    "Polls showed a narrowing gap between Trump and Clinton, with Trump needing critical battleground states (e.g., New Hampshire, Maine) to secure 270 electoral votes",
+    "Spain’s political deadlock ended with Mariano Rajoy’s reelection as prime minister, though he governs with a slim majority",
+    "ISIS reportedly executed 75 Iraqi officers in Mosul, while Iraqi forces advanced toward the city",
+    "Syrian civil war continued with reports of government-backed forces attacking Aleppo",
+    "Severe flooding in Egypt killed 26 people and injured 72, with widespread damage reported",
+    "Severe weather across Europe included heavy storms in Greece and Italy, with potential for downed trees and wind damage",
+    "Halloween-themed events in Germany featured a zombie walk in Berlin, blending spooky entertainment with local culture",
+    ""
+  ]
+}

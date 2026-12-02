@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor inquires about the patient's well-being and learns he recently celebrated his 72nd birthday with a surprise party from his family. Patient reports feeling generally unwell despite the positive event. Doctor notes the patient’s recent difficulty getting up from a chair due to generalized weakness and unexplained lightheadedness. Patient confirms these episodes have been recurring for the past year, though he has always managed to recover independently. Doctor asks if the patient lost consciousness during these falls. Patient admits feeling progressively weaker over time. Doctor inquires about room-spinning dizziness, to which the patient responds negatively. Patient also mentions numbness in his left hand for about two hours, four hours after a fall. Patient clarifies he is right-handed. Doctor asks if there are any other concerning symptoms. Patient denies any additional symptoms.",
+  "summ_sents": [
+    "Doctor inquires about the patient's well-being and learns he recently celebrated his 72nd birthday with a surprise party from his family",
+    "Patient reports feeling generally unwell despite the positive event",
+    "Doctor notes the patient’s recent difficulty getting up from a chair due to generalized weakness and unexplained lightheadedness",
+    "Patient confirms these episodes have been recurring for the past year, though he has always managed to recover independently",
+    "Doctor asks if the patient lost consciousness during these falls",
+    "Patient admits feeling progressively weaker over time",
+    "Doctor inquires about room-spinning dizziness, to which the patient responds negatively",
+    "Patient also mentions numbness in his left hand for about two hours, four hours after a fall",
+    "Patient clarifies he is right-handed",
+    "Doctor asks if there are any other concerning symptoms",
+    "Patient denies any additional symptoms",
+    ""
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "summary": "Dr Andrew, a 62-year-old male with a history of **kidney transplant** (due to polycystic kidneys), **hypothyroidism**, and **arthritis**, visits his doctor complaining of **bilateral knee pain** after moving heavy boxes over the weekend. The pain is equally severe in both knees, with no history of acute injury but worsened by repetitive strain. He reports no fever, chills, muscle aches, nausea, vomiting, diarrhea, or other systemic symptoms. His **activities of daily living** were affected, as the pain kept him up Saturday night. He tried **Tylenol and icing** without relief. Vital signs are stable, with no fever. Physical exam reveals **edema and erythema in the right knee**, tenderness to palpation, and **decreased range of motion**. Left knee appears normal. X-ray shows **no acute fracture or bony misalignment**. Labs indicate **normal white blood cell count** and **stable kidney function**. Doctor diagnoses an **acute exacerbation of arthritis** and prescribes **Ultram 50 mg every 6 hours as needed**. An **autoimmune panel** is ordered, and he is advised to **rest**. If symptoms persist, further imaging and **physical therapy referral** will be considered. Regarding his **hypothyroidism**, the doctor continues **Synthroid** and orders a **thyroid panel**. For his **arthritis**, the doctor acknowledges limitations due to his **immunosuppressive medications** post-transplant and suggests monitoring symptoms. No further questions from Andrew.",
+  "summ_sents": [
+    "Dr Andrew, a 62-year-old male with a history of **kidney transplant** (due to polycystic kidneys), **hypothyroidism**, and **arthritis**, visits his doctor complaining of **bilateral knee pain** after moving heavy boxes over the weekend",
+    "The pain is equally severe in both knees, with no history of acute injury but worsened by repetitive strain",
+    "He reports no fever, chills, muscle aches, nausea, vomiting, diarrhea, or other systemic symptoms",
+    "His **activities of daily living** were affected, as the pain kept him up Saturday night",
+    "He tried **Tylenol and icing** without relief",
+    "Vital signs are stable, with no fever",
+    "Physical exam reveals **edema and erythema in the right knee**, tenderness to palpation, and **decreased range of motion**",
+    "Left knee appears normal",
+    "X-ray shows **no acute fracture or bony misalignment**",
+    "Labs indicate **normal white blood cell count** and **stable kidney function**",
+    "Doctor diagnoses an **acute exacerbation of arthritis** and prescribes **Ultram 50 mg every 6 hours as needed**",
+    "An **autoimmune panel** is ordered, and he is advised to **rest**",
+    "If symptoms persist, further imaging and **physical therapy referral** will be considered",
+    "Regarding his **hypothyroidism**, the doctor continues **Synthroid** and orders a **thyroid panel**",
+    "For his **arthritis**, the doctor acknowledges limitations due to his **immunosuppressive medications** post-transplant and suggests monitoring symptoms",
+    "No further questions from Andrew",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor reviews Stephanie’s case with Dax, a 49-year-old female with a history of congestive heart failure, kidney stones, and a prior colonoscopy. Stephanie reports persistent fatigue, dizziness, and feeling worn out during routine activities like walking or working, though no weight loss, passing out, or black/tarry stools. Doctor confirms low hemoglobin (8.2) and asks about symptoms like blood in stool, heavy menstrual bleeding, or recent colonoscopy issues. Stephanie denies these, but mentions mild leg swelling due to poor salt control while traveling. Physical exam shows trace ankle edema and a known heart murmur. Doctor orders further anemia labs and a referral to gastroenterology for endoscopy/colonoscopy. For congestive heart failure, doctor prescribes Lasix 40 mg daily, continues Toprol and Lisinopril, and emphasizes strict salt intake with daily weight monitoring. Kidney stone history is stable, but doctor advises hydration and diet monitoring. Stephanie has no further questions.",
+  "summ_sents": [
+    "Doctor reviews Stephanie’s case with Dax, a 49-year-old female with a history of congestive heart failure, kidney stones, and a prior colonoscopy",
+    "Stephanie reports persistent fatigue, dizziness, and feeling worn out during routine activities like walking or working, though no weight loss, passing out, or black/tarry stools",
+    "Doctor confirms low hemoglobin (8.2) and asks about symptoms like blood in stool, heavy menstrual bleeding, or recent colonoscopy issues",
+    "Stephanie denies these, but mentions mild leg swelling due to poor salt control while traveling",
+    "Physical exam shows trace ankle edema and a known heart murmur",
+    "Doctor orders further anemia labs and a referral to gastroenterology for endoscopy/colonoscopy",
+    "For congestive heart failure, doctor prescribes Lasix 40 mg daily, continues Toprol and Lisinopril, and emphasizes strict salt intake with daily weight monitoring",
+    "Kidney stone history is stable, but doctor advises hydration and diet monitoring",
+    "Stephanie has no further questions",
+    ""
+  ]
+}

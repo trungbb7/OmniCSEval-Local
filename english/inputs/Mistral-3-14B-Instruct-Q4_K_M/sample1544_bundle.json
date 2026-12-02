@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 urgently summons John to their office. John initially agrees to come after finishing a document but is told to come immediately. Person1 informs John that he is being let go due to inefficiency and poor teamwork. John defends himself by saying he works hard and struggles with some coworkers but offers to improve. Person1 insists it’s too late as the company is downsizing. They propose John resigns instead of being fired for better resume appeal. John agrees to consider but needs time to decide. Person1 asks for his decision by the end of the day.",
+  "summ_sents": [
+    "Person1 urgently summons John to their office",
+    "John initially agrees to come after finishing a document but is told to come immediately",
+    "Person1 informs John that he is being let go due to inefficiency and poor teamwork",
+    "John defends himself by saying he works hard and struggles with some coworkers but offers to improve",
+    "Person1 insists it’s too late as the company is downsizing",
+    "They propose John resigns instead of being fired for better resume appeal",
+    "John agrees to consider but needs time to decide",
+    "Person1 asks for his decision by the end of the day",
+    ""
+  ]
+}

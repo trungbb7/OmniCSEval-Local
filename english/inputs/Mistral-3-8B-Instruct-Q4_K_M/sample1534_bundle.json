@@ -1,0 +1,13 @@
+{
+  "summary": "A customer named Stacy initially inquires about the check-in time for a flight departing at 7:20 AM, to which the Delta agent confirms she needs to arrive at the airport at least 2 hours prior. The customer mentions missing her original flight (DL2641) due to traffic and requests rescheduling. The agent offers a next available flight (DL2572) at 9:00 AM for a fee of $75. Stacy expresses concern about missing this flight due to ongoing traffic and asks for the next available options. The agent provides three alternative flights at 10:00 AM, 11:21 AM, and 12:27 PM, with Stacy choosing 11:21 AM as the safest option. The agent offers to call Stacy to confirm the rescheduling and requests her phone number via direct message. Stacy sends her number, and the agent acknowledges receipt.",
+  "summ_sents": [
+    "A customer named Stacy initially inquires about the check-in time for a flight departing at 7:20 AM, to which the Delta agent confirms she needs to arrive at the airport at least 2 hours prior",
+    "The customer mentions missing her original flight (DL2641) due to traffic and requests rescheduling",
+    "The agent offers a next available flight (DL2572) at 9:00 AM for a fee of $75",
+    "Stacy expresses concern about missing this flight due to ongoing traffic and asks for the next available options",
+    "The agent provides three alternative flights at 10:00 AM, 11:21 AM, and 12:27 PM, with Stacy choosing 11:21 AM as the safest option",
+    "The agent offers to call Stacy to confirm the rescheduling and requests her phone number via direct message",
+    "Stacy sends her number, and the agent acknowledges receipt",
+    ""
+  ]
+}

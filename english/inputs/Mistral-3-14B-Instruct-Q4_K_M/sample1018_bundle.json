@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor conducts a routine follow-up with Joseph, a 59-year-old male, addressing his chronic conditions: depression, asthma, and diabetes. Joseph reports managing his depression but has recently weaned off Prozam 20mg, though he experiences periodic struggles. His asthma has flared up due to pollen season, causing shortness of breath, especially in heat, and he uses his inhaler only when temperatures exceed 85 degrees. Diabetes is somewhat controlled, but recent travel disrupted his diet, leading to higher blood sugar levels. Joseph exercises regularly by biking for 45 minutes daily. Doctor performs a physical exam, noting faint bilateral expiratory wheezing but no other significant abnormalities. Pulmonary function tests (PFTs) are normal, but the doctor plans to add Symbicort twice daily during summer months to prevent asthma exacerbations. Hemoglobin A1c shows elevated blood sugar, prompting an increase in metformin to 1,000 mg twice daily. Chest X-ray is clear, confirming no pneumonia. Doctor prescribes Zoloft 25 mg daily for depression, adjusting from Prozac due to side effects and willingness to try alternatives. Nurse will assist with medication adjustments and monitoring.",
+  "summ_sents": [
+    "Doctor conducts a routine follow-up with Joseph, a 59-year-old male, addressing his chronic conditions: depression, asthma, and diabetes",
+    "Joseph reports managing his depression but has recently weaned off Prozam 20mg, though he experiences periodic struggles",
+    "His asthma has flared up due to pollen season, causing shortness of breath, especially in heat, and he uses his inhaler only when temperatures exceed 85 degrees",
+    "Diabetes is somewhat controlled, but recent travel disrupted his diet, leading to higher blood sugar levels",
+    "Joseph exercises regularly by biking for 45 minutes daily",
+    "Doctor performs a physical exam, noting faint bilateral expiratory wheezing but no other significant abnormalities",
+    "Pulmonary function tests (PFTs) are normal, but the doctor plans to add Symbicort twice daily during summer months to prevent asthma exacerbations",
+    "Hemoglobin A1c shows elevated blood sugar, prompting an increase in metformin to 1,000 mg twice daily",
+    "Chest X-ray is clear, confirming no pneumonia",
+    "Doctor prescribes Zoloft 25 mg daily for depression, adjusting from Prozac due to side effects and willingness to try alternatives",
+    "Nurse will assist with medication adjustments and monitoring",
+    ""
+  ]
+}

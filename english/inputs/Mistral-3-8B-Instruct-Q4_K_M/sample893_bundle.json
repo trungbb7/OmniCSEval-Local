@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor Deen Mirza initiates the appointment by confirming patient details (John Smith, born April 5, 1973) and ensuring a private setting for discussion. The patient reports noticing a swelling on his left elbow for about a week, which feels warm but is not painful. He denies any injury or history of similar issues, though he has osteoarthritis diagnosed by a GP in the past. The patient is generally healthy, runs regularly, and has no known medication allergies. The doctor examines the elbow and notes a localized warm, swollen area with no acute signs of infection. The doctor diagnoses the swelling as likely bursitis (inflammation of a fluid sac around the joint). Prescribed Ibuprofen (400mg twice daily after meals) for inflammation. Blood tests are arranged to rule out infections, inflammatory markers, and conditions like rheumatoid arthritis or gout. Follow-up appointment is scheduled (can be in-person or virtual) after blood test results, expected within 5-6 days. Patient is advised to seek immediate medical attention if the swelling becomes red, painful, or spreads. Doctor reassures patient that current symptoms are not dangerous or life-threatening. Instructions for blood test forms and follow-up are provided. Patient agrees to follow-up and asks about the swelling feeling better. Doctor concludes by arranging paperwork and follow-up details.",
+  "summ_sents": [
+    "Doctor Deen Mirza initiates the appointment by confirming patient details (John Smith, born April 5, 1973) and ensuring a private setting for discussion",
+    "The patient reports noticing a swelling on his left elbow for about a week, which feels warm but is not painful",
+    "He denies any injury or history of similar issues, though he has osteoarthritis diagnosed by a GP in the past",
+    "The patient is generally healthy, runs regularly, and has no known medication allergies",
+    "The doctor examines the elbow and notes a localized warm, swollen area with no acute signs of infection",
+    "The doctor diagnoses the swelling as likely bursitis (inflammation of a fluid sac around the joint)",
+    "Prescribed Ibuprofen (400mg twice daily after meals) for inflammation",
+    "Blood tests are arranged to rule out infections, inflammatory markers, and conditions like rheumatoid arthritis or gout",
+    "Follow-up appointment is scheduled (can be in-person or virtual) after blood test results, expected within 5-6 days",
+    "Patient is advised to seek immediate medical attention if the swelling becomes red, painful, or spreads",
+    "Doctor reassures patient that current symptoms are not dangerous or life-threatening",
+    "Instructions for blood test forms and follow-up are provided",
+    "Patient agrees to follow-up and asks about the swelling feeling better",
+    "Doctor concludes by arranging paperwork and follow-up details",
+    ""
+  ]
+}

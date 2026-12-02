@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# inquires about assistance and #Person2# responds by stating they want to file a complaint. #Person2# explains they were robbed this morning. #Person2# details that their wallet and cell phone were taken. #Person2# confirms they saw the robber’s face and can easily identify them from a line-up.",
+  "summ_sents": [
+    "#Person1# inquires about assistance and #Person2# responds by stating they want to file a complaint",
+    "#Person2# explains they were robbed this morning",
+    "#Person2# details that their wallet and cell phone were taken",
+    "#Person2# confirms they saw the robber’s face and can easily identify them from a line-up",
+    ""
+  ]
+}

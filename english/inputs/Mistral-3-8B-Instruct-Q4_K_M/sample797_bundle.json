@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor greets Miss Jane and inquires about her well-being. Miss Jane responds she is good and mentions multiple issues, asking where to start. Doctor advises her to begin with the most troubling problem. Miss Jane describes experiencing moderate pain and tingling in her right toe, radiating up her leg, which worsens at night and sometimes affects her left toe as well. She notes the symptoms started about a year ago and have recently intensified. Doctor identifies her symptoms as paresthesia in her toes. Miss Jane also mentions persistent shoulder pain on both sides, insomnia, and medical conditions including high blood pressure, hypothyroidism, and thrombocythemia. Doctor inquires about allergies, to which Miss Jane responds she has none.",
+  "summ_sents": [
+    "Doctor greets Miss Jane and inquires about her well-being",
+    "Miss Jane responds she is good and mentions multiple issues, asking where to start",
+    "Doctor advises her to begin with the most troubling problem",
+    "Miss Jane describes experiencing moderate pain and tingling in her right toe, radiating up her leg, which worsens at night and sometimes affects her left toe as well",
+    "She notes the symptoms started about a year ago and have recently intensified",
+    "Doctor identifies her symptoms as paresthesia in her toes",
+    "Miss Jane also mentions persistent shoulder pain on both sides, insomnia, and medical conditions including high blood pressure, hypothyroidism, and thrombocythemia",
+    "Doctor inquires about allergies, to which Miss Jane responds she has none",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor and patient discuss Roy’s 50-year-old medical history, which includes depression, hypertension, and high blood pressure. Roy reports a challenging year-and-a-half marked by stress from a busy work environment and recent staffing shortages. He mentions occasional weight gain attributed to recent vacation and dietary indulgence. Roy is on Zoloft 50mg daily for depression, reporting it generally controls his symptoms. He occasionally struggles with sleep, waking early around 5:00 AM. His blood pressure has been relatively well-controlled but has recently raised concerns. During the physical exam, Roy shows a grade two systolic ejection murmur (not clinically significant) and a slight weight gain. The doctor advises diet improvement and reassures him on his current medications (lisinopril for blood pressure and Zoloft for depression). Roy requests a Zoloft refill and is scheduled for follow-ups in one month and three months. Roy is advised to monitor his A1C if his health improves. The doctor finalizes the note and checks Roy out.",
+  "summ_sents": [
+    "The doctor and patient discuss Roy’s 50-year-old medical history, which includes depression, hypertension, and high blood pressure",
+    "Roy reports a challenging year-and-a-half marked by stress from a busy work environment and recent staffing shortages",
+    "He mentions occasional weight gain attributed to recent vacation and dietary indulgence",
+    "Roy is on Zoloft 50mg daily for depression, reporting it generally controls his symptoms",
+    "He occasionally struggles with sleep, waking early around 5:00 AM",
+    "His blood pressure has been relatively well-controlled but has recently raised concerns",
+    "During the physical exam, Roy shows a grade two systolic ejection murmur (not clinically significant) and a slight weight gain",
+    "The doctor advises diet improvement and reassures him on his current medications (lisinopril for blood pressure and Zoloft for depression)",
+    "Roy requests a Zoloft refill and is scheduled for follow-ups in one month and three months",
+    "Roy is advised to monitor his A1C if his health improves",
+    "The doctor finalizes the note and checks Roy out."
+  ]
+}

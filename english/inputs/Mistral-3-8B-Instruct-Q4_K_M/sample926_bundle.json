@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor discusses neck pain with Jack, who experienced a car accident a week ago where his head and neck whipped forward rapidly. Jack reports a pain level of 7/10 that worsens with neck movement, particularly during flexion, extension, and rotation. He also mentions occasional headaches but no other symptoms like hearing issues or visual disturbances. Jack previously played football but had no prior neck injuries. He did not visit the ER due to cost concerns and shows no visible swelling or bruising. The doctor’s physical exam reveals tenderness and pain with neck movement and pressure. X-rays show no fractures or bony abnormalities. The doctor diagnoses Jack with a neck strain, likely whiplash, and prescribes anti-inflammatories (ibuprofen 600mg every 6-8 hours) and a muscle relaxant (Flexeril 10mg every 12 hours as needed). The doctor orders an MRI to rule out concussion or nerve impingement. Jack is advised to avoid straining his neck and is referred to either physical rehab or a chiropractor for further treatment. Jack expresses skepticism about chiropractors but agrees to consider the options.",
+  "summ_sents": [
+    "The doctor discusses neck pain with Jack, who experienced a car accident a week ago where his head and neck whipped forward rapidly",
+    "Jack reports a pain level of 7/10 that worsens with neck movement, particularly during flexion, extension, and rotation",
+    "He also mentions occasional headaches but no other symptoms like hearing issues or visual disturbances",
+    "Jack previously played football but had no prior neck injuries",
+    "He did not visit the ER due to cost concerns and shows no visible swelling or bruising",
+    "The doctor’s physical exam reveals tenderness and pain with neck movement and pressure",
+    "X-rays show no fractures or bony abnormalities",
+    "The doctor diagnoses Jack with a neck strain, likely whiplash, and prescribes anti-inflammatories (ibuprofen 600mg every 6-8 hours) and a muscle relaxant (Flexeril 10mg every 12 hours as needed)",
+    "The doctor orders an MRI to rule out concussion or nerve impingement",
+    "Jack is advised to avoid straining his neck and is referred to either physical rehab or a chiropractor for further treatment",
+    "Jack expresses skepticism about chiropractors but agrees to consider the options",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Isabella meets with new patient Jose James (DOB: 9/29/1957), who presents with persistent pain in his left shoulder and elbow for the past five months following a fall on icy stairs five months ago. The pain is constant and worsens with lifting weights, limiting him to only 15-20 pounds. He continues walking daily but has stopped gym workouts due to pain. Jose denies numbness or tingling. During the physical exam, tenderness is noted in the shoulder and elbow, with positive Hawkins-Kennedy and Neer’s tests. Doctor diagnoses impingement syndrome of the left shoulder. Jose prefers starting with physical therapy (two sessions per week) as a first step, with a cortisone injection as a potential next step if needed. Doctor provides instructions to continue icing and resting. Jose agrees to follow up with physical therapy and will contact the clinic if symptoms worsen or do not improve. Doctor completes the assessment and requests a referral to Dr. Martha Rivera for physical therapy.",
+  "summ_sents": [
+    "Doctor Isabella meets with new patient Jose James (DOB: 9/29/1957), who presents with persistent pain in his left shoulder and elbow for the past five months following a fall on icy stairs five months ago",
+    "The pain is constant and worsens with lifting weights, limiting him to only 15-20 pounds",
+    "He continues walking daily but has stopped gym workouts due to pain",
+    "Jose denies numbness or tingling",
+    "During the physical exam, tenderness is noted in the shoulder and elbow, with positive Hawkins-Kennedy and Neer’s tests",
+    "Doctor diagnoses impingement syndrome of the left shoulder",
+    "Jose prefers starting with physical therapy (two sessions per week) as a first step, with a cortisone injection as a potential next step if needed",
+    "Doctor provides instructions to continue icing and resting",
+    "Jose agrees to follow up with physical therapy and will contact the clinic if symptoms worsen or do not improve",
+    "Doctor completes the assessment and requests a referral to Dr. Martha Rivera for physical therapy",
+    ""
+  ]
+}

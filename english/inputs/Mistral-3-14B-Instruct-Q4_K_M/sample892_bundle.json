@@ -1,0 +1,18 @@
+{
+  "summary": "A group of graduate students, a postdoc, and a professor discuss various technical and logistical aspects of a speech and audio processing project, particularly focused on transcription, speech segmentation, overlap detection, and microphone issues. The meeting starts with a casual discussion about delays and practical updates. Postdoc F presents updates on transcription efforts, including improvements in speech-nonspeech segmentation using HMMs with Gaussian mixtures, which have significantly reduced transcription time. They discuss the challenges of handling overlaps in speech, with suggestions to use existing tools like Javier’s speech segmenter and explore Markov models for overlap detection. The professor suggests leveraging existing systems and expanding the feature set to include pitch and harmonicity-related features. Grad A mentions the possibility of using IBM for forced alignment to refine overlap detection. They also discuss the need for better microphone solutions, with Grad A seeking alternatives to uncomfortable head-worn mics. The group talks about the importance of marking non-speech events like breaths and laughter in transcripts, which are critical for training models. Postdoc F highlights the efficiency and quality of their current transcribers and suggests using them for detailed overlap analysis. The professor emphasizes the need to focus on practical solutions given time constraints and funding limitations. They briefly discuss the potential use of Praat and other tools for transcription and overlap encoding. The meeting concludes with plans to continue exploring segmentation techniques and to read digits for data collection.",
+  "summ_sents": [
+    "A group of graduate students, a postdoc, and a professor discuss various technical and logistical aspects of a speech and audio processing project, particularly focused on transcription, speech segmentation, overlap detection, and microphone issues",
+    "The meeting starts with a casual discussion about delays and practical updates",
+    "Postdoc F presents updates on transcription efforts, including improvements in speech-nonspeech segmentation using HMMs with Gaussian mixtures, which have significantly reduced transcription time",
+    "They discuss the challenges of handling overlaps in speech, with suggestions to use existing tools like Javier’s speech segmenter and explore Markov models for overlap detection",
+    "The professor suggests leveraging existing systems and expanding the feature set to include pitch and harmonicity-related features",
+    "Grad A mentions the possibility of using IBM for forced alignment to refine overlap detection",
+    "They also discuss the need for better microphone solutions, with Grad A seeking alternatives to uncomfortable head-worn mics",
+    "The group talks about the importance of marking non-speech events like breaths and laughter in transcripts, which are critical for training models",
+    "Postdoc F highlights the efficiency and quality of their current transcribers and suggests using them for detailed overlap analysis",
+    "The professor emphasizes the need to focus on practical solutions given time constraints and funding limitations",
+    "They briefly discuss the potential use of Praat and other tools for transcription and overlap encoding",
+    "The meeting concludes with plans to continue exploring segmentation techniques and to read digits for data collection",
+    ""
+  ]
+}

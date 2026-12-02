@@ -1,0 +1,12 @@
+{
+  "summary": "A doctor asks a guest if the patient is the guest or his daughter, and the guest confirms it is his eighteen-year-old daughter. The patient reports hurting her right knee three days ago while playing tennis, after taking a wrong step during an awkward shot. The knee hurts and feels unstable, causing difficulty standing on it. The patient previously tore her ACL in 2008, underwent ACL reconstruction surgery with Doctor X, and later had an ACL revision with Doctor Y at the end of 2008. After the revision, she followed all post-op instructions and recovered well until this recent injury. She did not experience instability after the revision but is now struggling with instability again.",
+  "summ_sents": [
+    "A doctor asks a guest if the patient is the guest or his daughter, and the guest confirms it is his eighteen-year-old daughter",
+    "The patient reports hurting her right knee three days ago while playing tennis, after taking a wrong step during an awkward shot",
+    "The knee hurts and feels unstable, causing difficulty standing on it",
+    "The patient previously tore her ACL in 2008, underwent ACL reconstruction surgery with Doctor X, and later had an ACL revision with Doctor Y at the end of 2008",
+    "After the revision, she followed all post-op instructions and recovered well until this recent injury",
+    "She did not experience instability after the revision but is now struggling with instability again",
+    ""
+  ]
+}

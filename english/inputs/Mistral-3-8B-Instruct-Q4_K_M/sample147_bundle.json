@@ -1,0 +1,13 @@
+{
+  "summary": "A patient, a 55-year-old male, consults with a new doctor after being referred by Doctor A due to diagnosed iron deficiency anemia and chronic diarrhea with blood in his stool. The patient reports having dark and bright blood in his stool for about five months. He also mentions having chronic diarrhea for an extended period. The patient was diagnosed with anemia a few months ago following an unusual itching (pruritus) and a Complete Blood Count (CBC) showing a hemoglobin level of nine and a Mean Corpuscular Volume (MCV) of sixty-five, both of which are low. His last colonoscopy was three years ago in Las Cruces, where polyps were removed and diagnosed as hyperplastic. The patient was also diagnosed with lymphocytic colitis. He hasn’t received treatment for diarrhea in over three years.",
+  "summ_sents": [
+    "A patient, a 55-year-old male, consults with a new doctor after being referred by Doctor A due to diagnosed iron deficiency anemia and chronic diarrhea with blood in his stool",
+    "The patient reports having dark and bright blood in his stool for about five months",
+    "He also mentions having chronic diarrhea for an extended period",
+    "The patient was diagnosed with anemia a few months ago following an unusual itching (pruritus) and a Complete Blood Count (CBC) showing a hemoglobin level of nine and a Mean Corpuscular Volume (MCV) of sixty-five, both of which are low",
+    "His last colonoscopy was three years ago in Las Cruces, where polyps were removed and diagnosed as hyperplastic",
+    "The patient was also diagnosed with lymphocytic colitis",
+    "He hasn’t received treatment for diarrhea in over three years",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "The patient reported experiencing back pain, reduced urine output, and a burning sensation during urination initially, which led to a diagnosis of kidney stones. The fever that followed prompted a hospital visit, where an infection was identified. Doctor X Y Z performed surgery to remove the stones and placed a ureteral stent. The patient felt better after treatment, with pain and burning sensation subsiding. However, the patient lost the progress note containing medication instructions and follow-up details. The patient’s nephew mentioned the prescription was lost, and the patient forgot to schedule an appointment with Doctor F. The patient had filled the prescription and was taking Levaquin, with one remaining dose. The patient was advised to see Doctor X Y Z for follow-up and Doctor F for further care. The patient expressed discomfort about the stent but agreed to schedule appointments. The doctor explained the stent’s purpose as aiding urine flow around the obstruction. The patient and family were reassured and committed to follow-up.",
+  "summ_sents": [
+    "The patient reported experiencing back pain, reduced urine output, and a burning sensation during urination initially, which led to a diagnosis of kidney stones",
+    "The fever that followed prompted a hospital visit, where an infection was identified",
+    "Doctor X Y Z performed surgery to remove the stones and placed a ureteral stent",
+    "The patient felt better after treatment, with pain and burning sensation subsiding",
+    "However, the patient lost the progress note containing medication instructions and follow-up details",
+    "The patient’s nephew mentioned the prescription was lost, and the patient forgot to schedule an appointment with Doctor F",
+    "The patient had filled the prescription and was taking Levaquin, with one remaining dose",
+    "The patient was advised to see Doctor X Y Z for follow-up and Doctor F for further care",
+    "The patient expressed discomfort about the stent but agreed to schedule appointments",
+    "The doctor explained the stent’s purpose as aiding urine flow around the obstruction",
+    "The patient and family were reassured and committed to follow-up",
+    ""
+  ]
+}

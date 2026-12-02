@@ -1,0 +1,17 @@
+{
+  "summary": "The meeting is a conceptual design session for a new remote control, focusing on incorporating trendy, innovative, and user-friendly features. The key decisions and discussions include the following points. Marketing presents trend research indicating that users prefer a fancy look and feel, technological innovation, and ease of use, with a preference for fruit and vegetable-inspired designs and spongy materials. The Industrial Designer discusses component availability and feasibility, ruling out teletext and voice recognition for now, and exploring battery options. Kinetic charging (similar to wristwatches) is chosen over solar or standard batteries due to practicality and cost. The design will feature a flip-top remote with an LCD display on the top and rubberized buttons on the bottom for frequently used functions. The exterior will be made of plastic with interchangeable rubber covers in vibrant colors to match trends. Voice recognition for locating the remote is considered but requires cost evaluation. The team decides to keep the standard volume and channel controls consistent across models. The final design emphasizes a unique, trendy look and feel, with flexibility for future design updates. The meeting concludes with a plan to revisit the voice recognition feature and finalize the design based on cost feasibility.",
+  "summ_sents": [
+    "The meeting is a conceptual design session for a new remote control, focusing on incorporating trendy, innovative, and user-friendly features",
+    "The key decisions and discussions include the following points",
+    "Marketing presents trend research indicating that users prefer a fancy look and feel, technological innovation, and ease of use, with a preference for fruit and vegetable-inspired designs and spongy materials",
+    "The Industrial Designer discusses component availability and feasibility, ruling out teletext and voice recognition for now, and exploring battery options",
+    "Kinetic charging (similar to wristwatches) is chosen over solar or standard batteries due to practicality and cost",
+    "The design will feature a flip-top remote with an LCD display on the top and rubberized buttons on the bottom for frequently used functions",
+    "The exterior will be made of plastic with interchangeable rubber covers in vibrant colors to match trends",
+    "Voice recognition for locating the remote is considered but requires cost evaluation",
+    "The team decides to keep the standard volume and channel controls consistent across models",
+    "The final design emphasizes a unique, trendy look and feel, with flexibility for future design updates",
+    "The meeting concludes with a plan to revisit the voice recognition feature and finalize the design based on cost feasibility",
+    ""
+  ]
+}

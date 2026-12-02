@@ -1,0 +1,19 @@
+{
+  "summary": "A patient (Julie) visits a doctor to discuss her worsening headaches, which have been ongoing since her teenage years and are often linked to her menstrual cycle and stress. Recently, the headaches have become more frequent and severe, especially during exercise like jogging. She also reports experiencing ringing in her ears for months and intermittent blurred vision on one side. Julie mentions no numbness or tingling in her hands, feet, or face. She uses Asics running shoes and has a history of running. The doctor reviews her vitals, which are normal, and performs a physical exam. The exam reveals papilledema (swelling behind the eye). The doctor suspects **idiopathic intracranial hypertension (IIH)**, a condition with increased brain pressure and no known cause. Symptoms like Julie’s—headaches, ringing in ears, and vision changes—are common in IIH. The doctor emphasizes the risk of permanent vision changes if pressure increases. To confirm the diagnosis, Julie needs an **MRI** (already scheduled but pending insurance approval), a **spinal tap** to measure brain pressure, and a visit to a **neuro-ophthalmologist** for a detailed eye exam. Julie asks if surgery is necessary, and the doctor clarifies that **medications, lifestyle changes (like weight loss), and reducing brain pressure via spinal tap** are primary treatments. The doctor’s team will assist with scheduling the MRI after insurance preapproval.",
+  "summ_sents": [
+    "A patient (Julie) visits a doctor to discuss her worsening headaches, which have been ongoing since her teenage years and are often linked to her menstrual cycle and stress",
+    "Recently, the headaches have become more frequent and severe, especially during exercise like jogging",
+    "She also reports experiencing ringing in her ears for months and intermittent blurred vision on one side",
+    "Julie mentions no numbness or tingling in her hands, feet, or face",
+    "She uses Asics running shoes and has a history of running",
+    "The doctor reviews her vitals, which are normal, and performs a physical exam",
+    "The exam reveals papilledema (swelling behind the eye)",
+    "The doctor suspects **idiopathic intracranial hypertension (IIH)**, a condition with increased brain pressure and no known cause",
+    "Symptoms like Julie’s—headaches, ringing in ears, and vision changes—are common in IIH",
+    "The doctor emphasizes the risk of permanent vision changes if pressure increases",
+    "To confirm the diagnosis, Julie needs an **MRI** (already scheduled but pending insurance approval), a **spinal tap** to measure brain pressure, and a visit to a **neuro-ophthalmologist** for a detailed eye exam",
+    "Julie asks if surgery is necessary, and the doctor clarifies that **medications, lifestyle changes (like weight loss), and reducing brain pressure via spinal tap** are primary treatments",
+    "The doctor’s team will assist with scheduling the MRI after insurance preapproval",
+    ""
+  ]
+}

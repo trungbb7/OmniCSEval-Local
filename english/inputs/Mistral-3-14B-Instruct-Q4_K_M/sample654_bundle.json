@@ -1,0 +1,19 @@
+{
+  "summary": "Dr Eugene Walker, a 61-year-old male with a history of aortic valve replacement and ascending aortic aneurysm repair on 1/22/2013, presents for a routine follow-up. He reports increased fatigue post-bike rides of 20-30 miles, though he remains active. His friend Tyler, who is older, now often waits for him during rides, which bothers him. He expresses concern about his aortic valve’s longevity, noting his last stress test was in September 2019. He mentions pursed-lip breathing while walking, which he’s noticed but doesn’t associate with wheezing. He also reports a small nodule on his right epididymis, which he’s not overly concerned about. His labs show elevated alkaline phosphatase (156), elevated cholesterol (total 247, LDL 166), and normal TSH, vitamin D, and CBC. He sleeps 6-7 hours nightly, occasionally snores, and has no reported sleep apnea. He is fully vaccinated for COVID-19 and takes vitamin D3 supplements. During the exam, the doctor notes pursed-lip breathing with low exhalation phase, clear lungs, and a 2-3 mm nodule on the right epididymis. The doctor orders an echocardiogram, stress test, pulmonary function tests (PFTs), and urology referral for the nodule. He is advised to follow up with cardiology (Dr Vincent Sanchez) and is due for MMR and shingles vaccines. The patient will return in one year for a wellness visit unless issues arise.",
+  "summ_sents": [
+    "Dr Eugene Walker, a 61-year-old male with a history of aortic valve replacement and ascending aortic aneurysm repair on 1/22/2013, presents for a routine follow-up",
+    "He reports increased fatigue post-bike rides of 20-30 miles, though he remains active",
+    "His friend Tyler, who is older, now often waits for him during rides, which bothers him",
+    "He expresses concern about his aortic valve’s longevity, noting his last stress test was in September 2019",
+    "He mentions pursed-lip breathing while walking, which he’s noticed but doesn’t associate with wheezing",
+    "He also reports a small nodule on his right epididymis, which he’s not overly concerned about",
+    "His labs show elevated alkaline phosphatase (156), elevated cholesterol (total 247, LDL 166), and normal TSH, vitamin D, and CBC",
+    "He sleeps 6-7 hours nightly, occasionally snores, and has no reported sleep apnea",
+    "He is fully vaccinated for COVID-19 and takes vitamin D3 supplements",
+    "During the exam, the doctor notes pursed-lip breathing with low exhalation phase, clear lungs, and a 2-3 mm nodule on the right epididymis",
+    "The doctor orders an echocardiogram, stress test, pulmonary function tests (PFTs), and urology referral for the nodule",
+    "He is advised to follow up with cardiology (Dr Vincent Sanchez) and is due for MMR and shingles vaccines",
+    "The patient will return in one year for a wellness visit unless issues arise",
+    ""
+  ]
+}

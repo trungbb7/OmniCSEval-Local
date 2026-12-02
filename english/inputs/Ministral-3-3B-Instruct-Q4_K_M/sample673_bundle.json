@@ -1,0 +1,13 @@
+{
+  "summary": "The patient has a medical history including Crohn's disease, which they have had for approximately twenty-five to thirty years. They had a colonoscopy four years ago. They are a diabetic for four years and take insulin. They have high blood pressure, high cholesterol, and heart disease, with a prior stent placement. They also have arthritis attributed to their Crohn's. They are currently being treated for depression. They had a kidney stone removed twenty-five years ago. The guest clinician notes these details and will relay them to the doctor for further evaluation.",
+  "summ_sents": [
+    "The patient has a medical history including Crohn's disease, which they have had for approximately twenty-five to thirty years",
+    "They had a colonoscopy four years ago",
+    "They are a diabetic for four years and take insulin",
+    "They have high blood pressure, high cholesterol, and heart disease, with a prior stent placement",
+    "They also have arthritis attributed to their Crohn's",
+    "They are currently being treated for depression",
+    "They had a kidney stone removed twenty-five years ago",
+    "The guest clinician notes these details and will relay them to the doctor for further evaluation."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor greets the 78-year-old patient who reports persistent pain, numbness, and limited mobility in the index and middle fingers of his right hand. The symptoms include difficulty extending his fingers, which sometimes lock up. The patient previously had an EMG confirming carpal tunnel syndrome in both hands, with the right hand being more affected. He received an injection for temporary relief but seeks a more permanent solution. The doctor recommends surgery, explaining minimal infection risk (less than 1%) and the use of prophylactic antibiotics. The patient confirms he wants to proceed with the surgery, which will be performed under anesthesia so he won’t feel any pain.",
+  "summ_sents": [
+    "The doctor greets the 78-year-old patient who reports persistent pain, numbness, and limited mobility in the index and middle fingers of his right hand",
+    "The symptoms include difficulty extending his fingers, which sometimes lock up",
+    "The patient previously had an EMG confirming carpal tunnel syndrome in both hands, with the right hand being more affected",
+    "He received an injection for temporary relief but seeks a more permanent solution",
+    "The doctor recommends surgery, explaining minimal infection risk (less than 1%) and the use of prophylactic antibiotics",
+    "The patient confirms he wants to proceed with the surgery, which will be performed under anesthesia so he won’t feel any pain",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about fine dining Catalan restaurants in Cambridge, but is informed none exist. Assistant suggests British fine dining options instead. User selects **Cambridge Chop House** for a reservation for three people on Monday at 11:45, receiving reference number **B7I50S2K**. User then requests train information from Cambridge to London King’s Cross, arriving by 12:00 on Tuesday. Assistant provides options, and user books the **05:00 TR9536** (arrives 05:51) or later options up to **11:00**, confirming the **11:00 departure** (51 mins, £23.60). Conversation concludes with user expressing gratitude.",
+  "summ_sents": [
+    "User inquires about fine dining Catalan restaurants in Cambridge, but is informed none exist",
+    "Assistant suggests British fine dining options instead",
+    "User selects **Cambridge Chop House** for a reservation for three people on Monday at 11:45, receiving reference number **B7I50S2K**",
+    "User then requests train information from Cambridge to London King’s Cross, arriving by 12:00 on Tuesday",
+    "Assistant provides options, and user books the **05:00 TR9536** (arrives 05:51) or later options up to **11:00**, confirming the **11:00 departure** (51 mins, £23.60)",
+    "Conversation concludes with user expressing gratitude",
+    ""
+  ]
+}

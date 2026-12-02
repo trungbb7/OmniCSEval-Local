@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a moderate-priced guesthouse in the north with free Wi-Fi and flexible booking. Assistant confirms 12 options exist and asks for a price range, which the user specifies as moderate. User clarifies they only want guesthouses and requests a postcode for now. Assistant suggests **Acorn Guest House** in **CB4 1DA**, a 4-star, moderately priced option. User asks about free parking, and the assistant confirms they will check availability.",
+  "summ_sents": [
+    "User requests a moderate-priced guesthouse in the north with free Wi-Fi and flexible booking",
+    "Assistant confirms 12 options exist and asks for a price range, which the user specifies as moderate",
+    "User clarifies they only want guesthouses and requests a postcode for now",
+    "Assistant suggests **Acorn Guest House** in **CB4 1DA**, a 4-star, moderately priced option",
+    "User asks about free parking, and the assistant confirms they will check availability",
+    ""
+  ]
+}

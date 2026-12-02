@@ -1,0 +1,11 @@
+{
+  "summary": "Customer reports an issue where songs downloaded from Apple Music via the Music app repeatedly uninstall and force reinstall on their iPhone 7 with the latest update. The agent clarifies the problem and asks if it’s the songs or the app causing the issue. Customer confirms it’s specific songs being downloaded directly from Apple Music. Agent inquires whether the songs were downloaded for offline listening and asks for details (Wi-Fi or cellular). Customer directs the agent to DM for further conversation via a provided link.",
+  "summ_sents": [
+    "Customer reports an issue where songs downloaded from Apple Music via the Music app repeatedly uninstall and force reinstall on their iPhone 7 with the latest update",
+    "The agent clarifies the problem and asks if it’s the songs or the app causing the issue",
+    "Customer confirms it’s specific songs being downloaded directly from Apple Music",
+    "Agent inquires whether the songs were downloaded for offline listening and asks for details (Wi-Fi or cellular)",
+    "Customer directs the agent to DM for further conversation via a provided link",
+    ""
+  ]
+}

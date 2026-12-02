@@ -1,0 +1,18 @@
+{
+  "summary": "A 3-year-old female patient, Karen Nelson, presents with a new right eye twitch that has been occurring intermittently for several weeks. Her father reports the twitch varies in frequency, sometimes occurring multiple times per hour and other days not at all. Karen experiences an urge to move her face before the twitch, followed by temporary relief. The twitch does not cause pain but makes her father nervous. Karen’s past medical history is unremarkable, and she has no history of seizures or neurological disorders. Her neurological exam is normal, with intact reflexes, cranial nerves, and no focal deficits. Karen enjoys soccer and spends time with her father, though she mentions a rough soccer player named Isabella. Her sleep, appetite, and overall activity are unaffected. The doctor diagnoses Karen with a benign tic, which is common in children and often resolves on its own within a year. No treatment is recommended at this time, but the doctor advises ignoring the tic to avoid exacerbating it. If the tic worsens, further evaluation or treatment options may be considered. Karen and her father are discharged with reassurance and no immediate interventions required.",
+  "summ_sents": [
+    "A 3-year-old female patient, Karen Nelson, presents with a new right eye twitch that has been occurring intermittently for several weeks",
+    "Her father reports the twitch varies in frequency, sometimes occurring multiple times per hour and other days not at all",
+    "Karen experiences an urge to move her face before the twitch, followed by temporary relief",
+    "The twitch does not cause pain but makes her father nervous",
+    "Karen’s past medical history is unremarkable, and she has no history of seizures or neurological disorders",
+    "Her neurological exam is normal, with intact reflexes, cranial nerves, and no focal deficits",
+    "Karen enjoys soccer and spends time with her father, though she mentions a rough soccer player named Isabella",
+    "Her sleep, appetite, and overall activity are unaffected",
+    "The doctor diagnoses Karen with a benign tic, which is common in children and often resolves on its own within a year",
+    "No treatment is recommended at this time, but the doctor advises ignoring the tic to avoid exacerbating it",
+    "If the tic worsens, further evaluation or treatment options may be considered",
+    "Karen and her father are discharged with reassurance and no immediate interventions required",
+    ""
+  ]
+}

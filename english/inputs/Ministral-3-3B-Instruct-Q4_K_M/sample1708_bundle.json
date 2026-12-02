@@ -1,0 +1,21 @@
+{
+  "summary": "Sophia Jackson, a 57-year-old female, presents for a surgical consult after being referred by her dermatologist due to a melanoma diagnosis from a 0.7 mm lesion on her right inferior back. Her mother initially noticed the lesion during a visit last month. The lesion was biopsied and confirmed as melanoma. Sophia’s family history includes melanoma in her mother and sister. Her grandfather had pancreatic cancer. Sophia has no prior skin cancer diagnoses but has a family history of skin cancer. She owns an auto repair shop, occasionally smokes, and has a history of gallbladder and appendix removal. Her physical exam shows a 1 cm shave biopsy site with no residual pigmentation. No other suspicious lesions or lymphadenopathy were found, though a non-tender right groin lymph node was noted. The doctor recommends an ultrasound of the groin lymph node to rule out metastasis. Treatment plan involves a wide local excision (WLE) with a 1–2 cm margin. Follow-up with her dermatologist is essential for monitoring and mole surveillance. She was advised to use sunscreen and perform regular skin self-examinations. The pathology report confirms invasive superficial spreading melanoma, Breslow thickness of 0.7 mm, Clark level 4, and stage 1. The patient understands the procedure and risks.",
+  "summ_sents": [
+    "Sophia Jackson, a 57-year-old female, presents for a surgical consult after being referred by her dermatologist due to a melanoma diagnosis from a 0.7 mm lesion on her right inferior back",
+    "Her mother initially noticed the lesion during a visit last month",
+    "The lesion was biopsied and confirmed as melanoma",
+    "Sophia’s family history includes melanoma in her mother and sister",
+    "Her grandfather had pancreatic cancer",
+    "Sophia has no prior skin cancer diagnoses but has a family history of skin cancer",
+    "She owns an auto repair shop, occasionally smokes, and has a history of gallbladder and appendix removal",
+    "Her physical exam shows a 1 cm shave biopsy site with no residual pigmentation",
+    "No other suspicious lesions or lymphadenopathy were found, though a non-tender right groin lymph node was noted",
+    "The doctor recommends an ultrasound of the groin lymph node to rule out metastasis",
+    "Treatment plan involves a wide local excision (WLE) with a 1–2 cm margin",
+    "Follow-up with her dermatologist is essential for monitoring and mole surveillance",
+    "She was advised to use sunscreen and perform regular skin self-examinations",
+    "The pathology report confirms invasive superficial spreading melanoma, Breslow thickness of 0.7 mm, Clark level 4, and stage 1",
+    "The patient understands the procedure and risks",
+    ""
+  ]
+}

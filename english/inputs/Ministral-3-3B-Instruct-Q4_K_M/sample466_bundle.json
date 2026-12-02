@@ -1,0 +1,16 @@
+{
+  "summary": "A group of 8 people plans to travel from London Kings Cross to Cambridge on Monday. The preferred departure time is after 11:45 AM. They book a train leaving at 13:17 from London Kings Cross and arriving at 14:08 in Cambridge. The total train ticket cost is 188.8 GBP. Reference number for the booking is 2EGCVFWC. After the journey, they seek a classic British cuisine restaurant in Cambridge. They choose Midsummer House Restaurant. The group books a table for 8 at 15:00 on the same day. The reservation is confirmed with a 15-minute window. Reference number for the restaurant booking is P0T1HLVC.",
+  "summ_sents": [
+    "A group of 8 people plans to travel from London Kings Cross to Cambridge on Monday",
+    "The preferred departure time is after 11:45 AM",
+    "They book a train leaving at 13:17 from London Kings Cross and arriving at 14:08 in Cambridge",
+    "The total train ticket cost is 188.8 GBP",
+    "Reference number for the booking is 2EGCVFWC",
+    "After the journey, they seek a classic British cuisine restaurant in Cambridge",
+    "They choose Midsummer House Restaurant",
+    "The group books a table for 8 at 15:00 on the same day",
+    "The reservation is confirmed with a 15-minute window",
+    "Reference number for the restaurant booking is P0T1HLVC",
+    ""
+  ]
+}

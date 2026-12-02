@@ -1,0 +1,14 @@
+{
+  "summary": "#Person1# invites #Person2# to their party tonight, suggesting he could bring his girlfriend. #Person2# reveals he is breaking up with his girlfriend Cathy. #Person1# asks about the reason behind the breakup. #Person2# clarifies Cathy is generally kind, caring, and good, but he feels she is overly possessive and needs space. #Person1# acknowledges Cathy’s positive qualities but emphasizes her strong attachment to #Person2.# #Person2# admits he has tried to discuss it with her but it didn’t work. #Person2# is unsure about when to tell her the truth and struggles with how to convey it. #Person1# reassures him that Cathy will be deeply hurt but acknowledges the difficulty of the situation.",
+  "summ_sents": [
+    "#Person1# invites #Person2# to their party tonight, suggesting he could bring his girlfriend",
+    "#Person2# reveals he is breaking up with his girlfriend Cathy",
+    "#Person1# asks about the reason behind the breakup",
+    "#Person2# clarifies Cathy is generally kind, caring, and good, but he feels she is overly possessive and needs space",
+    "#Person1# acknowledges Cathy’s positive qualities but emphasizes her strong attachment to #Person2",
+    "# #Person2# admits he has tried to discuss it with her but it didn’t work",
+    "#Person2# is unsure about when to tell her the truth and struggles with how to convey it",
+    "#Person1# reassures him that Cathy will be deeply hurt but acknowledges the difficulty of the situation",
+    ""
+  ]
+}

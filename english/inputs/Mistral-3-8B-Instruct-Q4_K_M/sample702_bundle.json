@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about Cambridge Contemporary Art, providing its phone number (01223324222) and postcode (CB21SU). Then requests train booking details from Stansted Airport to Cambridge for Saturday, arriving by 1:30 PM. User confirms the TR8488 train (departs 12:24, arrives 12:52) and asks for two tickets. Booking is completed successfully at £16.16 each, with reference number VZK4BVQ5. User thanks and ends the conversation.",
+  "summ_sents": [
+    "User inquires about Cambridge Contemporary Art, providing its phone number (01223324222) and postcode (CB21SU)",
+    "Then requests train booking details from Stansted Airport to Cambridge for Saturday, arriving by 1:30 PM",
+    "User confirms the TR8488 train (departs 12:24, arrives 12:52) and asks for two tickets",
+    "Booking is completed successfully at £16.16 each, with reference number VZK4BVQ5",
+    "User thanks and ends the conversation",
+    ""
+  ]
+}

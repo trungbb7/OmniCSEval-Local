@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reported frequent crashes in Safari 11 on their El Capitan MacBook Pro (Late 2011) with no specific website triggering the issue. The crashes occurred twice daily, and crash reports were no longer being sent to Apple. The support agent suggested testing in Safe Mode. The customer confirmed that the issue resolved completely after booting into Safe Mode. The agent expressed satisfaction and offered continued support if needed.",
+  "summ_sents": [
+    "A customer reported frequent crashes in Safari 11 on their El Capitan MacBook Pro (Late 2011) with no specific website triggering the issue",
+    "The crashes occurred twice daily, and crash reports were no longer being sent to Apple",
+    "The support agent suggested testing in Safe Mode",
+    "The customer confirmed that the issue resolved completely after booting into Safe Mode",
+    "The agent expressed satisfaction and offered continued support if needed",
+    ""
+  ]
+}

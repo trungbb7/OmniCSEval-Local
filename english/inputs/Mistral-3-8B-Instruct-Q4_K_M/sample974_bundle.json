@@ -1,0 +1,12 @@
+{
+  "summary": "User requests an expensive Tuscan restaurant in Cambridge but finds none available, so they explore alternatives. Suggests Mediterranean cuisine and is directed to **La Mimosa** in Fen Ditton, with details provided (postcode: **CB5 8AQ**, address: **Thompsons Lane, Fen Ditton**, phone: **01223 362525**). User then inquires about train options from Leicester to Cambridge, specifically a train arriving by **15:15**. Suggested train **TR8292** arrives at **14:54**, with a cost of **£37.80** and a travel duration of **105 minutes**. User declines booking for now but asks for the travel time of **TR8292**, which is confirmed as **105 minutes**. Conversation concludes with user expressing no further needs at this time.",
+  "summ_sents": [
+    "User requests an expensive Tuscan restaurant in Cambridge but finds none available, so they explore alternatives",
+    "Suggests Mediterranean cuisine and is directed to **La Mimosa** in Fen Ditton, with details provided (postcode: **CB5 8AQ**, address: **Thompsons Lane, Fen Ditton**, phone: **01223 362525**)",
+    "User then inquires about train options from Leicester to Cambridge, specifically a train arriving by **15:15**",
+    "Suggested train **TR8292** arrives at **14:54**, with a cost of **£37.80** and a travel duration of **105 minutes**",
+    "User declines booking for now but asks for the travel time of **TR8292**, which is confirmed as **105 minutes**",
+    "Conversation concludes with user expressing no further needs at this time",
+    ""
+  ]
+}

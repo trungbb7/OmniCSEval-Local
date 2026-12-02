@@ -1,0 +1,12 @@
+{
+  "summary": "The user initially searches for a Kosher restaurant on the east side of Cambridge but is informed none are available. They then request an Indian restaurant in the same area, with four options provided (two moderately priced and two expensive). The user books a reservation at **Curry Prince** for 8 people at 11:15 on Tuesday. They also book a train from Bishops Stortford to Cambridge for the same day, arriving by 8 AM, with 8 tickets on **TR8912** (departing at 05:29). Reference numbers for the reservations are provided: **G3GJE7ZP** for the restaurant and **Q0Y74QUR** for the train. The user confirms no further assistance is needed.",
+  "summ_sents": [
+    "The user initially searches for a Kosher restaurant on the east side of Cambridge but is informed none are available",
+    "They then request an Indian restaurant in the same area, with four options provided (two moderately priced and two expensive)",
+    "The user books a reservation at **Curry Prince** for 8 people at 11:15 on Tuesday",
+    "They also book a train from Bishops Stortford to Cambridge for the same day, arriving by 8 AM, with 8 tickets on **TR8912** (departing at 05:29)",
+    "Reference numbers for the reservations are provided: **G3GJE7ZP** for the restaurant and **Q0Y74QUR** for the train",
+    "The user confirms no further assistance is needed",
+    ""
+  ]
+}

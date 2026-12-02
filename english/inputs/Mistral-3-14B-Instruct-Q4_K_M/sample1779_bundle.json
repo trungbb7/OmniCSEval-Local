@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 invites Person2 to play bridge, but Person2 suggests going dancing instead. Person1 declines due to tiredness and suggests going to the movies, which Person2 dismisses as unoriginal. Person1 proposes playing bridge again, and Person2 agrees but mentions the lack of refreshments. Person1 decides to call Janet and Tom to join them and buys supplies. Janet and Tom accept the invitation to play bridge at Person1’s place.",
+  "summ_sents": [
+    "Person1 invites Person2 to play bridge, but Person2 suggests going dancing instead",
+    "Person1 declines due to tiredness and suggests going to the movies, which Person2 dismisses as unoriginal",
+    "Person1 proposes playing bridge again, and Person2 agrees but mentions the lack of refreshments",
+    "Person1 decides to call Janet and Tom to join them and buys supplies",
+    "Janet and Tom accept the invitation to play bridge at Person1’s place",
+    ""
+  ]
+}

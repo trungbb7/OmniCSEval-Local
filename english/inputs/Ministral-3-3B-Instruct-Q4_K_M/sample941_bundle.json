@@ -1,0 +1,14 @@
+{
+  "summary": "#Person1# greets and requests #Person2# to show their passport and reservation. Upon receiving them, #Person1# informs that the flight is cancelled due to mechanical issues. #Person2# expresses frustration over the cancellation. #Person1# offers a waiting list for an evening flight on a first-come, first-served basis with no guarantee of availability. #Person2# inquires about alternative options. #Person1# suggests booking a hotel for the evening and a morning flight the next day. #Person2# accepts this option. #Person1# thanks #Person2# for understanding and proceeds to book the flight.",
+  "summ_sents": [
+    "#Person1# greets and requests #Person2# to show their passport and reservation",
+    "Upon receiving them, #Person1# informs that the flight is cancelled due to mechanical issues",
+    "#Person2# expresses frustration over the cancellation",
+    "#Person1# offers a waiting list for an evening flight on a first-come, first-served basis with no guarantee of availability",
+    "#Person2# inquires about alternative options",
+    "#Person1# suggests booking a hotel for the evening and a morning flight the next day",
+    "#Person2# accepts this option",
+    "#Person1# thanks #Person2# for understanding and proceeds to book the flight",
+    ""
+  ]
+}

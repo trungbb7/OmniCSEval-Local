@@ -1,0 +1,11 @@
+{
+  "summary": "User plans a trip to Cambridge and asks for an Afghan restaurant in the city centre, but none is available. Suggests an international restaurant, specifically Bloomsbury, with the postcode **CB23 3DT**. Later inquires about train options from Cambridge to London Liverpool Street, mentioning a Friday departure after 08:30. Receives details about a train (ID **TR4187**) departing at 13:59 for £16.60, lasting 88 minutes, but declines booking. User thanks and ends the conversation.",
+  "summ_sents": [
+    "User plans a trip to Cambridge and asks for an Afghan restaurant in the city centre, but none is available",
+    "Suggests an international restaurant, specifically Bloomsbury, with the postcode **CB23 3DT**",
+    "Later inquires about train options from Cambridge to London Liverpool Street, mentioning a Friday departure after 08:30",
+    "Receives details about a train (ID **TR4187**) departing at 13:59 for £16.60, lasting 88 minutes, but declines booking",
+    "User thanks and ends the conversation",
+    ""
+  ]
+}

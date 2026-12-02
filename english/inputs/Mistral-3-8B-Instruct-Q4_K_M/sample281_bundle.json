@@ -1,0 +1,14 @@
+{
+  "summary": "During the meeting, Professor B and PhD students (C and D) discuss various speech recognition system configurations, focusing on a system called 'combo' that integrates multiple feature processing paths. The combo system involves OGI features processed through three parallel paths: a contextualized KLT, an MLP network, and a low-pass filtered MLP network, whose outputs are combined and further processed by another KLT. The group evaluates different configurations, noting that some modifications, like the low-pass filter, show minor improvements in performance. They also discuss the necessity of excluding certain configurations due to delay constraints. The conversation touches on the evaluation metrics, including weighted scores for different test conditions (TI-digits, SpeechDat-Car, and mismatched languages). The team plans to finalize their system by Tuesday to meet submission deadlines. They also discuss potential future research directions, such as testing a single KLT at the end of the pipeline. Professor B mentions the availability of additional computational resources for large jobs. Lastly, they touch on the collection of new digit recordings for further testing and analysis.",
+  "summ_sents": [
+    "During the meeting, Professor B and PhD students (C and D) discuss various speech recognition system configurations, focusing on a system called 'combo' that integrates multiple feature processing paths. The combo system involves OGI features processed through three parallel paths: a contextualized KLT, an MLP network, and a low-pass filtered MLP network, whose outputs are combined and further processed by another KLT",
+    "The group evaluates different configurations, noting that some modifications, like the low-pass filter, show minor improvements in performance",
+    "They also discuss the necessity of excluding certain configurations due to delay constraints",
+    "The conversation touches on the evaluation metrics, including weighted scores for different test conditions (TI-digits, SpeechDat-Car, and mismatched languages)",
+    "The team plans to finalize their system by Tuesday to meet submission deadlines",
+    "They also discuss potential future research directions, such as testing a single KLT at the end of the pipeline",
+    "Professor B mentions the availability of additional computational resources for large jobs",
+    "Lastly, they touch on the collection of new digit recordings for further testing and analysis",
+    ""
+  ]
+}

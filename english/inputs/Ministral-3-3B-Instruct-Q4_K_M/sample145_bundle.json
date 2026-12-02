@@ -1,0 +1,20 @@
+{
+  "summary": "A 45-year-old male patient, Jerry, reported an ankle injury sustained during a basketball game with his son Sean. He described landing awkwardly and twisting his ankle, resulting in noticeable swelling, bruising, and pain on the lateral side. His symptoms included difficulty walking and a feeling of instability. During examination, the doctor noted tenderness over the lateral deltoid region and brisk capillary refill. An X-ray revealed a displaced lateral malleolar fracture at Weber C level. No medial or posterior malleolar fractures were detected. The diagnosis was a lateral malleolar fracture. Surgery with internal fixation (plate and screws) was recommended due to instability. Jerry was advised to expect a recovery period of approximately three months. He was prescribed meloxicam, instructed to ice and elevate the ankle, and provided crutches. Jerry also mentioned he plans to resume coaching in April. He works from home, allowing for easy elevation of the ankle. The patient expressed concern about missing his family’s dog-walking responsibilities. The doctor emphasized the importance of rest and rehabilitation to return to activities safely.",
+  "summ_sents": [
+    "A 45-year-old male patient, Jerry, reported an ankle injury sustained during a basketball game with his son Sean",
+    "He described landing awkwardly and twisting his ankle, resulting in noticeable swelling, bruising, and pain on the lateral side",
+    "His symptoms included difficulty walking and a feeling of instability",
+    "During examination, the doctor noted tenderness over the lateral deltoid region and brisk capillary refill",
+    "An X-ray revealed a displaced lateral malleolar fracture at Weber C level",
+    "No medial or posterior malleolar fractures were detected",
+    "The diagnosis was a lateral malleolar fracture",
+    "Surgery with internal fixation (plate and screws) was recommended due to instability",
+    "Jerry was advised to expect a recovery period of approximately three months",
+    "He was prescribed meloxicam, instructed to ice and elevate the ankle, and provided crutches",
+    "Jerry also mentioned he plans to resume coaching in April",
+    "He works from home, allowing for easy elevation of the ankle",
+    "The patient expressed concern about missing his family’s dog-walking responsibilities",
+    "The doctor emphasized the importance of rest and rehabilitation to return to activities safely",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "A patient contacts a doctor reporting severe itching, redness, and soreness on their chest, hands, arms, and inside elbows for the past four days. The symptoms are disrupting their daily life, work, and sleep. They previously had eczema but the current symptoms are more widespread and not responding to previous treatments, including a steroid cream purchased from a pharmacy. The patient mentions dry and cracked skin but no bleeding or discharge. They have no fever, cough, or breathing issues. The patient has a history of eczema and past asthma but no current medical conditions or allergies. They live with flatmates and work in a pharmaceutical company as a project manager. The doctor suspects a flare-up of eczema and prescribes a stronger steroid cream, emollients for moisturizing, and a stronger antihistamine (Fexofenadine). The doctor advises keeping a diary of potential triggers and returning for a follow-up if symptoms persist. The patient agrees and thanks the doctor.",
+  "summ_sents": [
+    "A patient contacts a doctor reporting severe itching, redness, and soreness on their chest, hands, arms, and inside elbows for the past four days",
+    "The symptoms are disrupting their daily life, work, and sleep",
+    "They previously had eczema but the current symptoms are more widespread and not responding to previous treatments, including a steroid cream purchased from a pharmacy",
+    "The patient mentions dry and cracked skin but no bleeding or discharge",
+    "They have no fever, cough, or breathing issues",
+    "The patient has a history of eczema and past asthma but no current medical conditions or allergies",
+    "They live with flatmates and work in a pharmaceutical company as a project manager",
+    "The doctor suspects a flare-up of eczema and prescribes a stronger steroid cream, emollients for moisturizing, and a stronger antihistamine (Fexofenadine)",
+    "The doctor advises keeping a diary of potential triggers and returning for a follow-up if symptoms persist",
+    "The patient agrees and thanks the doctor",
+    ""
+  ]
+}

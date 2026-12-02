@@ -1,0 +1,26 @@
+{
+  "summary": "A group of researchers and PhD students discuss technical and administrative details in a meeting. The meeting starts with a check on the date and microphone setup, confirming the use of wireless headsets. Professor C explains the rationale behind abandoning lapel microphones due to issues with background noise and interference. PhD F provides an overview of new computing resources, including twelve new SUN Blade-100 machines for a compute farm, and explains the use of P-make and Customs for job distribution. PhD F details the 'run command' feature, which exports jobs to the fastest available machine, and discusses attributes like memory, speed, and OS for job specification. PhD D asks about parallelization, and PhD F explains how to manage large numbers of jobs using scripts and P-make with the '-j' option. Professor C shares an anecdote about inefficient use of parallel computing resources. Grad G asks about combining speech enhancement techniques and PhD F explains the eviction policy for jobs running on machines. PhD A reports on his work with Aurora submissions, including experiments with LDA filters and online normalization, noting improvements in baseline performance with endpoint information. PhD A mentions a signal subspace approach for speech enhancement and plans to port it to C. PhD D discusses combining spectral subtraction with other techniques and the importance of frame dropping. Professor C suggests exploring combinations of different speech enhancement methods. PhD A and PhD D discuss the challenges and potential benefits of combining Wiener filtering and signal subspace approaches. PhD B shares his work on voicing detection using additional features and neural networks, with mixed results. Professor C proposes using FFT power spectra as input to neural networks for feature extraction. Grad G presents his research on acoustic event detection for speech recognition, inspired by multi-band techniques and Larry Saul’s work. Grad G mentions his qualifier exam preparation and plans to use TRAPS for event detection. PhD A discusses his housing situation and plans to return to the institute on May 31st. Grad E shares his work with Pierre Divenyi on formant tracking using LPC roots and PLP spectra. The meeting concludes with a quick session of reading out digits for recording.",
+  "summ_sents": [
+    "A group of researchers and PhD students discuss technical and administrative details in a meeting",
+    "The meeting starts with a check on the date and microphone setup, confirming the use of wireless headsets",
+    "Professor C explains the rationale behind abandoning lapel microphones due to issues with background noise and interference",
+    "PhD F provides an overview of new computing resources, including twelve new SUN Blade-100 machines for a compute farm, and explains the use of P-make and Customs for job distribution",
+    "PhD F details the 'run command' feature, which exports jobs to the fastest available machine, and discusses attributes like memory, speed, and OS for job specification",
+    "PhD D asks about parallelization, and PhD F explains how to manage large numbers of jobs using scripts and P-make with the '-j' option",
+    "Professor C shares an anecdote about inefficient use of parallel computing resources",
+    "Grad G asks about combining speech enhancement techniques and PhD F explains the eviction policy for jobs running on machines",
+    "PhD A reports on his work with Aurora submissions, including experiments with LDA filters and online normalization, noting improvements in baseline performance with endpoint information",
+    "PhD A mentions a signal subspace approach for speech enhancement and plans to port it to C",
+    "PhD D discusses combining spectral subtraction with other techniques and the importance of frame dropping",
+    "Professor C suggests exploring combinations of different speech enhancement methods",
+    "PhD A and PhD D discuss the challenges and potential benefits of combining Wiener filtering and signal subspace approaches",
+    "PhD B shares his work on voicing detection using additional features and neural networks, with mixed results",
+    "Professor C proposes using FFT power spectra as input to neural networks for feature extraction",
+    "Grad G presents his research on acoustic event detection for speech recognition, inspired by multi-band techniques and Larry Saul’s work",
+    "Grad G mentions his qualifier exam preparation and plans to use TRAPS for event detection",
+    "PhD A discusses his housing situation and plans to return to the institute on May 31st",
+    "Grad E shares his work with Pierre Divenyi on formant tracking using LPC roots and PLP spectra",
+    "The meeting concludes with a quick session of reading out digits for recording",
+    ""
+  ]
+}

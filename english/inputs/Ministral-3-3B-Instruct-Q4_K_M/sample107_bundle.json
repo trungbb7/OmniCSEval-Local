@@ -1,0 +1,14 @@
+{
+  "summary": "Patient Steven reports experiencing chronic back pain for about two years, initially triggered by a basketball injury and subsequent falls. The pain is sharp, throbbing, and varies in intensity (around a 7/10), often radiating down the left leg and causing numbness in toes.. Weakness in standing and occasional incontinence (once) are noted.. Previous treatments included injections, physical therapy (which was minimally effective), and pain medications (a white pill), though these were not consistently helpful.. Steven is sedentary, has gained weight, and has a history of smoking (though not currently active). His physical exam and MRI reveal a **L4-L5 disk desiccation, bulge, and paracentral herniation causing moderate right-sided neural foraminal stenosis with radiculopathy**.. The doctor diagnoses a herniated disk causing nerve compression.. The plan includes a **corticosteroid spinal injection** under fluoroscopy to reduce inflammation and alleviate pain.. If the injection is ineffective after a day, they will discuss pain medication and explore surgery as a last resort.. Steven is scheduled to return for the injection soon..",
+  "summ_sents": [
+    "Patient Steven reports experiencing chronic back pain for about two years, initially triggered by a basketball injury and subsequent falls. The pain is sharp, throbbing, and varies in intensity (around a 7/10), often radiating down the left leg and causing numbness in toes",
+    ". Weakness in standing and occasional incontinence (once) are noted",
+    ". Previous treatments included injections, physical therapy (which was minimally effective), and pain medications (a white pill), though these were not consistently helpful",
+    ". Steven is sedentary, has gained weight, and has a history of smoking (though not currently active). His physical exam and MRI reveal a **L4-L5 disk desiccation, bulge, and paracentral herniation causing moderate right-sided neural foraminal stenosis with radiculopathy**",
+    ". The doctor diagnoses a herniated disk causing nerve compression",
+    ". The plan includes a **corticosteroid spinal injection** under fluoroscopy to reduce inflammation and alleviate pain",
+    ". If the injection is ineffective after a day, they will discuss pain medication and explore surgery as a last resort",
+    ". Steven is scheduled to return for the injection soon",
+    "."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "summary": "Evelyn, a 56-year-old female with a past medical history of coronary artery disease, prior carpal tunnel release, and a herniated disc, presents for her annual exam. Herniated disc symptoms have improved significantly with no recent pain or movement limitations. Carpal tunnel release has resolved, with full range of motion and no recurrence of numbness or tingling. She reports occasional chest pain (burning sensation) for about three times a week, localized centrally, relieved by rest, and not at rest. No other symptoms like shortness of breath, nausea, vomiting, lower extremity edema, fever, or chills. Physical exam reveals a mild systolic ejection murmur, clear lungs, no carotid bruits, and no lower extremity edema. Vital signs are stable. Prior echocardiogram showed a low ejection fraction (45%) and mild mitral regurgitation. ECG shows stable findings consistent with prior coronary artery disease. Doctor’s assessment and plan include continuing aspirin and toprol. Ordering a stress test to evaluate for new coronary blockages. Starting Crestor 20 mg daily for lipid management. No further intervention needed for herniated disc or carpal tunnel release unless symptoms recur. Patient agrees to the plan.",
+  "summ_sents": [
+    "Evelyn, a 56-year-old female with a past medical history of coronary artery disease, prior carpal tunnel release, and a herniated disc, presents for her annual exam",
+    "Herniated disc symptoms have improved significantly with no recent pain or movement limitations",
+    "Carpal tunnel release has resolved, with full range of motion and no recurrence of numbness or tingling",
+    "She reports occasional chest pain (burning sensation) for about three times a week, localized centrally, relieved by rest, and not at rest",
+    "No other symptoms like shortness of breath, nausea, vomiting, lower extremity edema, fever, or chills",
+    "Physical exam reveals a mild systolic ejection murmur, clear lungs, no carotid bruits, and no lower extremity edema",
+    "Vital signs are stable",
+    "Prior echocardiogram showed a low ejection fraction (45%) and mild mitral regurgitation",
+    "ECG shows stable findings consistent with prior coronary artery disease",
+    "Doctor’s assessment and plan include continuing aspirin and toprol",
+    "Ordering a stress test to evaluate for new coronary blockages",
+    "Starting Crestor 20 mg daily for lipid management",
+    "No further intervention needed for herniated disc or carpal tunnel release unless symptoms recur",
+    "Patient agrees to the plan",
+    ""
+  ]
+}

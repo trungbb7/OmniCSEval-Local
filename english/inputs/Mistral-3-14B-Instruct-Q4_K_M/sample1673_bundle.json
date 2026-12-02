@@ -1,0 +1,15 @@
+{
+  "summary": "User requests train information from Kings Lynn to Cambridge for Tuesday. Assistant confirms departure location and asks for preferred arrival time. User specifies no strict arrival time but prefers departure after 11:30. Assistant provides train TR8699, departing at 12:11 and arriving at 12:58. User asks for details about Scudamore Punting Co. Assistant provides address (Quayside Punting Station, Magdalene St, Cambridge CB5 8AB) but no entrance fee information. User requests travel time and price for train TR8699. Assistant confirms 47-minute travel time and £9.80 price. User confirms no further needs and ends conversation.",
+  "summ_sents": [
+    "User requests train information from Kings Lynn to Cambridge for Tuesday",
+    "Assistant confirms departure location and asks for preferred arrival time",
+    "User specifies no strict arrival time but prefers departure after 11:30",
+    "Assistant provides train TR8699, departing at 12:11 and arriving at 12:58",
+    "User asks for details about Scudamore Punting Co",
+    "Assistant provides address (Quayside Punting Station, Magdalene St, Cambridge CB5 8AB) but no entrance fee information",
+    "User requests travel time and price for train TR8699",
+    "Assistant confirms 47-minute travel time and £9.80 price",
+    "User confirms no further needs and ends conversation",
+    ""
+  ]
+}

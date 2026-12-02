@@ -1,0 +1,14 @@
+{
+  "summary": "A 25-year-old patient consults with a doctor about persistent symptoms. The patient reports a rash and intense itching on their right arm, which is their dominant hand. Symptoms began on October 23, 1992. They also experienced tingling in both legs and toes, which resolved the next day. Two days later, on October 25, the patient noticed a numbness in their legs and chest, affecting sensation. The patient now experiences pain in their right shoulder blade. Movement is affected, as they struggle with balance and walking. No cold/flu-like symptoms, fatigue, or significant weight loss have been reported.",
+  "summ_sents": [
+    "A 25-year-old patient consults with a doctor about persistent symptoms",
+    "The patient reports a rash and intense itching on their right arm, which is their dominant hand",
+    "Symptoms began on October 23, 1992",
+    "They also experienced tingling in both legs and toes, which resolved the next day",
+    "Two days later, on October 25, the patient noticed a numbness in their legs and chest, affecting sensation",
+    "The patient now experiences pain in their right shoulder blade",
+    "Movement is affected, as they struggle with balance and walking",
+    "No cold/flu-like symptoms, fatigue, or significant weight loss have been reported",
+    ""
+  ]
+}

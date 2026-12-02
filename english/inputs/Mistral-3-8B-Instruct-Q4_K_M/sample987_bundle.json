@@ -1,0 +1,18 @@
+{
+  "summary": "The meeting revolves around a project for designing a remote control named 'Weemote'. The project manager (PM) takes minutes and outlines the agenda, which includes a prototype presentation by G_ and G_, followed by an evaluation of the prototype based on user requirements and financial constraints. The industrial designer and user interface expert present a prototype with a single touch-screen, artistic bumps for grip and aesthetics, and a dynamic design aimed at younger users. The marketing expert suggests evaluating the prototype using a seven-point scale. Key discussions include the target age group (under 40), design aesthetics, button clarity, findability, and color choices (fruity colors for standard, with optional wood-style covers for older users). The team evaluates the prototype's features, such as innovative design, built-in games, and parental controls. Financial evaluation reveals the initial design exceeds the budget of 12.5 Euros. The team decides to redesign by removing the kinetic feature and simplifying the curvature to single-curve, bringing costs within budget. The PM discusses the effectiveness of the SMARTboard and digital pen, noting their lack of user-friendliness and time-consuming nature. The team suggests improvements like quicker software, text and image insertion, and voting applications. The meeting concludes with the PM drafting an end report, summarizing decisions on design features, energy sources, and functionality. The team agrees on the final design, including the use of batteries, single-curve design, and fruity colors. The meeting ends with the PM declaring the meeting finished and planning to finalize the end report.",
+  "summ_sents": [
+    "The meeting revolves around a project for designing a remote control named 'Weemote'",
+    "The project manager (PM) takes minutes and outlines the agenda, which includes a prototype presentation by G_ and G_, followed by an evaluation of the prototype based on user requirements and financial constraints",
+    "The industrial designer and user interface expert present a prototype with a single touch-screen, artistic bumps for grip and aesthetics, and a dynamic design aimed at younger users",
+    "The marketing expert suggests evaluating the prototype using a seven-point scale",
+    "Key discussions include the target age group (under 40), design aesthetics, button clarity, findability, and color choices (fruity colors for standard, with optional wood-style covers for older users)",
+    "The team evaluates the prototype's features, such as innovative design, built-in games, and parental controls",
+    "Financial evaluation reveals the initial design exceeds the budget of 12.5 Euros",
+    "The team decides to redesign by removing the kinetic feature and simplifying the curvature to single-curve, bringing costs within budget",
+    "The PM discusses the effectiveness of the SMARTboard and digital pen, noting their lack of user-friendliness and time-consuming nature",
+    "The team suggests improvements like quicker software, text and image insertion, and voting applications",
+    "The meeting concludes with the PM drafting an end report, summarizing decisions on design features, energy sources, and functionality",
+    "The team agrees on the final design, including the use of batteries, single-curve design, and fruity colors",
+    "The meeting ends with the PM declaring the meeting finished and planning to finalize the end report."
+  ]
+}

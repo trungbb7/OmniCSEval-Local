@@ -1,0 +1,16 @@
+{
+  "summary": "Dr Moore greets Ms Thompson and asks about her well-being, to which she responds that she is doing okay except for her right knee pain. Ms Thompson explains she injured her knee while on a ladder changing a light bulb, twisting it as she tried to catch her fall, which happened the day before. The pain is localized to the inside of her knee, and she has tried ice and ibuprofen with limited relief. Dr Moore reviews her past medical history, noting she has atrial fibrillation (AFib) and takes digoxin, and that she previously had a nose job. During the physical exam, Ms Thompson reports tenderness and pain when bending or twisting her knee, particularly on the medial side. X-rays show no fractures or dislocations but indicate some fluid presence. Dr Moore diagnoses an acute medial meniscus sprain or strain. He recommends using a knee brace, crutches for a few days, and returning in a week for follow-up, with an MRI if symptoms persist. Dr Moore prescribes 800 mg Motrin every six hours with food for two weeks. Ms Thompson has no further questions and is directed to check out.",
+  "summ_sents": [
+    "Dr Moore greets Ms Thompson and asks about her well-being, to which she responds that she is doing okay except for her right knee pain",
+    "Ms Thompson explains she injured her knee while on a ladder changing a light bulb, twisting it as she tried to catch her fall, which happened the day before",
+    "The pain is localized to the inside of her knee, and she has tried ice and ibuprofen with limited relief",
+    "Dr Moore reviews her past medical history, noting she has atrial fibrillation (AFib) and takes digoxin, and that she previously had a nose job",
+    "During the physical exam, Ms Thompson reports tenderness and pain when bending or twisting her knee, particularly on the medial side",
+    "X-rays show no fractures or dislocations but indicate some fluid presence",
+    "Dr Moore diagnoses an acute medial meniscus sprain or strain",
+    "He recommends using a knee brace, crutches for a few days, and returning in a week for follow-up, with an MRI if symptoms persist",
+    "Dr Moore prescribes 800 mg Motrin every six hours with food for two weeks",
+    "Ms Thompson has no further questions and is directed to check out",
+    ""
+  ]
+}

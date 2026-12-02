@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about a restaurant named **Ask** located at **12 Bridge Street, City Centre**, with contact details **01223364917** and postcode **CB21UF**. Confirms it is in the **city centre**. Requests info on **Hobsons House Hotel**, which is described as a **moderately priced guesthouse** with phone number **01223304906** and a **3-star rating**. Books a **grey Škoda taxi** from the hotel to the restaurant, departing by **20:00**, with driver contact **07764280286**. Ends conversation after confirming all details.",
+  "summ_sents": [
+    "User inquires about a restaurant named **Ask** located at **12 Bridge Street, City Centre**, with contact details **01223364917** and postcode **CB21UF**",
+    "Confirms it is in the **city centre**",
+    "Requests info on **Hobsons House Hotel**, which is described as a **moderately priced guesthouse** with phone number **01223304906** and a **3-star rating**",
+    "Books a **grey Škoda taxi** from the hotel to the restaurant, departing by **20:00**, with driver contact **07764280286**",
+    "Ends conversation after confirming all details",
+    ""
+  ]
+}

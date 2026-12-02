@@ -1,0 +1,15 @@
+{
+  "summary": "Dylan, a weightlifter, presents with persistent pain in both elbows, primarily the right, which started about a year and a half ago. The pain worsens with arm and hand use but does not improve with icing. The doctor performs a physical exam and notes pain on the medial (inside) side of both elbows during flexion, extension, and supination, with limited range of motion on extension. No pain is noted on the outside of the elbows or with pronation. X-rays show no fractures or bony misalignment. The doctor diagnoses Dylan with medial epicondylitis (golfer’s elbow). An MRI is scheduled for further evaluation. The doctor plans to perform a procedure called a whole blood transfusion (autologous blood injection) to aid healing. Dylan mentions he is expecting a newborn soon, prompting the doctor to prioritize his recovery. Dylan expresses excitement about the potential treatment and leaves with a scheduled follow-up",
+  "summ_sents": [
+    "Dylan, a weightlifter, presents with persistent pain in both elbows, primarily the right, which started about a year and a half ago",
+    "The pain worsens with arm and hand use but does not improve with icing",
+    "The doctor performs a physical exam and notes pain on the medial (inside) side of both elbows during flexion, extension, and supination, with limited range of motion on extension",
+    "No pain is noted on the outside of the elbows or with pronation",
+    "X-rays show no fractures or bony misalignment",
+    "The doctor diagnoses Dylan with medial epicondylitis (golfer’s elbow)",
+    "An MRI is scheduled for further evaluation",
+    "The doctor plans to perform a procedure called a whole blood transfusion (autologous blood injection) to aid healing",
+    "Dylan mentions he is expecting a newborn soon, prompting the doctor to prioritize his recovery",
+    "Dylan expresses excitement about the potential treatment and leaves with a scheduled follow-up"
+  ]
+}

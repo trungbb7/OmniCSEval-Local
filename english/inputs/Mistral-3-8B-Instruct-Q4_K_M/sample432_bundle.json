@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# notices that #Person2# looks tired and asks about their sleep. #Person2# admits they haven’t slept well due to stress from working late every night, constantly thinking about unfinished tasks even when trying to rest. #Person2# also mentions poor eating habits, often skipping meals and relying on takeout like pizza due to exhaustion. #Person1# warns that neglecting self-care could lead to illness and advises #Person2# to stop working late and prioritize at least one healthy meal daily. #Person2# acknowledges the advice and agrees to make changes.",
+  "summ_sents": [
+    "#Person1# notices that #Person2# looks tired and asks about their sleep",
+    "#Person2# admits they haven’t slept well due to stress from working late every night, constantly thinking about unfinished tasks even when trying to rest",
+    "#Person2# also mentions poor eating habits, often skipping meals and relying on takeout like pizza due to exhaustion",
+    "#Person1# warns that neglecting self-care could lead to illness and advises #Person2# to stop working late and prioritize at least one healthy meal daily",
+    "#Person2# acknowledges the advice and agrees to make changes",
+    ""
+  ]
+}

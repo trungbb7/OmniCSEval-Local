@@ -1,0 +1,15 @@
+{
+  "summary": "A federal appeals court in Washington D C upheld the Obama administration’s net neutrality rules, which require Internet providers to treat all web traffic equally. These rules consist of two main elements: the net neutrality principles, which prevent discrimination, blocking, or slowing down competitive websites and prohibit fast lanes for companies paying extra. The second element involves reclassifying Internet service providers (ISPs) as telecommunication services, subjecting them to stricter regulations similar to public utilities. Critics like Senator Ted Cruz argue these rules are overly burdensome and outdated. The telecom industry, including companies like AT&T and CenturyLink, sued the FCC, claiming the regulations stifle innovation and discourage investment. Despite the ruling, ISPs plan to appeal and lobby Congress to change the laws, potentially extending the issue into the next administration. For now, the rules remain in effect, and the FCC has expanded authority to enforce them and investigate potential violations. A new complaint process allows consumers and companies to report issues like slow loading or gatekeeping by ISPs. Practically, the ruling means no immediate changes for internet users, but it solidifies the FCC’s power to regulate ISPs moving forward.",
+  "summ_sents": [
+    "A federal appeals court in Washington D C upheld the Obama administration’s net neutrality rules, which require Internet providers to treat all web traffic equally",
+    "These rules consist of two main elements: the net neutrality principles, which prevent discrimination, blocking, or slowing down competitive websites and prohibit fast lanes for companies paying extra",
+    "The second element involves reclassifying Internet service providers (ISPs) as telecommunication services, subjecting them to stricter regulations similar to public utilities",
+    "Critics like Senator Ted Cruz argue these rules are overly burdensome and outdated",
+    "The telecom industry, including companies like AT&T and CenturyLink, sued the FCC, claiming the regulations stifle innovation and discourage investment",
+    "Despite the ruling, ISPs plan to appeal and lobby Congress to change the laws, potentially extending the issue into the next administration",
+    "For now, the rules remain in effect, and the FCC has expanded authority to enforce them and investigate potential violations",
+    "A new complaint process allows consumers and companies to report issues like slow loading or gatekeeping by ISPs",
+    "Practically, the ruling means no immediate changes for internet users, but it solidifies the FCC’s power to regulate ISPs moving forward",
+    ""
+  ]
+}

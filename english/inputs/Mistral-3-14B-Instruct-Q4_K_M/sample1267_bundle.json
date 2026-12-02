@@ -1,0 +1,15 @@
+{
+  "summary": "User inquires about a moderately priced Turkish restaurant. Assistant suggests **Anatolia** or **Efes**. User chooses **Efes** and requests its phone number, area, and postcode. Assistant provides **Efes** details: phone number **01223500005**, located in the **centre**, postcode **CB1 1LN**. User then asks about **The Junction** attraction. Assistant confirms knowledge and asks for specifics. User requests **The Junction**’s area. Assistant states it is on the **south end**. User expresses gratitude and ends the conversation.",
+  "summ_sents": [
+    "User inquires about a moderately priced Turkish restaurant",
+    "Assistant suggests **Anatolia** or **Efes**",
+    "User chooses **Efes** and requests its phone number, area, and postcode",
+    "Assistant provides **Efes** details: phone number **01223500005**, located in the **centre**, postcode **CB1 1LN**",
+    "User then asks about **The Junction** attraction",
+    "Assistant confirms knowledge and asks for specifics",
+    "User requests **The Junction**’s area",
+    "Assistant states it is on the **south end**",
+    "User expresses gratitude and ends the conversation",
+    ""
+  ]
+}

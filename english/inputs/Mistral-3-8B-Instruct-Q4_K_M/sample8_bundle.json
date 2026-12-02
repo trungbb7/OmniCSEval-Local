@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# and #Person2# are at a restaurant that isn’t crowded and decide to order quickly to chat. #Person2# prefers something light after eating pizza for lunch. #Person1# suggests salads, soup, or a sandwich, but mentions they ate fast food earlier. #Person2# jokingly suggests #Person1# have chicken salad, to which #Person1# agrees. They both choose the daily special, spaghetti, due to its appealing taste and reasonable price. For drinks, #Person2# orders coffee and iced water while #Person1# opts for coke. #Person2# takes the initiative to order first, as the waitress approaches.",
+  "summ_sents": [
+    "#Person1# and #Person2# are at a restaurant that isn’t crowded and decide to order quickly to chat",
+    "#Person2# prefers something light after eating pizza for lunch",
+    "#Person1# suggests salads, soup, or a sandwich, but mentions they ate fast food earlier",
+    "#Person2# jokingly suggests #Person1# have chicken salad, to which #Person1# agrees",
+    "They both choose the daily special, spaghetti, due to its appealing taste and reasonable price",
+    "For drinks, #Person2# orders coffee and iced water while #Person1# opts for coke",
+    "#Person2# takes the initiative to order first, as the waitress approaches",
+    ""
+  ]
+}

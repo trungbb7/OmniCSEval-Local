@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor inquires about the patient’s living situation and finds that they live together with their husband. The patient admits it’s been a long-term relationship, acknowledging it as a miracle. The guest family agrees, expressing their admiration for their endurance. The doctor asks about mobility, noting the patient’s reliance on a wheelchair for comfort but walks with a walker at home. The patient confirms this, estimating they walk with a walker about half the time. The guest family mentions they keep an eye on the patient to assist if she feels unstable. The doctor praises their mutual care. Moving on, the doctor asks about substance use, finding the patient and guest family report no current smoking or drinking habits. The patient confirms they have never smoked or drank in the past.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s living situation and finds that they live together with their husband",
+    "The patient admits it’s been a long-term relationship, acknowledging it as a miracle",
+    "The guest family agrees, expressing their admiration for their endurance",
+    "The doctor asks about mobility, noting the patient’s reliance on a wheelchair for comfort but walks with a walker at home",
+    "The patient confirms this, estimating they walk with a walker about half the time",
+    "The guest family mentions they keep an eye on the patient to assist if she feels unstable",
+    "The doctor praises their mutual care",
+    "Moving on, the doctor asks about substance use, finding the patient and guest family report no current smoking or drinking habits",
+    "The patient confirms they have never smoked or drank in the past",
+    ""
+  ]
+}

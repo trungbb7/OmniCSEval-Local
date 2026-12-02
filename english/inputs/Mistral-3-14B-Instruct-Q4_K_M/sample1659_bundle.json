@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor follows up with Nicole Miller (DOB: 09/18/1949) for chronic congestive heart failure with diastolic dysfunction. Patient reports improved symptoms with adjusted medication (torsemide 20 mg daily, lisinopril 10 mg daily) and has lost ~3.5 lbs since April. Doctor notes reduced dyspnea and improved urgency with oxybutynin. Patient experiences occasional leg cramps relieved by pickle juice but avoids excessive salt intake. Labs show stable potassium (3.9), improved creatinine (.7), and slightly elevated BUN (23). Doctor recommends magnesium supplementation to stabilize heart muscle. Pre-surgery preparations for right knee replacement on June 24 include stopping clopidogrel 1 week prior, scheduling a pre-op check in early June, and repeating an EKG. Colonoscopy is scheduled within the next 30 days at Bartley Regional Hospital due to insurance changes. Doctor confirms surgery won’t be delayed by colonoscopy. Patient is advised to monitor blood sugar pre-op, with last A1c at 5.5. Doctor reassures patient’s overall cardiovascular status is stable for surgery.",
+  "summ_sents": [
+    "Doctor follows up with Nicole Miller (DOB: 09/18/1949) for chronic congestive heart failure with diastolic dysfunction",
+    "Patient reports improved symptoms with adjusted medication (torsemide 20 mg daily, lisinopril 10 mg daily) and has lost ~3.5 lbs since April",
+    "Doctor notes reduced dyspnea and improved urgency with oxybutynin",
+    "Patient experiences occasional leg cramps relieved by pickle juice but avoids excessive salt intake",
+    "Labs show stable potassium (3.9), improved creatinine (.7), and slightly elevated BUN (23)",
+    "Doctor recommends magnesium supplementation to stabilize heart muscle",
+    "Pre-surgery preparations for right knee replacement on June 24 include stopping clopidogrel 1 week prior, scheduling a pre-op check in early June, and repeating an EKG",
+    "Colonoscopy is scheduled within the next 30 days at Bartley Regional Hospital due to insurance changes",
+    "Doctor confirms surgery won’t be delayed by colonoscopy",
+    "Patient is advised to monitor blood sugar pre-op, with last A1c at 5.5",
+    "Doctor reassures patient’s overall cardiovascular status is stable for surgery",
+    ""
+  ]
+}

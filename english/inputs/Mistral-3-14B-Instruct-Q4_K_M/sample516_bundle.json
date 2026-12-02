@@ -1,0 +1,12 @@
+{
+  "summary": "User asks for information about Kirkwood House. Assistant confirms it has internet and asks if they want a reservation, which the user declines. User inquires about an attraction called Tenpin, and the assistant clarifies it’s an entertainment venue at Cambridge Leisure Park, Clifton Way. Assistant confirms Kirkwood House is a guesthouse and provides the address, attraction type, and area. User confirms all details are covered and ends the conversation. Assistant thanks the user and wishes them a good stay.",
+  "summ_sents": [
+    "User asks for information about Kirkwood House",
+    "Assistant confirms it has internet and asks if they want a reservation, which the user declines",
+    "User inquires about an attraction called Tenpin, and the assistant clarifies it’s an entertainment venue at Cambridge Leisure Park, Clifton Way",
+    "Assistant confirms Kirkwood House is a guesthouse and provides the address, attraction type, and area",
+    "User confirms all details are covered and ends the conversation",
+    "Assistant thanks the user and wishes them a good stay",
+    ""
+  ]
+}

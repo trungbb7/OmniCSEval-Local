@@ -1,0 +1,21 @@
+{
+  "summary": "The doctor greets James and begins by discussing his medical history with DAX (an AI assistant) before focusing on James’s recent back pain. James, a 57-year-old male with a history of congestive heart failure and type 2 diabetes, reports back pain that started during a golfing incident four days prior, accompanied by a popping sensation and immediate pain. He tried over-the-counter pain relievers (Tylenol and ibuprofen) and ice/heat therapy with limited relief. James also experienced temporary right leg weakness and difficulty walking, though symptoms improved slightly. He had prior lower back surgery about 10 years ago. The doctor performs a physical exam, noting tenderness at L5, decreased range of motion, and a positive straight leg raise, with strength at 4/5 on the right leg. Vital signs are normal. An X-ray of the lumbar spine shows no abnormalities. Labs reveal a high hemoglobin A1c (8), prompting discussion about diabetes management. The doctor diagnoses James with an acute lumbar strain and prescribes meloxicam 15 mg daily, referring him to physical therapy. He also plans to order an MRI if symptoms persist. For diabetes, the doctor increases metformin to 1,000 mg twice daily and schedules another hemoglobin A1c test in a few months. For congestive heart failure, the doctor confirms James is doing well and refills his lisinopril. The nurse will assist with discharge, and James is scheduled for a follow-up in a couple of weeks. James has no immediate questions.",
+  "summ_sents": [
+    "The doctor greets James and begins by discussing his medical history with DAX (an AI assistant) before focusing on James’s recent back pain",
+    "James, a 57-year-old male with a history of congestive heart failure and type 2 diabetes, reports back pain that started during a golfing incident four days prior, accompanied by a popping sensation and immediate pain",
+    "He tried over-the-counter pain relievers (Tylenol and ibuprofen) and ice/heat therapy with limited relief",
+    "James also experienced temporary right leg weakness and difficulty walking, though symptoms improved slightly",
+    "He had prior lower back surgery about 10 years ago",
+    "The doctor performs a physical exam, noting tenderness at L5, decreased range of motion, and a positive straight leg raise, with strength at 4/5 on the right leg",
+    "Vital signs are normal",
+    "An X-ray of the lumbar spine shows no abnormalities",
+    "Labs reveal a high hemoglobin A1c (8), prompting discussion about diabetes management",
+    "The doctor diagnoses James with an acute lumbar strain and prescribes meloxicam 15 mg daily, referring him to physical therapy",
+    "He also plans to order an MRI if symptoms persist",
+    "For diabetes, the doctor increases metformin to 1,000 mg twice daily and schedules another hemoglobin A1c test in a few months",
+    "For congestive heart failure, the doctor confirms James is doing well and refills his lisinopril",
+    "The nurse will assist with discharge, and James is scheduled for a follow-up in a couple of weeks",
+    "James has no immediate questions",
+    ""
+  ]
+}

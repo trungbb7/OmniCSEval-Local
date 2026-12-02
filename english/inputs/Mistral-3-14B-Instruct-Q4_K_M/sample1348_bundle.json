@@ -1,0 +1,12 @@
+{
+  "summary": "A customer mentions they won British Airways Venice flights through a competition. The airline’s agents express excitement about having them on board. The customer later reports an issue checking in online, as they never received an email receipt despite selecting a seat. The airline agent asks for the booking reference, email, and phone number via DM to investigate. The customer confirms sending the details and later thanks the airline for resolving the issue. The agent reassures them of further support if needed.",
+  "summ_sents": [
+    "A customer mentions they won British Airways Venice flights through a competition",
+    "The airline’s agents express excitement about having them on board",
+    "The customer later reports an issue checking in online, as they never received an email receipt despite selecting a seat",
+    "The airline agent asks for the booking reference, email, and phone number via DM to investigate",
+    "The customer confirms sending the details and later thanks the airline for resolving the issue",
+    "The agent reassures them of further support if needed",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "A customer from Arlington VA (@115722) reports Verizon FIOS service issues: internet and TV guide are working, but no TV channels are available on both boxes, displaying 'channel unavailable' messages. The Verizon agent (@673228) asks if rebooting a box updates the time correctly, but the customer’s box fails to reboot properly and remains stuck on loading messages. The agent suggests reseating the coax cable, but the customer dismisses this as unlikely since both boxes are affected simultaneously. The customer mentions the main splitter location and decides to call local FIOS support directly for an outage update, instead of using Verizon’s online outage tracker. The agent provides a link to Verizon’s outage tracker but the conversation ends without resolution.",
+  "summ_sents": [
+    "A customer from Arlington VA (@115722) reports Verizon FIOS service issues: internet and TV guide are working, but no TV channels are available on both boxes, displaying 'channel unavailable' messages",
+    "The Verizon agent (@673228) asks if rebooting a box updates the time correctly, but the customer’s box fails to reboot properly and remains stuck on loading messages",
+    "The agent suggests reseating the coax cable, but the customer dismisses this as unlikely since both boxes are affected simultaneously",
+    "The customer mentions the main splitter location and decides to call local FIOS support directly for an outage update, instead of using Verizon’s online outage tracker",
+    "The agent provides a link to Verizon’s outage tracker but the conversation ends without resolution",
+    ""
+  ]
+}

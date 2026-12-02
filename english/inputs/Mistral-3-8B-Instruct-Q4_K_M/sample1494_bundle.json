@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor initiates follow-up with Michelle King (DOB: 05/07/1982), a 39-year-old female with quadriplegia due to a prior spinal cord injury, admitted to District Regional Hospital from 06/29/2021–07/02/2021 for concerns of spasms, lightheadedness, constipation, diaphoresis, fever, elevated WBC (23,000), labile blood pressure, headache, and vomiting. Doctor confirms her recent ER visit and discusses her belief that constipation caused her symptoms. Michelle insists her hospitalization was likely due to constipation and dehydration, noting improvement after a large bowel movement. Doctor acknowledges possible inflammation from constipation but notes WBC elevation is atypical for autonomic dysreflexia. Michelle mentions her use of Miralax and lactulose for constipation. Doctor suggests follow-up labs in 2–3 weeks to monitor WBC and cholesterol. Michelle expresses hesitation about COVID-19 vaccination due to concerns about side effects and perceived safety. Doctor strongly recommends vaccination, citing her high-risk status due to quadriplegia and personal experience with severe COVID-19 outcomes. Michelle remains open-minded but ultimately decides to defer vaccination, preferring natural immunity and supplements. Doctor emphasizes the importance of vaccination as the primary preventive measure. Michelle feels generally well and agrees to follow-up labs.",
+  "summ_sents": [
+    "Doctor initiates follow-up with Michelle King (DOB: 05/07/1982), a 39-year-old female with quadriplegia due to a prior spinal cord injury, admitted to District Regional Hospital from 06/29/2021–07/02/2021 for concerns of spasms, lightheadedness, constipation, diaphoresis, fever, elevated WBC (23,000), labile blood pressure, headache, and vomiting",
+    "Doctor confirms her recent ER visit and discusses her belief that constipation caused her symptoms",
+    "Michelle insists her hospitalization was likely due to constipation and dehydration, noting improvement after a large bowel movement",
+    "Doctor acknowledges possible inflammation from constipation but notes WBC elevation is atypical for autonomic dysreflexia",
+    "Michelle mentions her use of Miralax and lactulose for constipation",
+    "Doctor suggests follow-up labs in 2–3 weeks to monitor WBC and cholesterol",
+    "Michelle expresses hesitation about COVID-19 vaccination due to concerns about side effects and perceived safety",
+    "Doctor strongly recommends vaccination, citing her high-risk status due to quadriplegia and personal experience with severe COVID-19 outcomes",
+    "Michelle remains open-minded but ultimately decides to defer vaccination, preferring natural immunity and supplements",
+    "Doctor emphasizes the importance of vaccination as the primary preventive measure",
+    "Michelle feels generally well and agrees to follow-up labs",
+    ""
+  ]
+}

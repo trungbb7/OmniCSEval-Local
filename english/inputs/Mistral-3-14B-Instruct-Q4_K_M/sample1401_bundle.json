@@ -1,0 +1,16 @@
+{
+  "summary": "A patient named Joseph consults a doctor about persistent pain, redness, and swelling in his big toe that has worsened over two weeks. The pain is throbbing and sharp, especially when moving or walking, forcing him to walk on his heels. Joseph mentions no recent injury but notes the toe is warm, red, and sensitive to light pressure, even from sheets at night. Ibuprofen has not relieved the pain. During examination, the doctor identifies limited range of motion, grinding sensation, and a bone spur in the big toe joint. An X-ray reveals cartilage loss and arthritis, diagnosed as **hallux rigidus**. The doctor prescribes orthotic shoe inserts and meloxicam (once-daily anti-inflammatory) with warnings about stomach irritation. Joseph is advised to continue regular activities, including work, and return in two weeks. If symptoms persist, more invasive treatments like joint injections or surgery (including fusion) may be considered. Joseph humorously mentions his love for biking and fishing, and the doctor encourages him to test the treatment while maintaining his routine.",
+  "summ_sents": [
+    "A patient named Joseph consults a doctor about persistent pain, redness, and swelling in his big toe that has worsened over two weeks",
+    "The pain is throbbing and sharp, especially when moving or walking, forcing him to walk on his heels",
+    "Joseph mentions no recent injury but notes the toe is warm, red, and sensitive to light pressure, even from sheets at night",
+    "Ibuprofen has not relieved the pain",
+    "During examination, the doctor identifies limited range of motion, grinding sensation, and a bone spur in the big toe joint",
+    "An X-ray reveals cartilage loss and arthritis, diagnosed as **hallux rigidus**",
+    "The doctor prescribes orthotic shoe inserts and meloxicam (once-daily anti-inflammatory) with warnings about stomach irritation",
+    "Joseph is advised to continue regular activities, including work, and return in two weeks",
+    "If symptoms persist, more invasive treatments like joint injections or surgery (including fusion) may be considered",
+    "Joseph humorously mentions his love for biking and fishing, and the doctor encourages him to test the treatment while maintaining his routine",
+    ""
+  ]
+}

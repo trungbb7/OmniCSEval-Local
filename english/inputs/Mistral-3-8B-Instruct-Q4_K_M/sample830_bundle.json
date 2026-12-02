@@ -1,0 +1,11 @@
+{
+  "summary": "The user requests assistance in booking a moderately priced guesthouse with free parking, preferring a guesthouse over a hotel, with no specific area preference. The assistant suggests **The Acorn Guest House** and books a room for 3 people for 4 nights starting Sunday, providing the reference number **RKBQJ4LX**. The user then asks for help booking a train ticket from Cambridge to Stansted Airport for Thursday. The assistant narrows down options to trains departing after 14:45 and books a 15:40 train (TR9427) for 3 people, costing £30.29 payable at the station, with reference number **EH1JDWFV**. The user confirms satisfaction and thanks the assistant.",
+  "summ_sents": [
+    "The user requests assistance in booking a moderately priced guesthouse with free parking, preferring a guesthouse over a hotel, with no specific area preference",
+    "The assistant suggests **The Acorn Guest House** and books a room for 3 people for 4 nights starting Sunday, providing the reference number **RKBQJ4LX**",
+    "The user then asks for help booking a train ticket from Cambridge to Stansted Airport for Thursday",
+    "The assistant narrows down options to trains departing after 14:45 and books a 15:40 train (TR9427) for 3 people, costing £30.29 payable at the station, with reference number **EH1JDWFV**",
+    "The user confirms satisfaction and thanks the assistant",
+    ""
+  ]
+}

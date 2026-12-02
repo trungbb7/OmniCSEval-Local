@@ -1,0 +1,12 @@
+{
+  "summary": "A patient discusses irregular menstrual cycles with a doctor. The patient’s last period was on June 1, 2004, and they confirm no sexual activity or pregnancy possibility for the past two years. Menstrual irregularity has been lifelong, starting at age 10, and runs in the maternal family. The patient’s mother and aunt both underwent total hysterectomies. The patient has a personal medical history of an abnormal heart valve condition, managed by Doctor X Y Z Allen, and is on SBE (subcutaneous bacterial endocarditis) prophylaxis. They avoid decongestants due to their heart condition.",
+  "summ_sents": [
+    "A patient discusses irregular menstrual cycles with a doctor",
+    "The patient’s last period was on June 1, 2004, and they confirm no sexual activity or pregnancy possibility for the past two years",
+    "Menstrual irregularity has been lifelong, starting at age 10, and runs in the maternal family",
+    "The patient’s mother and aunt both underwent total hysterectomies",
+    "The patient has a personal medical history of an abnormal heart valve condition, managed by Doctor X Y Z Allen, and is on SBE (subcutaneous bacterial endocarditis) prophylaxis",
+    "They avoid decongestants due to their heart condition",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer (@Tesco) inquires about the age range for children using the parent-child bays at Tesco, specifically asking if a 15-year-old is suitable. The initial agent (@253034) clarifies that there isn’t an official age limit but acknowledges the ambiguity. The customer points out that other stores (@117249, @142383) have signs stating '12 and under' and suggests Tesco should implement a similar restriction. The agent (@253034) logs the feedback for review and requests the customer’s name, address, and postcode via DM. The customer sends the details. The agent (@Rhys) confirms the feedback has been logged and thanks the customer.",
+  "summ_sents": [
+    "A customer (@Tesco) inquires about the age range for children using the parent-child bays at Tesco, specifically asking if a 15-year-old is suitable",
+    "The initial agent (@253034) clarifies that there isn’t an official age limit but acknowledges the ambiguity",
+    "The customer points out that other stores (@117249, @142383) have signs stating '12 and under' and suggests Tesco should implement a similar restriction",
+    "The agent (@253034) logs the feedback for review and requests the customer’s name, address, and postcode via DM",
+    "The customer sends the details",
+    "The agent (@Rhys) confirms the feedback has been logged and thanks the customer",
+    ""
+  ]
+}

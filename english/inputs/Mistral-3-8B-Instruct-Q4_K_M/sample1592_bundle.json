@@ -1,0 +1,18 @@
+{
+  "summary": "Mr. Tyler Nelson (DOB: 3/6/1949, MRN: 385729) presents for ongoing rheumatoid arthritis management. His right knee, previously treated with a steroid injection, remains swollen and painful, with pain levels fluctuating between 3 and 6. The swelling has persisted for about two months, now affecting the entire leg. He reports difficulty with mobility, particularly when standing up after sitting, requiring a cane. He is compliant with his medications: Xeljanz XR (11 mg daily) and Celebrex (200 mg daily), though the swelling began worsening after starting Celebrex. The doctor examines the knee, noting reduced range of motion, localized heat, and pitting edema around the knee and ankle. A steroid injection (80 mg triamcinolone) is administered after aspirating some fluid from the knee. The doctor plans to order an X-ray to investigate the swelling. Physical therapy is scheduled, and a surgery consult may be considered if symptoms persist. Lifestyle adjustments are recommended, including reducing salt intake and elevating the feet. Follow-up with his primary care provider (PCP) is advised. Blood work for monitoring Xeljanz side effects is scheduled.",
+  "summ_sents": [
+    "Mr. Tyler Nelson (DOB: 3/6/1949, MRN: 385729) presents for ongoing rheumatoid arthritis management",
+    "His right knee, previously treated with a steroid injection, remains swollen and painful, with pain levels fluctuating between 3 and 6",
+    "The swelling has persisted for about two months, now affecting the entire leg",
+    "He reports difficulty with mobility, particularly when standing up after sitting, requiring a cane",
+    "He is compliant with his medications: Xeljanz XR (11 mg daily) and Celebrex (200 mg daily), though the swelling began worsening after starting Celebrex",
+    "The doctor examines the knee, noting reduced range of motion, localized heat, and pitting edema around the knee and ankle",
+    "A steroid injection (80 mg triamcinolone) is administered after aspirating some fluid from the knee",
+    "The doctor plans to order an X-ray to investigate the swelling",
+    "Physical therapy is scheduled, and a surgery consult may be considered if symptoms persist",
+    "Lifestyle adjustments are recommended, including reducing salt intake and elevating the feet",
+    "Follow-up with his primary care provider (PCP) is advised",
+    "Blood work for monitoring Xeljanz side effects is scheduled",
+    ""
+  ]
+}

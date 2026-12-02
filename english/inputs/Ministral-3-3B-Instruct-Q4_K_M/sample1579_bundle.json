@@ -1,0 +1,15 @@
+{
+  "summary": "A 75-year-old patient reports persistent and worsening lower back pain that began on December 3, 1995. The pain has radiated to both legs, starting with the right three days after onset, then the left three days later. Initially, the patient could barely walk due to severe pain. Symptoms have progressively worsened, including leg weakness and numbness since December 11. The patient saw a primary care physician on December 11, who prescribed anti-inflammatory medications but could not diagnose the issue. Despite the medications, the patient experienced significant weakness and numbness. The patient also consulted an orthopedist the following day, who performed CT and X-rays of the lumbar spine but found no abnormalities. The orthopedist recommended a follow-up at U I H C. The patient had to drive himself due to severe symptoms.",
+  "summ_sents": [
+    "A 75-year-old patient reports persistent and worsening lower back pain that began on December 3, 1995",
+    "The pain has radiated to both legs, starting with the right three days after onset, then the left three days later",
+    "Initially, the patient could barely walk due to severe pain",
+    "Symptoms have progressively worsened, including leg weakness and numbness since December 11",
+    "The patient saw a primary care physician on December 11, who prescribed anti-inflammatory medications but could not diagnose the issue",
+    "Despite the medications, the patient experienced significant weakness and numbness",
+    "The patient also consulted an orthopedist the following day, who performed CT and X-rays of the lumbar spine but found no abnormalities",
+    "The orthopedist recommended a follow-up at U I H C",
+    "The patient had to drive himself due to severe symptoms",
+    ""
+  ]
+}

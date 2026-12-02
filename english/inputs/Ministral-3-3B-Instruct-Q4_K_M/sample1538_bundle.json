@@ -1,0 +1,18 @@
+{
+  "summary": "A 57-year-old male patient, James, with a past medical history of coronary artery disease (with a recent stent placement) and lupus presents with bilateral knee pain, primarily affecting stiffness and soreness in the mornings and throughout the day. The pain is bilateral, with mild morning inflammation and reduced afternoon severity. No other joints (elbows, wrists, shoulders) or systemic symptoms (fatigue, fever, swelling, redness) are reported. No recent injury, but he attributes the pain to increased daily biking exercise. Vital signs are normal, with no fever, abnormal heart rate, or blood pressure. Physical exam reveals bilateral knee edema, erythema, and effusion (right knee), with pain on palpation and decreased range of motion. No significant findings on EKG. Doctor’s assessment includes potential lupus flare-up as the cause of knee pain. Orders include an autoimmune panel, lipid panel, and echocardiogram. Current medications: Aspirin (for heart disease), Crestor (for cholesterol). No recent issues with lupus or heart disease symptoms. Doctor plans to monitor closely and investigate further with diagnostic tests.",
+  "summ_sents": [
+    "A 57-year-old male patient, James, with a past medical history of coronary artery disease (with a recent stent placement) and lupus presents with bilateral knee pain, primarily affecting stiffness and soreness in the mornings and throughout the day",
+    "The pain is bilateral, with mild morning inflammation and reduced afternoon severity",
+    "No other joints (elbows, wrists, shoulders) or systemic symptoms (fatigue, fever, swelling, redness) are reported",
+    "No recent injury, but he attributes the pain to increased daily biking exercise",
+    "Vital signs are normal, with no fever, abnormal heart rate, or blood pressure",
+    "Physical exam reveals bilateral knee edema, erythema, and effusion (right knee), with pain on palpation and decreased range of motion",
+    "No significant findings on EKG",
+    "Doctor’s assessment includes potential lupus flare-up as the cause of knee pain",
+    "Orders include an autoimmune panel, lipid panel, and echocardiogram",
+    "Current medications: Aspirin (for heart disease), Crestor (for cholesterol)",
+    "No recent issues with lupus or heart disease symptoms",
+    "Doctor plans to monitor closely and investigate further with diagnostic tests",
+    ""
+  ]
+}

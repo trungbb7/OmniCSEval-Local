@@ -1,0 +1,16 @@
+{
+  "summary": "Anna, a 44-year-old female with a past medical history of arthritis, gout, and reflux, presents for a follow-up visit after about six months. Her arthritis symptoms have improved with exercise (pilates and weightlifting), reducing joint pain and improving mobility—she now walks about a mile and a half daily. Her right knee physical therapy is progressing well, addressing residual arthritis. Her gout, which flared up two months ago in her right first toe, has responded well to allopurinol with no further flare-ups. However, her reflux management is challenging: despite dietary modifications and omeprazole, she continues experiencing morning vomiting and occasional reflux episodes. She also reports persistent abdominal pain and bloating, with no bowel changes, weight loss, fever, or chills. Her physical exam reveals mild right upper quadrant abdominal tenderness (potentially indicating gallbladder concern) and a swollen right knee with effusion. Lab and imaging results are pending, including an autoimmune panel and right knee X-ray. Doctor’s plan includes: an ultrasound to rule out gallstones, continuing omeprazole and dietary adjustments, maintaining allopurinol for gout, and monitoring arthritis progression. Anna has no questions and agrees to the plan.",
+  "summ_sents": [
+    "Anna, a 44-year-old female with a past medical history of arthritis, gout, and reflux, presents for a follow-up visit after about six months",
+    "Her arthritis symptoms have improved with exercise (pilates and weightlifting), reducing joint pain and improving mobility—she now walks about a mile and a half daily",
+    "Her right knee physical therapy is progressing well, addressing residual arthritis",
+    "Her gout, which flared up two months ago in her right first toe, has responded well to allopurinol with no further flare-ups",
+    "However, her reflux management is challenging: despite dietary modifications and omeprazole, she continues experiencing morning vomiting and occasional reflux episodes",
+    "She also reports persistent abdominal pain and bloating, with no bowel changes, weight loss, fever, or chills",
+    "Her physical exam reveals mild right upper quadrant abdominal tenderness (potentially indicating gallbladder concern) and a swollen right knee with effusion",
+    "Lab and imaging results are pending, including an autoimmune panel and right knee X-ray",
+    "Doctor’s plan includes: an ultrasound to rule out gallstones, continuing omeprazole and dietary adjustments, maintaining allopurinol for gout, and monitoring arthritis progression",
+    "Anna has no questions and agrees to the plan",
+    ""
+  ]
+}

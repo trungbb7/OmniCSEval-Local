@@ -1,0 +1,12 @@
+{
+  "summary": "A 41-year-old White female patient visits ABCD General Hospital to discuss persistent pain in her navicular bone. The doctor confirms her demographic details and asks about her symptoms. The patient reports that the pain worsens when wearing shoes. She mentions a past medical history of multiple osteochondromas, which were hereditary and required prior surgery. The patient clarifies this foot pain is new and not previously experienced in her feet or spine. She expresses urgency, asking if the surgery can be repeated to alleviate the pain.",
+  "summ_sents": [
+    "A 41-year-old White female patient visits ABCD General Hospital to discuss persistent pain in her navicular bone",
+    "The doctor confirms her demographic details and asks about her symptoms",
+    "The patient reports that the pain worsens when wearing shoes",
+    "She mentions a past medical history of multiple osteochondromas, which were hereditary and required prior surgery",
+    "The patient clarifies this foot pain is new and not previously experienced in her feet or spine",
+    "She expresses urgency, asking if the surgery can be repeated to alleviate the pain",
+    ""
+  ]
+}

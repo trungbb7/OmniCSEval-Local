@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a train from Norwich to Cambridge on Friday, specifically after 08:00. They initially considered a 05:17 departure from London Kings Cross but adjusted to Norwich’s 08:16 train (TR3292) arriving at Cambridge by 09:35. The booking was made for 7 people, totaling £123.20, with reference number **9F6CEFRF**. User also inquired about the restaurant Kohinoor at 74 Mill Road, Cambridge (postcode **CB12 AS**). No further assistance was needed afterward.",
+  "summ_sents": [
+    "User requests a train from Norwich to Cambridge on Friday, specifically after 08:00",
+    "They initially considered a 05:17 departure from London Kings Cross but adjusted to Norwich’s 08:16 train (TR3292) arriving at Cambridge by 09:35",
+    "The booking was made for 7 people, totaling £123.20, with reference number **9F6CEFRF**",
+    "User also inquired about the restaurant Kohinoor at 74 Mill Road, Cambridge (postcode **CB12 AS**)",
+    "No further assistance was needed afterward",
+    ""
+  ]
+}

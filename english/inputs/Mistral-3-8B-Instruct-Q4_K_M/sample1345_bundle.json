@@ -1,0 +1,14 @@
+{
+  "summary": "A patient, Diana, visits the doctor complaining of severe pain and swelling in her right wrist after slipping on stairs while doing laundry and attempting to catch herself. The doctor performs a physical exam and notes tenderness, swelling, bruising, and limited movement in the wrist. An X-ray reveals a Colles’ fracture, characterized by a fracture of the distal radius with dorsal angulation and a possible ulnar styloid fracture. The patient reports a pain level of 9/10, which is somewhat relieved by ibuprofen and an ACE wrap. The doctor prescribes a brace for six weeks, pain medication (Ultram 50mg every six hours), and plans for surgery to realign and stabilize the fracture with screws. Physical therapy is recommended post-surgery to regain strength. The patient inquires about her upcoming vacation and is advised to postpone it until a follow-up checkup in a month to assess her progress. The doctor emphasizes the importance of early surgery to prevent malformation of the wrist.",
+  "summ_sents": [
+    "A patient, Diana, visits the doctor complaining of severe pain and swelling in her right wrist after slipping on stairs while doing laundry and attempting to catch herself",
+    "The doctor performs a physical exam and notes tenderness, swelling, bruising, and limited movement in the wrist",
+    "An X-ray reveals a Colles’ fracture, characterized by a fracture of the distal radius with dorsal angulation and a possible ulnar styloid fracture",
+    "The patient reports a pain level of 9/10, which is somewhat relieved by ibuprofen and an ACE wrap",
+    "The doctor prescribes a brace for six weeks, pain medication (Ultram 50mg every six hours), and plans for surgery to realign and stabilize the fracture with screws",
+    "Physical therapy is recommended post-surgery to regain strength",
+    "The patient inquires about her upcoming vacation and is advised to postpone it until a follow-up checkup in a month to assess her progress",
+    "The doctor emphasizes the importance of early surgery to prevent malformation of the wrist",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor and patient, Matthew, discuss Matthew’s recent knee injury, hypertension, and diabetes management. The knee pain started after Matthew played basketball for the first time in two years, with a popping sensation, swelling, and difficulty walking initially. He describes the pain as achy, located on the inside of the knee, with some relief after rest and Tylenol. His blood pressure is elevated (around 140/80) despite taking Norvasc, and his A1c is 7.2 despite taking Metformin, though he sometimes skips it due to stomach issues. The doctor examines Matthew’s knee and finds swelling, tenderness, and possible medial collateral ligament (MCL) strain or tear. An X-ray shows no fractures, but an MRI is recommended for further evaluation. The doctor prescribes Meloxicam for pain and swelling, a knee immobilizer, and advises rest for a couple of weeks. Matthew is instructed to monitor his blood sugars daily and consult nutrition for dietary improvements. The doctor increases Matthew’s Norvasc dosage to better control his blood pressure. Matthew asks about strawberries lowering blood pressure, and the doctor advises against them due to sugar content. The doctor schedules a follow-up in two weeks.",
+  "summ_sents": [
+    "The doctor and patient, Matthew, discuss Matthew’s recent knee injury, hypertension, and diabetes management",
+    "The knee pain started after Matthew played basketball for the first time in two years, with a popping sensation, swelling, and difficulty walking initially",
+    "He describes the pain as achy, located on the inside of the knee, with some relief after rest and Tylenol",
+    "His blood pressure is elevated (around 140/80) despite taking Norvasc, and his A1c is 7.2 despite taking Metformin, though he sometimes skips it due to stomach issues",
+    "The doctor examines Matthew’s knee and finds swelling, tenderness, and possible medial collateral ligament (MCL) strain or tear",
+    "An X-ray shows no fractures, but an MRI is recommended for further evaluation",
+    "The doctor prescribes Meloxicam for pain and swelling, a knee immobilizer, and advises rest for a couple of weeks",
+    "Matthew is instructed to monitor his blood sugars daily and consult nutrition for dietary improvements",
+    "The doctor increases Matthew’s Norvasc dosage to better control his blood pressure",
+    "Matthew asks about strawberries lowering blood pressure, and the doctor advises against them due to sugar content",
+    "The doctor schedules a follow-up in two weeks",
+    ""
+  ]
+}

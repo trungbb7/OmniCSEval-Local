@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor, Dax, begins the annual exam for Evelyn, a 56-year-old female with a history of coronary artery disease, prior carpal tunnel release, and a herniated disc. Evelyn reports feeling well overall, with no issues related to her herniated disc or carpal tunnel surgery, indicating full recovery and return to work. She mentions experiencing occasional chest pain, described as a burning sensation in the middle of her chest, occurring about three times a week during activity but resolving with rest. The doctor notes Evelyn’s stable vitals and a slight heart murmur. The echocardiogram and ECG show no new changes, but there is a concern about her coronary artery disease and the recurrent chest pain. The doctor decides to continue Evelyn’s current medications (aspirin and Toprol) and orders a stress test, a lipid panel, and starts her on Crestor 20 mg daily. Evelyn has no further questions and the nurse will schedule the tests.",
+  "summ_sents": [
+    "The doctor, Dax, begins the annual exam for Evelyn, a 56-year-old female with a history of coronary artery disease, prior carpal tunnel release, and a herniated disc",
+    "Evelyn reports feeling well overall, with no issues related to her herniated disc or carpal tunnel surgery, indicating full recovery and return to work",
+    "She mentions experiencing occasional chest pain, described as a burning sensation in the middle of her chest, occurring about three times a week during activity but resolving with rest",
+    "The doctor notes Evelyn’s stable vitals and a slight heart murmur",
+    "The echocardiogram and ECG show no new changes, but there is a concern about her coronary artery disease and the recurrent chest pain",
+    "The doctor decides to continue Evelyn’s current medications (aspirin and Toprol) and orders a stress test, a lipid panel, and starts her on Crestor 20 mg daily",
+    "Evelyn has no further questions and the nurse will schedule the tests",
+    ""
+  ]
+}

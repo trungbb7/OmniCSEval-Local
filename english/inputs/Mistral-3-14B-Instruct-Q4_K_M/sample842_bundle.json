@@ -1,0 +1,23 @@
+{
+  "summary": "Dr Edwards meets with new patient Mr Patrick Allen (DOB: 7/7/1977) for a GI specialty clinic visit regarding chronic abdominal pain and diarrhea. Mr Allen reports a 2-year history of intermittent mid-abdominal pain, worsening constipation, and occasional diarrhea triggered by certain foods like creamy pasta. He had a normal abdominal CT scan in January 2020. His bowel movements were previously normal but have fluctuated between constipation (hard stools, 3–4 times a week) and diarrhea. Pain slightly improves after bowel movements. No nausea, vomiting, heartburn, blood in stool, weight loss, or family history of GI cancer or liver disease. His sister has irritable bowel syndrome (IBS). No abdominal surgeries or colonoscopies. Dr Edwards performs an exam and notes active bowel sounds, stool burden in the colon, and slight hepatomegaly (enlarged liver). Mr Allen reports slightly elevated liver enzymes (ALT and AST) from a recent physical. He takes Crestor (18 months), Olmesartan, and occasional Tylenol. No heavy alcohol or drug use, no bruising, bleeding, or swelling. Dr Edwards orders liver enzyme and additional lab tests, recommends discontinuing alcohol, increasing water intake, and starting a fiber supplement. He advises discussing Crestor with Mr Allen’s primary care provider due to potential liver toxicity. An ultrasound is scheduled within 2 weeks, pending lab results. Follow-up in 4 weeks to review test results and symptoms. Mr Allen agrees to the plan and leaves with instructions to schedule the follow-up and lab work.",
+  "summ_sents": [
+    "Dr Edwards meets with new patient Mr Patrick Allen (DOB: 7/7/1977) for a GI specialty clinic visit regarding chronic abdominal pain and diarrhea",
+    "Mr Allen reports a 2-year history of intermittent mid-abdominal pain, worsening constipation, and occasional diarrhea triggered by certain foods like creamy pasta",
+    "He had a normal abdominal CT scan in January 2020",
+    "His bowel movements were previously normal but have fluctuated between constipation (hard stools, 3–4 times a week) and diarrhea",
+    "Pain slightly improves after bowel movements",
+    "No nausea, vomiting, heartburn, blood in stool, weight loss, or family history of GI cancer or liver disease",
+    "His sister has irritable bowel syndrome (IBS)",
+    "No abdominal surgeries or colonoscopies",
+    "Dr Edwards performs an exam and notes active bowel sounds, stool burden in the colon, and slight hepatomegaly (enlarged liver)",
+    "Mr Allen reports slightly elevated liver enzymes (ALT and AST) from a recent physical",
+    "He takes Crestor (18 months), Olmesartan, and occasional Tylenol",
+    "No heavy alcohol or drug use, no bruising, bleeding, or swelling",
+    "Dr Edwards orders liver enzyme and additional lab tests, recommends discontinuing alcohol, increasing water intake, and starting a fiber supplement",
+    "He advises discussing Crestor with Mr Allen’s primary care provider due to potential liver toxicity",
+    "An ultrasound is scheduled within 2 weeks, pending lab results",
+    "Follow-up in 4 weeks to review test results and symptoms",
+    "Mr Allen agrees to the plan and leaves with instructions to schedule the follow-up and lab work",
+    ""
+  ]
+}

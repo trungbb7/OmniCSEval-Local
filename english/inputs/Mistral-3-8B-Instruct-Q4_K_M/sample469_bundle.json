@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor Taylor examines Mrs. Peterson, a 43-year-old patient, for pain in her right leg. The pain started after she accidentally hit her leg with a bowling ball while bowling, causing bruising and soreness. She avoids stairs and has limited mobility. Her medical history includes atopic eczema (treated with fluocinonide) and a previous colectomy due to diverticulitis. On examination, she shows tenderness on the lateral upper part of her right leg but no issues with lower leg movement. An X-ray reveals no fractures or swelling, indicating a contusion. Doctor Taylor prescribes Mobic 15 mg once daily for inflammation, advises using ice, and suggests the injury should improve within a week. If symptoms persist, she is instructed to return for further evaluation.",
+  "summ_sents": [
+    "Doctor Taylor examines Mrs. Peterson, a 43-year-old patient, for pain in her right leg",
+    "The pain started after she accidentally hit her leg with a bowling ball while bowling, causing bruising and soreness",
+    "She avoids stairs and has limited mobility",
+    "Her medical history includes atopic eczema (treated with fluocinonide) and a previous colectomy due to diverticulitis",
+    "On examination, she shows tenderness on the lateral upper part of her right leg but no issues with lower leg movement",
+    "An X-ray reveals no fractures or swelling, indicating a contusion",
+    "Doctor Taylor prescribes Mobic 15 mg once daily for inflammation, advises using ice, and suggests the injury should improve within a week",
+    "If symptoms persist, she is instructed to return for further evaluation",
+    ""
+  ]
+}

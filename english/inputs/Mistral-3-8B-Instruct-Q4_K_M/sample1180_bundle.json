@@ -1,0 +1,24 @@
+{
+  "summary": "The meeting is a **Conceptual Design Meeting** for a new remote control, focusing on three main areas: **Industrial Design, User Interface, and Marketing Trends**. The Industrial Designer presents the **components design**, suggesting a **rubber case** for durability and easy coloring, with a **single-curved design** for a modern look. The case should stand upright on tables. The **LCD touch screen** is chosen for its cleanliness and ease of use, with buttons made from **bright, strong plastic**. The remote will have **rechargeable batteries** with a docking station for charging. An **advanced chip** is proposed for signal transmission and potential **speech recognition**. The team discusses **corporate branding**, deciding to use **business colors sparingly** and focus on **fancy colors** for appeal. The User Interface Designer discusses the **LCD screen layout**, mentioning **speech recognition technology** for finding lost remotes. They propose a **menu-driven interface** with **scrolling options** for navigation. The Marketing team presents **trend analysis**, noting preferences for **fancy, innovative designs** among younger users and **traditional, simple designs** among older users. They suggest **round shapes with soft materials** for younger users and **square shapes with hard materials** for older users. The team decides to **combine elements** of both designs, aiming for a **rounded but slightly square shape** with **spongy rubber** for tactile feedback. The **LCD screen size** is debated, with a preference for a **larger screen** to accommodate more buttons and avoid accidental touches. The **microphone for speech recognition** is placed in a **less visible spot**, such as the bottom corner. The team agrees to **avoid a pen-based interface** and stick to **finger-operated controls**. The **color palette** includes **black, silver, and vibrant colors** like red, yellow, and green. The next steps involve **collaborating on a prototype drawing** on a smart board, with specific instructions to be emailed by their coach. The meeting concludes with a reminder of the **next meeting in thirty minutes**.",
+  "summ_sents": [
+    "The meeting is a **Conceptual Design Meeting** for a new remote control, focusing on three main areas: **Industrial Design, User Interface, and Marketing Trends**",
+    "The Industrial Designer presents the **components design**, suggesting a **rubber case** for durability and easy coloring, with a **single-curved design** for a modern look",
+    "The case should stand upright on tables",
+    "The **LCD touch screen** is chosen for its cleanliness and ease of use, with buttons made from **bright, strong plastic**",
+    "The remote will have **rechargeable batteries** with a docking station for charging",
+    "An **advanced chip** is proposed for signal transmission and potential **speech recognition**",
+    "The team discusses **corporate branding**, deciding to use **business colors sparingly** and focus on **fancy colors** for appeal",
+    "The User Interface Designer discusses the **LCD screen layout**, mentioning **speech recognition technology** for finding lost remotes",
+    "They propose a **menu-driven interface** with **scrolling options** for navigation",
+    "The Marketing team presents **trend analysis**, noting preferences for **fancy, innovative designs** among younger users and **traditional, simple designs** among older users",
+    "They suggest **round shapes with soft materials** for younger users and **square shapes with hard materials** for older users",
+    "The team decides to **combine elements** of both designs, aiming for a **rounded but slightly square shape** with **spongy rubber** for tactile feedback",
+    "The **LCD screen size** is debated, with a preference for a **larger screen** to accommodate more buttons and avoid accidental touches",
+    "The **microphone for speech recognition** is placed in a **less visible spot**, such as the bottom corner",
+    "The team agrees to **avoid a pen-based interface** and stick to **finger-operated controls**",
+    "The **color palette** includes **black, silver, and vibrant colors** like red, yellow, and green",
+    "The next steps involve **collaborating on a prototype drawing** on a smart board, with specific instructions to be emailed by their coach",
+    "The meeting concludes with a reminder of the **next meeting in thirty minutes**",
+    ""
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "summary": "User inquires about museums in Cambridge, specifically in the Centre area, and is recommended **Broughton House Gallery** at **98 King Street, CB11 1LN**. User then asks about train options from Norwich to Cambridge on Friday after 19:45, and is provided with **TR5291** (departing at 20:16) with a **76-minute trip** and **£17.60 per ticket**. User initially requests booking but later declines. Conversation ends with a polite farewell.",
+  "summ_sents": [
+    "User inquires about museums in Cambridge, specifically in the Centre area, and is recommended **Broughton House Gallery** at **98 King Street, CB11 1LN**",
+    "User then asks about train options from Norwich to Cambridge on Friday after 19:45, and is provided with **TR5291** (departing at 20:16) with a **76-minute trip** and **£17.60 per ticket**",
+    "User initially requests booking but later declines",
+    "Conversation ends with a polite farewell",
+    ""
+  ]
+}

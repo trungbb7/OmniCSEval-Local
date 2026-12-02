@@ -1,0 +1,14 @@
+{
+  "summary": "Ms. Hernandez, a 48-year-old female, visits Dr. Fisher complaining of pain in her right elbow. The pain started yesterday while lifting a heavy box during a move, causing a popping sensation and strain. She has applied ice and taken ibuprofen, but the pain persists. Dr. Fisher examines her and notes tenderness, swelling, redness, and pain during flexion/extension around the lateral epicondyle, along with some forearm pain. X-rays show no fractures, confirming the diagnosis of lateral epicondylitis (inflammation of the tendon insertion at the lateral epicondyle). Dr. Fisher prescribes 800 mg of ibuprofen every six hours, a sling for comfort, and advises follow-up if symptoms do not improve within a couple of days. Ms. Hernandez has a history of anaphylaxis (treated with an EpiPen) and a carotid surgery. She has no further questions and is given the prescribed medications and a sling.",
+  "summ_sents": [
+    "Ms. Hernandez, a 48-year-old female, visits Dr. Fisher complaining of pain in her right elbow",
+    "The pain started yesterday while lifting a heavy box during a move, causing a popping sensation and strain",
+    "She has applied ice and taken ibuprofen, but the pain persists",
+    "Dr. Fisher examines her and notes tenderness, swelling, redness, and pain during flexion/extension around the lateral epicondyle, along with some forearm pain",
+    "X-rays show no fractures, confirming the diagnosis of lateral epicondylitis (inflammation of the tendon insertion at the lateral epicondyle)",
+    "Dr. Fisher prescribes 800 mg of ibuprofen every six hours, a sling for comfort, and advises follow-up if symptoms do not improve within a couple of days",
+    "Ms. Hernandez has a history of anaphylaxis (treated with an EpiPen) and a carotid surgery",
+    "She has no further questions and is given the prescribed medications and a sling",
+    ""
+  ]
+}

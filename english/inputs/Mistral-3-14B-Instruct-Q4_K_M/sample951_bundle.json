@@ -1,0 +1,14 @@
+{
+  "summary": "A frustrated customer named Matthew repeatedly seeks help from MicrosoftHelps regarding persistent Windows update issues over 13 days. Multiple Microsoft agents respond by suggesting updates, manual installations, and links to troubleshooting guides, but none resolve the problem. Matthew eventually finds a solution after dealing with corrupted files. The issue resurfaces the next day, despite switching the updater from automatic to manual. Matthew tries Windows Recovery Environment, which initially seems to work but later fails, triggering a 'restoring previous version of Windows' process. The customer expresses extreme frustration, considering switching to another platform. Microsoft agents continue offering support by suggesting an automatic repair and reiterating their availability. The conversation ends with Matthew still facing unresolved issues.",
+  "summ_sents": [
+    "A frustrated customer named Matthew repeatedly seeks help from MicrosoftHelps regarding persistent Windows update issues over 13 days",
+    "Multiple Microsoft agents respond by suggesting updates, manual installations, and links to troubleshooting guides, but none resolve the problem",
+    "Matthew eventually finds a solution after dealing with corrupted files",
+    "The issue resurfaces the next day, despite switching the updater from automatic to manual",
+    "Matthew tries Windows Recovery Environment, which initially seems to work but later fails, triggering a 'restoring previous version of Windows' process",
+    "The customer expresses extreme frustration, considering switching to another platform",
+    "Microsoft agents continue offering support by suggesting an automatic repair and reiterating their availability",
+    "The conversation ends with Matthew still facing unresolved issues",
+    ""
+  ]
+}

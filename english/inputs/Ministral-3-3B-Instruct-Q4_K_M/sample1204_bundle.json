@@ -1,0 +1,16 @@
+{
+  "summary": "A fourteen-year-old patient reports experiencing knee pain for about a month, which began after a basketball injury where he felt his knee pop. The patient’s grandmother confirms the injury occurred on December 22, 2007. They had previously been treated with a splint and referred to Children’s Hospital. X-rays revealed a tibial tubercle avulsion fracture with patella alta. The doctor diagnoses a bone fracture requiring surgery. The procedure is called ORIF (open reduction internal fixation). The patient will be sedated during surgery. The grandmother asks about infection risk, which is historically less than 1%. She confirms agreement with the patient’s father to proceed with surgery. The doctor outlines potential risks (infection, bleeding, hardware issues, etc.) but reassures that complications are rare with experienced surgeons.",
+  "summ_sents": [
+    "A fourteen-year-old patient reports experiencing knee pain for about a month, which began after a basketball injury where he felt his knee pop",
+    "The patient’s grandmother confirms the injury occurred on December 22, 2007",
+    "They had previously been treated with a splint and referred to Children’s Hospital",
+    "X-rays revealed a tibial tubercle avulsion fracture with patella alta",
+    "The doctor diagnoses a bone fracture requiring surgery",
+    "The procedure is called ORIF (open reduction internal fixation)",
+    "The patient will be sedated during surgery",
+    "The grandmother asks about infection risk, which is historically less than 1%",
+    "She confirms agreement with the patient’s father to proceed with surgery",
+    "The doctor outlines potential risks (infection, bleeding, hardware issues, etc.) but reassures that complications are rare with experienced surgeons",
+    ""
+  ]
+}

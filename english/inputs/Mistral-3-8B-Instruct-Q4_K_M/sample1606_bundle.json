@@ -1,0 +1,16 @@
+{
+  "summary": "A customer contacts Spectrum support regarding the inability to cast from their Spectrum Live TV app to their TV or Chromecast. The agent confirms that casting should work if both devices are connected to the home network. The customer checks and confirms they have Spectrum Live TV and Spectrum Internet but cannot find the cast option in the app’s settings. The agent instructs the customer to check under Settings > Display > Cast, mentioning separate instructions for Apple AirPlay. The customer shares a screenshot showing no cast option. The agent asks if the customer is casting to a Chromecast or directly to the TV. The customer clarifies they want to cast to a Chromecast. The agent suggests rebooting the modem and logging out/in of the app to refresh settings. The customer attempts the reboot but still finds no Display option. The agent offers to escalate the issue and requests the customer to DM their service address and phone number for further assistance. The conversation ends without resolution",
+  "summ_sents": [
+    "A customer contacts Spectrum support regarding the inability to cast from their Spectrum Live TV app to their TV or Chromecast",
+    "The agent confirms that casting should work if both devices are connected to the home network",
+    "The customer checks and confirms they have Spectrum Live TV and Spectrum Internet but cannot find the cast option in the app’s settings",
+    "The agent instructs the customer to check under Settings > Display > Cast, mentioning separate instructions for Apple AirPlay",
+    "The customer shares a screenshot showing no cast option",
+    "The agent asks if the customer is casting to a Chromecast or directly to the TV",
+    "The customer clarifies they want to cast to a Chromecast",
+    "The agent suggests rebooting the modem and logging out/in of the app to refresh settings",
+    "The customer attempts the reboot but still finds no Display option",
+    "The agent offers to escalate the issue and requests the customer to DM their service address and phone number for further assistance",
+    "The conversation ends without resolution"
+  ]
+}

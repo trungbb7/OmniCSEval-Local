@@ -1,0 +1,20 @@
+{
+  "summary": "The team holds a final detailed design meeting for a snowman-shaped remote control. The project manager recaps earlier discussions, including features like kinetic power, rubber buttons, backlit LEDs, a jog-dial, and a slogan. The industrial designer presents a prototype named 'Ninja Homer'. Key changes include replacing the initial design with an LCD screen and scroll wheel for menu access, though advanced functions remain hidden. The LCD screen will display basic functionality with symbols or icons. The design includes a number pad and a red power/confirm button. The team discusses dimensions, settling on a height of around 10 cm and a width/depth of about 3 cm. Cost constraints lead to the removal of the LCD screen and advanced chip, opting for a regular chip and plastic buttons instead. The final design is evaluated against initial goals, scoring around 72% efficacy. Team members discuss room for creativity, leadership, and teamwork, noting constraints and structured processes. The whiteboard and digital pens are discussed, with suggestions for earlier prototyping and better collaboration tools. The team concludes with a playful reference to 'Ninja Homer' as the remote's logo. Play-Doh is highlighted as a useful tool for conceptualizing and creative processes. The project manager will write the final report, and the meeting concludes with a light-hearted tone.",
+  "summ_sents": [
+    "The team holds a final detailed design meeting for a snowman-shaped remote control",
+    "The project manager recaps earlier discussions, including features like kinetic power, rubber buttons, backlit LEDs, a jog-dial, and a slogan",
+    "The industrial designer presents a prototype named 'Ninja Homer'",
+    "Key changes include replacing the initial design with an LCD screen and scroll wheel for menu access, though advanced functions remain hidden",
+    "The LCD screen will display basic functionality with symbols or icons",
+    "The design includes a number pad and a red power/confirm button",
+    "The team discusses dimensions, settling on a height of around 10 cm and a width/depth of about 3 cm",
+    "Cost constraints lead to the removal of the LCD screen and advanced chip, opting for a regular chip and plastic buttons instead",
+    "The final design is evaluated against initial goals, scoring around 72% efficacy",
+    "Team members discuss room for creativity, leadership, and teamwork, noting constraints and structured processes",
+    "The whiteboard and digital pens are discussed, with suggestions for earlier prototyping and better collaboration tools",
+    "The team concludes with a playful reference to 'Ninja Homer' as the remote's logo",
+    "Play-Doh is highlighted as a useful tool for conceptualizing and creative processes",
+    "The project manager will write the final report, and the meeting concludes with a light-hearted tone",
+    ""
+  ]
+}

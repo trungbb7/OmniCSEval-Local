@@ -1,0 +1,12 @@
+{
+  "summary": "An 88-year-old patient visits the doctor for a check-up. The doctor greets the patient and confirms their referral from primary physician Doctor X and mentions their ongoing treatment for chronic lymphocytic leukemia with Doctor Y and heart-related issues with Doctor Z. The patient reports a one-week history of increased shortness of breath, difficulty breathing at night, and morning wheezing. Upon examination, the doctor finds no signs of a cardiovascular accident or heart attack but notes mild peripheral edema. The doctor assures the patient there are no symptoms of chest pain, dizziness, or fainting. Treatment for the peripheral edema is discussed.",
+  "summ_sents": [
+    "An 88-year-old patient visits the doctor for a check-up",
+    "The doctor greets the patient and confirms their referral from primary physician Doctor X and mentions their ongoing treatment for chronic lymphocytic leukemia with Doctor Y and heart-related issues with Doctor Z",
+    "The patient reports a one-week history of increased shortness of breath, difficulty breathing at night, and morning wheezing",
+    "Upon examination, the doctor finds no signs of a cardiovascular accident or heart attack but notes mild peripheral edema",
+    "The doctor assures the patient there are no symptoms of chest pain, dizziness, or fainting",
+    "Treatment for the peripheral edema is discussed",
+    ""
+  ]
+}

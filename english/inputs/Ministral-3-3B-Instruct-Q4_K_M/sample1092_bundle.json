@@ -1,0 +1,11 @@
+{
+  "summary": "The patient, who is fifty-eight years old, reports experiencing vision difficulties that began gradually a year ago with a loss of color in vision. The blurred vision and a blind spot in the right eye started two months ago. Symptoms have fluctuated slightly, with minor improvements on some days but overall remaining consistent. No additional symptoms such as weakness, dizziness, vertigo, nausea, vomiting, double vision, headaches, or eye pain have been reported. The patient has no other health concerns besides the vision issues.",
+  "summ_sents": [
+    "The patient, who is fifty-eight years old, reports experiencing vision difficulties that began gradually a year ago with a loss of color in vision",
+    "The blurred vision and a blind spot in the right eye started two months ago",
+    "Symptoms have fluctuated slightly, with minor improvements on some days but overall remaining consistent",
+    "No additional symptoms such as weakness, dizziness, vertigo, nausea, vomiting, double vision, headaches, or eye pain have been reported",
+    "The patient has no other health concerns besides the vision issues",
+    ""
+  ]
+}

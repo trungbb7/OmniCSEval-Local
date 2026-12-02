@@ -1,0 +1,13 @@
+{
+  "summary": "A frustrated customer expresses dissatisfaction with Adobe’s automatic updates, particularly in Illustrator and Dreamweaver, where settings and functionality are lost or broken. The customer highlights issues with a **Ubee pressure-sensitive pen** not working in Illustrator post-update, despite functioning in other apps. They also mention difficulties with basic tasks like selecting anchor points. The agent acknowledges the issues and attempts to assist by suggesting a driver update for the third-party pen and verifying functionality with a regular mouse/trackpad. The agent also mentions that old settings can be imported during installation. The agent escalates the issue to experts for further review. The customer shares their frustration with frequent disruptions caused by Adobe updates.",
+  "summ_sents": [
+    "A frustrated customer expresses dissatisfaction with Adobe’s automatic updates, particularly in Illustrator and Dreamweaver, where settings and functionality are lost or broken",
+    "The customer highlights issues with a **Ubee pressure-sensitive pen** not working in Illustrator post-update, despite functioning in other apps",
+    "They also mention difficulties with basic tasks like selecting anchor points",
+    "The agent acknowledges the issues and attempts to assist by suggesting a driver update for the third-party pen and verifying functionality with a regular mouse/trackpad",
+    "The agent also mentions that old settings can be imported during installation",
+    "The agent escalates the issue to experts for further review",
+    "The customer shares their frustration with frequent disruptions caused by Adobe updates",
+    ""
+  ]
+}

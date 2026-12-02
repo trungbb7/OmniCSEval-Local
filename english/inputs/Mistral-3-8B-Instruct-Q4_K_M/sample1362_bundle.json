@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor initiates a conversation with John, a 55-year-old male with a history of anxiety and epilepsy, who presented to the emergency room with severely elevated blood sugar levels. The patient attributes this to poor monitoring of his diet and increased stress due to recent travel and visitors. The doctor confirms John was treated with intravenous fluids in the ER, leading to trace pitting edema in his lower extremities. John’s current blood sugar is 162, and his hemoglobin A1c has risen to 8 from a previous level of 6, indicating newly diagnosed diabetes. The doctor prescribes metformin 500 mg twice daily, with plans to increase the dosage over time, and schedules future hemoglobin A1c tests. Regarding anxiety, John mentions it has been better since the weekend but acknowledges it was exacerbated by the recent events. The doctor suggests exploring new strategies to manage anxiety, particularly as winter approaches. For epilepsy, the doctor confirms John’s last visit to his neurologist was three months ago and plans to continue his current Keppra regimen. John has no immediate questions and the doctor finalizes the medical note.",
+  "summ_sents": [
+    "The doctor initiates a conversation with John, a 55-year-old male with a history of anxiety and epilepsy, who presented to the emergency room with severely elevated blood sugar levels",
+    "The patient attributes this to poor monitoring of his diet and increased stress due to recent travel and visitors",
+    "The doctor confirms John was treated with intravenous fluids in the ER, leading to trace pitting edema in his lower extremities",
+    "John’s current blood sugar is 162, and his hemoglobin A1c has risen to 8 from a previous level of 6, indicating newly diagnosed diabetes",
+    "The doctor prescribes metformin 500 mg twice daily, with plans to increase the dosage over time, and schedules future hemoglobin A1c tests",
+    "Regarding anxiety, John mentions it has been better since the weekend but acknowledges it was exacerbated by the recent events",
+    "The doctor suggests exploring new strategies to manage anxiety, particularly as winter approaches",
+    "For epilepsy, the doctor confirms John’s last visit to his neurologist was three months ago and plans to continue his current Keppra regimen",
+    "John has no immediate questions and the doctor finalizes the medical note",
+    ""
+  ]
+}

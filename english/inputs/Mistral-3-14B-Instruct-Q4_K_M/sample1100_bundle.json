@@ -1,0 +1,16 @@
+{
+  "summary": "George visits a doctor complaining of numbness, tingling, and pain in his right wrist and hand, which has been ongoing for several months and worsens at night. He often wakes up with his hand feeling 'asleep' and has to shake it out. The numbness primarily affects his thumb, pointer finger, and sometimes his little finger, with no issues reported in his right hand. George works as a landscaper, performing repetitive heavy labor like raking and digging daily. During the physical exam, the doctor notes weakness and reduced grip strength in his left hand, along with a positive Tinel’s sign on both wrists. The doctor diagnoses George with **bilateral carpal tunnel syndrome**, likely due to his repetitive work activities. Treatment options include activity modification, delegating tasks to coworkers, wearing a wrist splint, and taking ibuprofen (600 mg every six hours). The doctor plans to order an EMG study and will reassess George in two weeks, considering further interventions like surgery if needed. Before leaving, George and the doctor briefly discuss landscaping services, with the doctor expressing interest in elaborate walkway designs. George leaves with a follow-up appointment scheduled.",
+  "summ_sents": [
+    "George visits a doctor complaining of numbness, tingling, and pain in his right wrist and hand, which has been ongoing for several months and worsens at night",
+    "He often wakes up with his hand feeling 'asleep' and has to shake it out",
+    "The numbness primarily affects his thumb, pointer finger, and sometimes his little finger, with no issues reported in his right hand",
+    "George works as a landscaper, performing repetitive heavy labor like raking and digging daily",
+    "During the physical exam, the doctor notes weakness and reduced grip strength in his left hand, along with a positive Tinel’s sign on both wrists",
+    "The doctor diagnoses George with **bilateral carpal tunnel syndrome**, likely due to his repetitive work activities",
+    "Treatment options include activity modification, delegating tasks to coworkers, wearing a wrist splint, and taking ibuprofen (600 mg every six hours)",
+    "The doctor plans to order an EMG study and will reassess George in two weeks, considering further interventions like surgery if needed",
+    "Before leaving, George and the doctor briefly discuss landscaping services, with the doctor expressing interest in elaborate walkway designs",
+    "George leaves with a follow-up appointment scheduled",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "Dr. Moore examines Ms. Thompson, a 43-year-old female, for right knee pain that started after she twisted her knee while falling off a ladder yesterday. She reports localized pain on the inside of her knee, worsened by bending and twisting, with minimal relief from ice and ibuprofen. Her past medical history includes atrial fibrillation (treated with digoxin) and a prior cosmetic nose job. On exam, Dr. Moore notes tenderness over the medial meniscus area and mild pain with valgus stress. X-rays show no fractures or dislocations, but some fluid is present. Dr. Moore diagnoses an acute medial meniscus sprain/strain. Prescribed treatments include a knee brace, crutches for a few days, 800 mg Motrin (ibuprofen) every six hours with food for two weeks, and a follow-up in one week for reassessment or MRI if needed. Ms. Thompson has no further questions.",
+  "summ_sents": [
+    "Dr. Moore examines Ms. Thompson, a 43-year-old female, for right knee pain that started after she twisted her knee while falling off a ladder yesterday",
+    "She reports localized pain on the inside of her knee, worsened by bending and twisting, with minimal relief from ice and ibuprofen",
+    "Her past medical history includes atrial fibrillation (treated with digoxin) and a prior cosmetic nose job",
+    "On exam, Dr. Moore notes tenderness over the medial meniscus area and mild pain with valgus stress",
+    "X-rays show no fractures or dislocations, but some fluid is present",
+    "Dr. Moore diagnoses an acute medial meniscus sprain/strain",
+    "Prescribed treatments include a knee brace, crutches for a few days, 800 mg Motrin (ibuprofen) every six hours with food for two weeks, and a follow-up in one week for reassessment or MRI if needed",
+    "Ms. Thompson has no further questions",
+    ""
+  ]
+}

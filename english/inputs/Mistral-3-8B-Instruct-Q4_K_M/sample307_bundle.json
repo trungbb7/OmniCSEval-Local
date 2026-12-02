@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor Gohil initiates a telehealth consultation with Sarah Smith, confirming her name and date of birth (April 20, 1983). Ensures she is in a private and quiet space. Discovers Sarah is experiencing shortness of breath while sitting and watching TV, which began about an hour ago. Sarah also reports a cough that started the previous day. She recently had a C-section four weeks ago and has been taking Codeine for pain, though not recently. Sarah mentions a sore chest, possibly related to her C-section scar, and an allergy to Ibuprofen. Her heart rate is measured at 30 beats per second (likely a miscount, as it should be around 60-100 beats per minute). Doctor Gohil expresses concern about potential blood clots, especially given her recent C-section. Recommends Sarah go to the hospital for further evaluation, advising her to avoid taking Codeine beforehand. Sarah decides to drive herself to the hospital with her baby, as she does not want to call an ambulance. Doctor Gohil reassures her about the process and the potential treatment for clots if diagnosed. Sarah confirms she has no further questions and plans to go to the hospital.",
+  "summ_sents": [
+    "Doctor Gohil initiates a telehealth consultation with Sarah Smith, confirming her name and date of birth (April 20, 1983)",
+    "Ensures she is in a private and quiet space",
+    "Discovers Sarah is experiencing shortness of breath while sitting and watching TV, which began about an hour ago",
+    "Sarah also reports a cough that started the previous day",
+    "She recently had a C-section four weeks ago and has been taking Codeine for pain, though not recently",
+    "Sarah mentions a sore chest, possibly related to her C-section scar, and an allergy to Ibuprofen",
+    "Her heart rate is measured at 30 beats per second (likely a miscount, as it should be around 60-100 beats per minute)",
+    "Doctor Gohil expresses concern about potential blood clots, especially given her recent C-section",
+    "Recommends Sarah go to the hospital for further evaluation, advising her to avoid taking Codeine beforehand",
+    "Sarah decides to drive herself to the hospital with her baby, as she does not want to call an ambulance",
+    "Doctor Gohil reassures her about the process and the potential treatment for clots if diagnosed",
+    "Sarah confirms she has no further questions and plans to go to the hospital",
+    ""
+  ]
+}

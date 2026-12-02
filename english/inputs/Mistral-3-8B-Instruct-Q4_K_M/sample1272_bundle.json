@@ -1,0 +1,17 @@
+{
+  "summary": "Mary Jane Grey (DOB: 1980), residing at SW40 NG, reports to Doctor Jacob at Babylon with symptoms including dizziness, room spinning, unsteady walking, ear buzzing, nausea, and feeling unwell. The symptoms started around two hours ago while preparing breakfast and resemble a previous episode from about a month ago, which lasted only five to ten minutes. Mary Jane denies recent viral illness, ear pain, discharge, fever, or hearing problems beyond the buzzing. She has a history of premature ovarian failure and uses HRT, with no other known medical conditions or allergies. Doctor Jacob diagnoses her with probable labyrinthitis, an inflammation in the inner ear causing balance issues. Prescription for medication (one tablet three times a day) is sent to Lloyd Pharmacy for symptomatic relief. Mary Jane is advised to see a doctor for a physical examination, including blood pressure check and gait assessment. She is instructed to seek emergency care if she experiences sudden weakness, severe headache, or violent sickness. Mary Jane confirms understanding and thanks the doctor. She asks if the medication can be taken without food, to which Doctor Jacob responds it can be taken anytime. Mary Jane agrees to call support to book an appointment.",
+  "summ_sents": [
+    "Mary Jane Grey (DOB: 1980), residing at SW40 NG, reports to Doctor Jacob at Babylon with symptoms including dizziness, room spinning, unsteady walking, ear buzzing, nausea, and feeling unwell",
+    "The symptoms started around two hours ago while preparing breakfast and resemble a previous episode from about a month ago, which lasted only five to ten minutes",
+    "Mary Jane denies recent viral illness, ear pain, discharge, fever, or hearing problems beyond the buzzing",
+    "She has a history of premature ovarian failure and uses HRT, with no other known medical conditions or allergies",
+    "Doctor Jacob diagnoses her with probable labyrinthitis, an inflammation in the inner ear causing balance issues",
+    "Prescription for medication (one tablet three times a day) is sent to Lloyd Pharmacy for symptomatic relief",
+    "Mary Jane is advised to see a doctor for a physical examination, including blood pressure check and gait assessment",
+    "She is instructed to seek emergency care if she experiences sudden weakness, severe headache, or violent sickness",
+    "Mary Jane confirms understanding and thanks the doctor",
+    "She asks if the medication can be taken without food, to which Doctor Jacob responds it can be taken anytime",
+    "Mary Jane agrees to call support to book an appointment",
+    ""
+  ]
+}

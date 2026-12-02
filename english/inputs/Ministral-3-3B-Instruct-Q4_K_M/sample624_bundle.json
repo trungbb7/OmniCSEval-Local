@@ -1,0 +1,17 @@
+{
+  "summary": "A patient named Christina presents with a nonhealing diabetic foot ulcer that has persisted for about a year. The ulcer started as a minor blister, was treated with antibiotics (Keflex) for a short period, but did not fully resolve. Despite previous antibiotic use, the wound showed increased drainage and fatigue. Christina reports neuropathy due to her type 2 diabetes, which contributes to poor wound healing. Her blood sugars remain elevated (A1C around 10), indicating uncontrolled diabetes. A physical exam reveals a 1x2 cm wound on the dorsal aspect of the lateral right foot with yellow slough and minimal granulation tissue. No signs of cellulitis, necrosis, odor, or bone infection (osteomyelitis) were detected. The doctor plans to order an ABI to assess blood flow. Proposed plan includes debridement of dead tissue, prescription of Colaganase ointment, and a surgical shoe to reduce pressure. Follow-up is scheduled in two weeks. Christina is advised to avoid putting pressure on the foot during the weekend.",
+  "summ_sents": [
+    "A patient named Christina presents with a nonhealing diabetic foot ulcer that has persisted for about a year",
+    "The ulcer started as a minor blister, was treated with antibiotics (Keflex) for a short period, but did not fully resolve",
+    "Despite previous antibiotic use, the wound showed increased drainage and fatigue",
+    "Christina reports neuropathy due to her type 2 diabetes, which contributes to poor wound healing",
+    "Her blood sugars remain elevated (A1C around 10), indicating uncontrolled diabetes",
+    "A physical exam reveals a 1x2 cm wound on the dorsal aspect of the lateral right foot with yellow slough and minimal granulation tissue",
+    "No signs of cellulitis, necrosis, odor, or bone infection (osteomyelitis) were detected",
+    "The doctor plans to order an ABI to assess blood flow",
+    "Proposed plan includes debridement of dead tissue, prescription of Colaganase ointment, and a surgical shoe to reduce pressure",
+    "Follow-up is scheduled in two weeks",
+    "Christina is advised to avoid putting pressure on the foot during the weekend",
+    ""
+  ]
+}

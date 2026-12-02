@@ -1,0 +1,10 @@
+{
+  "summary": "The doctor inquires about a 10-year-old boy who has been using a walker since he was about a year old and started walking early. The child has limited flexibility in his legs (popliteal angle of only 20 degrees instead of the normal 90 degrees), causing tightness in the back of his legs and toe-walking. The doctor recommends surgery to address both the hamstring tightness and toe-walking. The family discusses the risks of surgery, which include low infection rates (<1%), anesthesia risks, bleeding, altered sensation, potential changes in walking motion, incomplete cure of toe-walking, and post-cast stiffness. The doctor assures the family the risks are minimal and the procedure is worth it, as the child will be under anesthesia and won’t feel any pain. The family agrees to proceed with the surgery after consulting with the husband.",
+  "summ_sents": [
+    "The doctor inquires about a 10-year-old boy who has been using a walker since he was about a year old and started walking early. The child has limited flexibility in his legs (popliteal angle of only 20 degrees instead of the normal 90 degrees), causing tightness in the back of his legs and toe-walking",
+    "The doctor recommends surgery to address both the hamstring tightness and toe-walking",
+    "The family discusses the risks of surgery, which include low infection rates (<1%), anesthesia risks, bleeding, altered sensation, potential changes in walking motion, incomplete cure of toe-walking, and post-cast stiffness",
+    "The doctor assures the family the risks are minimal and the procedure is worth it, as the child will be under anesthesia and won’t feel any pain",
+    "The family agrees to proceed with the surgery after consulting with the husband."
+  ]
+}

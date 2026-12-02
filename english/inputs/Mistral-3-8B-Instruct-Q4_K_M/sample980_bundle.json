@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# asks #Person2# why they have an umbrella, noting it’s not supposed to rain. #Person2# explains they plan to use it to shield themselves from the sun once the clouds clear. #Person1# admits they’ve never heard of using an umbrella for sun protection. #Person2# shares that umbrellas were originally invented in China for sun protection, not rain. #Person1# jokingly suggests #Person2# gets sunburned easily. #Person2# confirms they do, mentioning they always apply sun cream to avoid redness.",
+  "summ_sents": [
+    "#Person1# asks #Person2# why they have an umbrella, noting it’s not supposed to rain",
+    "#Person2# explains they plan to use it to shield themselves from the sun once the clouds clear",
+    "#Person1# admits they’ve never heard of using an umbrella for sun protection",
+    "#Person2# shares that umbrellas were originally invented in China for sun protection, not rain",
+    "#Person1# jokingly suggests #Person2# gets sunburned easily",
+    "#Person2# confirms they do, mentioning they always apply sun cream to avoid redness",
+    ""
+  ]
+}

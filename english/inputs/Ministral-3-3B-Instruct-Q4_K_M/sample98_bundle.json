@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# expresses interest in the two-bedroom furnished apartment on 38th East Street from #Person2#'s ad. The apartment is conveniently located and available for immediate move-in after lease signing. #Person1# confirms the monthly rent is $840 excluding utilities. #Person2# clarifies that utilities are not included. #Person1# inquires about month-to-month rental terms. #Person2# confirms this is possible with a refundable security deposit.",
+  "summ_sents": [
+    "#Person1# expresses interest in the two-bedroom furnished apartment on 38th East Street from #Person2#'s ad",
+    "The apartment is conveniently located and available for immediate move-in after lease signing",
+    "#Person1# confirms the monthly rent is $840 excluding utilities",
+    "#Person2# clarifies that utilities are not included",
+    "#Person1# inquires about month-to-month rental terms",
+    "#Person2# confirms this is possible with a refundable security deposit",
+    ""
+  ]
+}

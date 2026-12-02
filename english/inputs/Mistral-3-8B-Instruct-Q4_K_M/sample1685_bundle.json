@@ -1,0 +1,13 @@
+{
+  "summary": "User requests information about visiting colleges in Cambridge and inquires about entrance fees. The assistant suggests Christ’s College (Saint Andrew’s Street) with free admission. User asks for a train ticket from London Liverpool Street to Cambridge on Wednesday after 15:30. Assistant confirms a 15:39 train (ID: TR7978) and books it for £16.6 GBP. User confirms booking and asks for the train ID. Assistant provides the train ID and confirms everything. User thanks and ends the conversation.",
+  "summ_sents": [
+    "User requests information about visiting colleges in Cambridge and inquires about entrance fees",
+    "The assistant suggests Christ’s College (Saint Andrew’s Street) with free admission",
+    "User asks for a train ticket from London Liverpool Street to Cambridge on Wednesday after 15:30",
+    "Assistant confirms a 15:39 train (ID: TR7978) and books it for £16.6 GBP",
+    "User confirms booking and asks for the train ID",
+    "Assistant provides the train ID and confirms everything",
+    "User thanks and ends the conversation",
+    ""
+  ]
+}

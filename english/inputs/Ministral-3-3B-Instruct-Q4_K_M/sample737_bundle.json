@@ -1,0 +1,14 @@
+{
+  "summary": "A user needs a train from Cambridge to Norwich on Monday after 09:30. The available train is TR8495, departing at 09:36, arriving at 10:55, with a duration of 79 minutes and a cost of 17.60 GBP per ticket. The user books 6 tickets for this train. The total fee is 105.6 GBP, with reference number WREO6QXS. The user then requests a 4-star guesthouse in north Cambridge with free parking. The Acorn Guest House is recommended: 154 Chesterton Road, Cambridge. Free parking and WiFi are available. Phone number: 01223 353888.",
+  "summ_sents": [
+    "A user needs a train from Cambridge to Norwich on Monday after 09:30",
+    "The available train is TR8495, departing at 09:36, arriving at 10:55, with a duration of 79 minutes and a cost of 17.60 GBP per ticket",
+    "The user books 6 tickets for this train",
+    "The total fee is 105.6 GBP, with reference number WREO6QXS",
+    "The user then requests a 4-star guesthouse in north Cambridge with free parking",
+    "The Acorn Guest House is recommended: 154 Chesterton Road, Cambridge",
+    "Free parking and WiFi are available",
+    "Phone number: 01223 353888",
+    ""
+  ]
+}

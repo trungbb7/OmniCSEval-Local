@@ -1,0 +1,15 @@
+{
+  "summary": "The patient reports chronic back pain, including radiating pain into the left leg, particularly on the outer side. The pain began after an injury on August 27, 2003, when lifting at work. They experience significant weakness in the legs. The patient has not had prior back pain or surgeries. The doctor notes the pain affects the S1 nerve root distribution. The patient is deemed a good candidate for surgery. The infection risk for surgery is less than 1% with antibiotic prophylaxis. The patient will be under anesthesia during the procedure. The patient agrees to proceed with surgery.",
+  "summ_sents": [
+    "The patient reports chronic back pain, including radiating pain into the left leg, particularly on the outer side",
+    "The pain began after an injury on August 27, 2003, when lifting at work",
+    "They experience significant weakness in the legs",
+    "The patient has not had prior back pain or surgeries",
+    "The doctor notes the pain affects the S1 nerve root distribution",
+    "The patient is deemed a good candidate for surgery",
+    "The infection risk for surgery is less than 1% with antibiotic prophylaxis",
+    "The patient will be under anesthesia during the procedure",
+    "The patient agrees to proceed with surgery",
+    ""
+  ]
+}

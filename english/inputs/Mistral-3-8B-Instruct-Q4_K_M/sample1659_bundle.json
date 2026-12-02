@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor discusses a follow-up appointment with Nicole Miller (DOB: 09/18/1949) for chronic congestive heart failure with diastolic dysfunction. The patient reports improvement in symptoms, including reduced urgency from oxybutynin, weight loss (~3.5 lbs), and better heartburn control. Key points include stable potassium (3.9), normal magnesium (1.7), and improved kidney function (creatinine .7). The doctor recommends starting magnesium supplements to stabilize her heart muscle. Pre-surgery preparations for her right knee replacement (scheduled for June 24th) include discontinuing clopidogrel a week prior, a repeat EKG today, and a pre-op check within two weeks. The patient’s colonoscopy is scheduled for the next 30 days at Bartley Regional Hospital due to insurance changes. Labs show a slightly elevated blood sugar (169), but no immediate need for further A1C testing. Overall, Nicole’s condition is stable, and she is cleared for surgery with ongoing monitoring.",
+  "summ_sents": [
+    "The doctor discusses a follow-up appointment with Nicole Miller (DOB: 09/18/1949) for chronic congestive heart failure with diastolic dysfunction",
+    "The patient reports improvement in symptoms, including reduced urgency from oxybutynin, weight loss (~3.5 lbs), and better heartburn control",
+    "Key points include stable potassium (3.9), normal magnesium (1.7), and improved kidney function (creatinine .7)",
+    "The doctor recommends starting magnesium supplements to stabilize her heart muscle",
+    "Pre-surgery preparations for her right knee replacement (scheduled for June 24th) include discontinuing clopidogrel a week prior, a repeat EKG today, and a pre-op check within two weeks",
+    "The patient’s colonoscopy is scheduled for the next 30 days at Bartley Regional Hospital due to insurance changes",
+    "Labs show a slightly elevated blood sugar (169), but no immediate need for further A1C testing",
+    "Overall, Nicole’s condition is stable, and she is cleared for surgery with ongoing monitoring",
+    ""
+  ]
+}

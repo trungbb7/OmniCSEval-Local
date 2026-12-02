@@ -1,0 +1,22 @@
+{
+  "summary": "The team holds a conceptual design meeting for a new remote control. The Project Manager opens the meeting and outlines the agenda, which includes three presentations followed by a decision on remote control concepts. The Industrial Designer presents first, discussing material choices, design features, and components. Key points include using rubber for durability and flexibility, a single curved design for aesthetics, an LCD touchscreen for the interface, and rechargeable batteries with a docking station. The designer also mentions the need for an advanced chip supporting speech recognition and suggests using vibrant colors for appeal. The User Interface Designer presents next, focusing on the interface design with an LCD screen and no physical buttons. They discuss speech recognition technology, a microphone for voice commands, and a simple menu system with a back button. The designer also proposes a scroll feature for navigating settings, which is debated for usability. The Marketing representative presents trend analysis, highlighting preferences for fancy, innovative, and easy-to-use designs. Young users prefer fruity colors, round shapes, and soft materials, while older users favor autumn colors, square shapes with rounded edges, and hard materials like wood. The team decides on a rubber case with a spongy feel, a larger LCD screen, and a design that balances round and square shapes. They also discuss the placement of buttons, with a preference for horizontal volume and channel controls. The microphone for speech recognition is placed in a less visible corner. The team agrees on a prototype drawing collaboration between the Industrial Designer and User Interface Designer. The Project Manager assigns individual actions and concludes the meeting. Key decisions include material (rubber), shape (a mix of round and square), color options (fruity and autumn colors), and interface features (LCD screen, scroll, and speech recognition).",
+  "summ_sents": [
+    "The team holds a conceptual design meeting for a new remote control",
+    "The Project Manager opens the meeting and outlines the agenda, which includes three presentations followed by a decision on remote control concepts",
+    "The Industrial Designer presents first, discussing material choices, design features, and components",
+    "Key points include using rubber for durability and flexibility, a single curved design for aesthetics, an LCD touchscreen for the interface, and rechargeable batteries with a docking station",
+    "The designer also mentions the need for an advanced chip supporting speech recognition and suggests using vibrant colors for appeal",
+    "The User Interface Designer presents next, focusing on the interface design with an LCD screen and no physical buttons",
+    "They discuss speech recognition technology, a microphone for voice commands, and a simple menu system with a back button",
+    "The designer also proposes a scroll feature for navigating settings, which is debated for usability",
+    "The Marketing representative presents trend analysis, highlighting preferences for fancy, innovative, and easy-to-use designs",
+    "Young users prefer fruity colors, round shapes, and soft materials, while older users favor autumn colors, square shapes with rounded edges, and hard materials like wood",
+    "The team decides on a rubber case with a spongy feel, a larger LCD screen, and a design that balances round and square shapes",
+    "They also discuss the placement of buttons, with a preference for horizontal volume and channel controls",
+    "The microphone for speech recognition is placed in a less visible corner",
+    "The team agrees on a prototype drawing collaboration between the Industrial Designer and User Interface Designer",
+    "The Project Manager assigns individual actions and concludes the meeting",
+    "Key decisions include material (rubber), shape (a mix of round and square), color options (fruity and autumn colors), and interface features (LCD screen, scroll, and speech recognition)",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "Customer expressed frustration about a failed order delivery and sought assistance for an email follow-up. Agent offered support and directed the customer to contact Amazon via phone or chat for further investigation. Customer mentioned researching return options and later confirmed that only the replacement order was delivered today. Amazon acknowledged the non-delivery and processed a full refund. Customer thanked the agent and expressed readiness to reach out again for future inquiries.",
+  "summ_sents": [
+    "Customer expressed frustration about a failed order delivery and sought assistance for an email follow-up",
+    "Agent offered support and directed the customer to contact Amazon via phone or chat for further investigation",
+    "Customer mentioned researching return options and later confirmed that only the replacement order was delivered today",
+    "Amazon acknowledged the non-delivery and processed a full refund",
+    "Customer thanked the agent and expressed readiness to reach out again for future inquiries",
+    ""
+  ]
+}

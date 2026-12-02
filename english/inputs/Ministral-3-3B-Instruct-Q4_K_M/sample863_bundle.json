@@ -1,0 +1,23 @@
+{
+  "summary": "A patient, Donald Clark (born 03/04/1937), presents with chronic left arm pain, initially worsening at night. The pain began two weeks prior, initially severe around 2 AM, relieved by ice. He experienced recurring episodes over several nights before seeking medical attention. His previous doctor diagnosed a pinched nerve, likely cervical radicularopathy. The patient reports no neck or shoulder discomfort during daytime activities. However, he notes occasional arm pain the day after nighttime flare-ups. He also experiences mild weakness in his hand, particularly affecting gripping. He had previously been prescribed numbing medicine, a neck pill, and gabapentin. He is a VA patient with 1% disability from knee/leg issues. His neuropathy is confirmed. The doctor confirms the pain is likely due to cervical spine issues. The patient has significant cervical arthritis and disc degeneration at C5/C6 and C4/C5. The doctor plans an MRI of the neck to pinpoint nerve compression. Tentatively, a left C7-T1 epidural will be performed. The patient will continue gabapentin (dosage unknown). Follow-up will assess relief. The patient’s neck pain has been less prominent recently, but hand symptoms persist.",
+  "summ_sents": [
+    "A patient, Donald Clark (born 03/04/1937), presents with chronic left arm pain, initially worsening at night",
+    "The pain began two weeks prior, initially severe around 2 AM, relieved by ice",
+    "He experienced recurring episodes over several nights before seeking medical attention",
+    "His previous doctor diagnosed a pinched nerve, likely cervical radicularopathy",
+    "The patient reports no neck or shoulder discomfort during daytime activities",
+    "However, he notes occasional arm pain the day after nighttime flare-ups",
+    "He also experiences mild weakness in his hand, particularly affecting gripping",
+    "He had previously been prescribed numbing medicine, a neck pill, and gabapentin",
+    "He is a VA patient with 1% disability from knee/leg issues",
+    "His neuropathy is confirmed",
+    "The doctor confirms the pain is likely due to cervical spine issues",
+    "The patient has significant cervical arthritis and disc degeneration at C5/C6 and C4/C5",
+    "The doctor plans an MRI of the neck to pinpoint nerve compression",
+    "Tentatively, a left C7-T1 epidural will be performed",
+    "The patient will continue gabapentin (dosage unknown)",
+    "Follow-up will assess relief",
+    "The patient’s neck pain has been less prominent recently, but hand symptoms persist",
+    ""
+  ]
+}

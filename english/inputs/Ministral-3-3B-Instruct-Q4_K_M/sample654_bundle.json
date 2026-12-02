@@ -1,0 +1,14 @@
+{
+  "summary": "Patient Eugene Walker, a 61-year-old male with a history of aortic valve replacement and ascending aortic aneurysm repair in 2013, presents for a routine follow-up. His current symptoms include fatigue after long bike rides (20–30 miles), reduced cycling performance, and a perceived decline in competitive ability with a friend. He also reports a small nodule on his right epididymis and pursed-lip breathing during exertion. No significant changes in symptoms since his last echocardiogram in 2019. Key lab findings include elevated alkaline phosphatase (156), elevated LDL (166), and normal TSH. He is fully vaccinated against COVID-19. Doctor’s plan includes an echocardiogram, stress test, pulmonary function test (PFT), urology referral for testicular nodule, and vaccination updates (MMR, shingles). Follow-up recommended in one year or sooner if needed.",
+  "summ_sents": [
+    "Patient Eugene Walker, a 61-year-old male with a history of aortic valve replacement and ascending aortic aneurysm repair in 2013, presents for a routine follow-up",
+    "His current symptoms include fatigue after long bike rides (20–30 miles), reduced cycling performance, and a perceived decline in competitive ability with a friend",
+    "He also reports a small nodule on his right epididymis and pursed-lip breathing during exertion",
+    "No significant changes in symptoms since his last echocardiogram in 2019",
+    "Key lab findings include elevated alkaline phosphatase (156), elevated LDL (166), and normal TSH",
+    "He is fully vaccinated against COVID-19",
+    "Doctor’s plan includes an echocardiogram, stress test, pulmonary function test (PFT), urology referral for testicular nodule, and vaccination updates (MMR, shingles)",
+    "Follow-up recommended in one year or sooner if needed",
+    ""
+  ]
+}

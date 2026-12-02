@@ -1,0 +1,14 @@
+{
+  "summary": "A patient (referred to as 'doctor' in the transcript) visits a healthcare provider (referred to as 'patient' in the transcript) due to abnormal lab work indicating a low immunoglobulin A (IgA) level, as flagged by their primary care physician (PCP). The patient is anxious but explains they have a history of frequent, lingering colds and were recently diagnosed with type 2 diabetes, for which they are taking metformin. The patient also mentions no family history of immune deficiencies or recent blood transfusions, though they traveled to Zambia recently. During the physical exam, the provider finds no abnormalities in vitals, heart, lungs, or abdomen. The provider confirms the IgA deficiency, explaining it is common and often asymptomatic but can sometimes lead to frequent respiratory or abdominal infections. The provider reassures the patient this is likely not a significant issue but orders additional blood work to check for other immunodeficiencies. The patient is advised to monitor for persistent infections or severe diarrhea and to inform any future blood transfusion providers about their IgA deficiency due to potential reactions. The visit concludes with the patient leaving to get follow-up lab work.",
+  "summ_sents": [
+    "A patient (referred to as 'doctor' in the transcript) visits a healthcare provider (referred to as 'patient' in the transcript) due to abnormal lab work indicating a low immunoglobulin A (IgA) level, as flagged by their primary care physician (PCP)",
+    "The patient is anxious but explains they have a history of frequent, lingering colds and were recently diagnosed with type 2 diabetes, for which they are taking metformin",
+    "The patient also mentions no family history of immune deficiencies or recent blood transfusions, though they traveled to Zambia recently",
+    "During the physical exam, the provider finds no abnormalities in vitals, heart, lungs, or abdomen",
+    "The provider confirms the IgA deficiency, explaining it is common and often asymptomatic but can sometimes lead to frequent respiratory or abdominal infections",
+    "The provider reassures the patient this is likely not a significant issue but orders additional blood work to check for other immunodeficiencies",
+    "The patient is advised to monitor for persistent infections or severe diarrhea and to inform any future blood transfusion providers about their IgA deficiency due to potential reactions",
+    "The visit concludes with the patient leaving to get follow-up lab work",
+    ""
+  ]
+}

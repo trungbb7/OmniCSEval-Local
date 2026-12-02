@@ -1,0 +1,12 @@
+{
+  "summary": "User requests assistance in finding a gastropub and is directed to Backstreet Bistro at 2 Sturton Street, City Centre. The assistant confirms the booking for a table on Monday at 13:00 for 7 people, providing the reference number **C1TJMPDH**. User inquires about the price range, and the assistant notes it is expensive. User asks for train tickets from Stansted Airport to Cambridge by 08:00 on Monday, and the assistant suggests train **TR9641** departing at 07:24 and arriving at 07:52. User books 7 tickets for the train, with a total fee of **70.7 GBP** (payable at the station) and reference number **3NM16RY8**. User confirms no further assistance is needed and ends the conversation.",
+  "summ_sents": [
+    "User requests assistance in finding a gastropub and is directed to Backstreet Bistro at 2 Sturton Street, City Centre",
+    "The assistant confirms the booking for a table on Monday at 13:00 for 7 people, providing the reference number **C1TJMPDH**",
+    "User inquires about the price range, and the assistant notes it is expensive",
+    "User asks for train tickets from Stansted Airport to Cambridge by 08:00 on Monday, and the assistant suggests train **TR9641** departing at 07:24 and arriving at 07:52",
+    "User books 7 tickets for the train, with a total fee of **70.7 GBP** (payable at the station) and reference number **3NM16RY8**",
+    "User confirms no further assistance is needed and ends the conversation",
+    ""
+  ]
+}

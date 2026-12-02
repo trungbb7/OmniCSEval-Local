@@ -1,0 +1,16 @@
+{
+  "summary": "The project team discusses the conceptual design for a new remote control with a focus on user interface, industrial design, and marketing aspects. The Industrial Designer presents the components design, including custom parts like the case and circuit board, and standard parts like buttons, wheels, and an infrared LED. They discuss material options (rubber, plastic, wood, titanium) and recommend against titanium due to weight and cost. The Marketing team introduces a trend towards a 'fancy look and feel' with a fruit and vegetable theme for fashion appeal. The User Interface team proposes a touch-based graphical interface system, questioning the necessity of a screen on the remote itself. They debate the feasibility of using the TV screen for the interface, considering the complexity and cost. The team explores the design of the remote, considering its shape, size, and tactile feel, including a spongy material for comfort. They discuss the possibility of interchangeable covers for the remote to change its appearance to different fruits or vegetables. The team also considers energy sources, with the Industrial Designer recommending batteries, while other options like solar power and dynamo are briefly discussed. The Project Manager assigns tasks: the Industrial Designer and User Interface team will work on the look and feel and user interface design, including prototyping with play-dough, while the Marketing team will focus on product evaluation. The meeting concludes with the Project Manager noting the early end of the session.",
+  "summ_sents": [
+    "The project team discusses the conceptual design for a new remote control with a focus on user interface, industrial design, and marketing aspects",
+    "The Industrial Designer presents the components design, including custom parts like the case and circuit board, and standard parts like buttons, wheels, and an infrared LED",
+    "They discuss material options (rubber, plastic, wood, titanium) and recommend against titanium due to weight and cost",
+    "The Marketing team introduces a trend towards a 'fancy look and feel' with a fruit and vegetable theme for fashion appeal",
+    "The User Interface team proposes a touch-based graphical interface system, questioning the necessity of a screen on the remote itself",
+    "They debate the feasibility of using the TV screen for the interface, considering the complexity and cost",
+    "The team explores the design of the remote, considering its shape, size, and tactile feel, including a spongy material for comfort",
+    "They discuss the possibility of interchangeable covers for the remote to change its appearance to different fruits or vegetables",
+    "The team also considers energy sources, with the Industrial Designer recommending batteries, while other options like solar power and dynamo are briefly discussed",
+    "The Project Manager assigns tasks: the Industrial Designer and User Interface team will work on the look and feel and user interface design, including prototyping with play-dough, while the Marketing team will focus on product evaluation",
+    "The meeting concludes with the Project Manager noting the early end of the session."
+  ]
+}

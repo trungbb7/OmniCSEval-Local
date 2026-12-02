@@ -1,0 +1,10 @@
+{
+  "summary": "A child (#Person1#) asks their father (#Person2#) where the Book Building is, recalling the conductor’s directions that it would be near the bus stop after alighting. The father realizes they got off at the wrong stop and apologizes profusely. The child suggests walking, but the father, exhausted, agrees to take a taxi instead, provided the child keeps their promise not to tell their mother. The father promises to let the child watch *Ultraman* that evening if the promise is kept.",
+  "summ_sents": [
+    "A child (#Person1#) asks their father (#Person2#) where the Book Building is, recalling the conductor’s directions that it would be near the bus stop after alighting",
+    "The father realizes they got off at the wrong stop and apologizes profusely",
+    "The child suggests walking, but the father, exhausted, agrees to take a taxi instead, provided the child keeps their promise not to tell their mother",
+    "The father promises to let the child watch *Ultraman* that evening if the promise is kept",
+    ""
+  ]
+}

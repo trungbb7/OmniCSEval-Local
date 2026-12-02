@@ -1,0 +1,15 @@
+{
+  "summary": "Dr. Elizabeth initiates the conversation by asking how she is, to which the patient responds she is doing okay. The doctor introduces Dax, a medical assistant, and provides a brief medical history overview of Elizabeth, a 66-year-old woman with depression and hypertension, noting it has been a year since their last in-person visit. Elizabeth shares that she is doing well, highlighting positive changes due to vaccination and being able to see her grandchildren and attend more events. The doctor inquires about her depression management strategies, to which Elizabeth mentions attending weekly therapy sessions, both virtually and in-person, and having a strong support system with her husband and nearby children. The doctor asks about her blood pressure management, and Elizabeth reports using the prescribed blood pressure cuff daily and taking her lisinopril as directed. The doctor proceeds with a physical exam, noting stable blood pressure, a persistent but stable heart murmur, clear lungs, and mild bilateral lower extremity edema. The EKG results are reported as normal. The doctor discusses Elizabeth’s assessment and plan: continuing her current depression management strategies without starting new medication, maintaining lisinopril for blood pressure, and scheduling a mammogram for her annual exam. Elizabeth asks if she can take all her medications at the same time, to which the doctor confirms she can set an alarm to take them together. The conversation concludes with the doctor finalizing the medical note.",
+  "summ_sents": [
+    "Dr. Elizabeth initiates the conversation by asking how she is, to which the patient responds she is doing okay",
+    "The doctor introduces Dax, a medical assistant, and provides a brief medical history overview of Elizabeth, a 66-year-old woman with depression and hypertension, noting it has been a year since their last in-person visit",
+    "Elizabeth shares that she is doing well, highlighting positive changes due to vaccination and being able to see her grandchildren and attend more events",
+    "The doctor inquires about her depression management strategies, to which Elizabeth mentions attending weekly therapy sessions, both virtually and in-person, and having a strong support system with her husband and nearby children",
+    "The doctor asks about her blood pressure management, and Elizabeth reports using the prescribed blood pressure cuff daily and taking her lisinopril as directed",
+    "The doctor proceeds with a physical exam, noting stable blood pressure, a persistent but stable heart murmur, clear lungs, and mild bilateral lower extremity edema",
+    "The EKG results are reported as normal",
+    "The doctor discusses Elizabeth’s assessment and plan: continuing her current depression management strategies without starting new medication, maintaining lisinopril for blood pressure, and scheduling a mammogram for her annual exam",
+    "Elizabeth asks if she can take all her medications at the same time, to which the doctor confirms she can set an alarm to take them together",
+    "The conversation concludes with the doctor finalizing the medical note."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@Masood) was initially instructed to disembark from the Virgin Trains 17:15 service from Manchester due to a major incident that caused the train to depart anyway. The agent (@145933) explained the train was held after departure due to the incident. The agent suggested alternative routes to King’s Cross via trains @242596 (Manchester to Leeds) and @120576 (Leeds to King’s Cross). When the customer clarified they were heading to Stoke-on-Trent instead, the agent provided options for trains @18:15 or @18:35 from Manchester. The customer humorously noted it was the fourth late train this week.",
+  "summ_sents": [
+    "A customer (@Masood) was initially instructed to disembark from the Virgin Trains 17:15 service from Manchester due to a major incident that caused the train to depart anyway",
+    "The agent (@145933) explained the train was held after departure due to the incident",
+    "The agent suggested alternative routes to King’s Cross via trains @242596 (Manchester to Leeds) and @120576 (Leeds to King’s Cross)",
+    "When the customer clarified they were heading to Stoke-on-Trent instead, the agent provided options for trains @18:15 or @18:35 from Manchester",
+    "The customer humorously noted it was the fourth late train this week",
+    ""
+  ]
+}

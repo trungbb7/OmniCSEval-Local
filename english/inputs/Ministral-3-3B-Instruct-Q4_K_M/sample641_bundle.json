@@ -1,0 +1,13 @@
+{
+  "summary": "A traveler is planning to depart from Cambridge to London Kings Cross on Thursday evening. They initially inquire about the train departing at 19:45 but find the available option is the TR0720 at 21:00. They book 4 tickets at £23.60 each. Upon request for 5 tickets, they are informed of the price and receive reference number D8JELRTU. They also book a reservation for 5 people at La Tasca, a restaurant at 14-16 Bridge Street, for 15:30 on the same day. The reservation reference number is XN08QJTD. The traveler confirms they are all set and thanks the assistant.",
+  "summ_sents": [
+    "A traveler is planning to depart from Cambridge to London Kings Cross on Thursday evening",
+    "They initially inquire about the train departing at 19:45 but find the available option is the TR0720 at 21:00",
+    "They book 4 tickets at £23.60 each",
+    "Upon request for 5 tickets, they are informed of the price and receive reference number D8JELRTU",
+    "They also book a reservation for 5 people at La Tasca, a restaurant at 14-16 Bridge Street, for 15:30 on the same day",
+    "The reservation reference number is XN08QJTD",
+    "The traveler confirms they are all set and thanks the assistant",
+    ""
+  ]
+}

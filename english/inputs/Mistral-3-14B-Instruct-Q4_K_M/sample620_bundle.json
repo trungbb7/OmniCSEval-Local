@@ -1,0 +1,12 @@
+{
+  "summary": "User requested train options from Kings Lynn to Cambridge on Monday after 18:45. Assistant suggested **Train TR1978** departing at **19:11** and arriving at **19:58**, which the user accepted. Assistant booked **4 tickets** for this train with reference **SGEZXO5V**. User then asked for a **5-night guesthouse stay** with **free parking** in Cambridge. Assistant recommended **The Allenbell**, confirming **free parking** and **internet**. User confirmed the booking for **5 nights**, and the reservation was made with reference **2U1NU0BI**.",
+  "summ_sents": [
+    "User requested train options from Kings Lynn to Cambridge on Monday after 18:45",
+    "Assistant suggested **Train TR1978** departing at **19:11** and arriving at **19:58**, which the user accepted",
+    "Assistant booked **4 tickets** for this train with reference **SGEZXO5V**",
+    "User then asked for a **5-night guesthouse stay** with **free parking** in Cambridge",
+    "Assistant recommended **The Allenbell**, confirming **free parking** and **internet**",
+    "User confirmed the booking for **5 nights**, and the reservation was made with reference **2U1NU0BI**",
+    ""
+  ]
+}

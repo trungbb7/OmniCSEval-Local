@@ -1,0 +1,25 @@
+{
+  "summary": "Barbara, a 39-year-old graphics designer, contacts Doctor Smith via Babylon for a confidential consultation regarding severe symptoms. She reports experiencing watery and loose diarrhoea for three days, with frequent bowel movements (at least four times today). She also has a high fever (feels 'boiling'), persistent nausea, and continuous vomiting, unable to retain any liquids, including water or tea. Barbara last vomited around two hours ago after attempting breakfast. She has been urinating normally, though she hasn’t noticed the urine color. She denies blood in stool or urine. Barbara’s bowel movements are normally regular, with no prior episodes of diarrhoea or constipation. Her symptoms started after her brother and others in her school showed similar symptoms. She lives with her brother and mother. Barbara has been using oral rehydration salts (ORS) three times a day for the past two days but hasn’t noticed any improvement. She experiences severe abdominal pain centered around her navel, which intensifies with the urge to use the toilet. She takes vitamin D daily and occasionally uses ibuprofen for menstrual cramps. Her last menstrual period was two weeks ago. She does not smoke but drinks alcohol occasionally. Barbara has had to work from home today due to her condition. Doctor Smith suspects infectious gastroenteritis, likely viral, but suggests a stool sample to rule out bacterial infection. The doctor advises Barbara to continue using ORS in small, frequent sips and consume simple foods like toast or biscuits. Barbara is booked an urgent appointment at the clinic to check hydration and send off the stool sample. She is instructed to seek emergency care if symptoms worsen.",
+  "summ_sents": [
+    "Barbara, a 39-year-old graphics designer, contacts Doctor Smith via Babylon for a confidential consultation regarding severe symptoms",
+    "She reports experiencing watery and loose diarrhoea for three days, with frequent bowel movements (at least four times today)",
+    "She also has a high fever (feels 'boiling'), persistent nausea, and continuous vomiting, unable to retain any liquids, including water or tea",
+    "Barbara last vomited around two hours ago after attempting breakfast",
+    "She has been urinating normally, though she hasn’t noticed the urine color",
+    "She denies blood in stool or urine",
+    "Barbara’s bowel movements are normally regular, with no prior episodes of diarrhoea or constipation",
+    "Her symptoms started after her brother and others in her school showed similar symptoms",
+    "She lives with her brother and mother",
+    "Barbara has been using oral rehydration salts (ORS) three times a day for the past two days but hasn’t noticed any improvement",
+    "She experiences severe abdominal pain centered around her navel, which intensifies with the urge to use the toilet",
+    "She takes vitamin D daily and occasionally uses ibuprofen for menstrual cramps",
+    "Her last menstrual period was two weeks ago",
+    "She does not smoke but drinks alcohol occasionally",
+    "Barbara has had to work from home today due to her condition",
+    "Doctor Smith suspects infectious gastroenteritis, likely viral, but suggests a stool sample to rule out bacterial infection",
+    "The doctor advises Barbara to continue using ORS in small, frequent sips and consume simple foods like toast or biscuits",
+    "Barbara is booked an urgent appointment at the clinic to check hydration and send off the stool sample",
+    "She is instructed to seek emergency care if symptoms worsen",
+    ""
+  ]
+}

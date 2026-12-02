@@ -1,0 +1,13 @@
+{
+  "summary": "A 31-year-old female patient, Michelle, presents with symptoms including fatigue, joint pain (particularly in her elbows), body aches, nausea, and a bull’s-eye rash (likely Lyme disease) following an insect bite from hiking in the woods. She reports no high fevers but mentions fluctuating blood sugar levels and stable blood pressure management on lisinopril. Her past medical history includes type 2 diabetes and hypertension. Lab findings show an elevated Lyme titer and normal other lab results. Doctor’s assessment: Diagnoses Lyme disease and prescribes doxycycline for 3 weeks. Orders follow-up in one week, an A1c to monitor diabetes, and a lipid panel to assess hypertension. Refills lisinopril and advises continued home blood pressure monitoring.",
+  "summ_sents": [
+    "A 31-year-old female patient, Michelle, presents with symptoms including fatigue, joint pain (particularly in her elbows), body aches, nausea, and a bull’s-eye rash (likely Lyme disease) following an insect bite from hiking in the woods",
+    "She reports no high fevers but mentions fluctuating blood sugar levels and stable blood pressure management on lisinopril",
+    "Her past medical history includes type 2 diabetes and hypertension",
+    "Lab findings show an elevated Lyme titer and normal other lab results",
+    "Doctor’s assessment: Diagnoses Lyme disease and prescribes doxycycline for 3 weeks",
+    "Orders follow-up in one week, an A1c to monitor diabetes, and a lipid panel to assess hypertension",
+    "Refills lisinopril and advises continued home blood pressure monitoring",
+    ""
+  ]
+}

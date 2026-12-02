@@ -1,0 +1,14 @@
+{
+  "summary": "User inquires about a Monday train to Cambridge to explore local restaurants. Assistant confirms multiple options and asks for departure location and time preference. User specifies arrival by 12:15 PM on Monday. Assistant suggests a 7:17 AM departure from London King’s Cross for 5 people. Booking is confirmed for **118 GBP** (payable at the station) with reference **SUKSS2J6**. User then asks about **Golden House**, a Chinese restaurant in Cambridge. Assistant provides details: location (**12 Lensfield Road, City Centre**), phone number (**01842771**), and price range (**cheap**). User confirms no further needs and ends the conversation.",
+  "summ_sents": [
+    "User inquires about a Monday train to Cambridge to explore local restaurants",
+    "Assistant confirms multiple options and asks for departure location and time preference",
+    "User specifies arrival by 12:15 PM on Monday",
+    "Assistant suggests a 7:17 AM departure from London King’s Cross for 5 people",
+    "Booking is confirmed for **118 GBP** (payable at the station) with reference **SUKSS2J6**",
+    "User then asks about **Golden House**, a Chinese restaurant in Cambridge",
+    "Assistant provides details: location (**12 Lensfield Road, City Centre**), phone number (**01842771**), and price range (**cheap**)",
+    "User confirms no further needs and ends the conversation",
+    ""
+  ]
+}

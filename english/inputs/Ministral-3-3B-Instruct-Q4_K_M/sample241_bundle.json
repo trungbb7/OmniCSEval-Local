@@ -1,0 +1,13 @@
+{
+  "summary": "Benny and Cory initially struggle to understand how ProtonMail works. Darcy explains that it uses end-to-end encryption. sending emails involves creating two RSA keys: one stays on the sender’s device, and the other is securely sent to the recipient. ensuring no third party—including internet providers, service providers, hackers, or governments—can decrypt the messages. Cory finds the concept confusing at first but appreciates the demonstration. Benny and Cory both realize the security benefits, especially for sensitive content like private photos. Darcy emphasizes that privacy is enhanced significantly with this encryption method.",
+  "summ_sents": [
+    "Benny and Cory initially struggle to understand how ProtonMail works",
+    "Darcy explains that it uses end-to-end encryption",
+    "sending emails involves creating two RSA keys: one stays on the sender’s device, and the other is securely sent to the recipient",
+    "ensuring no third party—including internet providers, service providers, hackers, or governments—can decrypt the messages",
+    "Cory finds the concept confusing at first but appreciates the demonstration",
+    "Benny and Cory both realize the security benefits, especially for sensitive content like private photos",
+    "Darcy emphasizes that privacy is enhanced significantly with this encryption method",
+    ""
+  ]
+}

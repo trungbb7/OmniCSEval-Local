@@ -1,0 +1,14 @@
+{
+  "summary": "A customer, Rob, complains about Marks & Spencer at Marylebone closing **before** the station closes, resulting in **22 potential customers being turned away in just 8 minutes**. This inconsistency negatively impacts customer satisfaction. The store officially opens at **7 AM (Mon–Fri)** and **8 AM (Sat & Sun)**. and closes at **11 PM**. Despite staff efforts to extend opening hours, the experience remains inconsistent. Rob highlights that **eight hours is excessive** for cleaning and restocking, suggesting a need for more flexible operational hours. He also notes that train schedules extend later on **Friday and Saturday evenings**, implying a potential mismatch with store closing times. The agent assures Rob that his feedback will be passed to store management for review.",
+  "summ_sents": [
+    "A customer, Rob, complains about Marks & Spencer at Marylebone closing **before** the station closes, resulting in **22 potential customers being turned away in just 8 minutes**",
+    "This inconsistency negatively impacts customer satisfaction",
+    "The store officially opens at **7 AM (Mon–Fri)** and **8 AM (Sat & Sun)**",
+    "and closes at **11 PM**",
+    "Despite staff efforts to extend opening hours, the experience remains inconsistent",
+    "Rob highlights that **eight hours is excessive** for cleaning and restocking, suggesting a need for more flexible operational hours",
+    "He also notes that train schedules extend later on **Friday and Saturday evenings**, implying a potential mismatch with store closing times",
+    "The agent assures Rob that his feedback will be passed to store management for review",
+    ""
+  ]
+}

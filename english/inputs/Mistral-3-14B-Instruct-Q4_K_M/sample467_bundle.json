@@ -1,0 +1,14 @@
+{
+  "summary": "User requests help finding a 4-star guesthouse in the east area without internet. Assistant suggests 6 options but asks for a price range. User clarifies no preference for price but requests free Wi-Fi. Assistant provides 2 options (A and B Guesthouse) at 124 Tenison Lane, postcode **cb12dp**, with a moderate price range. User also asks for a train to Stevenage on Tuesday. Assistant confirms departure from Cambridge and suggests a 10:45 AM train. Assistant books 7 tickets on **Train TR6009** departing Cambridge at **13:21** for **89.6 GBP**, with reference number **2SCUVBST**. User confirms and thanks the assistant.",
+  "summ_sents": [
+    "User requests help finding a 4-star guesthouse in the east area without internet",
+    "Assistant suggests 6 options but asks for a price range",
+    "User clarifies no preference for price but requests free Wi-Fi",
+    "Assistant provides 2 options (A and B Guesthouse) at 124 Tenison Lane, postcode **cb12dp**, with a moderate price range",
+    "User also asks for a train to Stevenage on Tuesday",
+    "Assistant confirms departure from Cambridge and suggests a 10:45 AM train",
+    "Assistant books 7 tickets on **Train TR6009** departing Cambridge at **13:21** for **89.6 GBP**, with reference number **2SCUVBST**",
+    "User confirms and thanks the assistant",
+    ""
+  ]
+}

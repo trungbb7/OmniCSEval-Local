@@ -1,0 +1,20 @@
+{
+  "summary": "The patient, Christine, a 63-year-old female with a history of high blood pressure, past depression, and a carpal tunnel release two years ago, reports generally good health. She mentions managing depression effectively with medication and weekly therapy. Her sleep has been consistent with eight hours of sleep per night. Christine reports fluctuating blood pressure readings—sometimes high, sometimes low—despite taking her medication. Her diet has been inconsistent due to stress and time constraints, with reliance on frozen meals. She experiences occasional headaches attributed to prolonged computer use. Her carpal tunnel release on her right wrist has been well, with no numbness or tingling. During the physical exam, Christine’s vitals and neurological assessment are normal. The doctor notes elevated blood pressure in the office today. Lab results show normal values. The doctor increases Christine’s lisinopril to 10 mg daily. She is advised to monitor her blood pressure and return in a month. No changes are recommended for her depression or carpal tunnel management. Christine is discharged with the updated medication plan.",
+  "summ_sents": [
+    "The patient, Christine, a 63-year-old female with a history of high blood pressure, past depression, and a carpal tunnel release two years ago, reports generally good health",
+    "She mentions managing depression effectively with medication and weekly therapy",
+    "Her sleep has been consistent with eight hours of sleep per night",
+    "Christine reports fluctuating blood pressure readings—sometimes high, sometimes low—despite taking her medication",
+    "Her diet has been inconsistent due to stress and time constraints, with reliance on frozen meals",
+    "She experiences occasional headaches attributed to prolonged computer use",
+    "Her carpal tunnel release on her right wrist has been well, with no numbness or tingling",
+    "During the physical exam, Christine’s vitals and neurological assessment are normal",
+    "The doctor notes elevated blood pressure in the office today",
+    "Lab results show normal values",
+    "The doctor increases Christine’s lisinopril to 10 mg daily",
+    "She is advised to monitor her blood pressure and return in a month",
+    "No changes are recommended for her depression or carpal tunnel management",
+    "Christine is discharged with the updated medication plan",
+    ""
+  ]
+}

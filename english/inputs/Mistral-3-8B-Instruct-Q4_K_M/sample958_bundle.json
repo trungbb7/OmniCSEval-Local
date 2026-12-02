@@ -1,0 +1,28 @@
+{
+  "summary": "CNN Newsroom highlights several key stories from the broadcast. Top Story: Potential Terror Attack Threatens Global Embassies. Nearly two dozen U.S. embassies and consulates are preparing to close their doors amid fears of a terror attack, with a former U.S. ambassador calling this move unprecedented. The State Department issued a worldwide travel alert for Americans abroad, citing growing intelligence that al Qaeda may be planning an attack in the Middle East or North Africa. The closures, starting Sunday, include 22 U.S. posts and involve British and German embassies in Yemen, with French embassies also closing. Officials are particularly concerned about the U.S. embassy in Yemen, where al Qaeda in Yemen could be in the final stages of planning an attack. The threat is described as ambiguous, potentially targeting other U.S. or Western targets across the region. The White House is not commenting on specific intelligence but states the President is being regularly updated and has directed his team to protect Americans. Domestic travel remains unaffected, with no changes at Atlanta’s Hartsfield-Jackson Airport, the busiest in the world. Passengers are advised to register their travel plans with the U.S. embassy or the Smart Traveler Enrollment Program for alerts. Cleveland Abduction Survivor Returns Home. Michelle Knight, one of the Cleveland women abducted by Ariel Castro for over a decade, returned to the home where she was held prisoner. Neighbors praised her strength and resilience, with one neighbor saying she was inspired by Knight’s attitude. Castro’s house is set to be demolished as part of his plea deal. Food Safety Alert: Cyclospora Outbreak Linked to Bagged Lettuce. The FDA confirms that bagged lettuce from a Mexican processor caused illnesses in over 400 people across 16 states. The implicated lettuce was supplied to Olive Garden and Red Lobster restaurants in Iowa and Nebraska. Taylor Farms of Mexico is under investigation, with tests for Cyclospora coming back negative. Darden Restaurants Group, which owns Olive Garden and Red Lobster, stated that the product is no longer in the food supply and it is safe to eat in their restaurants. Kansas Sinkhole Grows. A massive sinkhole, 200 feet across and 90 feet deep, has opened up in western Kansas and is still expanding. Fortunately, no homes are nearby, and such sinkholes are relatively common in that region.",
+  "summ_sents": [
+    "CNN Newsroom highlights several key stories from the broadcast",
+    "Top Story: Potential Terror Attack Threatens Global Embassies",
+    "Nearly two dozen U.S. embassies and consulates are preparing to close their doors amid fears of a terror attack, with a former U.S. ambassador calling this move unprecedented",
+    "The State Department issued a worldwide travel alert for Americans abroad, citing growing intelligence that al Qaeda may be planning an attack in the Middle East or North Africa",
+    "The closures, starting Sunday, include 22 U.S. posts and involve British and German embassies in Yemen, with French embassies also closing",
+    "Officials are particularly concerned about the U.S. embassy in Yemen, where al Qaeda in Yemen could be in the final stages of planning an attack",
+    "The threat is described as ambiguous, potentially targeting other U.S. or Western targets across the region",
+    "The White House is not commenting on specific intelligence but states the President is being regularly updated and has directed his team to protect Americans",
+    "Domestic travel remains unaffected, with no changes at Atlanta’s Hartsfield-Jackson Airport, the busiest in the world",
+    "Passengers are advised to register their travel plans with the U.S. embassy or the Smart Traveler Enrollment Program for alerts",
+    "Cleveland Abduction Survivor Returns Home",
+    "Michelle Knight, one of the Cleveland women abducted by Ariel Castro for over a decade, returned to the home where she was held prisoner",
+    "Neighbors praised her strength and resilience, with one neighbor saying she was inspired by Knight’s attitude",
+    "Castro’s house is set to be demolished as part of his plea deal",
+    "Food Safety Alert: Cyclospora Outbreak Linked to Bagged Lettuce",
+    "The FDA confirms that bagged lettuce from a Mexican processor caused illnesses in over 400 people across 16 states",
+    "The implicated lettuce was supplied to Olive Garden and Red Lobster restaurants in Iowa and Nebraska",
+    "Taylor Farms of Mexico is under investigation, with tests for Cyclospora coming back negative",
+    "Darden Restaurants Group, which owns Olive Garden and Red Lobster, stated that the product is no longer in the food supply and it is safe to eat in their restaurants",
+    "Kansas Sinkhole Grows",
+    "A massive sinkhole, 200 feet across and 90 feet deep, has opened up in western Kansas and is still expanding",
+    "Fortunately, no homes are nearby, and such sinkholes are relatively common in that region",
+    ""
+  ]
+}

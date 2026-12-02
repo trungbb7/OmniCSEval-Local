@@ -1,0 +1,15 @@
+{
+  "summary": "A patient named Mary Richards, a 40-year-old jockey, contacts the doctor via video consultation to discuss her recent symptoms. She reports experiencing reduced hearing and numbness on her left side, including around her left ear and jawline, for about three weeks. She also mentions occasional ringing in her left ear and occasional dizziness, which has impacted her work. No other symptoms like fever, discharge, pain, itchiness, weakness, swallowing difficulties, speech issues, or vision problems are reported. She has a history of nasal polyps and a past diagnosis of labyrinthitis. She occasionally uses Rennies and a prescribed nasal spray. Her brother has Neurofibromatosis, but no other family history of similar conditions is noted. The doctor reassures her that her symptoms do not seem life-threatening but advises a face-to-face examination to rule out conditions like Bell’s Palsy. The doctor arranges a clinic appointment in Central London and instructs her to contact the support team to book a convenient time.",
+  "summ_sents": [
+    "A patient named Mary Richards, a 40-year-old jockey, contacts the doctor via video consultation to discuss her recent symptoms",
+    "She reports experiencing reduced hearing and numbness on her left side, including around her left ear and jawline, for about three weeks",
+    "She also mentions occasional ringing in her left ear and occasional dizziness, which has impacted her work",
+    "No other symptoms like fever, discharge, pain, itchiness, weakness, swallowing difficulties, speech issues, or vision problems are reported",
+    "She has a history of nasal polyps and a past diagnosis of labyrinthitis",
+    "She occasionally uses Rennies and a prescribed nasal spray",
+    "Her brother has Neurofibromatosis, but no other family history of similar conditions is noted",
+    "The doctor reassures her that her symptoms do not seem life-threatening but advises a face-to-face examination to rule out conditions like Bell’s Palsy",
+    "The doctor arranges a clinic appointment in Central London and instructs her to contact the support team to book a convenient time",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "#Person2# expresses concern about their car making strange noises, particularly when slowing down, suggesting potential damage in the wheels. #Person1# initially assumes it’s a brake issue. #Person2# hopes for an afternoon repair but learns parts must be ordered. #Person1# advises against driving the car due to safety risks. #Person2# decides to check the bus schedule instead of returning the car early. #Person1# reiterates the need for caution, emphasizing the importance of waiting for repairs to ensure safety.",
+  "summ_sents": [
+    "#Person2# expresses concern about their car making strange noises, particularly when slowing down, suggesting potential damage in the wheels",
+    "#Person1# initially assumes it’s a brake issue",
+    "#Person2# hopes for an afternoon repair but learns parts must be ordered",
+    "#Person1# advises against driving the car due to safety risks",
+    "#Person2# decides to check the bus schedule instead of returning the car early",
+    "#Person1# reiterates the need for caution, emphasizing the importance of waiting for repairs to ensure safety",
+    ""
+  ]
+}

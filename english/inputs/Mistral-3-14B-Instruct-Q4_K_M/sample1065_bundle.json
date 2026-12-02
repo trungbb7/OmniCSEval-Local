@@ -1,0 +1,15 @@
+{
+  "summary": "Dennis visits the doctor for heel and calf pain that occurs after workouts and upon waking up, especially on his right leg. The pain feels tight and tearing, easing slightly after walking but returning after prolonged sitting. Dennis trains aggressively for a triathlon, running 10 km daily, biking for 45-60 minutes, and swimming for 30-60 minutes, five days a week, with no stretching routine. The doctor examines Dennis and diagnoses him with **Achilles tendinitis** due to overuse. To address this, the doctor advises Dennis to **stop training for 1-2 weeks** and take **ibuprofen (3 tablets every 6 hours)** to reduce inflammation. Physical therapy is recommended to learn proper stretching and strengthening techniques. The doctor plans to see Dennis again in **7-10 days** after his first PT session to monitor progress. If pain persists, further treatment options may be explored. The doctor also briefly chats about sports, mentioning Pittsburgh Penguins’ recent win and Dennis’s past in Detroit’s hockey scene.",
+  "summ_sents": [
+    "Dennis visits the doctor for heel and calf pain that occurs after workouts and upon waking up, especially on his right leg",
+    "The pain feels tight and tearing, easing slightly after walking but returning after prolonged sitting",
+    "Dennis trains aggressively for a triathlon, running 10 km daily, biking for 45-60 minutes, and swimming for 30-60 minutes, five days a week, with no stretching routine",
+    "The doctor examines Dennis and diagnoses him with **Achilles tendinitis** due to overuse",
+    "To address this, the doctor advises Dennis to **stop training for 1-2 weeks** and take **ibuprofen (3 tablets every 6 hours)** to reduce inflammation",
+    "Physical therapy is recommended to learn proper stretching and strengthening techniques",
+    "The doctor plans to see Dennis again in **7-10 days** after his first PT session to monitor progress",
+    "If pain persists, further treatment options may be explored",
+    "The doctor also briefly chats about sports, mentioning Pittsburgh Penguins’ recent win and Dennis’s past in Detroit’s hockey scene",
+    ""
+  ]
+}

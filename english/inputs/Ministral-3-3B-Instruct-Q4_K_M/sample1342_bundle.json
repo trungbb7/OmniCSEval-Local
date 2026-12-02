@@ -1,0 +1,14 @@
+{
+  "summary": "A customer contacted Xbox Support regarding their Xbox not being recognized as their home console. The agent directed them to a troubleshooting guide for home Xbox setups. The customer reported encountering an error message ('Something went wrong when we tried to save your changes') after attempting to make their console home. The agent suggested re-adding the account via specific steps from provided links. Despite these steps, the issue persisted. The customer suspected their account already had a home Xbox. To resolve this, the agent advised the customer to reach out to Xbox Support’s chat team for a deeper account review. The customer was directed to the chat link for further assistance.",
+  "summ_sents": [
+    "A customer contacted Xbox Support regarding their Xbox not being recognized as their home console",
+    "The agent directed them to a troubleshooting guide for home Xbox setups",
+    "The customer reported encountering an error message ('Something went wrong when we tried to save your changes') after attempting to make their console home",
+    "The agent suggested re-adding the account via specific steps from provided links",
+    "Despite these steps, the issue persisted",
+    "The customer suspected their account already had a home Xbox",
+    "To resolve this, the agent advised the customer to reach out to Xbox Support’s chat team for a deeper account review",
+    "The customer was directed to the chat link for further assistance",
+    ""
+  ]
+}

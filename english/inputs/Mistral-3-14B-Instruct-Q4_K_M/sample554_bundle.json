@@ -1,0 +1,13 @@
+{
+  "summary": "A patient discusses their family medical history with a doctor. The patient shares that they have lost both parents. They mention their two brothers, aged sixty-eight and seventy-seven, are doing well. The patient clarifies they are the middle child. They reveal they had twins who died at birth. The patient has two sons, aged fifty-four and fifty-seven, who are also doing well. The patient notes a family history of diabetes and heart attacks.",
+  "summ_sents": [
+    "A patient discusses their family medical history with a doctor",
+    "The patient shares that they have lost both parents",
+    "They mention their two brothers, aged sixty-eight and seventy-seven, are doing well",
+    "The patient clarifies they are the middle child",
+    "They reveal they had twins who died at birth",
+    "The patient has two sons, aged fifty-four and fifty-seven, who are also doing well",
+    "The patient notes a family history of diabetes and heart attacks",
+    ""
+  ]
+}

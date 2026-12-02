@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# and #Person2# are discussing why Bill is late for a meeting starting at 9 am. The ambassador is already present. #Person2# initially assumes traffic is causing the delay, noting Bill commutes from the suburbs. #Person1# points out Bill takes the train, suggesting oversleeping as the likely cause. #Person2# confirms Bill’s extensive commute (over 2 hours) involving multiple train transfers. #Person1# questions why Bill doesn’t drive, highlighting parking challenges and suburban traffic difficulties.",
+  "summ_sents": [
+    "#Person1# and #Person2# are discussing why Bill is late for a meeting starting at 9 am",
+    "The ambassador is already present",
+    "#Person2# initially assumes traffic is causing the delay, noting Bill commutes from the suburbs",
+    "#Person1# points out Bill takes the train, suggesting oversleeping as the likely cause",
+    "#Person2# confirms Bill’s extensive commute (over 2 hours) involving multiple train transfers",
+    "#Person1# questions why Bill doesn’t drive, highlighting parking challenges and suburban traffic difficulties",
+    ""
+  ]
+}

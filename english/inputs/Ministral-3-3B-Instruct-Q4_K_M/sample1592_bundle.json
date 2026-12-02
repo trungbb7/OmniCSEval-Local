@@ -1,0 +1,15 @@
+{
+  "summary": "Mr. Nelson, a 75-year-old patient with rheumatoid arthritis, reports persistent knee pain and swelling in his right knee, which has worsened since his last visit two months ago. The knee injection provided temporary relief for a few weeks but did not fully resolve symptoms. His pain level fluctuates between 3 (current) and 6 (typical), with swelling now affecting the entire leg. He experiences stiffness upon standing, requiring a cane initially, and has tried compression socks with limited success. He is currently on Xeljanz (11 mg/day) and Celebrex (200 mg/day). The doctor notes diminished range of motion, pitting edema, and inflammation in the knee and ankle. They plan to perform an X-ray and physical therapy, considering surgery if needed. The doctor advises reducing salt intake, elevating legs, and monitoring CMP levels for Xeljanz. A steroid injection (triamcinolone 80 mg + lidocaine) is administered, with post-procedure instructions provided.",
+  "summ_sents": [
+    "Mr. Nelson, a 75-year-old patient with rheumatoid arthritis, reports persistent knee pain and swelling in his right knee, which has worsened since his last visit two months ago",
+    "The knee injection provided temporary relief for a few weeks but did not fully resolve symptoms",
+    "His pain level fluctuates between 3 (current) and 6 (typical), with swelling now affecting the entire leg",
+    "He experiences stiffness upon standing, requiring a cane initially, and has tried compression socks with limited success",
+    "He is currently on Xeljanz (11 mg/day) and Celebrex (200 mg/day)",
+    "The doctor notes diminished range of motion, pitting edema, and inflammation in the knee and ankle",
+    "They plan to perform an X-ray and physical therapy, considering surgery if needed",
+    "The doctor advises reducing salt intake, elevating legs, and monitoring CMP levels for Xeljanz",
+    "A steroid injection (triamcinolone 80 mg + lidocaine) is administered, with post-procedure instructions provided",
+    ""
+  ]
+}

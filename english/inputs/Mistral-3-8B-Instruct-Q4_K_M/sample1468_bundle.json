@@ -1,0 +1,10 @@
+{
+  "summary": "A person (#Person1#) is pulled over by an officer (#Person2#) on Christmas Eve for driving while having consumed eggnog, claiming to be Santa Claus and that the items in the back of his sleigh are handmade Christmas gifts from his North Pole workshop. The officer, skeptical and unimpressed, demands an invoice and proceeds to arrest him for impersonating an officer and other unspecified charges. #Person1# protests, insisting he has important deliveries to make and calls out to his reindeer for help. The officer reads him his rights in a playful yet firm manner.",
+  "summ_sents": [
+    "A person (#Person1#) is pulled over by an officer (#Person2#) on Christmas Eve for driving while having consumed eggnog, claiming to be Santa Claus and that the items in the back of his sleigh are handmade Christmas gifts from his North Pole workshop",
+    "The officer, skeptical and unimpressed, demands an invoice and proceeds to arrest him for impersonating an officer and other unspecified charges",
+    "#Person1# protests, insisting he has important deliveries to make and calls out to his reindeer for help",
+    "The officer reads him his rights in a playful yet firm manner",
+    ""
+  ]
+}

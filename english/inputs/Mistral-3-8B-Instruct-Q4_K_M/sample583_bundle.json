@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor discusses Kyle’s low back pain with the patient, which started after lifting a box of books improperly two weeks ago. The pain is described as achy and sharp, initially localized to the lower back but now radiating down the left leg. The patient reports no numbness, tingling, weakness, or bladder/bowel control issues. The patient has a history of playing soccer and has a sedentary job. The doctor performs a physical exam, noting tenderness at the L4-L5 disk space and a positive straight leg test. An MRI reveals a herniated disk at L4-L5 with nerve impingement (radiculopathy). The doctor recommends an in-office lumbar steroid injection with an NSAID under fluoroscopy to reduce inflammation. The patient asks if the procedure can be done immediately, and the doctor confirms availability. The doctor also explains potential risks and provides paperwork for further details. The patient has no further questions at this time.",
+  "summ_sents": [
+    "The doctor discusses Kyle’s low back pain with the patient, which started after lifting a box of books improperly two weeks ago",
+    "The pain is described as achy and sharp, initially localized to the lower back but now radiating down the left leg",
+    "The patient reports no numbness, tingling, weakness, or bladder/bowel control issues",
+    "The patient has a history of playing soccer and has a sedentary job",
+    "The doctor performs a physical exam, noting tenderness at the L4-L5 disk space and a positive straight leg test",
+    "An MRI reveals a herniated disk at L4-L5 with nerve impingement (radiculopathy)",
+    "The doctor recommends an in-office lumbar steroid injection with an NSAID under fluoroscopy to reduce inflammation",
+    "The patient asks if the procedure can be done immediately, and the doctor confirms availability",
+    "The doctor also explains potential risks and provides paperwork for further details",
+    "The patient has no further questions at this time",
+    ""
+  ]
+}

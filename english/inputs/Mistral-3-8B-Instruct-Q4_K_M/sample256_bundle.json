@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about a theater recommendation, and the assistant suggests the **ADC Theatre** in Cambridge’s center, providing its address (**Park Street, CB5 8AS**) and phone number (**01223 300085**). User then requests train tickets from Cambridge to Peterborough, arriving by 19:00. Assistant confirms a train leaving Cambridge at **05:06**, arriving in Peterborough at **05:56**, priced at **£16.50 per ticket**. User books tickets for **7 people**, totaling **£115.50** payable at the station, with reference number **U0JGF786. User thanks and ends the conversation.",
+  "summ_sents": [
+    "User inquires about a theater recommendation, and the assistant suggests the **ADC Theatre** in Cambridge’s center, providing its address (**Park Street, CB5 8AS**) and phone number (**01223 300085**)",
+    "User then requests train tickets from Cambridge to Peterborough, arriving by 19:00",
+    "Assistant confirms a train leaving Cambridge at **05:06**, arriving in Peterborough at **05:56**, priced at **£16.50 per ticket**",
+    "User books tickets for **7 people**, totaling **£115.50** payable at the station, with reference number **U0JGF786",
+    "User thanks and ends the conversation",
+    ""
+  ]
+}

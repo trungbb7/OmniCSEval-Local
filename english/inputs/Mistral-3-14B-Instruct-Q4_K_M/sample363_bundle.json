@@ -1,0 +1,10 @@
+{
+  "summary": "Customer reports Siri randomly activating and music (Apple Music & Spotify) stopping unexpectedly when using Apple headphones. Agent asks if issue persists without headphones, and customer confirms it only happens with headphones connected. Agent suggests restarting the iPhone, but customer confirms the problem remains. Agent then asks if the issue occurs with a different pair of headphones and requests the customer to DM their response.",
+  "summ_sents": [
+    "Customer reports Siri randomly activating and music (Apple Music & Spotify) stopping unexpectedly when using Apple headphones",
+    "Agent asks if issue persists without headphones, and customer confirms it only happens with headphones connected",
+    "Agent suggests restarting the iPhone, but customer confirms the problem remains",
+    "Agent then asks if the issue occurs with a different pair of headphones and requests the customer to DM their response",
+    ""
+  ]
+}

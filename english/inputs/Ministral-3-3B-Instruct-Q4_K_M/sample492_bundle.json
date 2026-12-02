@@ -1,0 +1,13 @@
+{
+  "summary": "A frustrated customer expressed extreme dissatisfaction with Southwest Airlines' handling of a security-related issue at Orlando International Airport (MCO). The customer was stranded on an inbound flight for over an hour and a half after the terminal was supposedly reopened. Despite multiple clarifications, Southwest agents provided conflicting information about the terminal's status. The customer insisted the terminal was open and demanded to be released, accusing Southwest of operational failures. Southwest agents repeatedly denied the terminal's openness and directed the customer to another agent (@126260) for updates. The customer accused Southwest of billing them for unnecessary delays. Southwest apologized and promised to resolve the issue promptly.",
+  "summ_sents": [
+    "A frustrated customer expressed extreme dissatisfaction with Southwest Airlines' handling of a security-related issue at Orlando International Airport (MCO)",
+    "The customer was stranded on an inbound flight for over an hour and a half after the terminal was supposedly reopened",
+    "Despite multiple clarifications, Southwest agents provided conflicting information about the terminal's status",
+    "The customer insisted the terminal was open and demanded to be released, accusing Southwest of operational failures",
+    "Southwest agents repeatedly denied the terminal's openness and directed the customer to another agent (@126260) for updates",
+    "The customer accused Southwest of billing them for unnecessary delays",
+    "Southwest apologized and promised to resolve the issue promptly",
+    ""
+  ]
+}

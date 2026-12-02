@@ -1,0 +1,16 @@
+{
+  "summary": "The patient, George, reports persistent numbness and tingling in his right hand and wrist, primarily affecting all fingers but more noticeably the thumb and pointer finger, sometimes extending to the little finger. He also experiences occasional weakness and drops items due to reduced sensation. The symptoms began gradually and worsen at night. His work involves heavy landscaping and yard work, including repetitive motions like raking and digging. He occasionally drinks beer on weekends. No prior diagnosis of rheumatoid arthritis has been confirmed. During the physical exam, George shows bilateral Tinel’s sign (tingling upon tapping the wrist) and reduced grip strength on his left hand. The doctor suspects bilateral carpal tunnel syndrome due to repetitive movements and recommends activity modification. George is advised to delegate tasks, wear a wrist splint, take ibuprofen, and return in two weeks. The doctor also inquires about landscaping services for a backyard redesign project.",
+  "summ_sents": [
+    "The patient, George, reports persistent numbness and tingling in his right hand and wrist, primarily affecting all fingers but more noticeably the thumb and pointer finger, sometimes extending to the little finger",
+    "He also experiences occasional weakness and drops items due to reduced sensation",
+    "The symptoms began gradually and worsen at night",
+    "His work involves heavy landscaping and yard work, including repetitive motions like raking and digging",
+    "He occasionally drinks beer on weekends",
+    "No prior diagnosis of rheumatoid arthritis has been confirmed",
+    "During the physical exam, George shows bilateral Tinel’s sign (tingling upon tapping the wrist) and reduced grip strength on his left hand",
+    "The doctor suspects bilateral carpal tunnel syndrome due to repetitive movements and recommends activity modification",
+    "George is advised to delegate tasks, wear a wrist splint, take ibuprofen, and return in two weeks",
+    "The doctor also inquires about landscaping services for a backyard redesign project",
+    ""
+  ]
+}

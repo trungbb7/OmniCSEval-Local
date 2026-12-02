@@ -1,0 +1,15 @@
+{
+  "summary": "A customer reaches out to **@AskPlayStation** regarding issues with their PS3, specifically with downloading and playing Digital Library (DL) games and PS1 games. The agent initially suggests power cycling network devices and checking for maintenance on the PS Store. The customer follows these steps but still faces issues, so the agent advises deactivating and reactivating the PS3 system. The customer then reports that the PS Store is inaccessible despite these steps, and they can’t play PS1 games on their system. The agent directs the customer to a link for PS1/PS2 games on PS3, but the customer clarifies they have the games downloaded and need help with licensing issues. The agent instructs the customer to delete and reinstall the PS Store, which resolves the issue temporarily. Later, the customer reports that **Legacy of Kain: Soul Reaver** requires a license update and is stuck in the PS Store. The agent suggests following them for further assistance via Direct Message (DM). The conversation concludes with the agent asking the customer to check their DMs for additional instructions.",
+  "summ_sents": [
+    "A customer reaches out to **@AskPlayStation** regarding issues with their PS3, specifically with downloading and playing Digital Library (DL) games and PS1 games",
+    "The agent initially suggests power cycling network devices and checking for maintenance on the PS Store",
+    "The customer follows these steps but still faces issues, so the agent advises deactivating and reactivating the PS3 system",
+    "The customer then reports that the PS Store is inaccessible despite these steps, and they can’t play PS1 games on their system",
+    "The agent directs the customer to a link for PS1/PS2 games on PS3, but the customer clarifies they have the games downloaded and need help with licensing issues",
+    "The agent instructs the customer to delete and reinstall the PS Store, which resolves the issue temporarily",
+    "Later, the customer reports that **Legacy of Kain: Soul Reaver** requires a license update and is stuck in the PS Store",
+    "The agent suggests following them for further assistance via Direct Message (DM)",
+    "The conversation concludes with the agent asking the customer to check their DMs for additional instructions",
+    ""
+  ]
+}

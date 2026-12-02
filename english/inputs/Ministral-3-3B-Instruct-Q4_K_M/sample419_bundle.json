@@ -1,0 +1,20 @@
+{
+  "summary": "Jeremy reports a lower back injury sustained four months ago while moving boxes during his son’s dorm move-out. He initially tried physical therapy at the gym but found it ineffective. His symptoms initially included transient lower back pain, right foot tingling (which resolved), and occasional sharp pain upon turning or rolling over. He experienced no numbness/tingling in his feet since the initial injury. He noted mild weakness when lifting heavy objects but otherwise felt normal. He took Tylenol and ibuprofen for pain relief, with ibuprofen providing slightly better but shorter relief. He had no stomach upset from ibuprofen. He visited urgent care and was referred for an MRI but declined due to insurance concerns. He had no bladder/bowel issues or other symptoms. His past medical history includes a right total knee replacement two years ago. During the exam, Jeremy showed decreased lumbar spine flexibility, a positive straight leg raise, and paraspinal muscle spasm. No acute bony abnormalities were found on X-ray. The doctor diagnosed an acute disk herniation and ordered an MRI, physical therapy, and prescribed meloxicam 15 mg daily. Additional options like an epidural steroid injection were mentioned for future consideration.",
+  "summ_sents": [
+    "Jeremy reports a lower back injury sustained four months ago while moving boxes during his son’s dorm move-out",
+    "He initially tried physical therapy at the gym but found it ineffective",
+    "His symptoms initially included transient lower back pain, right foot tingling (which resolved), and occasional sharp pain upon turning or rolling over",
+    "He experienced no numbness/tingling in his feet since the initial injury",
+    "He noted mild weakness when lifting heavy objects but otherwise felt normal",
+    "He took Tylenol and ibuprofen for pain relief, with ibuprofen providing slightly better but shorter relief",
+    "He had no stomach upset from ibuprofen",
+    "He visited urgent care and was referred for an MRI but declined due to insurance concerns",
+    "He had no bladder/bowel issues or other symptoms",
+    "His past medical history includes a right total knee replacement two years ago",
+    "During the exam, Jeremy showed decreased lumbar spine flexibility, a positive straight leg raise, and paraspinal muscle spasm",
+    "No acute bony abnormalities were found on X-ray",
+    "The doctor diagnosed an acute disk herniation and ordered an MRI, physical therapy, and prescribed meloxicam 15 mg daily",
+    "Additional options like an epidural steroid injection were mentioned for future consideration",
+    ""
+  ]
+}

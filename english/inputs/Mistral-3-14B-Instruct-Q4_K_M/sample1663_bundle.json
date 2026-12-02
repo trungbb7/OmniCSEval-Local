@@ -1,0 +1,14 @@
+{
+  "summary": "A customer reports their Verizon TV service is down with no error message, and all channels are unavailable. The agent confirms the issue is isolated to TV services and asks about error messages. The customer confirms all TVs in the home are affected. The agent suggests checking the main splitter connection, which the customer confirms is secured. The agent then instructs the customer to reset the network by pressing the 'Alarm Silence' or 'ONT Reset' button for 15 seconds. The customer follows the steps but reports no change. The agent asks if the customer waited 5 minutes and reset the router afterward, which the customer confirms but it didn’t resolve the issue. The agent then instructs the customer to continue troubleshooting via direct message (DM).",
+  "summ_sents": [
+    "A customer reports their Verizon TV service is down with no error message, and all channels are unavailable",
+    "The agent confirms the issue is isolated to TV services and asks about error messages",
+    "The customer confirms all TVs in the home are affected",
+    "The agent suggests checking the main splitter connection, which the customer confirms is secured",
+    "The agent then instructs the customer to reset the network by pressing the 'Alarm Silence' or 'ONT Reset' button for 15 seconds",
+    "The customer follows the steps but reports no change",
+    "The agent asks if the customer waited 5 minutes and reset the router afterward, which the customer confirms but it didn’t resolve the issue",
+    "The agent then instructs the customer to continue troubleshooting via direct message (DM)",
+    ""
+  ]
+}

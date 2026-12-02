@@ -1,0 +1,22 @@
+{
+  "summary": "#Person1# expresses interest in teaching at the school. #Person2# asks if #Person1# is qualified. #Person1# confirms they are qualified with a TEFL certificate. #Person2# inquires about the specific teaching certificate #Person1# holds. #Person1# states they have a TEFL certificate. #Person2# asks for the duration of #Person1#'s teaching experience. #Person1# mentions three years of ESL teaching experience and four years of teaching preschool children. #Person2# asks when #Person1# obtained their TEFL certificate. #Person1# responds it was three years ago. #Person2# seeks #Person1#'s motivation for teaching at their school. #Person1# mentions positive reviews and a preference for teaching young children. #Person2# inquires if #Person1# can speak Chinese. #Person1# confirms they can speak a little Chinese. #Person2# offers an interview for the next day at 10:00 AM. #Person1# agrees to attend. #Person2# concludes the conversation by saying they’ll see #Person1# then.",
+  "summ_sents": [
+    "#Person1# expresses interest in teaching at the school",
+    "#Person2# asks if #Person1# is qualified",
+    "#Person1# confirms they are qualified with a TEFL certificate",
+    "#Person2# inquires about the specific teaching certificate #Person1# holds",
+    "#Person1# states they have a TEFL certificate",
+    "#Person2# asks for the duration of #Person1#'s teaching experience",
+    "#Person1# mentions three years of ESL teaching experience and four years of teaching preschool children",
+    "#Person2# asks when #Person1# obtained their TEFL certificate",
+    "#Person1# responds it was three years ago",
+    "#Person2# seeks #Person1#'s motivation for teaching at their school",
+    "#Person1# mentions positive reviews and a preference for teaching young children",
+    "#Person2# inquires if #Person1# can speak Chinese",
+    "#Person1# confirms they can speak a little Chinese",
+    "#Person2# offers an interview for the next day at 10:00 AM",
+    "#Person1# agrees to attend",
+    "#Person2# concludes the conversation by saying they’ll see #Person1# then",
+    ""
+  ]
+}

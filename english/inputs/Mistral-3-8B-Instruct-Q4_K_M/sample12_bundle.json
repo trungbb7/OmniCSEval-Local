@@ -1,0 +1,16 @@
+{
+  "summary": "The meeting involves a project team discussing the design and features of a new remote control. Key points include the following decisions and discussions. Marketing highlights that the younger target group prefers innovation, a fancy look and feel, and spongy materials, while the older group prefers dark colors and simple shapes. The team decides on a single-curved rubber casing with colorful finishes, incorporating the company’s grey and yellow colors. The remote control will use a combination of traditional batteries and solar power for energy. Voice recognition and scroll-wheels are chosen for the user interface, with the scroll-wheel being integrated with buttons. The team agrees to use a regular chip for the hardware, excluding the L_C_D_ display to keep costs down. The design should be ergonomic with a good grip, and the buttons should be spongy. The team decides to leave the specifics of button materials (plastic vs. rubber) to the Industrial Designer and User Interface teams for prototype development. The Project Manager assigns tasks: Sebastian (Industrial Designer) to focus on the look and feel design, Roo (User Interface) to work on the user interface design, and both to collaborate on the prototype. The meeting concludes with the Project Manager planning to review the prototype in thirty minutes. Minutes of the meeting are to be shared in the shared folder.",
+  "summ_sents": [
+    "The meeting involves a project team discussing the design and features of a new remote control. Key points include the following decisions and discussions",
+    "Marketing highlights that the younger target group prefers innovation, a fancy look and feel, and spongy materials, while the older group prefers dark colors and simple shapes",
+    "The team decides on a single-curved rubber casing with colorful finishes, incorporating the company’s grey and yellow colors",
+    "The remote control will use a combination of traditional batteries and solar power for energy",
+    "Voice recognition and scroll-wheels are chosen for the user interface, with the scroll-wheel being integrated with buttons",
+    "The team agrees to use a regular chip for the hardware, excluding the L_C_D_ display to keep costs down",
+    "The design should be ergonomic with a good grip, and the buttons should be spongy",
+    "The team decides to leave the specifics of button materials (plastic vs. rubber) to the Industrial Designer and User Interface teams for prototype development",
+    "The Project Manager assigns tasks: Sebastian (Industrial Designer) to focus on the look and feel design, Roo (User Interface) to work on the user interface design, and both to collaborate on the prototype",
+    "The meeting concludes with the Project Manager planning to review the prototype in thirty minutes",
+    "Minutes of the meeting are to be shared in the shared folder."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reached out to AppleSupport for help with incorrect album artwork appearing on their iPhone after syncing music from their PC’s iTunes library. The agent confirmed the issue only occurred on the iPhone, not on iTunes or Apple Music. The customer clarified the artwork was the original embedded in the MP3 files. The agent provided troubleshooting steps via links. The customer later reported finding a solution and thanked the support team. The agent offered further assistance if the issue returned.",
+  "summ_sents": [
+    "A customer reached out to AppleSupport for help with incorrect album artwork appearing on their iPhone after syncing music from their PC’s iTunes library",
+    "The agent confirmed the issue only occurred on the iPhone, not on iTunes or Apple Music",
+    "The customer clarified the artwork was the original embedded in the MP3 files",
+    "The agent provided troubleshooting steps via links",
+    "The customer later reported finding a solution and thanked the support team",
+    "The agent offered further assistance if the issue returned",
+    ""
+  ]
+}

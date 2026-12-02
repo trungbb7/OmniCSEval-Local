@@ -1,0 +1,16 @@
+{
+  "summary": "User inquires about a train from Ely to Cambridge on Monday. Assistant finds multiple options and asks for preferred timing. User requests arrival by 10:00 AM. Assistant suggests Train TR2987 arriving at 9:52 AM and books 6 tickets with reference number VKWMNP74. User asks for museum recommendations in Cambridge. Assistant suggests Castle Galleries as a free option. User requests address and phone number for Castle Galleries. Assistant provides location as Unit SU43, Grande Arcade, St Andrews Street and phone number 01223307402. User confirms no entrance fee. Conversation concludes with user expressing satisfaction and assistant wishing them a great day.",
+  "summ_sents": [
+    "User inquires about a train from Ely to Cambridge on Monday",
+    "Assistant finds multiple options and asks for preferred timing",
+    "User requests arrival by 10:00 AM",
+    "Assistant suggests Train TR2987 arriving at 9:52 AM and books 6 tickets with reference number VKWMNP74",
+    "User asks for museum recommendations in Cambridge",
+    "Assistant suggests Castle Galleries as a free option",
+    "User requests address and phone number for Castle Galleries",
+    "Assistant provides location as Unit SU43, Grande Arcade, St Andrews Street and phone number 01223307402",
+    "User confirms no entrance fee",
+    "Conversation concludes with user expressing satisfaction and assistant wishing them a great day",
+    ""
+  ]
+}

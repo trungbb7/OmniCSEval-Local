@@ -1,0 +1,11 @@
+{
+  "summary": "#Person2# asks #Person1# for help with a project they are behind on, specifically with extra typing and xeroxing. #Person1# agrees to assist and starts with the requested pages. #Person2# thanks #Person1# and inquires about their tenure, to which #Person1# responds they have worked there for 5 years. #Person2# mentions upcoming special projects and asks if #Person1# would be interested in participating, to which #Person1# enthusiastically agrees. #Person2# assures they will keep #Person1# informed and thanks them for their help.",
+  "summ_sents": [
+    "#Person2# asks #Person1# for help with a project they are behind on, specifically with extra typing and xeroxing",
+    "#Person1# agrees to assist and starts with the requested pages",
+    "#Person2# thanks #Person1# and inquires about their tenure, to which #Person1# responds they have worked there for 5 years",
+    "#Person2# mentions upcoming special projects and asks if #Person1# would be interested in participating, to which #Person1# enthusiastically agrees",
+    "#Person2# assures they will keep #Person1# informed and thanks them for their help",
+    ""
+  ]
+}

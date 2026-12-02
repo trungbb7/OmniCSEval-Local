@@ -1,0 +1,11 @@
+{
+  "summary": "A user expresses hunger and requests a cheap place serving food from the Americas, but none is available. The assistant suggests Mediterranean cuisine and books a table for four at **The Gardenia** at 19:15 on Wednesday, referencing **RD7BJGH1**. The user then inquires about train travel to Cambridge, specifying departure from **Bishops Stortford** and arrival by **12:30 on Wednesday**. The assistant confirms a **11:29 train** with a **38-minute travel time** and books **four tickets** for **£40.40** (payable at the station), referencing **RQ2ETGPC**. The user confirms satisfaction and ends the conversation.",
+  "summ_sents": [
+    "A user expresses hunger and requests a cheap place serving food from the Americas, but none is available",
+    "The assistant suggests Mediterranean cuisine and books a table for four at **The Gardenia** at 19:15 on Wednesday, referencing **RD7BJGH1**",
+    "The user then inquires about train travel to Cambridge, specifying departure from **Bishops Stortford** and arrival by **12:30 on Wednesday**",
+    "The assistant confirms a **11:29 train** with a **38-minute travel time** and books **four tickets** for **£40.40** (payable at the station), referencing **RQ2ETGPC**",
+    "The user confirms satisfaction and ends the conversation",
+    ""
+  ]
+}

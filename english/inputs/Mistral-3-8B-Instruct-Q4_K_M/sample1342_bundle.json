@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacts XboxSupport about their Xbox not being able to become their home console. The agent initially suggests following a guide for setting up a home Xbox. When the customer reports an error message ('Something went wrong when we tried to save your changes'), the agent directs them to re-add their account using provided steps. The customer finds these steps ineffective and speculates their account may already have a home Xbox. The agent then recommends reaching out to Xbox’s chat support team for a deeper investigation. The conversation concludes with the agent providing a link to the chat support page.",
+  "summ_sents": [
+    "A customer contacts XboxSupport about their Xbox not being able to become their home console",
+    "The agent initially suggests following a guide for setting up a home Xbox",
+    "When the customer reports an error message ('Something went wrong when we tried to save your changes'), the agent directs them to re-add their account using provided steps",
+    "The customer finds these steps ineffective and speculates their account may already have a home Xbox",
+    "The agent then recommends reaching out to Xbox’s chat support team for a deeper investigation",
+    "The conversation concludes with the agent providing a link to the chat support page",
+    ""
+  ]
+}

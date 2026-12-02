@@ -1,0 +1,11 @@
+{
+  "summary": "Customer visited **Tesco Express at Boar Lane, Leeds**, and was directed to the **Bond Street Metro** for Bovril, which they didn’t find at their store. The customer was amused by the assistant’s unfamiliarity with Bovril. Upon further inquiry, the agent confirmed Bovril is not stocked at Boar Lane but is available at Bond Street Metro. The customer jokingly requested compensation for using an Oxo cube instead of Bovril. Instead, the agent offered to log the customer’s suggestion to introduce Bovril in their local store.",
+  "summ_sents": [
+    "Customer visited **Tesco Express at Boar Lane, Leeds**, and was directed to the **Bond Street Metro** for Bovril, which they didn’t find at their store",
+    "The customer was amused by the assistant’s unfamiliarity with Bovril",
+    "Upon further inquiry, the agent confirmed Bovril is not stocked at Boar Lane but is available at Bond Street Metro",
+    "The customer jokingly requested compensation for using an Oxo cube instead of Bovril",
+    "Instead, the agent offered to log the customer’s suggestion to introduce Bovril in their local store",
+    ""
+  ]
+}

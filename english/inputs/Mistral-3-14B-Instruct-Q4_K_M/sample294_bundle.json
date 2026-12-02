@@ -1,0 +1,12 @@
+{
+  "summary": "A 34-year-old African American patient visits the doctor for a follow-up appointment. The patient recently turned 34 and has no acute complaints but reports a muscle sprain in the upper back, likely due to lifting weights. The pain is mild, rated as a 2 out of 10 on average and up to 3 or 4 at its worst. Over-the-counter medications help alleviate the pain. The patient, a housekeeper, experiences minor sleep disturbances but no impact on work or strength. No signs of infection, fever, chills, or balance issues are reported.",
+  "summ_sents": [
+    "A 34-year-old African American patient visits the doctor for a follow-up appointment",
+    "The patient recently turned 34 and has no acute complaints but reports a muscle sprain in the upper back, likely due to lifting weights",
+    "The pain is mild, rated as a 2 out of 10 on average and up to 3 or 4 at its worst",
+    "Over-the-counter medications help alleviate the pain",
+    "The patient, a housekeeper, experiences minor sleep disturbances but no impact on work or strength",
+    "No signs of infection, fever, chills, or balance issues are reported",
+    ""
+  ]
+}

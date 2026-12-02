@@ -1,0 +1,14 @@
+{
+  "summary": "During the conversation, Betty shares her recovery progress after a heart attack and stent placement in her right coronary artery. She feels better than before but still experiences mild discomfort and fatigue, particularly with activities like climbing stairs and light exercise. She has been advised to take it easy, manage her medications (aspirin, Brilinta, and Crestor), and monitor her diet, focusing on reducing salt intake despite occasional pizza indulgence. Her wrist, which was used for the cardiac catheterization, is healing well with no signs of infection. The doctor notes her blood pressure, heart murmur, and mild mitral regurgitation (from an echocardiogram) are stable, with a low but acceptable ejection fraction (~50%). The doctor prescribes continued aspirin and Brilinta for at least one year, lifelong aspirin, Crestor, and Toprol for blood pressure management. Betty is cleared to resume swimming after two weeks, with a recommendation to start slowly and enroll in cardiac rehab for structured exercise and dietary guidance. She is scheduled for a follow-up echocardiogram in six months and additional liver function studies/lipid panel in six weeks. The doctor also mentions the Denver Nuggets' playoff chances and briefly discusses sports. Betty expresses gratitude for her recovery and compliance with the doctor’s plan.",
+  "summ_sents": [
+    "During the conversation, Betty shares her recovery progress after a heart attack and stent placement in her right coronary artery. She feels better than before but still experiences mild discomfort and fatigue, particularly with activities like climbing stairs and light exercise. She has been advised to take it easy, manage her medications (aspirin, Brilinta, and Crestor), and monitor her diet, focusing on reducing salt intake despite occasional pizza indulgence",
+    "Her wrist, which was used for the cardiac catheterization, is healing well with no signs of infection",
+    "The doctor notes her blood pressure, heart murmur, and mild mitral regurgitation (from an echocardiogram) are stable, with a low but acceptable ejection fraction (~50%)",
+    "The doctor prescribes continued aspirin and Brilinta for at least one year, lifelong aspirin, Crestor, and Toprol for blood pressure management",
+    "Betty is cleared to resume swimming after two weeks, with a recommendation to start slowly and enroll in cardiac rehab for structured exercise and dietary guidance",
+    "She is scheduled for a follow-up echocardiogram in six months and additional liver function studies/lipid panel in six weeks",
+    "The doctor also mentions the Denver Nuggets' playoff chances and briefly discusses sports",
+    "Betty expresses gratitude for her recovery and compliance with the doctor’s plan",
+    ""
+  ]
+}

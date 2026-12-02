@@ -1,0 +1,13 @@
+{
+  "summary": "A user planned a trip involving dining and accommodation in Cambridge. They initially wanted an expensive Indian restaurant in the West area and chose **Cocum**. A table for 6 was booked for 12:45 on Thursday. For lodging, they selected a **3-star hotel in the South** with free parking and Wi-Fi. After booking the **Gonville Hotel** for 6 people over 5 nights (Thursday to next Thursday), the booking system failed temporarily. A taxi was arranged for departure from the hotel to the restaurant by 12:45. The booking reference for the hotel was **F5HL5G1J**, and a red Škoda taxi (number **07003213138**) was confirmed.",
+  "summ_sents": [
+    "A user planned a trip involving dining and accommodation in Cambridge",
+    "They initially wanted an expensive Indian restaurant in the West area and chose **Cocum**",
+    "A table for 6 was booked for 12:45 on Thursday",
+    "For lodging, they selected a **3-star hotel in the South** with free parking and Wi-Fi",
+    "After booking the **Gonville Hotel** for 6 people over 5 nights (Thursday to next Thursday), the booking system failed temporarily",
+    "A taxi was arranged for departure from the hotel to the restaurant by 12:45",
+    "The booking reference for the hotel was **F5HL5G1J**, and a red Škoda taxi (number **07003213138**) was confirmed",
+    ""
+  ]
+}

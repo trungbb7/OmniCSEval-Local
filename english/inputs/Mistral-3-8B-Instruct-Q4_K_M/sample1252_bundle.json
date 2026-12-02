@@ -1,0 +1,13 @@
+{
+  "summary": "A **51**-year-old **right-handed** female patient presents with **four falls** over the past month due to **sudden weakness in her right leg**, which has been **progressive**. She describes **overall weakness** in her legs, sometimes requiring arm support to move. During episodes, she turns pale and feels **extremely tired**. Her husband provides **three teaspoons of sugar**, which provides **partial relief**. She denies **altered sensation, double vision, swallowing difficulties, loss of consciousness, or speech slurring**. Symptoms include **no prior medical evaluation** for these episodes, though she has experienced them for some time. She was brought to **U I H C Hospital** for evaluation after a recent fall where she felt **unusually weak and unresponsive to usual remedies**.",
+  "summ_sents": [
+    "A **51**-year-old **right-handed** female patient presents with **four falls** over the past month due to **sudden weakness in her right leg**, which has been **progressive**",
+    "She describes **overall weakness** in her legs, sometimes requiring arm support to move",
+    "During episodes, she turns pale and feels **extremely tired**",
+    "Her husband provides **three teaspoons of sugar**, which provides **partial relief**",
+    "She denies **altered sensation, double vision, swallowing difficulties, loss of consciousness, or speech slurring**",
+    "Symptoms include **no prior medical evaluation** for these episodes, though she has experienced them for some time",
+    "She was brought to **U I H C Hospital** for evaluation after a recent fall where she felt **unusually weak and unresponsive to usual remedies**",
+    ""
+  ]
+}

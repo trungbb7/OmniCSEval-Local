@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor Kumar introduces himself and confirms Maria’s name and date of birth (Maria, March 22, 1990). Maria describes experiencing a sudden, severe headache on the left side of her head, along with blurred vision, zigzag lines, dizziness, nausea, and vomiting twice. She states the headache started in the morning and has persisted for about four hours. Maria mentions she has taken paracetamol, which did not help. She also notes that moving worsens her symptoms. Maria expresses concern about potential serious conditions like a brain tumor or stroke. Doctor Kumar asks about medical history, revealing Maria has no prior headaches but has a family history of migraines and hypothyroidism. Maria denies any weakness in her limbs or issues with walking. Doctor Kumar suggests Maria might be experiencing a migraine, given the symptoms including one-sided headache, visual disturbances, nausea, and vomiting. He recommends trying ibuprofen with an anti-sickness medication and sugary, carbonated drinks to alleviate symptoms. Maria is advised to cancel her appointment if she feels better after taking the medication. Doctor Kumar emphasizes the need for further assessment if symptoms persist. Maria thanks the doctor and agrees to the plan.",
+  "summ_sents": [
+    "Doctor Kumar introduces himself and confirms Maria’s name and date of birth (Maria, March 22, 1990)",
+    "Maria describes experiencing a sudden, severe headache on the left side of her head, along with blurred vision, zigzag lines, dizziness, nausea, and vomiting twice",
+    "She states the headache started in the morning and has persisted for about four hours",
+    "Maria mentions she has taken paracetamol, which did not help",
+    "She also notes that moving worsens her symptoms",
+    "Maria expresses concern about potential serious conditions like a brain tumor or stroke",
+    "Doctor Kumar asks about medical history, revealing Maria has no prior headaches but has a family history of migraines and hypothyroidism",
+    "Maria denies any weakness in her limbs or issues with walking",
+    "Doctor Kumar suggests Maria might be experiencing a migraine, given the symptoms including one-sided headache, visual disturbances, nausea, and vomiting",
+    "He recommends trying ibuprofen with an anti-sickness medication and sugary, carbonated drinks to alleviate symptoms",
+    "Maria is advised to cancel her appointment if she feels better after taking the medication",
+    "Doctor Kumar emphasizes the need for further assessment if symptoms persist",
+    "Maria thanks the doctor and agrees to the plan",
+    ""
+  ]
+}

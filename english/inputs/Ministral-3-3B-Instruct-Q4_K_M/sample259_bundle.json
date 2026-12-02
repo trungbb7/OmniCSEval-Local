@@ -1,0 +1,11 @@
+{
+  "summary": "A patient with a history of epilepsy and past non-epileptic issues reports experiencing recurring morning symptoms, including body aches, confusion, and weakness. Upon waking and during work, she feels these symptoms. She lives alone and lacks observation, making it difficult to distinguish between seizures and other events. The doctor schedules a video EEG to investigate further. The patient agrees and takes the day off work to accommodate the procedure.",
+  "summ_sents": [
+    "A patient with a history of epilepsy and past non-epileptic issues reports experiencing recurring morning symptoms, including body aches, confusion, and weakness",
+    "Upon waking and during work, she feels these symptoms",
+    "She lives alone and lacks observation, making it difficult to distinguish between seizures and other events",
+    "The doctor schedules a video EEG to investigate further",
+    "The patient agrees and takes the day off work to accommodate the procedure",
+    ""
+  ]
+}

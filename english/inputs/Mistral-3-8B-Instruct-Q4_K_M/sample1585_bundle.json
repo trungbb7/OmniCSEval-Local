@@ -1,0 +1,14 @@
+{
+  "summary": "A patient consults with a doctor about experiencing **loose, watery diarrhea (6-7 times daily)**, **lower left abdominal cramping pain**, **weakness**, **shakiness**, and **a previous fever** for the past three days. The patient also reports **initial vomiting** (now stopped) and **loss of appetite**, but has managed to consume light foods and fluids. Symptoms began around four days ago after eating at a Chinese restaurant, though no one else in the household has similar symptoms. The patient’s child had vomiting but no diarrhea. The patient has asthma (well-controlled with an inhaler) and no other health issues. The doctor suspects **gastroenteritis** (likely viral or bacterial) and advises **hydration with Dioralyte**, **paracetamol for fever/weakness**, and **rest for 2-3 days**. The patient is advised to take time off work and return if symptoms persist beyond **3-4 days**, possibly requiring further tests like stool sampling. The patient has no further questions and understands the treatment plan.",
+  "summ_sents": [
+    "A patient consults with a doctor about experiencing **loose, watery diarrhea (6-7 times daily)**, **lower left abdominal cramping pain**, **weakness**, **shakiness**, and **a previous fever** for the past three days",
+    "The patient also reports **initial vomiting** (now stopped) and **loss of appetite**, but has managed to consume light foods and fluids",
+    "Symptoms began around four days ago after eating at a Chinese restaurant, though no one else in the household has similar symptoms",
+    "The patient’s child had vomiting but no diarrhea",
+    "The patient has asthma (well-controlled with an inhaler) and no other health issues",
+    "The doctor suspects **gastroenteritis** (likely viral or bacterial) and advises **hydration with Dioralyte**, **paracetamol for fever/weakness**, and **rest for 2-3 days**",
+    "The patient is advised to take time off work and return if symptoms persist beyond **3-4 days**, possibly requiring further tests like stool sampling",
+    "The patient has no further questions and understands the treatment plan",
+    ""
+  ]
+}

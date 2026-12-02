@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports an issue with Spotify on their iPhone X where music playback stops working properly after accepting and ending a call. The app shows as playing but produces no sound, and the only way to resume playback or regain pause functionality is to force-close and reopen Spotify. The customer mentions this issue doesn’t occur on their girlfriend’s iPhone 5s, which works as expected. SpotifyCares agent suggests checking if a restart helps, then recommends reinstalling the app, but the customer finds neither solution effective. The customer also asks if Spotify has tested this specific issue on an iPhone X. The agent requests the customer to DM their account details for further backstage investigation.",
+  "summ_sents": [
+    "A customer reports an issue with Spotify on their iPhone X where music playback stops working properly after accepting and ending a call",
+    "The app shows as playing but produces no sound, and the only way to resume playback or regain pause functionality is to force-close and reopen Spotify",
+    "The customer mentions this issue doesn’t occur on their girlfriend’s iPhone 5s, which works as expected",
+    "SpotifyCares agent suggests checking if a restart helps, then recommends reinstalling the app, but the customer finds neither solution effective",
+    "The customer also asks if Spotify has tested this specific issue on an iPhone X",
+    "The agent requests the customer to DM their account details for further backstage investigation",
+    ""
+  ]
+}

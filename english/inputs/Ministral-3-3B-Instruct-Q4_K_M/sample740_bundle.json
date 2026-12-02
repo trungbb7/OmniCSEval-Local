@@ -1,0 +1,20 @@
+{
+  "summary": "A patient presents with persistent itching, soreness, and irritation on their chest, hands, arms, and elbows over the past four days. The symptoms worsened after previous eczema treatments failed. The patient reports difficulty sleeping and focusing at work due to the itching. They had previously been prescribed eczema treatments (creams and shower products) but experienced recurrence without relief. The patient tried a steroid cream from the pharmacy but found it ineffective. Symptoms include dry, cracked skin but no visible pus, bleeding, or facial involvement. No recent triggers like new shower products, clothing changes, or exposure to others were reported. Patient has no current medical issues (except past asthma). Lives with flatmates, works in a pharmaceutical company, and occasionally drinks alcohol. Doctor suspects a flare-up of eczema. Recommends stronger steroid prescription, emollients for moisturizing, and over-the-counter antihistamines (e.g., Fexofenadine). Suggests keeping a symptom diary to identify triggers. Advises follow-up in one week. Patient agrees and expresses gratitude.",
+  "summ_sents": [
+    "A patient presents with persistent itching, soreness, and irritation on their chest, hands, arms, and elbows over the past four days",
+    "The symptoms worsened after previous eczema treatments failed",
+    "The patient reports difficulty sleeping and focusing at work due to the itching",
+    "They had previously been prescribed eczema treatments (creams and shower products) but experienced recurrence without relief",
+    "The patient tried a steroid cream from the pharmacy but found it ineffective",
+    "Symptoms include dry, cracked skin but no visible pus, bleeding, or facial involvement",
+    "No recent triggers like new shower products, clothing changes, or exposure to others were reported",
+    "Patient has no current medical issues (except past asthma)",
+    "Lives with flatmates, works in a pharmaceutical company, and occasionally drinks alcohol",
+    "Doctor suspects a flare-up of eczema",
+    "Recommends stronger steroid prescription, emollients for moisturizing, and over-the-counter antihistamines (e.g., Fexofenadine)",
+    "Suggests keeping a symptom diary to identify triggers",
+    "Advises follow-up in one week",
+    "Patient agrees and expresses gratitude",
+    ""
+  ]
+}

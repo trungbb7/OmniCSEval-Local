@@ -1,0 +1,13 @@
+{
+  "summary": "A mother brings her 14-day-old baby to a healthcare provider due to concerns about multiple blisters. The initial blister was noticed near the umbilicus on Friday and treated with bacitracin ointment. The baby was later diagnosed with MRSA (Methicillin-Resistant Staphylococcus Aureus). Both the mother and baby were on medication for MRSA. The mother noticed a new blister on the baby’s head on the same day, prompting a visit to an Infectious Disease center. The baby has been eating normally (around two ounces per feed) and sleeping well, without any fever or unusual lethargy or crying. No other significant changes in the baby’s routine were reported.",
+  "summ_sents": [
+    "A mother brings her 14-day-old baby to a healthcare provider due to concerns about multiple blisters",
+    "The initial blister was noticed near the umbilicus on Friday and treated with bacitracin ointment",
+    "The baby was later diagnosed with MRSA (Methicillin-Resistant Staphylococcus Aureus)",
+    "Both the mother and baby were on medication for MRSA",
+    "The mother noticed a new blister on the baby’s head on the same day, prompting a visit to an Infectious Disease center",
+    "The baby has been eating normally (around two ounces per feed) and sleeping well, without any fever or unusual lethargy or crying",
+    "No other significant changes in the baby’s routine were reported",
+    ""
+  ]
+}

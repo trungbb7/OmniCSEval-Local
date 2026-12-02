@@ -1,0 +1,11 @@
+{
+  "summary": "A user inquires about museums in Cambridge and is informed there are 23 options, with a recommendation for **Broughton House Gallery** in the city center. The user requests the address, which is provided as **98 King Street, Cambridge, CB1 1LN**. The user also seeks train information for a **Friday evening trip from Norwich to Cambridge after 19:45**, and is suggested the **TR5291 train at 20:16**. The assistant confirms the trip takes **76 minutes** and costs **£17.60 per ticket**, but the user declines booking. The conversation concludes with the user thanking the assistant and ending the interaction.",
+  "summ_sents": [
+    "A user inquires about museums in Cambridge and is informed there are 23 options, with a recommendation for **Broughton House Gallery** in the city center",
+    "The user requests the address, which is provided as **98 King Street, Cambridge, CB1 1LN**",
+    "The user also seeks train information for a **Friday evening trip from Norwich to Cambridge after 19:45**, and is suggested the **TR5291 train at 20:16**",
+    "The assistant confirms the trip takes **76 minutes** and costs **£17.60 per ticket**, but the user declines booking",
+    "The conversation concludes with the user thanking the assistant and ending the interaction",
+    ""
+  ]
+}

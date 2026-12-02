@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# and #Person2# discuss the weather, which was stormy the night before but cleared up, allowing them to proceed with their plans. They consider taking a cable car instead of climbing due to #Person2#'s exhaustion. They observe a long queue for the cable car, with #Person2# humorously suggesting they wait rather than risk injury. #Person1# admires the distant mountains and fresh air, but #Person2# expresses a desire to stay only to watch their show, 'American Idol'.",
+  "summ_sents": [
+    "#Person1# and #Person2# discuss the weather, which was stormy the night before but cleared up, allowing them to proceed with their plans",
+    "They consider taking a cable car instead of climbing due to #Person2#'s exhaustion",
+    "They observe a long queue for the cable car, with #Person2# humorously suggesting they wait rather than risk injury",
+    "#Person1# admires the distant mountains and fresh air, but #Person2# expresses a desire to stay only to watch their show, 'American Idol'",
+    ""
+  ]
+}

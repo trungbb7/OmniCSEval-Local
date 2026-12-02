@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation involves a group of PhD students and a professor discussing various aspects of speech recognition and image processing research. PhD C reports on optimizing the HTK back-end training process by reducing the number of iterations from four rounds (3, 7, 7, 7) to fewer iterations (e.g., 3, 2, 2, 5), which significantly speeds up training without much loss in performance. They also discuss compiling HTK for Linux machines to utilize a high-performance five-processor machine for faster experimentation. PhD A discusses a conference call regarding the Aurora project, focusing on how to weight different error rates across languages and conditions. The group debates whether to weight based on relative improvement or absolute error rates, with concerns about the importance of well-matched versus mismatched cases. PhD A mentions a new baseline system incorporating a voice activity detector (VAD) and spectral subtraction, which improves performance. PhD A and PhD F explore features related to voicing detection, using differences between FFT and smoothed spectral envelopes to identify voiced and unvoiced segments. PhD F shows some preliminary results indicating robustness to noise and differences in voiced/unvoiced segments. Grad D discusses plans to use audio re-synthesis for reverberation removal before feature extraction, opting for simplicity initially. Grad E shares findings on the importance of the modulation spectrum (1-16 Hz) in speech recognition, referencing historical work by Kaneda, Hermansky, and Arai. The professor suggests further discussion on these topics and transitions to a brief wrap-up of the meeting.",
+  "summ_sents": [
+    "The conversation involves a group of PhD students and a professor discussing various aspects of speech recognition and image processing research",
+    "PhD C reports on optimizing the HTK back-end training process by reducing the number of iterations from four rounds (3, 7, 7, 7) to fewer iterations (e.g., 3, 2, 2, 5), which significantly speeds up training without much loss in performance",
+    "They also discuss compiling HTK for Linux machines to utilize a high-performance five-processor machine for faster experimentation",
+    "PhD A discusses a conference call regarding the Aurora project, focusing on how to weight different error rates across languages and conditions",
+    "The group debates whether to weight based on relative improvement or absolute error rates, with concerns about the importance of well-matched versus mismatched cases",
+    "PhD A mentions a new baseline system incorporating a voice activity detector (VAD) and spectral subtraction, which improves performance",
+    "PhD A and PhD F explore features related to voicing detection, using differences between FFT and smoothed spectral envelopes to identify voiced and unvoiced segments",
+    "PhD F shows some preliminary results indicating robustness to noise and differences in voiced/unvoiced segments",
+    "Grad D discusses plans to use audio re-synthesis for reverberation removal before feature extraction, opting for simplicity initially",
+    "Grad E shares findings on the importance of the modulation spectrum (1-16 Hz) in speech recognition, referencing historical work by Kaneda, Hermansky, and Arai",
+    "The professor suggests further discussion on these topics and transitions to a brief wrap-up of the meeting",
+    ""
+  ]
+}

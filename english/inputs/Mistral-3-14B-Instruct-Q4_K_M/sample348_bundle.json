@@ -1,0 +1,19 @@
+{
+  "summary": "Gregory visits the doctor complaining about pain and clicking in his right knee, which occurred about two and a half weeks prior when he twisted his ankle stepping off a curb. The knee pain is localized to the outside (lateral side) and worsens when standing on one foot for extended periods or performing full squats. He experiences a locking sensation when resting his knee on his heel and occasional clicking during movement. Gregory mentions he rarely takes pain medication but uses ibuprofen at night for better sleep. He is active, primarily riding a stationary bike (Peloton), but avoids activities like burpees. He reports no pain during regular activities or while resting, except when exerting himself, like gardening. The doctor performs a physical exam, noting slight edema and effusion in the knee, with pain only when the knee is stressed laterally (positive varus test). No fractures or acute bony abnormalities are found on the X-ray. The doctor diagnoses a lateral collateral ligament (LCL) strain and prescribes meloxicam 15 mg once daily. Physical therapy is recommended to strengthen the knee and prevent future injuries. Gregory mentions he has been icing his knee regularly but feels symptoms remain consistent. The doctor suggests an MRI if symptoms persist after physical therapy. Gregory confirms he has no further questions.",
+  "summ_sents": [
+    "Gregory visits the doctor complaining about pain and clicking in his right knee, which occurred about two and a half weeks prior when he twisted his ankle stepping off a curb",
+    "The knee pain is localized to the outside (lateral side) and worsens when standing on one foot for extended periods or performing full squats",
+    "He experiences a locking sensation when resting his knee on his heel and occasional clicking during movement",
+    "Gregory mentions he rarely takes pain medication but uses ibuprofen at night for better sleep",
+    "He is active, primarily riding a stationary bike (Peloton), but avoids activities like burpees",
+    "He reports no pain during regular activities or while resting, except when exerting himself, like gardening",
+    "The doctor performs a physical exam, noting slight edema and effusion in the knee, with pain only when the knee is stressed laterally (positive varus test)",
+    "No fractures or acute bony abnormalities are found on the X-ray",
+    "The doctor diagnoses a lateral collateral ligament (LCL) strain and prescribes meloxicam 15 mg once daily",
+    "Physical therapy is recommended to strengthen the knee and prevent future injuries",
+    "Gregory mentions he has been icing his knee regularly but feels symptoms remain consistent",
+    "The doctor suggests an MRI if symptoms persist after physical therapy",
+    "Gregory confirms he has no further questions",
+    ""
+  ]
+}

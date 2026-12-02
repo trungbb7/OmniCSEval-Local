@@ -1,0 +1,16 @@
+{
+  "summary": "A customer named Gavin expresses frustration on Twitter about a packed train with two nearly empty First Class carriages. He questions why Great Western Railway (GWRHelp) doesn’t adopt a more flexible approach, such as declassifying First Class to accommodate overcrowding. The GWR agent initially directs him to speak to the Train Manager, who has discretion over such decisions. Gavin points out the Train Manager was busy heading into already full carriages. Another agent clarifies that declassification is announced on-board if it happens, but it’s not automatic. Gavin presses for clarity on when announcements should be made, especially when seats in First Class are unlikely to be filled near the end of the journey. The agent reiterates the decision lies with the Train Manager based on on-board conditions. Gavin criticizes the lack of customer-focused flexibility, questioning the purpose of empty First Class carriages on a packed train. The final agent apologizes for the discomfort and records Gavin’s feedback on declassification. Gavin suggests ensuring Train Managers know they can use their discretion more effectively.",
+  "summ_sents": [
+    "A customer named Gavin expresses frustration on Twitter about a packed train with two nearly empty First Class carriages",
+    "He questions why Great Western Railway (GWRHelp) doesn’t adopt a more flexible approach, such as declassifying First Class to accommodate overcrowding",
+    "The GWR agent initially directs him to speak to the Train Manager, who has discretion over such decisions",
+    "Gavin points out the Train Manager was busy heading into already full carriages",
+    "Another agent clarifies that declassification is announced on-board if it happens, but it’s not automatic",
+    "Gavin presses for clarity on when announcements should be made, especially when seats in First Class are unlikely to be filled near the end of the journey",
+    "The agent reiterates the decision lies with the Train Manager based on on-board conditions",
+    "Gavin criticizes the lack of customer-focused flexibility, questioning the purpose of empty First Class carriages on a packed train",
+    "The final agent apologizes for the discomfort and records Gavin’s feedback on declassification",
+    "Gavin suggests ensuring Train Managers know they can use their discretion more effectively",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor greets Rebecca and reviews her medical history, including carpal tunnel release, chronic back pain, and depression. Rebecca explains she has been swimming more regularly but recently developed sharp right knee pain during breaststroke, which worsens after a few laps. Doctor performs a quick exam, noting pain with patellar movement and range of motion, but no swelling or other abnormalities. X-ray shows no issues, and the doctor diagnoses **chondromalacia patellae** due to overuse from swimming. Treatment includes ibuprofen (600 mg four times daily), straight leg raises, and avoiding knee-straining activities like breaststroke or lunges. Doctor advises modifying swimming strokes to keep knees straight or taking a break. Chronic back pain and depression are stable, with no changes needed. Carpal tunnel remains well, requiring no adjustments. Doctor concludes by confirming no other concerns and finalizing the report.",
+  "summ_sents": [
+    "Doctor greets Rebecca and reviews her medical history, including carpal tunnel release, chronic back pain, and depression",
+    "Rebecca explains she has been swimming more regularly but recently developed sharp right knee pain during breaststroke, which worsens after a few laps",
+    "Doctor performs a quick exam, noting pain with patellar movement and range of motion, but no swelling or other abnormalities",
+    "X-ray shows no issues, and the doctor diagnoses **chondromalacia patellae** due to overuse from swimming",
+    "Treatment includes ibuprofen (600 mg four times daily), straight leg raises, and avoiding knee-straining activities like breaststroke or lunges",
+    "Doctor advises modifying swimming strokes to keep knees straight or taking a break",
+    "Chronic back pain and depression are stable, with no changes needed",
+    "Carpal tunnel remains well, requiring no adjustments",
+    "Doctor concludes by confirming no other concerns and finalizing the report",
+    ""
+  ]
+}

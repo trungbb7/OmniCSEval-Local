@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor greets Rebecca and introduces her to Dax, a medical assistant. Rebecca is a 27-year-old female with a history of carpal tunnel release surgery, chronic back pain, and depression, which are currently well-managed with medication and therapy. Rebecca reports experiencing sudden right knee pain while swimming using the breaststroke, which started hurting after a few laps, whereas she could previously swim ten laps without pain. Doctor performs a physical exam and notes pain with patellar inhibition and limited range of motion. X-ray results show no abnormalities. Doctor diagnoses Rebecca with chondromalacia patellae due to overuse from swimming. Prescribed ibuprofen (600 mg four times daily with food) and straight leg-raising exercises to strengthen quadriceps. Advised to avoid breaststroke and activities that put extra pressure on the knee. Encourages other swimming strokes with straight legs or a break if needed. Doctor confirms chronic back pain and depression are stable and under control. No changes needed for carpal tunnel or depression treatment. Rebecca has no further questions or concerns. Doctor finalizes the report and prepares to discharge Rebecca.",
+  "summ_sents": [
+    "Doctor greets Rebecca and introduces her to Dax, a medical assistant",
+    "Rebecca is a 27-year-old female with a history of carpal tunnel release surgery, chronic back pain, and depression, which are currently well-managed with medication and therapy",
+    "Rebecca reports experiencing sudden right knee pain while swimming using the breaststroke, which started hurting after a few laps, whereas she could previously swim ten laps without pain",
+    "Doctor performs a physical exam and notes pain with patellar inhibition and limited range of motion",
+    "X-ray results show no abnormalities",
+    "Doctor diagnoses Rebecca with chondromalacia patellae due to overuse from swimming",
+    "Prescribed ibuprofen (600 mg four times daily with food) and straight leg-raising exercises to strengthen quadriceps",
+    "Advised to avoid breaststroke and activities that put extra pressure on the knee",
+    "Encourages other swimming strokes with straight legs or a break if needed",
+    "Doctor confirms chronic back pain and depression are stable and under control",
+    "No changes needed for carpal tunnel or depression treatment",
+    "Rebecca has no further questions or concerns",
+    "Doctor finalizes the report and prepares to discharge Rebecca."
+  ]
+}

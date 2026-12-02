@@ -1,0 +1,13 @@
+{
+  "summary": "User requests a budget-friendly 4-star accommodation in Cambridge with free Wi-Fi but initially does not require parking. Assistant suggests **Alexander Bed and Breakfast** (4-star) with free parking and confirms booking for **8 people for 5 nights starting Friday** (reference: **E9100B48**). User asks for a Vietnamese restaurant in the same price range. Assistant provides **Thanh Bình** at **17 Magdalene Street, City Centre (West)** but declines booking. User requests a taxi from the hotel to the restaurant by **22:15**. Assistant books a **red Volkswagen taxi** with contact number **07797935179**. Conversation ends with a farewell.",
+  "summ_sents": [
+    "User requests a budget-friendly 4-star accommodation in Cambridge with free Wi-Fi but initially does not require parking",
+    "Assistant suggests **Alexander Bed and Breakfast** (4-star) with free parking and confirms booking for **8 people for 5 nights starting Friday** (reference: **E9100B48**)",
+    "User asks for a Vietnamese restaurant in the same price range",
+    "Assistant provides **Thanh Bình** at **17 Magdalene Street, City Centre (West)** but declines booking",
+    "User requests a taxi from the hotel to the restaurant by **22:15**",
+    "Assistant books a **red Volkswagen taxi** with contact number **07797935179**",
+    "Conversation ends with a farewell",
+    ""
+  ]
+}

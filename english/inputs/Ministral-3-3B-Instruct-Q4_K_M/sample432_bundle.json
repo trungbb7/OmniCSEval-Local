@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# observes that #Person2# appears tired and asks if they are under stress. #Person2# confirms they are, citing late work hours and constant thoughts about pending tasks. #Person1# notes this is not good and emphasizes the importance of self-care, including better sleep, balanced meals, and reducing late-night work. #Person2# agrees and commits to making these changes.",
+  "summ_sents": [
+    "#Person1# observes that #Person2# appears tired and asks if they are under stress",
+    "#Person2# confirms they are, citing late work hours and constant thoughts about pending tasks",
+    "#Person1# notes this is not good and emphasizes the importance of self-care, including better sleep, balanced meals, and reducing late-night work",
+    "#Person2# agrees and commits to making these changes",
+    ""
+  ]
+}

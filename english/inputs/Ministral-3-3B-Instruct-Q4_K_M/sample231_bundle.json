@@ -1,0 +1,11 @@
+{
+  "summary": "A 61-year-old Caucasian patient with a history of untreated diabetes presents with worsening redness, swelling, itchiness, and pain in the right foot. The patient reports working in the garage for several days. Upon examination, the doctor identifies a foreign body and cellulitis in the foot. The patient had previously been evaluated at ABCD General Hospital ER, which revealed the foreign body. The doctor recommends an irrigation and debridement procedure to address the cellulitis and remove the foreign body.",
+  "summ_sents": [
+    "A 61-year-old Caucasian patient with a history of untreated diabetes presents with worsening redness, swelling, itchiness, and pain in the right foot",
+    "The patient reports working in the garage for several days",
+    "Upon examination, the doctor identifies a foreign body and cellulitis in the foot",
+    "The patient had previously been evaluated at ABCD General Hospital ER, which revealed the foreign body",
+    "The doctor recommends an irrigation and debridement procedure to address the cellulitis and remove the foreign body",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "A team meeting is held to discuss the design and development of a new television remote control. The Project Manager introduces the team members—Catherine (Industrial Designer), Gabriel (User Interface Designer), and Reissa (Marketing)—and emphasizes the importance of using their names to avoid confusion. Catherine presents the working design of the remote, which includes two batteries as an energy source and an infra-red signal sender controlled by an electronic chip. The team discusses alternative energy sources like solar charging and Bluetooth, but ultimately decides to stick with batteries and infra-red for simplicity and cost-effectiveness. Gabriel presents the user interface design, highlighting the need for a familiar yet improved design with essential functionalities like volume control, channel keys, a numerical keypad, and a mute button. He also introduces a novel locking function inspired by mobile phones, which the team agrees to explore further. Reissa presents marketing research findings, noting that 75% of users find current remotes ugly and 80% would pay more for a stylish design. She also highlights issues like repetitive strain injury from excessive button use and suggests voice activation, though this is dismissed due to cost and limited appeal. The team decides on a basic, safe, and visually appealing remote with a focus on ergonomics and corporate branding, adhering to the company’s yellow and blue color scheme. The Project Manager concludes by confirming the meeting ended early, allowing for extra lunch time.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design and development of a new television remote control",
+    "The Project Manager introduces the team members—Catherine (Industrial Designer), Gabriel (User Interface Designer), and Reissa (Marketing)—and emphasizes the importance of using their names to avoid confusion",
+    "Catherine presents the working design of the remote, which includes two batteries as an energy source and an infra-red signal sender controlled by an electronic chip",
+    "The team discusses alternative energy sources like solar charging and Bluetooth, but ultimately decides to stick with batteries and infra-red for simplicity and cost-effectiveness",
+    "Gabriel presents the user interface design, highlighting the need for a familiar yet improved design with essential functionalities like volume control, channel keys, a numerical keypad, and a mute button",
+    "He also introduces a novel locking function inspired by mobile phones, which the team agrees to explore further",
+    "Reissa presents marketing research findings, noting that 75% of users find current remotes ugly and 80% would pay more for a stylish design",
+    "She also highlights issues like repetitive strain injury from excessive button use and suggests voice activation, though this is dismissed due to cost and limited appeal",
+    "The team decides on a basic, safe, and visually appealing remote with a focus on ergonomics and corporate branding, adhering to the company’s yellow and blue color scheme",
+    "The Project Manager concludes by confirming the meeting ended early, allowing for extra lunch time",
+    ""
+  ]
+}

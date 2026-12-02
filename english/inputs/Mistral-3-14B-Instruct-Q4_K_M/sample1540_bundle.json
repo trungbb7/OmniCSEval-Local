@@ -1,0 +1,13 @@
+{
+  "summary": "Customer Joe requests that Adobe Creative Cloud (CC) stay minimized upon opening the app. The agent suggests pinning CC to the menu bar by clicking the 3 dots next to the profile picture. Joe shares a screenshot showing Photoshop hijacking his computer during launch. The agent asks if Joe is using dual monitors and suggests resetting Photoshop preferences. Joe questions whether Adobe has recreated the issue. The agent loops in an expert and later confirms it as a known bug being addressed by the team. Joe thanks the agent and expresses hope for a quick fix in the next update.",
+  "summ_sents": [
+    "Customer Joe requests that Adobe Creative Cloud (CC) stay minimized upon opening the app",
+    "The agent suggests pinning CC to the menu bar by clicking the 3 dots next to the profile picture",
+    "Joe shares a screenshot showing Photoshop hijacking his computer during launch",
+    "The agent asks if Joe is using dual monitors and suggests resetting Photoshop preferences",
+    "Joe questions whether Adobe has recreated the issue",
+    "The agent loops in an expert and later confirms it as a known bug being addressed by the team",
+    "Joe thanks the agent and expresses hope for a quick fix in the next update",
+    ""
+  ]
+}

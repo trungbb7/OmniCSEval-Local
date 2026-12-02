@@ -1,0 +1,13 @@
+{
+  "summary": "Person1 asks Person2 about fruit and vegetable consumption in their country. Person2 mentions popular vegetables like potatoes, carrots, peas, and cauliflower, and fruits like apples, bananas, pears, peaches, grapes, and oranges. Person1 shares they also eat many vegetables, including sweet corn, broccoli, and eggplant. Person2 expresses love for eggplant but notes it’s expensive due to limited local production and imports. Person1 explains their country grows and exports melons, grapes, oranges, and lemons. Person1 asks about corn on the cob, which Person2 says is eaten but not very popular, with most preferring frozen sweet corn. Person1 notes frozen vegetables are rare in their country, while Person2 explains frozen peas and sweet corn are common, though they prefer fresh produce.",
+  "summ_sents": [
+    "Person1 asks Person2 about fruit and vegetable consumption in their country",
+    "Person2 mentions popular vegetables like potatoes, carrots, peas, and cauliflower, and fruits like apples, bananas, pears, peaches, grapes, and oranges",
+    "Person1 shares they also eat many vegetables, including sweet corn, broccoli, and eggplant",
+    "Person2 expresses love for eggplant but notes it’s expensive due to limited local production and imports",
+    "Person1 explains their country grows and exports melons, grapes, oranges, and lemons",
+    "Person1 asks about corn on the cob, which Person2 says is eaten but not very popular, with most preferring frozen sweet corn",
+    "Person1 notes frozen vegetables are rare in their country, while Person2 explains frozen peas and sweet corn are common, though they prefer fresh produce",
+    ""
+  ]
+}

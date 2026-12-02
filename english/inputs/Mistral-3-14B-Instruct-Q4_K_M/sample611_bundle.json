@@ -1,0 +1,13 @@
+{
+  "summary": "User seeks a Saturday train from Cambridge to Birmingham New Street, aiming to arrive by 20:45. Assistant suggests the **TR5867** train, departing at **18:01** and arriving at **20:44** (163-minute journey). User confirms the train choice. Assistant provides **21** 4-star hotel options in Birmingham’s south, filtering for free Wi-Fi. User specifies preference for a **4-star guesthouse** with no strict budget. Assistant recommends **Rosa’s Bed and Breakfast** (53 Roseford Road), noting free parking. User declines booking but thanks the assistant for details.",
+  "summ_sents": [
+    "User seeks a Saturday train from Cambridge to Birmingham New Street, aiming to arrive by 20:45",
+    "Assistant suggests the **TR5867** train, departing at **18:01** and arriving at **20:44** (163-minute journey)",
+    "User confirms the train choice",
+    "Assistant provides **21** 4-star hotel options in Birmingham’s south, filtering for free Wi-Fi",
+    "User specifies preference for a **4-star guesthouse** with no strict budget",
+    "Assistant recommends **Rosa’s Bed and Breakfast** (53 Roseford Road), noting free parking",
+    "User declines booking but thanks the assistant for details",
+    ""
+  ]
+}

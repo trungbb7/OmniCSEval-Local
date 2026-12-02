@@ -1,0 +1,25 @@
+{
+  "summary": "Doctor reviews Logan’s medical history and current symptoms with him. Logan, a 58-year-old male with type 2 diabetes, hypertension, and osteoarthritis, presents with lower back pain after lifting heavy boxes over the weekend. He reports hearing a pop, experiencing pain that required lying down for an hour, and ongoing stiffness. Tingling in his right toes resolved by Sunday afternoon. Pain is worse at night, with some relief when lying on his right side. He has tried Tylenol, ibuprofen, and icy heat without significant relief. No other symptoms like chest pain, nausea, vomiting, fever, or chills are reported. Doctor performs a physical exam, noting a stable systolic heart murmur and lumbar spine pain with palpation, flexion, and extension. Straight leg raise test is negative. Blood pressure is elevated but attributed to potential pain. Diabetes labs show an elevated hemoglobin A1c at 8. Back X-ray shows normal alignment with no fractures. Doctor prescribes meloxicam 15 mg daily, continues icing, and advises avoiding strenuous activity. Physical therapy referral is suggested. For diabetes, metformin is increased to 1000 mg twice daily, with a repeat A1c test in 6 months. Lisinopril is increased from 10 mg to 20 mg daily to better control hypertension. Osteoarthritis in the knee is stable, with no further workup needed. Logan has no questions and agrees with the plan. Nurse will assist with check-out.",
+  "summ_sents": [
+    "Doctor reviews Logan’s medical history and current symptoms with him",
+    "Logan, a 58-year-old male with type 2 diabetes, hypertension, and osteoarthritis, presents with lower back pain after lifting heavy boxes over the weekend",
+    "He reports hearing a pop, experiencing pain that required lying down for an hour, and ongoing stiffness",
+    "Tingling in his right toes resolved by Sunday afternoon",
+    "Pain is worse at night, with some relief when lying on his right side",
+    "He has tried Tylenol, ibuprofen, and icy heat without significant relief",
+    "No other symptoms like chest pain, nausea, vomiting, fever, or chills are reported",
+    "Doctor performs a physical exam, noting a stable systolic heart murmur and lumbar spine pain with palpation, flexion, and extension",
+    "Straight leg raise test is negative",
+    "Blood pressure is elevated but attributed to potential pain",
+    "Diabetes labs show an elevated hemoglobin A1c at 8",
+    "Back X-ray shows normal alignment with no fractures",
+    "Doctor prescribes meloxicam 15 mg daily, continues icing, and advises avoiding strenuous activity",
+    "Physical therapy referral is suggested",
+    "For diabetes, metformin is increased to 1000 mg twice daily, with a repeat A1c test in 6 months",
+    "Lisinopril is increased from 10 mg to 20 mg daily to better control hypertension",
+    "Osteoarthritis in the knee is stable, with no further workup needed",
+    "Logan has no questions and agrees with the plan",
+    "Nurse will assist with check-out",
+    ""
+  ]
+}

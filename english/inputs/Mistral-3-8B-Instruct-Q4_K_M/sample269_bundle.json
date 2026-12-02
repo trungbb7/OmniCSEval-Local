@@ -1,0 +1,12 @@
+{
+  "summary": "Customer @VirginTrains reports difficulty accessing WiFi and finding the BBC News page on Virgin Trains, as the usual method no longer works. Agent suggests a link but the server cannot be found. Customer tries another link provided but still fails. Agent advises forgetting the network and reconnecting, which eventually resolves the issue for the customer. Customer confirms success after multiple attempts. Agent apologizes and wishes the customer a good journey.",
+  "summ_sents": [
+    "Customer @VirginTrains reports difficulty accessing WiFi and finding the BBC News page on Virgin Trains, as the usual method no longer works",
+    "Agent suggests a link but the server cannot be found",
+    "Customer tries another link provided but still fails",
+    "Agent advises forgetting the network and reconnecting, which eventually resolves the issue for the customer",
+    "Customer confirms success after multiple attempts",
+    "Agent apologizes and wishes the customer a good journey",
+    ""
+  ]
+}

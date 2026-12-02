@@ -1,0 +1,24 @@
+{
+  "summary": "Robert, aged 48, a software engineer living alone, presented with symptoms of gastroenteritis including severe, watery diarrhoea (5–6 times/day) for about three days. vomiting initially that resolved. dehydration due to frequent bathroom visits and inability to retain fluids. mild nausea and weakness. no blood in stools. no fever or significant pain. no recent exposure to unwell contacts or contaminated food. family history includes high blood pressure (father), bowel cancer (father), and type 2 diabetes (mother). no current medications (except infrequent asthma inhaler use). no allergies. no smoking or heavy alcohol use. Doctor diagnosed gastroenteritis. recommended Dioralyte for fluid replacement. advised Paracetamol for fever/weakness. suggested rest for another day or two. instructed to return if symptoms persist beyond a week. advised to wait 24–48 hours without diarrhoea before resuming work. Patient agreed and expressed hope for recovery.",
+  "summ_sents": [
+    "Robert, aged 48, a software engineer living alone, presented with symptoms of gastroenteritis including severe, watery diarrhoea (5–6 times/day) for about three days",
+    "vomiting initially that resolved",
+    "dehydration due to frequent bathroom visits and inability to retain fluids",
+    "mild nausea and weakness",
+    "no blood in stools",
+    "no fever or significant pain",
+    "no recent exposure to unwell contacts or contaminated food",
+    "family history includes high blood pressure (father), bowel cancer (father), and type 2 diabetes (mother)",
+    "no current medications (except infrequent asthma inhaler use)",
+    "no allergies",
+    "no smoking or heavy alcohol use",
+    "Doctor diagnosed gastroenteritis",
+    "recommended Dioralyte for fluid replacement",
+    "advised Paracetamol for fever/weakness",
+    "suggested rest for another day or two",
+    "instructed to return if symptoms persist beyond a week",
+    "advised to wait 24–48 hours without diarrhoea before resuming work",
+    "Patient agreed and expressed hope for recovery",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "A customer expresses frustration with frequent error messages (87% of the time) while using Cox’s On-Demand service. The agent, Derrick, suggests resetting the box but the customer reports this doesn’t resolve the issue. Derrick inquires if the customer has previously swapped the box, to which the customer confirms they still have the original. Agent Carol clarifies whether the customer can’t watch any channels or only experiences issues when the error appears, to which the customer specifies it happens mostly with On-Demand. Carol instructs the customer to disconnect the power for 5 minutes and retry On-Demand, noting that if the error persists, a signal will be sent from the office or a field tech may need to visit. The customer agrees to try the steps in the morning and report back. Agent Karen confirms availability for further assistance and thanks the customer.",
+  "summ_sents": [
+    "A customer expresses frustration with frequent error messages (87% of the time) while using Cox’s On-Demand service",
+    "The agent, Derrick, suggests resetting the box but the customer reports this doesn’t resolve the issue",
+    "Derrick inquires if the customer has previously swapped the box, to which the customer confirms they still have the original",
+    "Agent Carol clarifies whether the customer can’t watch any channels or only experiences issues when the error appears, to which the customer specifies it happens mostly with On-Demand",
+    "Carol instructs the customer to disconnect the power for 5 minutes and retry On-Demand, noting that if the error persists, a signal will be sent from the office or a field tech may need to visit",
+    "The customer agrees to try the steps in the morning and report back",
+    "Agent Karen confirms availability for further assistance and thanks the customer",
+    ""
+  ]
+}

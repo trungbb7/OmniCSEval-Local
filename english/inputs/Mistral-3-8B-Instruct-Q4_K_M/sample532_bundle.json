@@ -1,0 +1,17 @@
+{
+  "summary": "Roger, a 62-year-old male, visits the ER follow-up for chest pain experienced during hot yard work, lasting about an hour. He felt short of breath and had no prior history of chest pain. Since then, he has felt fine. He denies any family history of heart disease in his immediate family but mentions a history on his cousin’s side. He had recent knee surgery a couple of months ago and has been recovering well without chest pain during physical therapy. His blood pressure was significantly elevated (180/95) during the ER visit, though it normalized afterward. During the physical exam, the doctor notes an enlarged but non-tender thyroid, a carotid bruit on the right side, a three out of six systolic ejection murmur, and no lower extremity edema. The EKG is normal, but the echocardiogram reveals mild reduced heart pumping function. The doctor’s impression is that Roger’s chest pain could be due to severe hypertension or potential heart disease. The doctor plans to start Roger on carvedilol (25 mg twice daily) to manage blood pressure and improve heart function, continue lisinopril (10 mg daily), and schedule a cardiac catheterization to check for artery blockages. The nurse will follow up to arrange the cardiac catheterization.",
+  "summ_sents": [
+    "Roger, a 62-year-old male, visits the ER follow-up for chest pain experienced during hot yard work, lasting about an hour",
+    "He felt short of breath and had no prior history of chest pain",
+    "Since then, he has felt fine",
+    "He denies any family history of heart disease in his immediate family but mentions a history on his cousin’s side",
+    "He had recent knee surgery a couple of months ago and has been recovering well without chest pain during physical therapy",
+    "His blood pressure was significantly elevated (180/95) during the ER visit, though it normalized afterward",
+    "During the physical exam, the doctor notes an enlarged but non-tender thyroid, a carotid bruit on the right side, a three out of six systolic ejection murmur, and no lower extremity edema",
+    "The EKG is normal, but the echocardiogram reveals mild reduced heart pumping function",
+    "The doctor’s impression is that Roger’s chest pain could be due to severe hypertension or potential heart disease",
+    "The doctor plans to start Roger on carvedilol (25 mg twice daily) to manage blood pressure and improve heart function, continue lisinopril (10 mg daily), and schedule a cardiac catheterization to check for artery blockages",
+    "The nurse will follow up to arrange the cardiac catheterization",
+    ""
+  ]
+}

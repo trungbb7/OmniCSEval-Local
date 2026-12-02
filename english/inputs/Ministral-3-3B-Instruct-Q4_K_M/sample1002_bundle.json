@@ -1,0 +1,22 @@
+{
+  "summary": "The patient, Julie, reports chronic headaches that have worsened over the years, initially linked to menstrual cycles and stress. She experiences frequent, severe right-sided headaches with a pulsing sensation behind the right eye. Exercise, particularly running, exacerbates her symptoms. She also describes recent symptoms including ringing in her ears and intermittent blurred vision (affecting the right side). No numbness or tingling in hands, feet, or face was reported. Julie uses Asics running shoes. Her primary care physician (PCP) referred her for further evaluation. During the exam, Julie’s vitals were normal, but a funduscopic exam revealed papilledema (eye swelling). A neurological exam confirmed intact cranial nerves and normal gait. The doctor diagnoses Julie with **idiopathic intracranial hypertension (IIH)**, a condition characterized by increased intracranial pressure without a known cause. Key symptoms align with Julie’s presentation: worsening headaches with activity, tinnitus, and vision changes. The doctor plans the following tests to confirm the diagnosis: **MRI of the brain, lumbar puncture (spinal tap) to assess intracranial pressure, and referral to a neuro-ophthalmologist for a detailed eye exam. Treatment options include medications to reduce intracranial pressure, lifestyle modifications (weight loss, exercise management), and possibly surgery if necessary. Julie’s next steps include securing preapproval for the MRI from her insurance. She will be contacted shortly to schedule the tests. The doctor reassures Julie that surgery is not immediately required if the diagnosis is confirmed.",
+  "summ_sents": [
+    "The patient, Julie, reports chronic headaches that have worsened over the years, initially linked to menstrual cycles and stress",
+    "She experiences frequent, severe right-sided headaches with a pulsing sensation behind the right eye",
+    "Exercise, particularly running, exacerbates her symptoms",
+    "She also describes recent symptoms including ringing in her ears and intermittent blurred vision (affecting the right side)",
+    "No numbness or tingling in hands, feet, or face was reported",
+    "Julie uses Asics running shoes",
+    "Her primary care physician (PCP) referred her for further evaluation",
+    "During the exam, Julie’s vitals were normal, but a funduscopic exam revealed papilledema (eye swelling)",
+    "A neurological exam confirmed intact cranial nerves and normal gait",
+    "The doctor diagnoses Julie with **idiopathic intracranial hypertension (IIH)**, a condition characterized by increased intracranial pressure without a known cause",
+    "Key symptoms align with Julie’s presentation: worsening headaches with activity, tinnitus, and vision changes",
+    "The doctor plans the following tests to confirm the diagnosis: **MRI of the brain, lumbar puncture (spinal tap) to assess intracranial pressure, and referral to a neuro-ophthalmologist for a detailed eye exam",
+    "Treatment options include medications to reduce intracranial pressure, lifestyle modifications (weight loss, exercise management), and possibly surgery if necessary",
+    "Julie’s next steps include securing preapproval for the MRI from her insurance",
+    "She will be contacted shortly to schedule the tests",
+    "The doctor reassures Julie that surgery is not immediately required if the diagnosis is confirmed",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "A patient reported a right wrist injury sustained while doing laundry, specifically mentioning slipping and catching themselves with their arms, resulting in severe pain, swelling, and bruising. The injury occurred yesterday morning after a fall. The patient described pain as a 9/10, with some relief from ice, ibuprofen, and an ACE wrap. Physical examination revealed tenderness, limited wrist movement, and signs of swelling/ecchymosis. Doctor diagnosed a Colles' fracture (extra-articular, proximal to the radial-ulnar joint with dorsal angulation and ulnar styloid involvement). Recommended immediate surgery followed by a 6-week brace. Prescribed 50mg ultram every 6 hours for pain management. Suggested physical therapy 3x/week post-surgery. Postponed vacation due to recovery timeline. Patient agreed to reschedule for a follow-up in a month.",
+  "summ_sents": [
+    "A patient reported a right wrist injury sustained while doing laundry, specifically mentioning slipping and catching themselves with their arms, resulting in severe pain, swelling, and bruising",
+    "The injury occurred yesterday morning after a fall",
+    "The patient described pain as a 9/10, with some relief from ice, ibuprofen, and an ACE wrap",
+    "Physical examination revealed tenderness, limited wrist movement, and signs of swelling/ecchymosis",
+    "Doctor diagnosed a Colles' fracture (extra-articular, proximal to the radial-ulnar joint with dorsal angulation and ulnar styloid involvement)",
+    "Recommended immediate surgery followed by a 6-week brace",
+    "Prescribed 50mg ultram every 6 hours for pain management",
+    "Suggested physical therapy 3x/week post-surgery",
+    "Postponed vacation due to recovery timeline",
+    "Patient agreed to reschedule for a follow-up in a month",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "A patient presents with severe left-sided throbbing headaches, nausea, vomiting, and sensitivity to bright lights. The symptoms began around mid-day and worsened with movement. The patient also reported zigzag vision lines and blurred vision. They mentioned a history of similar headaches a few weeks prior, which were managed with painkillers and rest. The patient is concerned about brain cancer due to a family history of brain tumors and recent research. They also noted a stressful job in the fashion industry and no prior history of migraines. The patient has no significant medical history, no injuries, and no family history of brain-related issues. They are on the birth control pill (Microgynon) for three months. The doctor suspects a migraine diagnosis. Recommended actions include keeping a headache diary, using strong painkillers (Paracetamol, Co-codamol), and anti-inflammatories (Ibuprofen, Naproxen). Prophylactic medication may be discussed if headaches persist. The patient should return urgently if symptoms worsen, new weakness appears, or vision/neck pain intensifies. The doctor reassures the patient that while migraines are likely, they rule out serious conditions like meningitis or brain cancer.",
+  "summ_sents": [
+    "A patient presents with severe left-sided throbbing headaches, nausea, vomiting, and sensitivity to bright lights",
+    "The symptoms began around mid-day and worsened with movement",
+    "The patient also reported zigzag vision lines and blurred vision",
+    "They mentioned a history of similar headaches a few weeks prior, which were managed with painkillers and rest",
+    "The patient is concerned about brain cancer due to a family history of brain tumors and recent research",
+    "They also noted a stressful job in the fashion industry and no prior history of migraines",
+    "The patient has no significant medical history, no injuries, and no family history of brain-related issues",
+    "They are on the birth control pill (Microgynon) for three months",
+    "The doctor suspects a migraine diagnosis",
+    "Recommended actions include keeping a headache diary, using strong painkillers (Paracetamol, Co-codamol), and anti-inflammatories (Ibuprofen, Naproxen)",
+    "Prophylactic medication may be discussed if headaches persist",
+    "The patient should return urgently if symptoms worsen, new weakness appears, or vision/neck pain intensifies",
+    "The doctor reassures the patient that while migraines are likely, they rule out serious conditions like meningitis or brain cancer",
+    ""
+  ]
+}

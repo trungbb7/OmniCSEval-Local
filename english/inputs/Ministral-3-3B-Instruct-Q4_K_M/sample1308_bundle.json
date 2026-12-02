@@ -1,0 +1,17 @@
+{
+  "summary": "Patient John Doe, aged 27, reports experiencing difficulty breathing and mild symptoms after being stung by a wasp (or bee) on his arm. The sting resulted in a localized rash, slight redness, and a minor puncture mark. Doctor Deen Mirza assesses the situation and confirms no immediate severe allergic reaction. Key observations include: no visible swelling of lips/tongue, no acute breathing issues, and no signs of systemic reaction. Patient has no history of anaphylaxis or prior EpiPen use. John has a penicillin allergy and occasional anxiety. Doctor advises over-the-counter antihistamines (e.g., Piriton) for symptom management. Warns about potential worsening symptoms (e.g., stridor, lip swelling) requiring urgent medical attention. Recommends monitoring for infection signs (spreading redness, heat) and suggests blood testing if reactions recur. Provides resources on anaphylactic reactions and encourages follow-up if concerns arise. Patient agrees with the plan and leaves with reassurance.",
+  "summ_sents": [
+    "Patient John Doe, aged 27, reports experiencing difficulty breathing and mild symptoms after being stung by a wasp (or bee) on his arm",
+    "The sting resulted in a localized rash, slight redness, and a minor puncture mark",
+    "Doctor Deen Mirza assesses the situation and confirms no immediate severe allergic reaction",
+    "Key observations include: no visible swelling of lips/tongue, no acute breathing issues, and no signs of systemic reaction",
+    "Patient has no history of anaphylaxis or prior EpiPen use",
+    "John has a penicillin allergy and occasional anxiety",
+    "Doctor advises over-the-counter antihistamines (e.g., Piriton) for symptom management",
+    "Warns about potential worsening symptoms (e.g., stridor, lip swelling) requiring urgent medical attention",
+    "Recommends monitoring for infection signs (spreading redness, heat) and suggests blood testing if reactions recur",
+    "Provides resources on anaphylactic reactions and encourages follow-up if concerns arise",
+    "Patient agrees with the plan and leaves with reassurance",
+    ""
+  ]
+}

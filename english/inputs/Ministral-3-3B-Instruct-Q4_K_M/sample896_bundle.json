@@ -1,0 +1,11 @@
+{
+  "summary": "Customer attempted to cancel a Sprint line but was blocked due to an active Apple Find My Phone feature on their lost iPhone. Agent inquired if the phone was an iPhone. Customer confirmed it was a long-lost iPhone belonging to their kids. Agent suggested contacting Apple to retrieve login details or disable the feature. Conversation ended without resolving the cancellation issue.",
+  "summ_sents": [
+    "Customer attempted to cancel a Sprint line but was blocked due to an active Apple Find My Phone feature on their lost iPhone",
+    "Agent inquired if the phone was an iPhone",
+    "Customer confirmed it was a long-lost iPhone belonging to their kids",
+    "Agent suggested contacting Apple to retrieve login details or disable the feature",
+    "Conversation ended without resolving the cancellation issue",
+    ""
+  ]
+}

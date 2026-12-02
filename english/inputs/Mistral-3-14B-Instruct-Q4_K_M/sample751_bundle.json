@@ -1,0 +1,11 @@
+{
+  "summary": "A doctor asks a patient about their father’s age at the time of his death from a heart attack, who responds that he was 67. The doctor inquires about his medical history, and the patient mentions he had COPD and was a heavy smoker. The doctor then asks about the patient’s mother, who turned 88 recently and is recovering from lung cancer after having part of her lung removed two years ago. The patient also shares they have two younger brothers and a sister who died from pneumonia at 20 months old. The doctor expresses sorrow over the patient’s sister’s passing.",
+  "summ_sents": [
+    "A doctor asks a patient about their father’s age at the time of his death from a heart attack, who responds that he was 67",
+    "The doctor inquires about his medical history, and the patient mentions he had COPD and was a heavy smoker",
+    "The doctor then asks about the patient’s mother, who turned 88 recently and is recovering from lung cancer after having part of her lung removed two years ago",
+    "The patient also shares they have two younger brothers and a sister who died from pneumonia at 20 months old",
+    "The doctor expresses sorrow over the patient’s sister’s passing",
+    ""
+  ]
+}

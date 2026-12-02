@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor follows up with the patient regarding their severe osteoarthritis in both knees and flexion contracture limitations. The patient reports improvement overall and praises their physical therapist for pushing them to do home exercises, which have made a noticeable difference. The patient mentions that their right knee is worse than the left, with achy pain occurring intermittently and stiffness constantly, primarily when weight-bearing or moving. Pain is not continuous, does not radiate, and is not associated with burning sensations, swelling, redness, warmth, or sleep disturbances. The patient has not noticed any worsening with cold weather or pain in other areas like hips or back. The doctor examines the knees and confirms no swelling, redness, warmth, or radiating pain. The patient’s pain is localized to the knees.",
+  "summ_sents": [
+    "The doctor follows up with the patient regarding their severe osteoarthritis in both knees and flexion contracture limitations",
+    "The patient reports improvement overall and praises their physical therapist for pushing them to do home exercises, which have made a noticeable difference",
+    "The patient mentions that their right knee is worse than the left, with achy pain occurring intermittently and stiffness constantly, primarily when weight-bearing or moving",
+    "Pain is not continuous, does not radiate, and is not associated with burning sensations, swelling, redness, warmth, or sleep disturbances",
+    "The patient has not noticed any worsening with cold weather or pain in other areas like hips or back",
+    "The doctor examines the knees and confirms no swelling, redness, warmth, or radiating pain",
+    "The patient’s pain is localized to the knees",
+    ""
+  ]
+}

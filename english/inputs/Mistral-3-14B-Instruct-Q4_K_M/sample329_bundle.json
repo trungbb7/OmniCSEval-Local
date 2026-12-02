@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about train options from Cambridge to Stevenage. Assistant confirms a 05:21 train on Friday, lasting 49 minutes, and books 6 tickets for that departure (reference: 1RMGSH2B). User requests entertainment options in Stevenage town centre, and the assistant clarifies there are no entertainment venues there. User asks for museum recommendations, and the assistant suggests Castle Galleries and Primavera, both free. Assistant provides addresses and postcodes for Castle Galleries (Unit SU43, Grande Arcade, St Andrews Street, CB2 3BJ) and Primavera (10 King’s Parade, CB2 1SJ). User confirms all details are satisfactory and ends the conversation.",
+  "summ_sents": [
+    "User inquires about train options from Cambridge to Stevenage",
+    "Assistant confirms a 05:21 train on Friday, lasting 49 minutes, and books 6 tickets for that departure (reference: 1RMGSH2B)",
+    "User requests entertainment options in Stevenage town centre, and the assistant clarifies there are no entertainment venues there",
+    "User asks for museum recommendations, and the assistant suggests Castle Galleries and Primavera, both free",
+    "Assistant provides addresses and postcodes for Castle Galleries (Unit SU43, Grande Arcade, St Andrews Street, CB2 3BJ) and Primavera (10 King’s Parade, CB2 1SJ)",
+    "User confirms all details are satisfactory and ends the conversation",
+    ""
+  ]
+}

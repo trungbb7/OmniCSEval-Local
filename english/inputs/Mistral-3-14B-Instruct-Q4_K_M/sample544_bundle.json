@@ -1,0 +1,19 @@
+{
+  "summary": "CNN anchor Randi Kaye covers multiple major stories. First, updates on the Boston Marathon bombing investigation reveal that bombs were allegedly constructed in Tamerlan Tsarnaev’s apartment, where explosive residue was found on the kitchen sink, table, and bathtub. Tamerlan’s death certificate confirms he died from gunshot wounds and blunt trauma, while his body is now at a Worcester funeral home, claimed by a family member, not his widow. Dzhokhar Tsarnaev’s interrogation suggests bomb-making activity, and authorities continue searching the University of Massachusetts Dartmouth campus, where suspicious explosions were reportedly heard. Pamphlets defending Dzhokhar are circulating in Kyrgyzstan, though officials deny he adopted radical ideology there. Meanwhile, the U.S. suspects Israel conducted an airstrike in Syria, targeting potential weapons transfers to Hezbollah or terrorist groups. Israel’s ambassador confirms a policy of non-passivity in such cases. Next, a wildfire in Ventura County, California, has scorched 28,000 acres and threatens 4,000 homes, with firefighters battling strong winds and high temperatures. Meteorologist Alexandra Steele reports improving conditions with cooler temperatures and possible rain by Monday, though dry lightning could spark new fires. The wildfire season is expected to be dangerous due to drought and dry brush. Finally, Wall Street hit record highs after strong job numbers, with the Dow nearing 15,000 and the S&P 500 crossing 1,600 for the first time. However, market gains are largely attributed to Federal Reserve policies rather than robust economic growth. Security at the Kentucky Derby is heightened due to the Boston bombings, surprising attendees with strict entry rules.",
+  "summ_sents": [
+    "CNN anchor Randi Kaye covers multiple major stories",
+    "First, updates on the Boston Marathon bombing investigation reveal that bombs were allegedly constructed in Tamerlan Tsarnaev’s apartment, where explosive residue was found on the kitchen sink, table, and bathtub",
+    "Tamerlan’s death certificate confirms he died from gunshot wounds and blunt trauma, while his body is now at a Worcester funeral home, claimed by a family member, not his widow",
+    "Dzhokhar Tsarnaev’s interrogation suggests bomb-making activity, and authorities continue searching the University of Massachusetts Dartmouth campus, where suspicious explosions were reportedly heard",
+    "Pamphlets defending Dzhokhar are circulating in Kyrgyzstan, though officials deny he adopted radical ideology there",
+    "Meanwhile, the U.S. suspects Israel conducted an airstrike in Syria, targeting potential weapons transfers to Hezbollah or terrorist groups",
+    "Israel’s ambassador confirms a policy of non-passivity in such cases",
+    "Next, a wildfire in Ventura County, California, has scorched 28,000 acres and threatens 4,000 homes, with firefighters battling strong winds and high temperatures",
+    "Meteorologist Alexandra Steele reports improving conditions with cooler temperatures and possible rain by Monday, though dry lightning could spark new fires",
+    "The wildfire season is expected to be dangerous due to drought and dry brush",
+    "Finally, Wall Street hit record highs after strong job numbers, with the Dow nearing 15,000 and the S&P 500 crossing 1,600 for the first time",
+    "However, market gains are largely attributed to Federal Reserve policies rather than robust economic growth",
+    "Security at the Kentucky Derby is heightened due to the Boston bombings, surprising attendees with strict entry rules",
+    ""
+  ]
+}

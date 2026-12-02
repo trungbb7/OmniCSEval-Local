@@ -1,0 +1,13 @@
+{
+  "summary": "A **53**-year-old male patient presents to the emergency department with multiple complaints, primarily a **hernia-related pain** and **lower leg pain**. His leg pain has improved significantly, though he previously experienced **tingling and numbness**. He also reports **nausea, vomiting, and possible blood in his stool**. The patient’s wife is visibly anxious. The doctor reviews his medical history, which includes **multiple strokes (CVA), peripheral vascular disease, heart failure, and recurrent bowel ischemia**. He is currently taking **Coumadin (warfarin) for atrial fibrillation**, though the doctor notes it is **subtherapeutic**. The family provides his medical records for further evaluation.",
+  "summ_sents": [
+    "A **53**-year-old male patient presents to the emergency department with multiple complaints, primarily a **hernia-related pain** and **lower leg pain**",
+    "His leg pain has improved significantly, though he previously experienced **tingling and numbness**",
+    "He also reports **nausea, vomiting, and possible blood in his stool**",
+    "The patient’s wife is visibly anxious",
+    "The doctor reviews his medical history, which includes **multiple strokes (CVA), peripheral vascular disease, heart failure, and recurrent bowel ischemia**",
+    "He is currently taking **Coumadin (warfarin) for atrial fibrillation**, though the doctor notes it is **subtherapeutic**",
+    "The family provides his medical records for further evaluation",
+    ""
+  ]
+}

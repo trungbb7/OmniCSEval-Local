@@ -1,0 +1,15 @@
+{
+  "summary": "A CNN news segment covers multiple global developments related to COVID-19 and geopolitical tensions. MLB and MLB Players Association begin talks to restart the baseball season with local health officials' approval, but face challenges including player compensation in a shortened season and game locations. In the U.K., Boris Johnson urges essential workers (manufacturing, construction, non-remote workers) to return to work while avoiding public transport, despite confusion and criticism, as low-skilled workers face higher COVID-19 mortality rates. Germany is reopening larger shops, bars, and restaurants under strict hygiene measures, but reports show rising COVID-19 cases, prompting warnings from Angela Merkel about potential new lockdowns. South Korea delays school reopening by a week due to a cluster of new cases linked to Seoul’s nightclub district, with over 86 infections traced back to a single positive case from May 2nd. Shanghai Disneyland reopens with limited capacity, social distancing, sanitization, and reduced crowding to ensure safety. China denies U.S. allegations of cyberattacks targeting COVID-19 and vaccine research, calling the claims immoral and unsupported by evidence. The U.S. is preparing to warn China about cyberattacks on medical entities, including hospitals and pharmaceutical companies, with concerns over stolen vaccine research. A doctor tweets a photo of a packed United Airlines flight despite the airline’s efforts to implement social distancing measures.",
+  "summ_sents": [
+    "A CNN news segment covers multiple global developments related to COVID-19 and geopolitical tensions",
+    "MLB and MLB Players Association begin talks to restart the baseball season with local health officials' approval, but face challenges including player compensation in a shortened season and game locations",
+    "In the U.K., Boris Johnson urges essential workers (manufacturing, construction, non-remote workers) to return to work while avoiding public transport, despite confusion and criticism, as low-skilled workers face higher COVID-19 mortality rates",
+    "Germany is reopening larger shops, bars, and restaurants under strict hygiene measures, but reports show rising COVID-19 cases, prompting warnings from Angela Merkel about potential new lockdowns",
+    "South Korea delays school reopening by a week due to a cluster of new cases linked to Seoul’s nightclub district, with over 86 infections traced back to a single positive case from May 2nd",
+    "Shanghai Disneyland reopens with limited capacity, social distancing, sanitization, and reduced crowding to ensure safety",
+    "China denies U.S. allegations of cyberattacks targeting COVID-19 and vaccine research, calling the claims immoral and unsupported by evidence",
+    "The U.S. is preparing to warn China about cyberattacks on medical entities, including hospitals and pharmaceutical companies, with concerns over stolen vaccine research",
+    "A doctor tweets a photo of a packed United Airlines flight despite the airline’s efforts to implement social distancing measures",
+    ""
+  ]
+}

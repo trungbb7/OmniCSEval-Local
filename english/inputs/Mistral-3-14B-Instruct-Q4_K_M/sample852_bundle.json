@@ -1,0 +1,18 @@
+{
+  "summary": "Graduate students and researchers discuss various technical and organizational topics in a meeting. They start by reviewing the agenda, focusing on the ARPA demo and several technical issues. IBM transcription status is discussed, with a new beep-digit format introduced to improve transcription accuracy and alignment. The group decides to let IBM handle the transcription of digit strings, with a suggestion to instruct transcribers to ignore digits and just mark them. Postdoc A reports progress on transcription hiring and workflow, aiming to complete a 20-hour corpus for the DARPA demo. SmartKom data collection is discussed, with a decision to save all far-field channels for potential acoustic studies, despite it not being a traditional meeting corpus. The group debates how to handle SmartKom data, ultimately deciding to keep it separate but accessible for experiments. Storage and backup issues are raised, with a proposal to use non-backed-up disks for data and manually archive them to tape. SRI recognition experiments are reviewed, with PhD I discussing challenges in improving recognition accuracy for female voices using PLP features. The group discusses the Absinthe multiprocessor system, with Grad F reporting successful porting of a library and speed improvements. Plans for the upcoming DARPA demo are briefly mentioned, with a suggestion to hold a sub-meeting to discuss it further. The meeting concludes with a quick unison digits exercise to practice reading digit strings.",
+  "summ_sents": [
+    "Graduate students and researchers discuss various technical and organizational topics in a meeting",
+    "They start by reviewing the agenda, focusing on the ARPA demo and several technical issues",
+    "IBM transcription status is discussed, with a new beep-digit format introduced to improve transcription accuracy and alignment",
+    "The group decides to let IBM handle the transcription of digit strings, with a suggestion to instruct transcribers to ignore digits and just mark them",
+    "Postdoc A reports progress on transcription hiring and workflow, aiming to complete a 20-hour corpus for the DARPA demo",
+    "SmartKom data collection is discussed, with a decision to save all far-field channels for potential acoustic studies, despite it not being a traditional meeting corpus",
+    "The group debates how to handle SmartKom data, ultimately deciding to keep it separate but accessible for experiments",
+    "Storage and backup issues are raised, with a proposal to use non-backed-up disks for data and manually archive them to tape",
+    "SRI recognition experiments are reviewed, with PhD I discussing challenges in improving recognition accuracy for female voices using PLP features",
+    "The group discusses the Absinthe multiprocessor system, with Grad F reporting successful porting of a library and speed improvements",
+    "Plans for the upcoming DARPA demo are briefly mentioned, with a suggestion to hold a sub-meeting to discuss it further",
+    "The meeting concludes with a quick unison digits exercise to practice reading digit strings",
+    ""
+  ]
+}

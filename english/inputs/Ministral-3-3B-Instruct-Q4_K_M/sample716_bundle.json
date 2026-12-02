@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about a cheap Italian restaurant with no preference in area. Seeks availability for 4 people at 17:45 on Monday. Upon confirmation, finds no reservations available at that time. Proposes an earlier time of 16:45. La Margherita books a table for 4 at 16:45 with a 15-minute hold. Reference number provided as NG7AU0Y2.",
+  "summ_sents": [
+    "User inquires about a cheap Italian restaurant with no preference in area",
+    "Seeks availability for 4 people at 17:45 on Monday",
+    "Upon confirmation, finds no reservations available at that time",
+    "Proposes an earlier time of 16:45",
+    "La Margherita books a table for 4 at 16:45 with a 15-minute hold",
+    "Reference number provided as NG7AU0Y2",
+    ""
+  ]
+}

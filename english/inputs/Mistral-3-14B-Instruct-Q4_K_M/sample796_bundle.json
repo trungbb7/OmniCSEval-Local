@@ -1,0 +1,12 @@
+{
+  "summary": "A basketball player from the University of Houston visits the doctor with a walking boot due to a foot injury sustained during a game against Duke. The player landed awkwardly on an opponent’s foot while attempting a three-pointer, causing inward twisting (inversion) of the ankle and immediate swelling. Despite the pain, the player stayed in the game after being taped up by trainer John Houston, a mutual friend of the doctor. The doctor examines the foot and notes tenderness around the navicular bone, with pain localized to the top, back, and middle of the foot. The player confirms limping and difficulty bearing weight, and the doctor advises keeping the tape on. The player expresses frustration over missing the game but remains determined to face Duke next time.",
+  "summ_sents": [
+    "A basketball player from the University of Houston visits the doctor with a walking boot due to a foot injury sustained during a game against Duke",
+    "The player landed awkwardly on an opponent’s foot while attempting a three-pointer, causing inward twisting (inversion) of the ankle and immediate swelling",
+    "Despite the pain, the player stayed in the game after being taped up by trainer John Houston, a mutual friend of the doctor",
+    "The doctor examines the foot and notes tenderness around the navicular bone, with pain localized to the top, back, and middle of the foot",
+    "The player confirms limping and difficulty bearing weight, and the doctor advises keeping the tape on",
+    "The player expresses frustration over missing the game but remains determined to face Duke next time",
+    ""
+  ]
+}

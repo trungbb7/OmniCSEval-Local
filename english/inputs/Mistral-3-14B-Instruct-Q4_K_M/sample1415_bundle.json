@@ -1,0 +1,11 @@
+{
+  "summary": "A 77-year-old African American female patient with multiple chronic conditions—including congestive heart failure (CHF), atrial fibrillation, diabetes mellitus, hypothyroidism, possible stroke, and multiple joint diseases (gout, arthritis, rheumatoid arthritis, and degenerative joint disease)—presents with a **one-month history of dizziness**. The patient describes a **rotational spinning sensation** triggered by sitting up, getting out of bed, or rolling over, lasting **several minutes** and resolving when lying down or sitting still. She also reports **near-syncope** and **tinnitus in her right ear**. During examination, the dizziness worsens with **horizontal (left/right) and vertical (upward) gaze**, but she denies directional preference. No recent fever, chills, earache, diplopia, dysarthria, dysphagia, vision changes, or new headaches were reported.",
+  "summ_sents": [
+    "A 77-year-old African American female patient with multiple chronic conditions—including congestive heart failure (CHF), atrial fibrillation, diabetes mellitus, hypothyroidism, possible stroke, and multiple joint diseases (gout, arthritis, rheumatoid arthritis, and degenerative joint disease)—presents with a **one-month history of dizziness**",
+    "The patient describes a **rotational spinning sensation** triggered by sitting up, getting out of bed, or rolling over, lasting **several minutes** and resolving when lying down or sitting still",
+    "She also reports **near-syncope** and **tinnitus in her right ear**",
+    "During examination, the dizziness worsens with **horizontal (left/right) and vertical (upward) gaze**, but she denies directional preference",
+    "No recent fever, chills, earache, diplopia, dysarthria, dysphagia, vision changes, or new headaches were reported",
+    ""
+  ]
+}

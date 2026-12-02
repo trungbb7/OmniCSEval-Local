@@ -1,0 +1,10 @@
+{
+  "summary": "A taxi booking is arranged with the following details: departure from city centre North B&B, destination unknown. arrival by 8:00 AM. a yellow Tesla will be used. contact number provided: 07308517542. no additional requests were made.",
+  "summ_sents": [
+    "A taxi booking is arranged with the following details: departure from city centre North B&B, destination unknown",
+    "arrival by 8:00 AM",
+    "a yellow Tesla will be used",
+    "contact number provided: 07308517542",
+    "no additional requests were made."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "User requests assistance in finding a 4-star guesthouse in the east with free WiFi, ignoring price concerns. Assistant suggests two guesthouses at **124 Tenison Lane, postcode CB12DP** with a moderate price range. User confirms booking and asks for train tickets from Cambridge to Stevenage for Tuesday. Assistant books **7 tickets on Train TR6009 (departing Cambridge at 13:21)** for £89.60 GBP, payable at the station, with reference **2SCUVBST**. User thanks and ends conversation.",
+  "summ_sents": [
+    "User requests assistance in finding a 4-star guesthouse in the east with free WiFi, ignoring price concerns",
+    "Assistant suggests two guesthouses at **124 Tenison Lane, postcode CB12DP** with a moderate price range",
+    "User confirms booking and asks for train tickets from Cambridge to Stevenage for Tuesday",
+    "Assistant books **7 tickets on Train TR6009 (departing Cambridge at 13:21)** for £89.60 GBP, payable at the station, with reference **2SCUVBST**",
+    "User thanks and ends conversation",
+    ""
+  ]
+}

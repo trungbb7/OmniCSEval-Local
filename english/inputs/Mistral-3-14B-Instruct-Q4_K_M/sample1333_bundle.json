@@ -1,0 +1,18 @@
+{
+  "summary": "A group of PhD students and Professor B discuss updates and plans for a speech recognition project. They review a recent meeting with Hynek, where Sunil and Stephane summarized progress and future directions. The team confirms that code updates, including noise suppression and speech re-synthesis, have been pushed and are accessible via CVS using SSH. Professor B emphasizes the need to freeze certain aspects of the system to focus on key improvements. Key areas of focus include enhancing the Voice Activity Detector (VAD), integrating a neural network, and adding a second feature stream (mel spectrum) to improve performance. PhD A explains the current system pipeline, which includes Wiener filtering, mel scaling, log operation, LDA filtering, downsampling, DCT, online normalization, and delta computation. The team discusses the potential integration of noise suppression with Dave’s reverberation work. They also address the upcoming Wall Street Journal evaluation, where they will use a provided recognizer to test their features. PhD D mentions that the recognizer system will be available for download soon, with parameters to be finalized. Grad C shares research on clustering temporal patterns for phoneme classification and discusses the challenges of creating discriminative categories. Professor B and PhD E debate the balance between bottom-up and discriminative approaches, with Professor B suggesting a more top-down method using word error rates. The conversation concludes with plans to continue working on the project, including potential visits to OGI for collaboration.",
+  "summ_sents": [
+    "A group of PhD students and Professor B discuss updates and plans for a speech recognition project",
+    "They review a recent meeting with Hynek, where Sunil and Stephane summarized progress and future directions",
+    "The team confirms that code updates, including noise suppression and speech re-synthesis, have been pushed and are accessible via CVS using SSH",
+    "Professor B emphasizes the need to freeze certain aspects of the system to focus on key improvements",
+    "Key areas of focus include enhancing the Voice Activity Detector (VAD), integrating a neural network, and adding a second feature stream (mel spectrum) to improve performance",
+    "PhD A explains the current system pipeline, which includes Wiener filtering, mel scaling, log operation, LDA filtering, downsampling, DCT, online normalization, and delta computation",
+    "The team discusses the potential integration of noise suppression with Dave’s reverberation work",
+    "They also address the upcoming Wall Street Journal evaluation, where they will use a provided recognizer to test their features",
+    "PhD D mentions that the recognizer system will be available for download soon, with parameters to be finalized",
+    "Grad C shares research on clustering temporal patterns for phoneme classification and discusses the challenges of creating discriminative categories",
+    "Professor B and PhD E debate the balance between bottom-up and discriminative approaches, with Professor B suggesting a more top-down method using word error rates",
+    "The conversation concludes with plans to continue working on the project, including potential visits to OGI for collaboration",
+    ""
+  ]
+}

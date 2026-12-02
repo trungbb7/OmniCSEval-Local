@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a train from Stansted Airport to Cambridge arriving by 20:45 on Wednesday, with flexible departure time and a price inquiry. A train arriving at 20:45 (reference: **4FQ0OYNJ**) is confirmed for £10.10. User then asks for a **three-star, expensive hotel** for **7 people for 4 nights starting Wednesday**. Gonville Hotel is available (reference: **7JS422213**), while The Lensfield Hotel does not meet availability criteria. User confirms booking and thanks for assistance.",
+  "summ_sents": [
+    "User requests a train from Stansted Airport to Cambridge arriving by 20:45 on Wednesday, with flexible departure time and a price inquiry",
+    "A train arriving at 20:45 (reference: **4FQ0OYNJ**) is confirmed for £10.10",
+    "User then asks for a **three-star, expensive hotel** for **7 people for 4 nights starting Wednesday**",
+    "Gonville Hotel is available (reference: **7JS422213**), while The Lensfield Hotel does not meet availability criteria",
+    "User confirms booking and thanks for assistance",
+    ""
+  ]
+}

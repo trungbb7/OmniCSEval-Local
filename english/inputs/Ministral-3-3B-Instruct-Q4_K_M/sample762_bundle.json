@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# reports losing their baggage tags and receipt. #Person2# inquires about the type and description of the baggage. #Person1# describes their suitcase as square with a leather cover and mentions a green string around the handle. #Person2# locates the correct suitcase based on this description. Upon verification, #Person1# confirms it is their case. #Person2# requests the key card for final confirmation. #Person1# provides the key card, and #Person2# allows them to retrieve their suitcase.",
+  "summ_sents": [
+    "#Person1# reports losing their baggage tags and receipt",
+    "#Person2# inquires about the type and description of the baggage",
+    "#Person1# describes their suitcase as square with a leather cover and mentions a green string around the handle",
+    "#Person2# locates the correct suitcase based on this description",
+    "Upon verification, #Person1# confirms it is their case",
+    "#Person2# requests the key card for final confirmation",
+    "#Person1# provides the key card, and #Person2# allows them to retrieve their suitcase",
+    ""
+  ]
+}

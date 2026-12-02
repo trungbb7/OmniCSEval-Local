@@ -1,0 +1,19 @@
+{
+  "summary": "Patient Tim reports experiencing persistent lower abdominal pain, described as burning and gradually worsening, starting about two days prior. The pain is localized just below the belly button and is relatively constant. Tim also feels hot and sweaty, has mild nausea, and has noticed pink urine without burning or stinging during urination. Bowel movements are now normal after some prior constipation. Tim is sexually active with the same partner, last sexually active four days ago, and has an Implanon implant. His last period was around two weeks ago. Tim has no prior history of similar symptoms. He lives in a shared house, works as an accountant, does not smoke, and drinks socially. Doctor summarizes symptoms as potentially due to a urinary tract infection, gastrointestinal issue, or pregnancy. Recommends empirical antibiotic treatment (Trimethoprim: two tablets, one twice daily for three days). Advocates for a pregnancy test and follow-up in a few days if symptoms persist or worsen. Encourages pain relief with Paracetamol, increased fluid intake, and cranberry juice. Patient agrees and will collect the prescription at the pharmacy.",
+  "summ_sents": [
+    "Patient Tim reports experiencing persistent lower abdominal pain, described as burning and gradually worsening, starting about two days prior",
+    "The pain is localized just below the belly button and is relatively constant",
+    "Tim also feels hot and sweaty, has mild nausea, and has noticed pink urine without burning or stinging during urination",
+    "Bowel movements are now normal after some prior constipation",
+    "Tim is sexually active with the same partner, last sexually active four days ago, and has an Implanon implant",
+    "His last period was around two weeks ago",
+    "Tim has no prior history of similar symptoms",
+    "He lives in a shared house, works as an accountant, does not smoke, and drinks socially",
+    "Doctor summarizes symptoms as potentially due to a urinary tract infection, gastrointestinal issue, or pregnancy",
+    "Recommends empirical antibiotic treatment (Trimethoprim: two tablets, one twice daily for three days)",
+    "Advocates for a pregnancy test and follow-up in a few days if symptoms persist or worsen",
+    "Encourages pain relief with Paracetamol, increased fluid intake, and cranberry juice",
+    "Patient agrees and will collect the prescription at the pharmacy",
+    ""
+  ]
+}

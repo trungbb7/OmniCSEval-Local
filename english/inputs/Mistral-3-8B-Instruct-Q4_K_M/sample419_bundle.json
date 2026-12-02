@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor initiates a conversation with Jeremy, a patient who injured his lower back four months ago while moving boxes during his son’s college move-out. Jeremy reports persistent discomfort, particularly when moving or changing positions, and occasional sharp pains that subside with proper positioning. He initially tried over-the-counter pain relievers (Tylenol and ibuprofen), heat, and ice, with minimal relief. Jeremy also experienced temporary numbness and tingling in his right foot initially, which has since resolved, but he remains concerned about carrying heavy objects due to weakness in his legs. He visited urgent care previously but did not pursue an MRI due to insurance concerns, though he now wants to proceed with one. Jeremy has no issues with bladder or bowel function and no history of fever or chills. His past medical history includes a total right knee replacement two years ago, which has since recovered well. During the physical exam, the doctor notes some cervical spine protuberance, decreased lumbar spine flexibility, a positive straight leg raise, and muscle spasms in the lower back. Jeremy’s vitals are normal. The doctor’s assessment suggests an acute disk herniation and orders a lumbar spine MRI, refers Jeremy to physical therapy, and prescribes meloxicam for pain management. The doctor mentions potential future treatments like an epidural steroid injection if needed. Jeremy has no immediate questions.",
+  "summ_sents": [
+    "The doctor initiates a conversation with Jeremy, a patient who injured his lower back four months ago while moving boxes during his son’s college move-out. Jeremy reports persistent discomfort, particularly when moving or changing positions, and occasional sharp pains that subside with proper positioning",
+    "He initially tried over-the-counter pain relievers (Tylenol and ibuprofen), heat, and ice, with minimal relief",
+    "Jeremy also experienced temporary numbness and tingling in his right foot initially, which has since resolved, but he remains concerned about carrying heavy objects due to weakness in his legs",
+    "He visited urgent care previously but did not pursue an MRI due to insurance concerns, though he now wants to proceed with one",
+    "Jeremy has no issues with bladder or bowel function and no history of fever or chills",
+    "His past medical history includes a total right knee replacement two years ago, which has since recovered well",
+    "During the physical exam, the doctor notes some cervical spine protuberance, decreased lumbar spine flexibility, a positive straight leg raise, and muscle spasms in the lower back",
+    "Jeremy’s vitals are normal",
+    "The doctor’s assessment suggests an acute disk herniation and orders a lumbar spine MRI, refers Jeremy to physical therapy, and prescribes meloxicam for pain management",
+    "The doctor mentions potential future treatments like an epidural steroid injection if needed",
+    "Jeremy has no immediate questions",
+    ""
+  ]
+}

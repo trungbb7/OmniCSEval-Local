@@ -1,0 +1,17 @@
+{
+  "summary": "A group of PhD students and Professor B discuss progress on a speech enhancement and recognition project. They review two approaches—spectral subtraction and Wiener filtering—both yielding similar results (53.66% performance). The team decided to combine these methods into a single software solution, which is nearly complete. They discuss the trade-offs between the two methods, noting that while they are mathematically related, they differ in implementation and performance across different datasets. The team also addresses the Voice Activity Detection (VAD) issue, noting that their current VAD improves performance by over 20% compared to the baseline’s 14%. They plan to refine the VAD and noise estimation methods, with a focus on using cleaner signals for noise estimation and improving robustness. The conversation touches on the integration of a neural network, which will likely operate on the server side, with considerations for latency constraints. The team plans to finalize the VAD and noise estimation improvements before incorporating the neural network. They also discuss the upcoming return of Hynek and the need to align on next steps before his departure. Grad D shares updates on his research, shifting from phonological features to a more data-driven approach inspired by Sangita’s work on TRAPS. The meeting concludes with plans to continue working on the digits task and finalize the software and VAD improvements.",
+  "summ_sents": [
+    "A group of PhD students and Professor B discuss progress on a speech enhancement and recognition project",
+    "They review two approaches—spectral subtraction and Wiener filtering—both yielding similar results (53.66% performance)",
+    "The team decided to combine these methods into a single software solution, which is nearly complete",
+    "They discuss the trade-offs between the two methods, noting that while they are mathematically related, they differ in implementation and performance across different datasets",
+    "The team also addresses the Voice Activity Detection (VAD) issue, noting that their current VAD improves performance by over 20% compared to the baseline’s 14%",
+    "They plan to refine the VAD and noise estimation methods, with a focus on using cleaner signals for noise estimation and improving robustness",
+    "The conversation touches on the integration of a neural network, which will likely operate on the server side, with considerations for latency constraints",
+    "The team plans to finalize the VAD and noise estimation improvements before incorporating the neural network",
+    "They also discuss the upcoming return of Hynek and the need to align on next steps before his departure",
+    "Grad D shares updates on his research, shifting from phonological features to a more data-driven approach inspired by Sangita’s work on TRAPS",
+    "The meeting concludes with plans to continue working on the digits task and finalize the software and VAD improvements",
+    ""
+  ]
+}

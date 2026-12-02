@@ -1,0 +1,17 @@
+{
+  "summary": "A patient diagnosed with **stage two neuroblastoma** in the left adrenal gland at six weeks old underwent complete resection. The tumor was not **N-Myc amplified** and had **favorable Shimada histology**. A second primary neuroblastoma was later identified in the right adrenal gland. The patient received chemotherapy per protocol **P9641** (carboplatin, cyclophosphamide, and doxorubicin). Due to neutropenia, **G-CSF was administered daily** to delay the second cycle. The patient was last treated on **May 21, 2007**. At 11 months old, the patient presented with symptoms including a **stuffy nose** that improved. Reduced appetite was noted initially but later resolved. No nausea, vomiting, diarrhea, or fever was reported. Physical examination revealed **oral thrush**. The family was advised to start **fluconazole** for the fungal infection.",
+  "summ_sents": [
+    "A patient diagnosed with **stage two neuroblastoma** in the left adrenal gland at six weeks old underwent complete resection",
+    "The tumor was not **N-Myc amplified** and had **favorable Shimada histology**",
+    "A second primary neuroblastoma was later identified in the right adrenal gland",
+    "The patient received chemotherapy per protocol **P9641** (carboplatin, cyclophosphamide, and doxorubicin)",
+    "Due to neutropenia, **G-CSF was administered daily** to delay the second cycle",
+    "The patient was last treated on **May 21, 2007**",
+    "At 11 months old, the patient presented with symptoms including a **stuffy nose** that improved",
+    "Reduced appetite was noted initially but later resolved",
+    "No nausea, vomiting, diarrhea, or fever was reported",
+    "Physical examination revealed **oral thrush**",
+    "The family was advised to start **fluconazole** for the fungal infection",
+    ""
+  ]
+}

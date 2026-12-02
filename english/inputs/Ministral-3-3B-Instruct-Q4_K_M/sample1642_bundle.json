@@ -1,0 +1,19 @@
+{
+  "summary": "Abigail, a runner, presents with persistent right knee pain that worsens during or after physical activity, particularly towards the end of the day. Doctor Sanchez reviews her symptoms and notes that ice and ibuprofen provide relief. She reports no family history of arthritis or immune diseases. Her primary care doctor (Dr. Wood) referred her for further evaluation. During examination, no pain is noted in the left knee, and the right knee shows mild effusion (fluid buildup) with no redness or swelling. The doctor suspects an overuse knee sprain. X-rays reveal no fractures or signs of arthritis. The plan includes:. - Two weeks of rest from running. - Medication: two 500mg tylenol and two 200mg ibuprofen three times daily. - Physical therapy to strengthen lower extremities and recommend safe running exercises. - Follow-up in two weeks. Abigail agrees to avoid running but can lift weights and squats under physical therapy guidance.",
+  "summ_sents": [
+    "Abigail, a runner, presents with persistent right knee pain that worsens during or after physical activity, particularly towards the end of the day",
+    "Doctor Sanchez reviews her symptoms and notes that ice and ibuprofen provide relief",
+    "She reports no family history of arthritis or immune diseases",
+    "Her primary care doctor (Dr. Wood) referred her for further evaluation",
+    "During examination, no pain is noted in the left knee, and the right knee shows mild effusion (fluid buildup) with no redness or swelling",
+    "The doctor suspects an overuse knee sprain",
+    "X-rays reveal no fractures or signs of arthritis",
+    "The plan includes:",
+    "- Two weeks of rest from running",
+    "- Medication: two 500mg tylenol and two 200mg ibuprofen three times daily",
+    "- Physical therapy to strengthen lower extremities and recommend safe running exercises",
+    "- Follow-up in two weeks",
+    "Abigail agrees to avoid running but can lift weights and squats under physical therapy guidance",
+    ""
+  ]
+}

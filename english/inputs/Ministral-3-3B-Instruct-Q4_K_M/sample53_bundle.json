@@ -1,0 +1,11 @@
+{
+  "summary": "Customer reported frequent crashes in Safari 11 on an El Capitan MacBook Pro (Late 2011) with no specific website triggering the issue. The issue persisted even after the crash reporting pop-up stopped appearing. Customer tried restarting the Mac and tested in Safe Mode. Safe Mode resolved the problem completely, eliminating all crashes. Agent confirmed the fix and offered continued support for future inquiries.",
+  "summ_sents": [
+    "Customer reported frequent crashes in Safari 11 on an El Capitan MacBook Pro (Late 2011) with no specific website triggering the issue",
+    "The issue persisted even after the crash reporting pop-up stopped appearing",
+    "Customer tried restarting the Mac and tested in Safe Mode",
+    "Safe Mode resolved the problem completely, eliminating all crashes",
+    "Agent confirmed the fix and offered continued support for future inquiries",
+    ""
+  ]
+}

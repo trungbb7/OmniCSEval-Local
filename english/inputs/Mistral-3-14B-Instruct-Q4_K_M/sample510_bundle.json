@@ -1,0 +1,16 @@
+{
+  "summary": "A patient named Brandon visits a doctor complaining of severe neck pain following a recent car crash in February. The doctor learns Brandon has a history of multiple car crashes, including prior therapy and surgery, and was last in a crash while returning from a pain clinic. Brandon describes his pain as sharp, incapacitating, and rated at a '12' on a scale of 1–10, with additional symptoms including headaches, occasional dizziness, numbness in his left arm and right leg, and muscle spasms. He mentions he was previously prescribed fentanyl but hasn’t received a prescription recently. The doctor conducts a physical exam, noting pain on palpation, limited neck movement, and no visible fractures or swelling on X-ray. The doctor diagnoses Brandon with a neck sprain and plans conservative treatment, including an MRI to rule out further issues. Brandon is prescribed Robaxin for muscle relaxation and advised to use ice, heat, and physical therapy. The doctor suggests local injections or pain management referrals if symptoms persist. Brandon expresses concern about returning to work and is granted temporary leave. The doctor also mentions referring Brandon to another specialist if needed, as Brandon prefers a different doctor (Pamela).",
+  "summ_sents": [
+    "A patient named Brandon visits a doctor complaining of severe neck pain following a recent car crash in February",
+    "The doctor learns Brandon has a history of multiple car crashes, including prior therapy and surgery, and was last in a crash while returning from a pain clinic",
+    "Brandon describes his pain as sharp, incapacitating, and rated at a '12' on a scale of 1–10, with additional symptoms including headaches, occasional dizziness, numbness in his left arm and right leg, and muscle spasms",
+    "He mentions he was previously prescribed fentanyl but hasn’t received a prescription recently",
+    "The doctor conducts a physical exam, noting pain on palpation, limited neck movement, and no visible fractures or swelling on X-ray",
+    "The doctor diagnoses Brandon with a neck sprain and plans conservative treatment, including an MRI to rule out further issues",
+    "Brandon is prescribed Robaxin for muscle relaxation and advised to use ice, heat, and physical therapy",
+    "The doctor suggests local injections or pain management referrals if symptoms persist",
+    "Brandon expresses concern about returning to work and is granted temporary leave",
+    "The doctor also mentions referring Brandon to another specialist if needed, as Brandon prefers a different doctor (Pamela)",
+    ""
+  ]
+}

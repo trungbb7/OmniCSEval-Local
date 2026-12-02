@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reports severe streaming quality issues with the NBA on TNT while using Xfinity on their laptop. The stream exhibits frequent 30-second pauses and pixelation during gameplay, though commercials and other streams (like CNN) appear crisp. The customer suspects the issue is specific to the TNT feed. The agent acknowledges the problem and confirms it seems to be a TNT quality issue, promising to escalate it to the appropriate team for further investigation. The customer mentions that streaming has generally been reliable until now.",
+  "summ_sents": [
+    "A customer reports severe streaming quality issues with the NBA on TNT while using Xfinity on their laptop",
+    "The stream exhibits frequent 30-second pauses and pixelation during gameplay, though commercials and other streams (like CNN) appear crisp",
+    "The customer suspects the issue is specific to the TNT feed",
+    "The agent acknowledges the problem and confirms it seems to be a TNT quality issue, promising to escalate it to the appropriate team for further investigation",
+    "The customer mentions that streaming has generally been reliable until now",
+    ""
+  ]
+}

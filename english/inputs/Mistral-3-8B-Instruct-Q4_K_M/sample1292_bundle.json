@@ -1,0 +1,16 @@
+{
+  "summary": "Dr. Evelyn, a kidney specialist, meets with a patient whose twin daughter, Katherine, has been diagnosed with Smith-Magenis Syndrome (SMS), a rare chromosomal deletion syndrome. Katherine, now 22 months old, was born prematurely at 3 pounds 13 ounces and has faced developmental delays, including difficulty eating, breathing issues while eating, poor temperature regulation, and delayed motor skills (not sitting or walking independently until recently). She has undergone extensive evaluations, including consultations with a GI doctor, allergist, neurologist, dietician, orthopedic surgeon, ophthalmologist, audiologist, and geneticist. Katherine is currently in feeding therapy, occupational therapy, physical therapy, and will soon start speech therapy. The patient reports Katherine has around 8-10 wet diapers in 24 hours and drinks well, primarily consuming plant-based milk and water. Katherine’s twin sister is healthy and developing normally. Dr. Evelyn notes potential congenital anomalies of the kidney and urinary tract (CAKUT) associated with SMS and plans to perform a kidney ultrasound for screening. If the ultrasound is normal, no further follow-up is needed, but if abnormalities are found, further evaluation will be arranged at the town center location in Kennesaw. The patient lives in Dallas, Georgia, and there is no family history of kidney failure, dialysis, or transplant. Dr. Evelyn performs a physical exam, noting Katherine is well-nourished but slightly fussy, with small eyes, mild hypotonia in her lower extremities, and normal external genitalia.",
+  "summ_sents": [
+    "Dr. Evelyn, a kidney specialist, meets with a patient whose twin daughter, Katherine, has been diagnosed with Smith-Magenis Syndrome (SMS), a rare chromosomal deletion syndrome",
+    "Katherine, now 22 months old, was born prematurely at 3 pounds 13 ounces and has faced developmental delays, including difficulty eating, breathing issues while eating, poor temperature regulation, and delayed motor skills (not sitting or walking independently until recently)",
+    "She has undergone extensive evaluations, including consultations with a GI doctor, allergist, neurologist, dietician, orthopedic surgeon, ophthalmologist, audiologist, and geneticist",
+    "Katherine is currently in feeding therapy, occupational therapy, physical therapy, and will soon start speech therapy",
+    "The patient reports Katherine has around 8-10 wet diapers in 24 hours and drinks well, primarily consuming plant-based milk and water",
+    "Katherine’s twin sister is healthy and developing normally",
+    "Dr. Evelyn notes potential congenital anomalies of the kidney and urinary tract (CAKUT) associated with SMS and plans to perform a kidney ultrasound for screening",
+    "If the ultrasound is normal, no further follow-up is needed, but if abnormalities are found, further evaluation will be arranged at the town center location in Kennesaw",
+    "The patient lives in Dallas, Georgia, and there is no family history of kidney failure, dialysis, or transplant",
+    "Dr. Evelyn performs a physical exam, noting Katherine is well-nourished but slightly fussy, with small eyes, mild hypotonia in her lower extremities, and normal external genitalia",
+    ""
+  ]
+}

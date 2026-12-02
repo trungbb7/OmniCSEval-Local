@@ -1,0 +1,14 @@
+{
+  "summary": "The patient, who is 34 years old and identifies as African American, is here for a follow-up visit due to a muscle sprain in their upper back. The sprain appears to be related to lifting weights during their exercise routine. Patient reports occasional pain rated between a 2 and 4 out of 10, with occasional flare-ups reaching a 3 or 4. They occasionally experience mild sleep disturbances but no severe issues. Over-the-counter medications help manage the pain. The patient is a housekeeper and reports no functional limitations from the pain. No signs of infection (e.g., fever or chills) are present. No balance issues or strength abnormalities are noted with the affected arm.",
+  "summ_sents": [
+    "The patient, who is 34 years old and identifies as African American, is here for a follow-up visit due to a muscle sprain in their upper back",
+    "The sprain appears to be related to lifting weights during their exercise routine",
+    "Patient reports occasional pain rated between a 2 and 4 out of 10, with occasional flare-ups reaching a 3 or 4",
+    "They occasionally experience mild sleep disturbances but no severe issues",
+    "Over-the-counter medications help manage the pain",
+    "The patient is a housekeeper and reports no functional limitations from the pain",
+    "No signs of infection (e.g., fever or chills) are present",
+    "No balance issues or strength abnormalities are noted with the affected arm",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Dr. Gomez greets Mrs. Martinez, a 43-year-old patient, and inquires about her visit. She reports pain in her distal radius (near her wrist) after hitting the tennis net pole during a backhand swing. The pain is accompanied by mild swelling but no numbness. Mrs. Martinez has a history of allergies (treated with Flonase) and a past trauma from a lawn rake accident. The doctor examines her and finds tenderness and pain when moving her wrist, especially when flexing her thumb. An X-ray shows no fractures or abnormalities. Dr. Gomez diagnoses a muscle strain and contusion, prescribing Motrin (800 mg three times a day with food) for pain and inflammation. He advises conservative treatment with ice and follow-up if symptoms persist. Dragon is instructed to finalize the note and order the prescribed medications.",
+  "summ_sents": [
+    "Dr. Gomez greets Mrs. Martinez, a 43-year-old patient, and inquires about her visit",
+    "She reports pain in her distal radius (near her wrist) after hitting the tennis net pole during a backhand swing",
+    "The pain is accompanied by mild swelling but no numbness",
+    "Mrs. Martinez has a history of allergies (treated with Flonase) and a past trauma from a lawn rake accident",
+    "The doctor examines her and finds tenderness and pain when moving her wrist, especially when flexing her thumb",
+    "An X-ray shows no fractures or abnormalities",
+    "Dr. Gomez diagnoses a muscle strain and contusion, prescribing Motrin (800 mg three times a day with food) for pain and inflammation",
+    "He advises conservative treatment with ice and follow-up if symptoms persist",
+    "Dragon is instructed to finalize the note and order the prescribed medications",
+    ""
+  ]
+}

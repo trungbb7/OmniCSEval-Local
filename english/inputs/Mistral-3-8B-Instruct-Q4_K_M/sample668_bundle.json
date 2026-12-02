@@ -1,0 +1,15 @@
+{
+  "summary": "The patient, Mary Richards, a 40-year-old jockey, reports experiencing hearing loss and numbness on her left side for approximately three weeks. She describes the numbness around her left ear and jawline, occasional ringing in her ear, and occasional dizziness. She denies other symptoms such as pain, discharge, fever, or weakness elsewhere in the body. Her medical history includes nasal polyps and a past episode of labyrinthitis. She is not currently on any regular medication except for occasional Rennies and a nasal spray for her polyps. She has a latex allergy and her brother had Neurofibromatosis. The doctor suspects Bell’s Palsy and recommends a face-to-face examination at a clinic in Central London for further assessment. The patient agrees to schedule the appointment and will contact the support team afterward. The doctor reassures her that her symptoms are not life-threatening but emphasizes the need for a physical examination to confirm the diagnosis.",
+  "summ_sents": [
+    "The patient, Mary Richards, a 40-year-old jockey, reports experiencing hearing loss and numbness on her left side for approximately three weeks",
+    "She describes the numbness around her left ear and jawline, occasional ringing in her ear, and occasional dizziness",
+    "She denies other symptoms such as pain, discharge, fever, or weakness elsewhere in the body",
+    "Her medical history includes nasal polyps and a past episode of labyrinthitis",
+    "She is not currently on any regular medication except for occasional Rennies and a nasal spray for her polyps",
+    "She has a latex allergy and her brother had Neurofibromatosis",
+    "The doctor suspects Bell’s Palsy and recommends a face-to-face examination at a clinic in Central London for further assessment",
+    "The patient agrees to schedule the appointment and will contact the support team afterward",
+    "The doctor reassures her that her symptoms are not life-threatening but emphasizes the need for a physical examination to confirm the diagnosis",
+    ""
+  ]
+}

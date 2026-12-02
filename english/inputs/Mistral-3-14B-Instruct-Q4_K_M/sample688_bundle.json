@@ -1,0 +1,16 @@
+{
+  "summary": "April, a 50-year-old patient with type 2 diabetes and high blood pressure (managed with Metformin and Lisinopril), calls the doctor complaining of a persistent dry cough, runny nose, and general fatigue that started about five or six days ago. She also mentions occasional shivers, muscle aches, and mild diarrhea at the onset, though these symptoms have since improved. Her throat is irritated from coughing, but she has no ear pain, chest pain, breathlessness, fever (though she feels feverish), nausea, vomiting, or skin rashes. She feels lethargic and weak, especially when doing activities like Pilates. Her partner is unaffected, and she works in IT but took a day off due to feeling unwell. She drinks wine moderately (2-3 glasses on 3 evenings a week) and used to smoke but quit six months ago. The doctor advises rest, hydration, and Paracetamol for symptoms. If symptoms persist beyond two to three days, she should return for a check-up, and antibiotics may be considered if needed. The doctor suggests taking a day or two off work to recover. April is reassured that her symptoms likely stem from a viral illness and are not serious.",
+  "summ_sents": [
+    "April, a 50-year-old patient with type 2 diabetes and high blood pressure (managed with Metformin and Lisinopril), calls the doctor complaining of a persistent dry cough, runny nose, and general fatigue that started about five or six days ago",
+    "She also mentions occasional shivers, muscle aches, and mild diarrhea at the onset, though these symptoms have since improved",
+    "Her throat is irritated from coughing, but she has no ear pain, chest pain, breathlessness, fever (though she feels feverish), nausea, vomiting, or skin rashes",
+    "She feels lethargic and weak, especially when doing activities like Pilates",
+    "Her partner is unaffected, and she works in IT but took a day off due to feeling unwell",
+    "She drinks wine moderately (2-3 glasses on 3 evenings a week) and used to smoke but quit six months ago",
+    "The doctor advises rest, hydration, and Paracetamol for symptoms",
+    "If symptoms persist beyond two to three days, she should return for a check-up, and antibiotics may be considered if needed",
+    "The doctor suggests taking a day or two off work to recover",
+    "April is reassured that her symptoms likely stem from a viral illness and are not serious",
+    ""
+  ]
+}

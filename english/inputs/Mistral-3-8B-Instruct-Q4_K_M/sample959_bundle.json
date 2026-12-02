@@ -1,0 +1,11 @@
+{
+  "summary": "A museum enthusiast inquires about museums in Cambridge, learning there are 79 in total and prefers no specific location. The assistant suggests **Byard Art** located at 14 King’s Parade, confirming it is free to enter and providing their phone number (01223464646). The user then requests train information for a trip from Cambridge to Broxbourne on Friday after 19:15. The assistant provides the train **TR3342**, which departs at 20:01 and arrives at 21:01. The conversation concludes with polite farewells.",
+  "summ_sents": [
+    "A museum enthusiast inquires about museums in Cambridge, learning there are 79 in total and prefers no specific location",
+    "The assistant suggests **Byard Art** located at 14 King’s Parade, confirming it is free to enter and providing their phone number (01223464646)",
+    "The user then requests train information for a trip from Cambridge to Broxbourne on Friday after 19:15",
+    "The assistant provides the train **TR3342**, which departs at 20:01 and arrives at 21:01",
+    "The conversation concludes with polite farewells",
+    ""
+  ]
+}

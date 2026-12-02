@@ -1,0 +1,12 @@
+{
+  "summary": "The patient visits the doctor to discuss multiple ongoing issues. Initially, the patient reports a sore mouth since last week and some eye-related discomfort, though their vision remains unaffected. The patient mentions no diarrhea, abdominal pain, nausea, vomiting, or bladder issues, with bowel movements and appetite returning to normal. The patient’s cough persists without improvement. They also describe ongoing back pain with no relief, along with new pain in the right shoulder and neck, which began last week. The patient cannot recall any specific injury from that time.",
+  "summ_sents": [
+    "The patient visits the doctor to discuss multiple ongoing issues",
+    "Initially, the patient reports a sore mouth since last week and some eye-related discomfort, though their vision remains unaffected",
+    "The patient mentions no diarrhea, abdominal pain, nausea, vomiting, or bladder issues, with bowel movements and appetite returning to normal",
+    "The patient’s cough persists without improvement",
+    "They also describe ongoing back pain with no relief, along with new pain in the right shoulder and neck, which began last week",
+    "The patient cannot recall any specific injury from that time",
+    ""
+  ]
+}

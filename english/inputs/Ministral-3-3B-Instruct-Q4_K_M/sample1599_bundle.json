@@ -1,0 +1,13 @@
+{
+  "summary": "A customer inquired about the staff in the office and the return of the London Waterloo to Weymouth timetable. The office staff included DC, BK, CW, and the agent. Engineering works were ongoing, with one train running hourly between Weymouth and Waterloo. Another hourly service operated between Poole and Basingstoke. The customer also asked about the delay of a train from Poole to Southampton Central. The agent confirmed that the train scheduled to leave Poole at 07:50 arrived on time, contradicting the customer's app report. The agent suggested the delay might have been a temporary update or miscommunication.",
+  "summ_sents": [
+    "A customer inquired about the staff in the office and the return of the London Waterloo to Weymouth timetable",
+    "The office staff included DC, BK, CW, and the agent",
+    "Engineering works were ongoing, with one train running hourly between Weymouth and Waterloo",
+    "Another hourly service operated between Poole and Basingstoke",
+    "The customer also asked about the delay of a train from Poole to Southampton Central",
+    "The agent confirmed that the train scheduled to leave Poole at 07:50 arrived on time, contradicting the customer's app report",
+    "The agent suggested the delay might have been a temporary update or miscommunication",
+    ""
+  ]
+}

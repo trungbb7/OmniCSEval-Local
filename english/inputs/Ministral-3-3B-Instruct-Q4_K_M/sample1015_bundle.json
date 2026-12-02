@@ -1,0 +1,15 @@
+{
+  "summary": "Patient Jacqueline reports feeling fine but is anxious about recent blood work revealing a positive hepatitis C antibody test. Doctor confirms the diagnosis and explains that hepatitis C is a viral liver infection that may have been present for years. Jacqueline shares past history of IV drug use (now over 15 years ago) and heavy alcohol use (reduced to ~1 beer/day). She also mentions smoking (reduced from ~1.5 packs/day to 1-2 cigarettes/day) and a workaholic lifestyle with occasional fatigue. Family history includes hypertension, diabetes, and depression. Physical exam shows no jaundice, clear lungs, normal heart rhythm, and no significant abdominal or musculoskeletal issues. Doctor orders follow-up tests: HCV RNA, HCV genotype, and liver fibrosis assessment via ultrasound. Recommends testing all family members for hepatitis C. Appointment scheduled for follow-up in three weeks.",
+  "summ_sents": [
+    "Patient Jacqueline reports feeling fine but is anxious about recent blood work revealing a positive hepatitis C antibody test",
+    "Doctor confirms the diagnosis and explains that hepatitis C is a viral liver infection that may have been present for years",
+    "Jacqueline shares past history of IV drug use (now over 15 years ago) and heavy alcohol use (reduced to ~1 beer/day)",
+    "She also mentions smoking (reduced from ~1.5 packs/day to 1-2 cigarettes/day) and a workaholic lifestyle with occasional fatigue",
+    "Family history includes hypertension, diabetes, and depression",
+    "Physical exam shows no jaundice, clear lungs, normal heart rhythm, and no significant abdominal or musculoskeletal issues",
+    "Doctor orders follow-up tests: HCV RNA, HCV genotype, and liver fibrosis assessment via ultrasound",
+    "Recommends testing all family members for hepatitis C",
+    "Appointment scheduled for follow-up in three weeks",
+    ""
+  ]
+}

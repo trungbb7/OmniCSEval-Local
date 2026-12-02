@@ -1,0 +1,19 @@
+{
+  "summary": "Matthew Rogers, aged 14 (DOB: 5/24/2007), attends an acne follow-up visit. The last prescription included clindamycin lotion, tretinoin cream (4-5% benzoyl peroxide wash for face, 5-10% for chest/back). During the visit, Matthew reports his acne is improving. He follows the prescribed regimen daily: benzoyl peroxide wash in the morning and night, tretinoin cream at night, and sunscreen/moisturizer. No irritation or side effects (redness, peeling, dryness) were reported. Matthew skips applying the higher-strength benzoyl peroxide wash to his chest and back. Despite minimal effort, his back and chest acne are stable. He confirms significant improvement in facial acne. The doctor notes scattered inflammatory papules/pustules on the back and shoulders. Recommendations include continuing current face treatment and starting PanOxyl 10% foaming wash for the back. Doctor approves annual follow-up. Prescriptions issued: clindamycin (11 refills), tretinoin (3 refills). Provides samples and coupons for PanOxyl 10%.",
+  "summ_sents": [
+    "Matthew Rogers, aged 14 (DOB: 5/24/2007), attends an acne follow-up visit",
+    "The last prescription included clindamycin lotion, tretinoin cream (4-5% benzoyl peroxide wash for face, 5-10% for chest/back)",
+    "During the visit, Matthew reports his acne is improving",
+    "He follows the prescribed regimen daily: benzoyl peroxide wash in the morning and night, tretinoin cream at night, and sunscreen/moisturizer",
+    "No irritation or side effects (redness, peeling, dryness) were reported",
+    "Matthew skips applying the higher-strength benzoyl peroxide wash to his chest and back",
+    "Despite minimal effort, his back and chest acne are stable",
+    "He confirms significant improvement in facial acne",
+    "The doctor notes scattered inflammatory papules/pustules on the back and shoulders",
+    "Recommendations include continuing current face treatment and starting PanOxyl 10% foaming wash for the back",
+    "Doctor approves annual follow-up",
+    "Prescriptions issued: clindamycin (11 refills), tretinoin (3 refills)",
+    "Provides samples and coupons for PanOxyl 10%",
+    ""
+  ]
+}

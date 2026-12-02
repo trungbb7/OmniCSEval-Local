@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor reviews the patient’s blood sugar reports, noting fluctuations (ranging from the low teens to 188) but states they are not concerning. The patient reports feeling generally okay, currently being treated for hemorrhoids (non-painful), constipation (managed with prune juice), and a recurring cough without rib pain. The doctor prescribes a laxative for constipation. The patient denies headaches, nerve pain, body pain, imbalance, or agitation, occasionally using Tylenol for pain. The doctor confirms the patient is responding well to psychiatric treatment with Cymbalta (no side effects) and a one-year treatment plan. The patient denies breathing issues.",
+  "summ_sents": [
+    "The doctor reviews the patient’s blood sugar reports, noting fluctuations (ranging from the low teens to 188) but states they are not concerning",
+    "The patient reports feeling generally okay, currently being treated for hemorrhoids (non-painful), constipation (managed with prune juice), and a recurring cough without rib pain",
+    "The doctor prescribes a laxative for constipation",
+    "The patient denies headaches, nerve pain, body pain, imbalance, or agitation, occasionally using Tylenol for pain",
+    "The doctor confirms the patient is responding well to psychiatric treatment with Cymbalta (no side effects) and a one-year treatment plan",
+    "The patient denies breathing issues",
+    ""
+  ]
+}

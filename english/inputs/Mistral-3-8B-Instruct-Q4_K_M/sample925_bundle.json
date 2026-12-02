@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor inquires about the patient’s living situation, confirming they live with their husband, noting their long-term relationship as a shared observation. The patient mentions mobility, stating they primarily use a wheelchair but occasionally walk with a walker at home about half the time. The guest_family member adds that they assist by keeping an eye on the patient for stability. The doctor acknowledges their mutual support. The doctor then asks about smoking and drinking habits, to which the patient responds they currently do not smoke or drink and never have.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s living situation, confirming they live with their husband, noting their long-term relationship as a shared observation",
+    "The patient mentions mobility, stating they primarily use a wheelchair but occasionally walk with a walker at home about half the time",
+    "The guest_family member adds that they assist by keeping an eye on the patient for stability",
+    "The doctor acknowledges their mutual support",
+    "The doctor then asks about smoking and drinking habits, to which the patient responds they currently do not smoke or drink and never have",
+    ""
+  ]
+}

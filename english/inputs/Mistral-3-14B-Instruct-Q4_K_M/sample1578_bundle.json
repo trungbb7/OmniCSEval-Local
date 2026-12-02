@@ -1,0 +1,20 @@
+{
+  "summary": "A group of researchers and students discuss technical issues and plans related to speech recognition, meeting transcription, and data processing. They start by troubleshooting a software crash issue, with Grad E hypothesizing that large temporary files cause the crash when the system tries to clear them. The group discusses the use of Transcriber software for adjusting time boundaries in meeting transcripts, with concerns about efficiency and interface usability. They debate whether transcribers should listen to mixed signals or individual channels for accuracy, especially in overlapping speech sections. Postdoc A suggests using multiple Transcriber windows for each channel to improve visual access. Grad E mentions potential interface improvements to speed up the process. The group discusses the upcoming visit of UW colleagues and plans to finalize an agenda by next Thursday. They also discuss the preparation of data for IBM transcribers, including the use of Thilo’s segmentation program and potential corrections needed. Grad E and PhD F discuss issues with forced alignment in speech recognition, particularly with overlapping speech and lapel microphones. They explore the possibility of using non-lapel microphone data for better alignment results. Professor C mentions discussions with NIST about future recording setups, including arrays and multiple cameras. The group shares insights from a recent conference, including a talk on word sense disambiguation and the importance of data quantity versus algorithm choice. They agree to present trip reports at a future meeting. Finally, they decide to read digits simultaneously for efficiency, concluding the meeting.",
+  "summ_sents": [
+    "A group of researchers and students discuss technical issues and plans related to speech recognition, meeting transcription, and data processing",
+    "They start by troubleshooting a software crash issue, with Grad E hypothesizing that large temporary files cause the crash when the system tries to clear them",
+    "The group discusses the use of Transcriber software for adjusting time boundaries in meeting transcripts, with concerns about efficiency and interface usability",
+    "They debate whether transcribers should listen to mixed signals or individual channels for accuracy, especially in overlapping speech sections",
+    "Postdoc A suggests using multiple Transcriber windows for each channel to improve visual access",
+    "Grad E mentions potential interface improvements to speed up the process",
+    "The group discusses the upcoming visit of UW colleagues and plans to finalize an agenda by next Thursday",
+    "They also discuss the preparation of data for IBM transcribers, including the use of Thilo’s segmentation program and potential corrections needed",
+    "Grad E and PhD F discuss issues with forced alignment in speech recognition, particularly with overlapping speech and lapel microphones",
+    "They explore the possibility of using non-lapel microphone data for better alignment results",
+    "Professor C mentions discussions with NIST about future recording setups, including arrays and multiple cameras",
+    "The group shares insights from a recent conference, including a talk on word sense disambiguation and the importance of data quantity versus algorithm choice",
+    "They agree to present trip reports at a future meeting",
+    "Finally, they decide to read digits simultaneously for efficiency, concluding the meeting",
+    ""
+  ]
+}

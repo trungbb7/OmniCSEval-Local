@@ -1,0 +1,16 @@
+{
+  "summary": "Patient Brandon reports experiencing severe neck pain following multiple car crashes, with the most recent occurring in February of the current year. The pain is described as incapacitating, sharp, and associated with numbness in the left arm and right leg, along with occasional dizziness and spasms. Brandon had previous crashes (including one requiring surgery) and was previously on fentanyl but has been off it for several weeks. Doctor notes Brandon’s pain is severe (rated at 12/10) and requests detailed history, including symptoms like headaches, fatigue, and medication history. Physical exam reveals limited neck movement and tenderness on palpation. Doctor diagnoses a neck sprain (no fractures visible on initial imaging). Plan includes: ordering an MRI (due to lawyer’s request), prescribing **Robaxin** (1500 mg every 6–8 hours) for muscle relaxation, recommending ice/physical therapy exercises, and referring to pain management for potential local injections. Brandon is advised to take time off work until MRI results are available. Doctor emphasizes conservative treatment to avoid fentanyl dependence. Patient expresses discomfort with current pain management and agrees to the plan.",
+  "summ_sents": [
+    "Patient Brandon reports experiencing severe neck pain following multiple car crashes, with the most recent occurring in February of the current year",
+    "The pain is described as incapacitating, sharp, and associated with numbness in the left arm and right leg, along with occasional dizziness and spasms",
+    "Brandon had previous crashes (including one requiring surgery) and was previously on fentanyl but has been off it for several weeks",
+    "Doctor notes Brandon’s pain is severe (rated at 12/10) and requests detailed history, including symptoms like headaches, fatigue, and medication history",
+    "Physical exam reveals limited neck movement and tenderness on palpation",
+    "Doctor diagnoses a neck sprain (no fractures visible on initial imaging)",
+    "Plan includes: ordering an MRI (due to lawyer’s request), prescribing **Robaxin** (1500 mg every 6–8 hours) for muscle relaxation, recommending ice/physical therapy exercises, and referring to pain management for potential local injections",
+    "Brandon is advised to take time off work until MRI results are available",
+    "Doctor emphasizes conservative treatment to avoid fentanyl dependence",
+    "Patient expresses discomfort with current pain management and agrees to the plan",
+    ""
+  ]
+}

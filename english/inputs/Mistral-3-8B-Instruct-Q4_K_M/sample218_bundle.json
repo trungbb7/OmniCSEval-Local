@@ -1,0 +1,11 @@
+{
+  "summary": "The user requests information about museums in the town centre and is recommended the **Castle Galleries** with the following details: phone number **01223307402** and address **Unit SU43, Grande Arcade, Saint Andrews Street**. The user then inquires about train options from Cambridge to Broxbourne on Saturday, specifying a departure after 21:30 from Broxbourne. The user is informed that the **TR5034** train departs Cambridge at **22:01** and arrives in Broxbourne at **23:01**. The user books tickets for **8 people**, with a total cost of **114.56 GBP**. The booking reference number provided is **UWNPYQIB**.",
+  "summ_sents": [
+    "The user requests information about museums in the town centre and is recommended the **Castle Galleries** with the following details: phone number **01223307402** and address **Unit SU43, Grande Arcade, Saint Andrews Street**",
+    "The user then inquires about train options from Cambridge to Broxbourne on Saturday, specifying a departure after 21:30 from Broxbourne",
+    "The user is informed that the **TR5034** train departs Cambridge at **22:01** and arrives in Broxbourne at **23:01**",
+    "The user books tickets for **8 people**, with a total cost of **114.56 GBP**",
+    "The booking reference number provided is **UWNPYQIB**",
+    ""
+  ]
+}

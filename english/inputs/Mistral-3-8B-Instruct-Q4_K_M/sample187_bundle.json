@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor Jacob initiates a virtual consultation with a patient named John Jones (DOB: 29th September 1980, email: John.Jones@JohnJones.net). The patient reports symptoms of a cold and cough lasting around five days, including a runny nose, muscle aches, occasional headaches, chills, and a dry, hacking cough without phlegm or blood. John has taken paracetamol for pain relief and continues his regular medications: metformin (for diabetes) and lisinopril (for blood pressure). His blood sugar levels and blood pressure are stable. Upon examination, the doctor notes mild redness at the back of John’s throat but no enlarged tonsils or swollen glands. The doctor diagnoses a viral infection and advises using Night Nurse/Day Nurse for symptom relief. John is advised to seek further medical attention if symptoms worsen (e.g., shortness of breath, wheezing, or prolonged symptoms over three weeks). No prescription is required at this time. The consultation concludes with reassurance and instructions for follow-up if needed.",
+  "summ_sents": [
+    "Doctor Jacob initiates a virtual consultation with a patient named John Jones (DOB: 29th September 1980, email: John.Jones@JohnJones.net)",
+    "The patient reports symptoms of a cold and cough lasting around five days, including a runny nose, muscle aches, occasional headaches, chills, and a dry, hacking cough without phlegm or blood",
+    "John has taken paracetamol for pain relief and continues his regular medications: metformin (for diabetes) and lisinopril (for blood pressure)",
+    "His blood sugar levels and blood pressure are stable",
+    "Upon examination, the doctor notes mild redness at the back of John’s throat but no enlarged tonsils or swollen glands",
+    "The doctor diagnoses a viral infection and advises using Night Nurse/Day Nurse for symptom relief",
+    "John is advised to seek further medical attention if symptoms worsen (e.g., shortness of breath, wheezing, or prolonged symptoms over three weeks)",
+    "No prescription is required at this time",
+    "The consultation concludes with reassurance and instructions for follow-up if needed",
+    ""
+  ]
+}

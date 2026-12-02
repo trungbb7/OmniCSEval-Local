@@ -1,0 +1,10 @@
+{
+  "summary": "User searches for a train from Norwich to Cambridge leaving after 17:00 on Monday and selects **TR7514** departing at 17:16. Assistant confirms booking for 6 tickets with a total fee of £105.60 and provides a reference number **4REIIUM5**. User confirms satisfaction and thanks the assistant. Conversation ends with mutual goodbyes.",
+  "summ_sents": [
+    "User searches for a train from Norwich to Cambridge leaving after 17:00 on Monday and selects **TR7514** departing at 17:16",
+    "Assistant confirms booking for 6 tickets with a total fee of £105.60 and provides a reference number **4REIIUM5**",
+    "User confirms satisfaction and thanks the assistant",
+    "Conversation ends with mutual goodbyes",
+    ""
+  ]
+}

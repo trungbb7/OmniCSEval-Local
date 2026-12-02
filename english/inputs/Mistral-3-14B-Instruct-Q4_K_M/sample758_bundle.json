@@ -1,0 +1,18 @@
+{
+  "summary": "Matthew visits the doctor for right knee pain after playing basketball for the first time in two years, where he felt his knee pop and swell while going for a rebound. The knee pain is localized to the inside (medial aspect) and is currently achy with a pain level of 4/10, though swelling has reduced overnight. Matthew took Tylenol for pain relief with limited success. The doctor examines the knee and finds tenderness, swelling, and redness, but no fractures on the X-ray. An MRI is recommended to determine if there is an MCL (medial collateral ligament) strain or tear. The doctor prescribes Tylenol and Meloxicam, advises rest with a knee immobilizer, and schedules a follow-up in two weeks. Additionally, the doctor addresses Matthew’s hypertension and diabetes. His blood pressure is elevated (140/80) despite taking Norvasc 5 mg daily, so the doctor plans to increase the dosage. Matthew’s A1c is 7.2, indicating poor diabetes control, and he inconsistently takes metformin due to stomach upset. The doctor emphasizes the need for daily blood sugar monitoring, a logbook, and a nutrition consult to improve diet. Matthew also asks about strawberries lowering blood pressure, but the doctor advises against them due to their sugar content. The doctor concludes by scheduling a follow-up in two weeks.",
+  "summ_sents": [
+    "Matthew visits the doctor for right knee pain after playing basketball for the first time in two years, where he felt his knee pop and swell while going for a rebound",
+    "The knee pain is localized to the inside (medial aspect) and is currently achy with a pain level of 4/10, though swelling has reduced overnight",
+    "Matthew took Tylenol for pain relief with limited success",
+    "The doctor examines the knee and finds tenderness, swelling, and redness, but no fractures on the X-ray",
+    "An MRI is recommended to determine if there is an MCL (medial collateral ligament) strain or tear",
+    "The doctor prescribes Tylenol and Meloxicam, advises rest with a knee immobilizer, and schedules a follow-up in two weeks",
+    "Additionally, the doctor addresses Matthew’s hypertension and diabetes",
+    "His blood pressure is elevated (140/80) despite taking Norvasc 5 mg daily, so the doctor plans to increase the dosage",
+    "Matthew’s A1c is 7.2, indicating poor diabetes control, and he inconsistently takes metformin due to stomach upset",
+    "The doctor emphasizes the need for daily blood sugar monitoring, a logbook, and a nutrition consult to improve diet",
+    "Matthew also asks about strawberries lowering blood pressure, but the doctor advises against them due to their sugar content",
+    "The doctor concludes by scheduling a follow-up in two weeks",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacted @AskPlayStation regarding persistent login issues and locked games on their PS4, following a recent account theft and recovery. The initial error code was CE-33992-6, which persisted despite power cycling network devices. The agent suggested restoring default settings in Safe Mode, which allowed the customer to log in. However, the customer then encountered a new error (NP-34953-4) while attempting to activate the PS4 as the primary console. The customer confirmed the console wasn’t already activated as primary, despite the system insisting it was required. The agent directed the customer to remotely deactivate consoles via a provided link.",
+  "summ_sents": [
+    "A customer contacted @AskPlayStation regarding persistent login issues and locked games on their PS4, following a recent account theft and recovery",
+    "The initial error code was CE-33992-6, which persisted despite power cycling network devices",
+    "The agent suggested restoring default settings in Safe Mode, which allowed the customer to log in",
+    "However, the customer then encountered a new error (NP-34953-4) while attempting to activate the PS4 as the primary console",
+    "The customer confirmed the console wasn’t already activated as primary, despite the system insisting it was required",
+    "The agent directed the customer to remotely deactivate consoles via a provided link",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Isabella examines new patient Jose James, a 65-year-old man (DOB: 9/29/1957), presenting with persistent left shoulder and elbow pain for five months. The pain began after a fall on icy stairs five months prior, where he landed on his left side, primarily affecting his shoulder and wrist. Jose, an active gym-goer, reports worsening pain during weightlifting, forcing him to reduce his routine to light weights and eventually stop gym visits entirely. He continues daily 30-minute walks with his wife but finds no significant relief from ice or other self-treatment. Physical exam reveals tenderness in the left shoulder and elbow, positive Hawkins-Kennedy and Neer’s tests, and no signs of warmth, deformity, or sensory/motor deficits. Doctor diagnoses **impingement syndrome** of the left shoulder, attributing the elbow pain to referred symptoms. Treatment plan includes **physical therapy (2x/week)** with Dr. Martha Rivera, with a cortisone injection as a potential next step if therapy fails. Jose agrees to therapy first and is advised to continue icing and resting. Doctor emphasizes following up if symptoms worsen or fail to improve.",
+  "summ_sents": [
+    "Doctor Isabella examines new patient Jose James, a 65-year-old man (DOB: 9/29/1957), presenting with persistent left shoulder and elbow pain for five months",
+    "The pain began after a fall on icy stairs five months prior, where he landed on his left side, primarily affecting his shoulder and wrist",
+    "Jose, an active gym-goer, reports worsening pain during weightlifting, forcing him to reduce his routine to light weights and eventually stop gym visits entirely",
+    "He continues daily 30-minute walks with his wife but finds no significant relief from ice or other self-treatment",
+    "Physical exam reveals tenderness in the left shoulder and elbow, positive Hawkins-Kennedy and Neer’s tests, and no signs of warmth, deformity, or sensory/motor deficits",
+    "Doctor diagnoses **impingement syndrome** of the left shoulder, attributing the elbow pain to referred symptoms",
+    "Treatment plan includes **physical therapy (2x/week)** with Dr",
+    "Martha Rivera, with a cortisone injection as a potential next step if therapy fails",
+    "Jose agrees to therapy first and is advised to continue icing and resting",
+    "Doctor emphasizes following up if symptoms worsen or fail to improve",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "The patient, Edward, a 59-year-old male with past medical history of depression, hypertension, and prior rotator cuff repair, reports generally good health over the past six months. His current management strategies include weekly counseling sessions, regular swimming, and home exercises. Despite occasional slip-ups with diet (e.g., indulging in burgers and wine), he maintains consistent medication adherence (Norvasc) and home blood pressure monitoring. His depression is managed effectively through therapy and lifestyle changes, with no current need for medication. Physical exam reveals stable heart (slight systolic ejection murmur) and clear lungs. Mild 1–2+ pitting edema in his legs, likely due to salt intake, resolves overnight. Doctor notes elevated blood pressure readings (156/94) and elevated readings over the past few months. Assessment and plan: Increase Norvasc to 10 mg/day. Order echocardiogram and lipid panel to evaluate hypertension control. Continue current physical therapy exercises for rotator cuff repair. Monitor for any new symptoms (e.g., nasal congestion, chest pain). Patient agrees with the plan and has no questions.",
+  "summ_sents": [
+    "The patient, Edward, a 59-year-old male with past medical history of depression, hypertension, and prior rotator cuff repair, reports generally good health over the past six months",
+    "His current management strategies include weekly counseling sessions, regular swimming, and home exercises",
+    "Despite occasional slip-ups with diet (e.g., indulging in burgers and wine), he maintains consistent medication adherence (Norvasc) and home blood pressure monitoring",
+    "His depression is managed effectively through therapy and lifestyle changes, with no current need for medication",
+    "Physical exam reveals stable heart (slight systolic ejection murmur) and clear lungs",
+    "Mild 1–2+ pitting edema in his legs, likely due to salt intake, resolves overnight",
+    "Doctor notes elevated blood pressure readings (156/94) and elevated readings over the past few months",
+    "Assessment and plan: Increase Norvasc to 10 mg/day",
+    "Order echocardiogram and lipid panel to evaluate hypertension control",
+    "Continue current physical therapy exercises for rotator cuff repair",
+    "Monitor for any new symptoms (e.g., nasal congestion, chest pain)",
+    "Patient agrees with the plan and has no questions",
+    ""
+  ]
+}

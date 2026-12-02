@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about train options from Stansted Airport to Cambridge, specifying a departure after 14:00 on Sunday. Assistant confirms the TR4227 train departing at 14:24 with a 28-minute travel time. User requests an expensive Afghan restaurant in Cambridge, but none are available. Assistant suggests expensive Indian restaurants in the center: Curry Garden, The Golden Curry, Saffron Brasserie, Panahar, Curry King, and Curry Queen. User asks for Curry Queen’s postcode, but assistant provides Curry King’s postcode (CB21UG) and address (Jordans Yard, Bridge Street, city center). User declines booking and confirms they have all needed information.",
+  "summ_sents": [
+    "User inquires about train options from Stansted Airport to Cambridge, specifying a departure after 14:00 on Sunday",
+    "Assistant confirms the TR4227 train departing at 14:24 with a 28-minute travel time",
+    "User requests an expensive Afghan restaurant in Cambridge, but none are available",
+    "Assistant suggests expensive Indian restaurants in the center: Curry Garden, The Golden Curry, Saffron Brasserie, Panahar, Curry King, and Curry Queen",
+    "User asks for Curry Queen’s postcode, but assistant provides Curry King’s postcode (CB21UG) and address (Jordans Yard, Bridge Street, city center)",
+    "User declines booking and confirms they have all needed information",
+    ""
+  ]
+}

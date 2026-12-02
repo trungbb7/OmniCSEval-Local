@@ -1,0 +1,16 @@
+{
+  "summary": "Hannah, a 52-year-old female, visits her doctor for evaluation of high blood sugar after being treated in the emergency room for hyperglycemia. She attributes her condition to excessive holiday sweets consumption, leading to symptoms like dizziness, light-headedness, and visual spots. Hannah mentions her medical history includes osteoarthritis, atrial fibrillation (treated with metoprolol), and reflux (managed with protonix). During the exam, her thyroid appears slightly enlarged, but she shows no signs of distress. Her blood sugar and hemoglobin A1c levels are elevated, indicating probable diabetes, though the type (Type I or Type II) is undetermined. The doctor orders additional labs to differentiate between autoimmune-related Type I diabetes and Type II. Hannah is prescribed metformin (500 mg twice daily) to manage blood sugar levels. She is instructed to avoid sugary foods and will be taught to use a glucometer for monitoring. The doctor confirms continuation of her current medications for atrial fibrillation and reflux. Hannah has no immediate questions and the nurse will provide further instructions.",
+  "summ_sents": [
+    "Hannah, a 52-year-old female, visits her doctor for evaluation of high blood sugar after being treated in the emergency room for hyperglycemia",
+    "She attributes her condition to excessive holiday sweets consumption, leading to symptoms like dizziness, light-headedness, and visual spots",
+    "Hannah mentions her medical history includes osteoarthritis, atrial fibrillation (treated with metoprolol), and reflux (managed with protonix)",
+    "During the exam, her thyroid appears slightly enlarged, but she shows no signs of distress",
+    "Her blood sugar and hemoglobin A1c levels are elevated, indicating probable diabetes, though the type (Type I or Type II) is undetermined",
+    "The doctor orders additional labs to differentiate between autoimmune-related Type I diabetes and Type II",
+    "Hannah is prescribed metformin (500 mg twice daily) to manage blood sugar levels",
+    "She is instructed to avoid sugary foods and will be taught to use a glucometer for monitoring",
+    "The doctor confirms continuation of her current medications for atrial fibrillation and reflux",
+    "Hannah has no immediate questions and the nurse will provide further instructions",
+    ""
+  ]
+}

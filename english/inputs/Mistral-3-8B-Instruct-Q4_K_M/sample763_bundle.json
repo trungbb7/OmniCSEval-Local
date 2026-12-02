@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 asks Person2 about their fruit and vegetable consumption, noting that both countries enjoy a variety of produce. Person2 mentions popular vegetables like potatoes, carrots, peas, and cauliflower, and fruits such as apples, bananas, pears, peaches, grapes, and oranges. Person1 shares their preference for vegetables and highlights sweet corn, broccoli, and eggplant as staples in their country. Person2 expresses love for eggplant but notes it is expensive due to limited local production and frequent imports. Person1 inquires about the cost, leading Person2 to explain the reliance on imports. Person1 mentions their country’s agricultural exports like melons, grapes, oranges, and lemons, and asks about corn on the cob in Person2’s country. Person2 confirms corn is eaten but not widely popular, with many opting for frozen sweet corn. Person1 notes the rarity of frozen vegetables in their country, while Person2 mentions younger people’s preference for frozen mixed vegetables, though they personally prefer fresh ones.",
+  "summ_sents": [
+    "Person1 asks Person2 about their fruit and vegetable consumption, noting that both countries enjoy a variety of produce",
+    "Person2 mentions popular vegetables like potatoes, carrots, peas, and cauliflower, and fruits such as apples, bananas, pears, peaches, grapes, and oranges",
+    "Person1 shares their preference for vegetables and highlights sweet corn, broccoli, and eggplant as staples in their country",
+    "Person2 expresses love for eggplant but notes it is expensive due to limited local production and frequent imports",
+    "Person1 inquires about the cost, leading Person2 to explain the reliance on imports",
+    "Person1 mentions their country’s agricultural exports like melons, grapes, oranges, and lemons, and asks about corn on the cob in Person2’s country",
+    "Person2 confirms corn is eaten but not widely popular, with many opting for frozen sweet corn",
+    "Person1 notes the rarity of frozen vegetables in their country, while Person2 mentions younger people’s preference for frozen mixed vegetables, though they personally prefer fresh ones",
+    ""
+  ]
+}

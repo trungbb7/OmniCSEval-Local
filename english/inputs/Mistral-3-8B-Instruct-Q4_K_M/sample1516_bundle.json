@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor confirms the patient is 41 years old and begins by asking about the incident. The patient reports slipping on spilled oil two days ago and falling with both arms outstretched, landing mostly on the left shoulder. The patient describes pain primarily in the back of the left shoulder, with the right shoulder pain having resolved. The patient denies pain in the front of the shoulder or any noticeable weakness. Symptoms have improved over the last two days, with better range of motion and no issues during swimming. The patient has only taken Advil for pain relief so far.",
+  "summ_sents": [
+    "The doctor confirms the patient is 41 years old and begins by asking about the incident",
+    "The patient reports slipping on spilled oil two days ago and falling with both arms outstretched, landing mostly on the left shoulder",
+    "The patient describes pain primarily in the back of the left shoulder, with the right shoulder pain having resolved",
+    "The patient denies pain in the front of the shoulder or any noticeable weakness",
+    "Symptoms have improved over the last two days, with better range of motion and no issues during swimming",
+    "The patient has only taken Advil for pain relief so far",
+    ""
+  ]
+}

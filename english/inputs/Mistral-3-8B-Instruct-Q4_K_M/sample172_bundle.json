@@ -1,0 +1,13 @@
+{
+  "summary": "A customer complains about **Activeteachonline** (Pearson platform) displaying a security certificate expiration error (@4166) on a Sunday night, expressing frustration. The agent initially asks for the website name and a screenshot but later provides troubleshooting steps (clearing cache, accessing via a different link). The customer refuses to alter their internet security settings and insists the issue lies with the website’s expired certificate. The agent suggests bypassing the warning by clicking 'Go on the webpage' and directs the customer to contact a UK-based support handle (@55464) for further assistance. The customer reiterates urgency for a fix by the next morning. The agent repeatedly requests a screenshot of the error message for deeper investigation. The conversation ends without resolution or confirmation of the issue being addressed.",
+  "summ_sents": [
+    "A customer complains about **Activeteachonline** (Pearson platform) displaying a security certificate expiration error (@4166) on a Sunday night, expressing frustration",
+    "The agent initially asks for the website name and a screenshot but later provides troubleshooting steps (clearing cache, accessing via a different link)",
+    "The customer refuses to alter their internet security settings and insists the issue lies with the website’s expired certificate",
+    "The agent suggests bypassing the warning by clicking 'Go on the webpage' and directs the customer to contact a UK-based support handle (@55464) for further assistance",
+    "The customer reiterates urgency for a fix by the next morning",
+    "The agent repeatedly requests a screenshot of the error message for deeper investigation",
+    "The conversation ends without resolution or confirmation of the issue being addressed",
+    ""
+  ]
+}

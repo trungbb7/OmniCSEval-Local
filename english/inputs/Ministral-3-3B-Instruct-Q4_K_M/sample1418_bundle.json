@@ -1,0 +1,12 @@
+{
+  "summary": "Doctor greets the patient and confirms the follow-up schedule, which is every four to eight weeks. Patient mentions they are not on any immunosuppressant medications and has mild chronic GvHD from a transplant four and a half years ago. Doctor notes mild chronic GvHD in the patient’s record and asks about recent symptoms. Patient reports occasional blood in stool, which was previously addressed by a gastroenterologist. Doctor confirms an endoscopy revealed no ulcers or abnormalities but found and removed benign polyps. Patient mentions feeling fatigued and unable to perform minor tasks like lifting boxes, which the doctor attributes to mild iron deficiency. Doctor plans to address the iron deficiency with the patient.",
+  "summ_sents": [
+    "Doctor greets the patient and confirms the follow-up schedule, which is every four to eight weeks",
+    "Patient mentions they are not on any immunosuppressant medications and has mild chronic GvHD from a transplant four and a half years ago",
+    "Doctor notes mild chronic GvHD in the patient’s record and asks about recent symptoms",
+    "Patient reports occasional blood in stool, which was previously addressed by a gastroenterologist",
+    "Doctor confirms an endoscopy revealed no ulcers or abnormalities but found and removed benign polyps",
+    "Patient mentions feeling fatigued and unable to perform minor tasks like lifting boxes, which the doctor attributes to mild iron deficiency",
+    "Doctor plans to address the iron deficiency with the patient."
+  ]
+}

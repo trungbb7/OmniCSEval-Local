@@ -1,0 +1,18 @@
+{
+  "summary": "A patient named Bryan reports experiencing sudden low back pain and right foot tingling/numbness after raking leaves in his yard, which initially felt fine but worsened upon returning home. The pain was mild initially but improved with a hot shower and sitting. Bryan had similar past episodes three years ago that resolved within a day. He tried icing and two Advils but found no relief. Bryan’s back pain is worse with bending forward and standing up, with minimal discomfort on extension. His partner also reports increased pain upon standing. Bryan is generally sedentary but has recently been doing more yard work. Physical examination reveals normal dorsiflexion and equal pulses in all extremities. The doctor suspects a low back sprain and prescribes meloxicam and physical therapy. Bryan’s partner expresses concern, noting his pain tolerance and recent discomfort from yard work. The doctor advises resting for two weeks and scheduling an MRI if symptoms persist. Bryan’s partner insists on an MRI immediately due to worsening pain (six hours duration), but the doctor agrees to reassess after two weeks.",
+  "summ_sents": [
+    "A patient named Bryan reports experiencing sudden low back pain and right foot tingling/numbness after raking leaves in his yard, which initially felt fine but worsened upon returning home",
+    "The pain was mild initially but improved with a hot shower and sitting",
+    "Bryan had similar past episodes three years ago that resolved within a day",
+    "He tried icing and two Advils but found no relief",
+    "Bryan’s back pain is worse with bending forward and standing up, with minimal discomfort on extension",
+    "His partner also reports increased pain upon standing",
+    "Bryan is generally sedentary but has recently been doing more yard work",
+    "Physical examination reveals normal dorsiflexion and equal pulses in all extremities",
+    "The doctor suspects a low back sprain and prescribes meloxicam and physical therapy",
+    "Bryan’s partner expresses concern, noting his pain tolerance and recent discomfort from yard work",
+    "The doctor advises resting for two weeks and scheduling an MRI if symptoms persist",
+    "Bryan’s partner insists on an MRI immediately due to worsening pain (six hours duration), but the doctor agrees to reassess after two weeks",
+    ""
+  ]
+}

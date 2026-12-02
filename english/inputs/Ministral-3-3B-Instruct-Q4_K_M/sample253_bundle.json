@@ -1,0 +1,18 @@
+{
+  "summary": "Brian, a 58-year-old male with a past medical history of congestive heart failure and hypertension, presents for follow-up with fatigue, lightheadedness, and general malaise that began around Labor Day. He reports feeling out of sorts, fatigued, and experiencing occasional dizziness, particularly during exertion. His symptoms include bloatedness, mild shortness of breath with exertion, and occasional chest cramps that resolve after a few hours. He also mentions a slight cough, possibly due to seasonal changes. Despite recent household construction, he has been generally adhering to his diet and medication regimen. His wife monitors his blood pressure regularly, which has been well-controlled. Physical exam reveals mild jugular venous distention (~8 cm), a 3/6 systolic ejection murmur, bilateral fine crackles at lung bases, and 1+ pitting edema in the lower extremities. Chest X-ray shows signs of pulmonary congestion. Echocardiogram from four months prior indicates reduced left ventricular ejection fraction (~45%) and mitral regurgitation. Doctor’s assessment and plan include increasing lasix to 80 mg daily, daily weight monitoring, and ordering another echocardiogram. Lisinopril (20 mg/day) is continued for hypertension management. Follow-up is scheduled based on test results.",
+  "summ_sents": [
+    "Brian, a 58-year-old male with a past medical history of congestive heart failure and hypertension, presents for follow-up with fatigue, lightheadedness, and general malaise that began around Labor Day",
+    "He reports feeling out of sorts, fatigued, and experiencing occasional dizziness, particularly during exertion",
+    "His symptoms include bloatedness, mild shortness of breath with exertion, and occasional chest cramps that resolve after a few hours",
+    "He also mentions a slight cough, possibly due to seasonal changes",
+    "Despite recent household construction, he has been generally adhering to his diet and medication regimen",
+    "His wife monitors his blood pressure regularly, which has been well-controlled",
+    "Physical exam reveals mild jugular venous distention (~8 cm), a 3/6 systolic ejection murmur, bilateral fine crackles at lung bases, and 1+ pitting edema in the lower extremities",
+    "Chest X-ray shows signs of pulmonary congestion",
+    "Echocardiogram from four months prior indicates reduced left ventricular ejection fraction (~45%) and mitral regurgitation",
+    "Doctor’s assessment and plan include increasing lasix to 80 mg daily, daily weight monitoring, and ordering another echocardiogram",
+    "Lisinopril (20 mg/day) is continued for hypertension management",
+    "Follow-up is scheduled based on test results",
+    ""
+  ]
+}

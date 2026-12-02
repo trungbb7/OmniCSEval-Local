@@ -1,0 +1,14 @@
+{
+  "summary": "A customer inquires whether an **Amazon Echo Plus** can function as an auxiliary speaker for TV audio while streaming content (including Prime Video or other platforms), not just for Alexa-controlled music. The customer clarifies they have a **Fire TV Stick + Echo Dot**, but their main question is about the Echo Plus’s speaker capabilities for TV output. The initial agent responds by directing them to a general Fire TV Alexa integration link, which doesn’t address the Echo Plus’s standalone speaker functionality. The customer expresses frustration, noting the link doesn’t answer their question and requests further clarification. The agent then directs the customer to Amazon’s generic customer service page, assuring them they’ll be connected to the **Echo team** for assistance. The customer, skeptical about the Echo team’s availability via the generic page, asks if Amazon’s Echo team has a dedicated Twitter presence. The agent confirms the page will route them to the Echo team and suggests contacting them tomorrow via phone. The customer thanks the agent and ends the conversation.",
+  "summ_sents": [
+    "A customer inquires whether an **Amazon Echo Plus** can function as an auxiliary speaker for TV audio while streaming content (including Prime Video or other platforms), not just for Alexa-controlled music",
+    "The customer clarifies they have a **Fire TV Stick + Echo Dot**, but their main question is about the Echo Plus’s speaker capabilities for TV output",
+    "The initial agent responds by directing them to a general Fire TV Alexa integration link, which doesn’t address the Echo Plus’s standalone speaker functionality",
+    "The customer expresses frustration, noting the link doesn’t answer their question and requests further clarification",
+    "The agent then directs the customer to Amazon’s generic customer service page, assuring them they’ll be connected to the **Echo team** for assistance",
+    "The customer, skeptical about the Echo team’s availability via the generic page, asks if Amazon’s Echo team has a dedicated Twitter presence",
+    "The agent confirms the page will route them to the Echo team and suggests contacting them tomorrow via phone",
+    "The customer thanks the agent and ends the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A patient named Itha (26 years old) calls a doctor to discuss her symptoms of dry, itchy, and red skin on her arms and hands. She mentions the skin issue started a few days ago, coinciding with increased stress from work as a teacher due to unruly kids and long hours. She also notes she went swimming a few days before the symptoms appeared. The patient is not experiencing fever, spots, sweating, or any other unusual symptoms. She is using coconut butter, which hasn’t helped. She is on the contraceptive pill Microgynon but has no other medical conditions or allergies except possible lactose intolerance. Her family history includes asthma and hayfever. She lives alone, doesn’t smoke, drink alcohol, or use recreational drugs. The doctor suspects dermatitis and advises using steroid creams and emollients to treat inflammation and dryness. Over-the-counter antihistamines like Piriton or Loratadine are recommended for itchiness. The doctor advises returning if symptoms persist after a few days. The patient thanks the doctor and ends the call.",
+  "summ_sents": [
+    "A patient named Itha (26 years old) calls a doctor to discuss her symptoms of dry, itchy, and red skin on her arms and hands",
+    "She mentions the skin issue started a few days ago, coinciding with increased stress from work as a teacher due to unruly kids and long hours",
+    "She also notes she went swimming a few days before the symptoms appeared",
+    "The patient is not experiencing fever, spots, sweating, or any other unusual symptoms",
+    "She is using coconut butter, which hasn’t helped",
+    "She is on the contraceptive pill Microgynon but has no other medical conditions or allergies except possible lactose intolerance",
+    "Her family history includes asthma and hayfever",
+    "She lives alone, doesn’t smoke, drink alcohol, or use recreational drugs",
+    "The doctor suspects dermatitis and advises using steroid creams and emollients to treat inflammation and dryness",
+    "Over-the-counter antihistamines like Piriton or Loratadine are recommended for itchiness",
+    "The doctor advises returning if symptoms persist after a few days",
+    "The patient thanks the doctor and ends the call",
+    ""
+  ]
+}

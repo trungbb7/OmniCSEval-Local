@@ -1,0 +1,16 @@
+{
+  "summary": "A 3-year-old female named Karen, accompanied by her father, visits the doctor for evaluation of a new right eye twitch that started a few weeks ago. The father noticed the twitch and was advised to seek further evaluation. Karen describes the twitch as occasional, non-painful, and associated with an urge to blink her eye, which provides relief. The twitch occurs intermittently, sometimes several times an hour, but not every day. Karen’s father mentions that the twitch does not disrupt her daily activities or sleep. Karen enjoys soccer and spending time with her father, though she mentions occasional rough play from a classmate named Isabella. The doctor performs a physical and neurological exam, finding no abnormal neurological signs. The doctor diagnoses Karen with a transient tic, common in children, and advises ignoring the tic to avoid making it worse. The doctor reassures that most tics resolve on their own within a year and does not recommend treatment at this time. The father expresses gratitude and leaves with no further questions.",
+  "summ_sents": [
+    "A 3-year-old female named Karen, accompanied by her father, visits the doctor for evaluation of a new right eye twitch that started a few weeks ago",
+    "The father noticed the twitch and was advised to seek further evaluation",
+    "Karen describes the twitch as occasional, non-painful, and associated with an urge to blink her eye, which provides relief",
+    "The twitch occurs intermittently, sometimes several times an hour, but not every day",
+    "Karen’s father mentions that the twitch does not disrupt her daily activities or sleep",
+    "Karen enjoys soccer and spending time with her father, though she mentions occasional rough play from a classmate named Isabella",
+    "The doctor performs a physical and neurological exam, finding no abnormal neurological signs",
+    "The doctor diagnoses Karen with a transient tic, common in children, and advises ignoring the tic to avoid making it worse",
+    "The doctor reassures that most tics resolve on their own within a year and does not recommend treatment at this time",
+    "The father expresses gratitude and leaves with no further questions",
+    ""
+  ]
+}

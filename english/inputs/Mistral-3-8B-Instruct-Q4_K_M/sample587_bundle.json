@@ -1,0 +1,9 @@
+{
+  "summary": "User inquires about train reservations from Cambridge to Leicester for Saturday after 18:00 for eight people, and the assistant books them on the TR6034 train (departing 18:21, arriving 20:06) with a reference number **NYXZ1SOR** and a fare of £241.92 to be paid at the station. The user then requests a moderately priced Italian restaurant in the east of Cambridge, and the assistant suggests Pizza Hut Fen Ditton. The user confirms interest and requests a reservation for eight at 11:30 on Saturday, receiving the reference number **FA6IDT91**.",
+  "summ_sents": [
+    "User inquires about train reservations from Cambridge to Leicester for Saturday after 18:00 for eight people, and the assistant books them on the TR6034 train (departing 18:21, arriving 20:06) with a reference number **NYXZ1SOR** and a fare of £241.92 to be paid at the station",
+    "The user then requests a moderately priced Italian restaurant in the east of Cambridge, and the assistant suggests Pizza Hut Fen Ditton",
+    "The user confirms interest and requests a reservation for eight at 11:30 on Saturday, receiving the reference number **FA6IDT91**",
+    ""
+  ]
+}

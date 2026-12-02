@@ -1,0 +1,18 @@
+{
+  "summary": "Susan, a 26-year-old female with a history of high blood pressure, visits the doctor for follow-up. Her blood pressure has recently become uncontrollably high, despite being on Norvasc 10 mg daily. She reports occasional headaches but no chest pain or shortness of breath. Susan has had a kidney transplant several years ago and is on immunosuppressant medications. During the physical exam, Susan shows no acute distress. Her kidney function (creatinine) and EKG are normal. Her blood pressure readings are elevated. The doctor notes that Norvasc is insufficiently controlling her hypertension. The doctor prescribes carvedilol (Coreg) 25 mg twice daily to manage her blood pressure. Additional orders include a lipid panel and complete metabolic panel. Susan is scheduled for a follow-up in two weeks. Her transplant medications will remain unchanged.",
+  "summ_sents": [
+    "Susan, a 26-year-old female with a history of high blood pressure, visits the doctor for follow-up",
+    "Her blood pressure has recently become uncontrollably high, despite being on Norvasc 10 mg daily",
+    "She reports occasional headaches but no chest pain or shortness of breath",
+    "Susan has had a kidney transplant several years ago and is on immunosuppressant medications",
+    "During the physical exam, Susan shows no acute distress",
+    "Her kidney function (creatinine) and EKG are normal",
+    "Her blood pressure readings are elevated",
+    "The doctor notes that Norvasc is insufficiently controlling her hypertension",
+    "The doctor prescribes carvedilol (Coreg) 25 mg twice daily to manage her blood pressure",
+    "Additional orders include a lipid panel and complete metabolic panel",
+    "Susan is scheduled for a follow-up in two weeks",
+    "Her transplant medications will remain unchanged",
+    ""
+  ]
+}

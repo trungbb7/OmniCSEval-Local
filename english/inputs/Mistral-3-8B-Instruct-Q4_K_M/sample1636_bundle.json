@@ -1,0 +1,17 @@
+{
+  "summary": "A project team meeting is held to discuss the design and marketing of a new television remote control unit. The team consists of a Project Manager, an Industrial Designer (Catherine), a User Interface Designer (Gabriel), and a Marketing representative (Reissa). The meeting starts with introductions and clarifications of roles. Catherine presents the basic design of the remote control, focusing on an infrared signal and battery-powered energy source. Gabriel discusses the user interface design, emphasizing ease of use, ergonomics, and familiarity with existing remote controls. Reissa presents marketing research findings, highlighting user preferences such as aesthetics, ease of use, and functionality, including a notable interest in voice activation among younger users. Key points include the need for a simple, safe, and visually appealing remote control that aligns with the company’s branding (yellow and blue). The team decides to use infrared technology and batteries for simplicity and cost-effectiveness. They also agree to address ergonomic concerns to prevent repetitive strain injuries. The meeting concludes with a plan to share email addresses for further communication and to discuss color schemes and branding in the next meeting. The team finishes ahead of schedule, allowing for an early lunch break.",
+  "summ_sents": [
+    "A project team meeting is held to discuss the design and marketing of a new television remote control unit",
+    "The team consists of a Project Manager, an Industrial Designer (Catherine), a User Interface Designer (Gabriel), and a Marketing representative (Reissa)",
+    "The meeting starts with introductions and clarifications of roles",
+    "Catherine presents the basic design of the remote control, focusing on an infrared signal and battery-powered energy source",
+    "Gabriel discusses the user interface design, emphasizing ease of use, ergonomics, and familiarity with existing remote controls",
+    "Reissa presents marketing research findings, highlighting user preferences such as aesthetics, ease of use, and functionality, including a notable interest in voice activation among younger users",
+    "Key points include the need for a simple, safe, and visually appealing remote control that aligns with the company’s branding (yellow and blue)",
+    "The team decides to use infrared technology and batteries for simplicity and cost-effectiveness",
+    "They also agree to address ergonomic concerns to prevent repetitive strain injuries",
+    "The meeting concludes with a plan to share email addresses for further communication and to discuss color schemes and branding in the next meeting",
+    "The team finishes ahead of schedule, allowing for an early lunch break",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 greets Person2 and asks if they’ve decided to proceed with the Fixed Asset Loan. Person2 requests more details, specifically about repayment terms and duration. Person1 explains repayment plans range from 1 to 10 years with monthly or quarterly instalments. Person2 asks about the breakdown of each instalment, and Person1 clarifies it includes both principal and interest. Person2 concludes the advantages outweigh the disadvantages and decides to go ahead with the loan.",
+  "summ_sents": [
+    "Person1 greets Person2 and asks if they’ve decided to proceed with the Fixed Asset Loan",
+    "Person2 requests more details, specifically about repayment terms and duration",
+    "Person1 explains repayment plans range from 1 to 10 years with monthly or quarterly instalments",
+    "Person2 asks about the breakdown of each instalment, and Person1 clarifies it includes both principal and interest",
+    "Person2 concludes the advantages outweigh the disadvantages and decides to go ahead with the loan",
+    ""
+  ]
+}

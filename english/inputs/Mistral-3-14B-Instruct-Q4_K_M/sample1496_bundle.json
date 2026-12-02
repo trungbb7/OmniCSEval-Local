@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor reviews Edward’s chronic conditions during a follow-up visit. Edward, a 59-year-old male with depression, hypertension, and a prior rotator cuff repair, reports overall improvement in his depression through weekly counseling and regular swimming. He declines medication for now but acknowledges he can reach out if needed. His hypertension remains a concern, with elevated blood pressure readings (156/94) and occasional dietary indiscretions like salty foods and wine. Doctor notes 1–2+ pitting edema in his legs, likely linked to salt intake. Physical exam shows a stable systolic murmur and clear lungs. Lab results (creatinine, EKG) are normal, with no signs of coronary artery disease. Doctor plans to increase Norvasc to 10 mg daily, order an echocardiogram and lipid panel, and emphasize salt reduction. Rotator cuff recovery is progressing well with home exercises using a yoga ball, and no further intervention is needed. Edward has no questions and agrees to the plan.",
+  "summ_sents": [
+    "Doctor reviews Edward’s chronic conditions during a follow-up visit",
+    "Edward, a 59-year-old male with depression, hypertension, and a prior rotator cuff repair, reports overall improvement in his depression through weekly counseling and regular swimming",
+    "He declines medication for now but acknowledges he can reach out if needed",
+    "His hypertension remains a concern, with elevated blood pressure readings (156/94) and occasional dietary indiscretions like salty foods and wine",
+    "Doctor notes 1–2+ pitting edema in his legs, likely linked to salt intake",
+    "Physical exam shows a stable systolic murmur and clear lungs",
+    "Lab results (creatinine, EKG) are normal, with no signs of coronary artery disease",
+    "Doctor plans to increase Norvasc to 10 mg daily, order an echocardiogram and lipid panel, and emphasize salt reduction",
+    "Rotator cuff recovery is progressing well with home exercises using a yoga ball, and no further intervention is needed",
+    "Edward has no questions and agrees to the plan",
+    ""
+  ]
+}

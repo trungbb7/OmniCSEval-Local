@@ -1,0 +1,15 @@
+{
+  "summary": "A team consisting of an Industrial Designer, User Interface Designer, Marketing Expert, and Project Manager hold their final detailed design meeting for a new remote control prototype. The Industrial Designer and User Interface Designer present their banana-shaped, rubber remote control with a flip-open design, featuring an LCD screen, scroll wheel, and voice recognition. Marketing praises the design but jokes about its phallic shape and Play-Doh-like texture. The team evaluates the prototype against criteria like attractiveness, usability, ergonomics, and innovation, scoring it an average of around six point five out of seven. The Project Manager reviews production costs and identifies budget constraints, leading to the removal of some features like the sample sensor and locator. The team decides to replace the scroll wheel with push buttons for volume control to stay within budget. They discuss the project process, noting the effectiveness of regular meetings and the use of digital pens and whiteboards. The team concludes that the project was productive and within budget, with minor adjustments made to meet financial constraints. The meeting ends with a brief discussion about the final questionnaire and meeting summary.",
+  "summ_sents": [
+    "A team consisting of an Industrial Designer, User Interface Designer, Marketing Expert, and Project Manager hold their final detailed design meeting for a new remote control prototype",
+    "The Industrial Designer and User Interface Designer present their banana-shaped, rubber remote control with a flip-open design, featuring an LCD screen, scroll wheel, and voice recognition",
+    "Marketing praises the design but jokes about its phallic shape and Play-Doh-like texture",
+    "The team evaluates the prototype against criteria like attractiveness, usability, ergonomics, and innovation, scoring it an average of around six point five out of seven",
+    "The Project Manager reviews production costs and identifies budget constraints, leading to the removal of some features like the sample sensor and locator",
+    "The team decides to replace the scroll wheel with push buttons for volume control to stay within budget",
+    "They discuss the project process, noting the effectiveness of regular meetings and the use of digital pens and whiteboards",
+    "The team concludes that the project was productive and within budget, with minor adjustments made to meet financial constraints",
+    "The meeting ends with a brief discussion about the final questionnaire and meeting summary",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "John Doe, a 27-year-old computer scientist living alone with a cat, contacts Doctor Deen Mirza from Babylon regarding difficulty breathing and symptoms following a possible wasp or bee sting on his arm. He reports a rash, slight anxiety, and mild swelling/soreness in his lips and tongue, though no severe swelling or breathing issues are immediately apparent. The sting occurred just minutes before the consultation. John has no known history of anaphylaxis or EpiPen use, but has eczema and occasional anxiety/panic attacks. He is allergic to penicillin but has no other known allergies, and no family history of severe allergic reactions. The doctor examines John’s mouth and throat, finding no signs of severe swelling or airway compromise. The doctor concludes it is likely a localized allergic reaction rather than a life-threatening anaphylactic response. John is advised to take over-the-counter antihistamines (Piriton/Chlorphenamine) and monitor for worsening symptoms like stridor, severe swelling, or breathing difficulties. He is instructed to seek urgent care (A&E) if symptoms deteriorate. The doctor reassures John that immediate danger seems unlikely but provides information about anaphylactic reactions for awareness. John confirms he can obtain antihistamines without a prescription and expresses feeling more at ease. The doctor advises returning if symptoms persist or worsen, and offers further support if needed.",
+  "summ_sents": [
+    "John Doe, a 27-year-old computer scientist living alone with a cat, contacts Doctor Deen Mirza from Babylon regarding difficulty breathing and symptoms following a possible wasp or bee sting on his arm",
+    "He reports a rash, slight anxiety, and mild swelling/soreness in his lips and tongue, though no severe swelling or breathing issues are immediately apparent",
+    "The sting occurred just minutes before the consultation",
+    "John has no known history of anaphylaxis or EpiPen use, but has eczema and occasional anxiety/panic attacks",
+    "He is allergic to penicillin but has no other known allergies, and no family history of severe allergic reactions",
+    "The doctor examines John’s mouth and throat, finding no signs of severe swelling or airway compromise",
+    "The doctor concludes it is likely a localized allergic reaction rather than a life-threatening anaphylactic response",
+    "John is advised to take over-the-counter antihistamines (Piriton/Chlorphenamine) and monitor for worsening symptoms like stridor, severe swelling, or breathing difficulties",
+    "He is instructed to seek urgent care (A&E) if symptoms deteriorate",
+    "The doctor reassures John that immediate danger seems unlikely but provides information about anaphylactic reactions for awareness",
+    "John confirms he can obtain antihistamines without a prescription and expresses feeling more at ease",
+    "The doctor advises returning if symptoms persist or worsen, and offers further support if needed",
+    ""
+  ]
+}

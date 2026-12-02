@@ -1,0 +1,12 @@
+{
+  "summary": "A customer named Darren contacted Virgin Trains regarding issues accessing the WiFi start page and BBC News on their mobile connection. The agent provided a direct link but the server could not be found. Darren attempted to troubleshoot by forgetting the network and reconnecting. Despite these steps, the connection remained problematic. Darren eventually managed to connect after multiple attempts. The agent apologized for the inconvenience and wished Darren a good journey.",
+  "summ_sents": [
+    "A customer named Darren contacted Virgin Trains regarding issues accessing the WiFi start page and BBC News on their mobile connection",
+    "The agent provided a direct link but the server could not be found",
+    "Darren attempted to troubleshoot by forgetting the network and reconnecting",
+    "Despite these steps, the connection remained problematic",
+    "Darren eventually managed to connect after multiple attempts",
+    "The agent apologized for the inconvenience and wished Darren a good journey",
+    ""
+  ]
+}

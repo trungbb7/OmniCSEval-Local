@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about booking a train from Cambridge departing after 13:15, with the first available train at 15:00 and subsequent departures every 51 minutes. They request a suitable train to Birmingham New Street for Thursday, after 13:45. The user finds a train leaving Cambridge at 14:01 and arriving in Birmingham New Street at 16:44, which they confirm works. The travel time is 163 minutes. User then asks about a college attraction in Cambridge, and the assistant suggests Christ’s College, providing its address (Saint Andrew’s Street) and phone number (01223334900). User confirms they are all set and thanks the assistant.",
+  "summ_sents": [
+    "User inquires about booking a train from Cambridge departing after 13:15, with the first available train at 15:00 and subsequent departures every 51 minutes",
+    "They request a suitable train to Birmingham New Street for Thursday, after 13:45",
+    "The user finds a train leaving Cambridge at 14:01 and arriving in Birmingham New Street at 16:44, which they confirm works",
+    "The travel time is 163 minutes",
+    "User then asks about a college attraction in Cambridge, and the assistant suggests Christ’s College, providing its address (Saint Andrew’s Street) and phone number (01223334900)",
+    "User confirms they are all set and thanks the assistant",
+    ""
+  ]
+}

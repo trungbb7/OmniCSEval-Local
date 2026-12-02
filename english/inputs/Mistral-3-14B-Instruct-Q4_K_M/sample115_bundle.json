@@ -1,0 +1,10 @@
+{
+  "summary": "User requests train booking from Cambridge to Peterborough on Sunday morning. Assistant suggests morning trains and narrows down to a 09:06 departure (TR3211) arriving at 09:56. User confirms booking for 4 people, with total cost of 52.8 GBP payable at the station (reference: L3RH9ZWP). User also inquires about Hobsons House, a 3-star guesthouse on Barton Rd, and assistant offers to book it.",
+  "summ_sents": [
+    "User requests train booking from Cambridge to Peterborough on Sunday morning",
+    "Assistant suggests morning trains and narrows down to a 09:06 departure (TR3211) arriving at 09:56",
+    "User confirms booking for 4 people, with total cost of 52.8 GBP payable at the station (reference: L3RH9ZWP)",
+    "User also inquires about Hobsons House, a 3-star guesthouse on Barton Rd, and assistant offers to book it",
+    ""
+  ]
+}

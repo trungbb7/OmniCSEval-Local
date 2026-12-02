@@ -1,0 +1,11 @@
+{
+  "summary": "Customer with an iPhone 7 (iOS 11.0.3, Spotify 8.4.24.506) reported issues with Spotify’s home screen and Control Center song navigation. and car Bluetooth playback after updating their OS and app.. The agent suggested troubleshooting steps including logging out, restarting the device, and logging back in. which resolved the problem.. The customer later confirmed everything worked after these steps.. The conversation concluded with a positive resolution and provided Spotify’s support contact.",
+  "summ_sents": [
+    "Customer with an iPhone 7 (iOS 11.0.3, Spotify 8.4.24.506) reported issues with Spotify’s home screen and Control Center song navigation",
+    "and car Bluetooth playback after updating their OS and app",
+    ". The agent suggested troubleshooting steps including logging out, restarting the device, and logging back in",
+    "which resolved the problem",
+    ". The customer later confirmed everything worked after these steps",
+    ". The conversation concluded with a positive resolution and provided Spotify’s support contact."
+  ]
+}

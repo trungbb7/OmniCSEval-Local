@@ -1,0 +1,23 @@
+{
+  "summary": "Dr. Edwards meets Mr. Patrick Allen (DOB: 7/7/1977), a new patient with a past medical history of GERD, anxiety, and depression, presenting with chronic abdominal pain and diarrhea. Dr. Edwards confirms the referral details and begins the examination. Mr. Allen describes a two-year history of intermittent abdominal pain around the mid-abdomen, near the belly button, with recent changes in bowel habits including constipation and occasional explosive diarrhea. He mentions that his bowel movements were previously normal and that he experiences hard stools when constipated, with bowel movements occurring about three to four times a week. The pain seems to improve slightly after a bowel movement. He also notes that his symptoms are food-sensitive, particularly with creamy sauces, leading to diarrhea. Mr. Allen denies blood in stool, nausea, vomiting, heartburn, indigestion, weight fluctuations, family history of GI issues or cancer/liver disease, and any surgeries. He has no history of colonoscopy but is aware it is recommended at age 50. During the physical exam, Dr. Edwards notes bowel sounds in all quadrants, tenderness on the left side near the belly button, increased stool burden in the colon, and slight hepatomegaly (enlarged liver). Mr. Allen’s recent blood work showed slightly elevated liver enzymes (ALT and AST). He is on Crestor, Olmesartan, and occasional Tylenol, with minimal alcohol intake (couple of beers weekly). Dr. Edwards discusses the findings: constipation and occasional diarrhea likely due to dietary sensitivities, and hepatomegaly potentially linked to liver enzyme elevation. Dr. Edwards plans to order additional blood work to recheck liver enzymes and other relevant tests. He suggests scheduling a liver ultrasound within the next two weeks. Dr. Edwards advises Mr. Allen to stop alcohol consumption, increase water intake to 48 ounces daily, and start a fiber supplement for constipation. He recommends discussing Crestor alternatives with his primary care physician. Follow-up appointment is scheduled for four weeks to review test results and discuss further steps.",
+  "summ_sents": [
+    "Dr. Edwards meets Mr. Patrick Allen (DOB: 7/7/1977), a new patient with a past medical history of GERD, anxiety, and depression, presenting with chronic abdominal pain and diarrhea",
+    "Dr. Edwards confirms the referral details and begins the examination",
+    "Mr. Allen describes a two-year history of intermittent abdominal pain around the mid-abdomen, near the belly button, with recent changes in bowel habits including constipation and occasional explosive diarrhea",
+    "He mentions that his bowel movements were previously normal and that he experiences hard stools when constipated, with bowel movements occurring about three to four times a week",
+    "The pain seems to improve slightly after a bowel movement",
+    "He also notes that his symptoms are food-sensitive, particularly with creamy sauces, leading to diarrhea",
+    "Mr. Allen denies blood in stool, nausea, vomiting, heartburn, indigestion, weight fluctuations, family history of GI issues or cancer/liver disease, and any surgeries",
+    "He has no history of colonoscopy but is aware it is recommended at age 50",
+    "During the physical exam, Dr. Edwards notes bowel sounds in all quadrants, tenderness on the left side near the belly button, increased stool burden in the colon, and slight hepatomegaly (enlarged liver)",
+    "Mr. Allen’s recent blood work showed slightly elevated liver enzymes (ALT and AST)",
+    "He is on Crestor, Olmesartan, and occasional Tylenol, with minimal alcohol intake (couple of beers weekly)",
+    "Dr. Edwards discusses the findings: constipation and occasional diarrhea likely due to dietary sensitivities, and hepatomegaly potentially linked to liver enzyme elevation",
+    "Dr. Edwards plans to order additional blood work to recheck liver enzymes and other relevant tests",
+    "He suggests scheduling a liver ultrasound within the next two weeks",
+    "Dr. Edwards advises Mr. Allen to stop alcohol consumption, increase water intake to 48 ounces daily, and start a fiber supplement for constipation",
+    "He recommends discussing Crestor alternatives with his primary care physician",
+    "Follow-up appointment is scheduled for four weeks to review test results and discuss further steps",
+    ""
+  ]
+}

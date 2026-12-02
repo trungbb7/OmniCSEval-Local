@@ -1,0 +1,21 @@
+{
+  "summary": "A 52-year-old male, Bruce Ward (born 5/21/1969), presented with worsening headaches of recent onset, initially attributed to a pituitary lesion discovered incidentally during an MRI and serology workup for headaches. The patient’s past medical history was unremarkable, and his symptoms included a dull, nagging headache behind the eyes, progressively worsening over three months. The headaches were more severe in the morning, lasting several hours, and were not alleviated by Tylenol. He reported no nausea, fever, rash, neck stiffness, numbness, weakness, or fainting. However, he noted recent difficulty with spatial awareness, bumping into doorframes. His visual acuity and eye movements were normal, but an examination revealed bitemporal hemianopia. His family history was unknown due to adoption. He was a non-smoker, non-drinker, and had no recreational drug use. He worked as a computer programmer and was married for 25 years. His CBC, UNES, UH, coagulation studies, and CRP were normal, but his TSH was low. An MRI showed a pituitary lesion compressing the optic chiasm. The patient was referred for surgical intervention due to the lesion’s impact on vision. The proposed surgery (transsphenoidal approach) carries risks including anesthesia complications (e.g., stroke, death), infection, spinal fluid leaks, seizures, and permanent deficits. Surgery was scheduled promptly, with pre- and post-operative visual field testing planned. The diagnosis was confirmed as a pituitary adenoma, with surgery deemed necessary to decompress the pituitary fossa.",
+  "summ_sents": [
+    "A 52-year-old male, Bruce Ward (born 5/21/1969), presented with worsening headaches of recent onset, initially attributed to a pituitary lesion discovered incidentally during an MRI and serology workup for headaches",
+    "The patient’s past medical history was unremarkable, and his symptoms included a dull, nagging headache behind the eyes, progressively worsening over three months",
+    "The headaches were more severe in the morning, lasting several hours, and were not alleviated by Tylenol",
+    "He reported no nausea, fever, rash, neck stiffness, numbness, weakness, or fainting",
+    "However, he noted recent difficulty with spatial awareness, bumping into doorframes",
+    "His visual acuity and eye movements were normal, but an examination revealed bitemporal hemianopia",
+    "His family history was unknown due to adoption",
+    "He was a non-smoker, non-drinker, and had no recreational drug use",
+    "He worked as a computer programmer and was married for 25 years",
+    "His CBC, UNES, UH, coagulation studies, and CRP were normal, but his TSH was low",
+    "An MRI showed a pituitary lesion compressing the optic chiasm",
+    "The patient was referred for surgical intervention due to the lesion’s impact on vision",
+    "The proposed surgery (transsphenoidal approach) carries risks including anesthesia complications (e.g., stroke, death), infection, spinal fluid leaks, seizures, and permanent deficits",
+    "Surgery was scheduled promptly, with pre- and post-operative visual field testing planned",
+    "The diagnosis was confirmed as a pituitary adenoma, with surgery deemed necessary to decompress the pituitary fossa",
+    ""
+  ]
+}

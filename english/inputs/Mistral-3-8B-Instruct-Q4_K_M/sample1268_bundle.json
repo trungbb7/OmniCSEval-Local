@@ -1,0 +1,16 @@
+{
+  "summary": "A news summary covering several global and domestic issues includes the following key points. Hungary’s parliament has criminalized providing humanitarian aid to migrants, including basic assistance like paperwork or directing them to services, marking a significant escalation in its hardline immigration stance. Human rights activists criticize the move as a low point in Hungary’s history. The UK’s House of Lords passed Brexit withdrawal legislation, repealing the 1973 law that allowed the UK to join the EU, despite criticism over perceived lack of meaningful parliamentary control. Turkey’s President Recep Tayyip Erdogan faces a critical election on June 24, where he could either lose power or consolidate it further with sweeping executive powers. Economic troubles, including inflation and a weakening lira, are major concerns for Turkish voters. A U.N. report highlights severe poverty in the U.S., with 40 million people (12% of the population) living in poverty, including 32% of children, and the highest income inequality among Western nations. The report underscores struggles of working poor in cities like Atlanta, where many work multiple jobs but still face homelessness and lack of access to basic needs. President Trump signed an executive order to end family separations at the U.S.-Mexico border, though New York officials demand further action. Additionally, a British hospital case involving hundreds of missing patients is resolved after years of investigation.",
+  "summ_sents": [
+    "A news summary covering several global and domestic issues includes the following key points",
+    "Hungary’s parliament has criminalized providing humanitarian aid to migrants, including basic assistance like paperwork or directing them to services, marking a significant escalation in its hardline immigration stance",
+    "Human rights activists criticize the move as a low point in Hungary’s history",
+    "The UK’s House of Lords passed Brexit withdrawal legislation, repealing the 1973 law that allowed the UK to join the EU, despite criticism over perceived lack of meaningful parliamentary control",
+    "Turkey’s President Recep Tayyip Erdogan faces a critical election on June 24, where he could either lose power or consolidate it further with sweeping executive powers",
+    "Economic troubles, including inflation and a weakening lira, are major concerns for Turkish voters",
+    "A U.N. report highlights severe poverty in the U.S., with 40 million people (12% of the population) living in poverty, including 32% of children, and the highest income inequality among Western nations",
+    "The report underscores struggles of working poor in cities like Atlanta, where many work multiple jobs but still face homelessness and lack of access to basic needs",
+    "President Trump signed an executive order to end family separations at the U.S.-Mexico border, though New York officials demand further action",
+    "Additionally, a British hospital case involving hundreds of missing patients is resolved after years of investigation",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor greets the patient who expresses feeling stuck and unwell. Patient reports legs have been swollen intermittently for a long time and mentions numbness in toes that has persisted for a long duration. Patient is unable to walk due to weight and COPD, experiencing constant pain and shortness of breath when attempting to move. No chest pain or visual problems reported, only breathlessness. Patient takes OxyContin for back pain but denies symptoms like constipation, diarrhea, abdominal pain, nausea, or vomiting. Instead, patient mentions having sore, oozing leg wounds. Doctor examines the patient’s legs.",
+  "summ_sents": [
+    "Doctor greets the patient who expresses feeling stuck and unwell",
+    "Patient reports legs have been swollen intermittently for a long time and mentions numbness in toes that has persisted for a long duration",
+    "Patient is unable to walk due to weight and COPD, experiencing constant pain and shortness of breath when attempting to move",
+    "No chest pain or visual problems reported, only breathlessness",
+    "Patient takes OxyContin for back pain but denies symptoms like constipation, diarrhea, abdominal pain, nausea, or vomiting",
+    "Instead, patient mentions having sore, oozing leg wounds",
+    "Doctor examines the patient’s legs",
+    ""
+  ]
+}

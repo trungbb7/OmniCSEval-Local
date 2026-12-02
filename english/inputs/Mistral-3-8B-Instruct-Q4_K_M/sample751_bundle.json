@@ -1,0 +1,10 @@
+{
+  "summary": "The doctor inquires about the patient’s father’s age at death (67) and medical history, noting he had COPD and smoked heavily. The patient mentions their mother is 88, recovering from lung cancer after a partial lung removal two years ago. The patient has two younger brothers and a sister who passed away from pneumonia at 20 months old. The doctor expresses sympathy for the patient’s losses.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s father’s age at death (67) and medical history, noting he had COPD and smoked heavily",
+    "The patient mentions their mother is 88, recovering from lung cancer after a partial lung removal two years ago",
+    "The patient has two younger brothers and a sister who passed away from pneumonia at 20 months old",
+    "The doctor expresses sympathy for the patient’s losses",
+    ""
+  ]
+}

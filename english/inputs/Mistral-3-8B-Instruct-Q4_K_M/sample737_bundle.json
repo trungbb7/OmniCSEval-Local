@@ -1,0 +1,11 @@
+{
+  "summary": "The user requests a train from Cambridge to Norwich after 09:30 on Monday, and the assistant books **TR8495** (departing 09:36, arriving 10:55) for 6 tickets at a total cost of **105.6 GBP**, payable at the station. The reference number provided is **WREO6QXS**. The user then mistakenly asks for a hotel in Cambridge (not Norwich) and specifies a **4-star guesthouse in North Cambridge with free parking**. The assistant suggests **Acorn Guest House** (154 Chesterton Road, 01223353888) as a moderately priced option with Wi-Fi and parking, but the user declines booking, only requesting details. The assistant confirms the guesthouse details and ends the conversation.",
+  "summ_sents": [
+    "The user requests a train from Cambridge to Norwich after 09:30 on Monday, and the assistant books **TR8495** (departing 09:36, arriving 10:55) for 6 tickets at a total cost of **105.6 GBP**, payable at the station",
+    "The reference number provided is **WREO6QXS**",
+    "The user then mistakenly asks for a hotel in Cambridge (not Norwich) and specifies a **4-star guesthouse in North Cambridge with free parking**",
+    "The assistant suggests **Acorn Guest House** (154 Chesterton Road, 01223353888) as a moderately priced option with Wi-Fi and parking, but the user declines booking, only requesting details",
+    "The assistant confirms the guesthouse details and ends the conversation",
+    ""
+  ]
+}

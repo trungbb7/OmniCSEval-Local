@@ -1,0 +1,17 @@
+{
+  "summary": "A research team meets to discuss plans for a field trip to OGI and their ongoing project involving speech recognition and neural networks. The team reviews logistics for the trip, including transportation arrangements with Professor F offering to drive participants to the airport at 6 AM. They discuss the project’s ‘cube’ framework, which involves three dimensions: feature types (e.g., PLP, JRASTA, MFCC), training corpora (e.g., TIMIT, Aurora digits, multilingual databases), and testing corpora. Grad C explains the cube structure and the need to systematically explore combinations of these dimensions. The team debates the inclusion of cross-language training and testing, with concerns about the feasibility and practicality of training nets on multiple languages. They discuss the use of articulatory features and the potential benefits of a superset of phonemes across languages. Professor F emphasizes the importance of computational efficiency and resource management, suggesting the use of multiple machines and SPERT boards for training. The team addresses disk space issues, with PhD A taking the lead on organizing and moving data to free up space. They discuss the use of normalization schemes and the need to align with OGI’s methods. Dave offers to assist with tasks, and the team considers assigning him to help with data preparation, such as creating a superset of phonemes or working on voiced-unvoiced-silence detection. The meeting concludes with plans to refine the cube framework and prepare for the OGI meeting, focusing on computational feasibility and resource allocation.",
+  "summ_sents": [
+    "A research team meets to discuss plans for a field trip to OGI and their ongoing project involving speech recognition and neural networks",
+    "The team reviews logistics for the trip, including transportation arrangements with Professor F offering to drive participants to the airport at 6 AM",
+    "They discuss the project’s ‘cube’ framework, which involves three dimensions: feature types (e.g., PLP, JRASTA, MFCC), training corpora (e.g., TIMIT, Aurora digits, multilingual databases), and testing corpora",
+    "Grad C explains the cube structure and the need to systematically explore combinations of these dimensions",
+    "The team debates the inclusion of cross-language training and testing, with concerns about the feasibility and practicality of training nets on multiple languages",
+    "They discuss the use of articulatory features and the potential benefits of a superset of phonemes across languages",
+    "Professor F emphasizes the importance of computational efficiency and resource management, suggesting the use of multiple machines and SPERT boards for training",
+    "The team addresses disk space issues, with PhD A taking the lead on organizing and moving data to free up space",
+    "They discuss the use of normalization schemes and the need to align with OGI’s methods",
+    "Dave offers to assist with tasks, and the team considers assigning him to help with data preparation, such as creating a superset of phonemes or working on voiced-unvoiced-silence detection",
+    "The meeting concludes with plans to refine the cube framework and prepare for the OGI meeting, focusing on computational feasibility and resource allocation",
+    ""
+  ]
+}

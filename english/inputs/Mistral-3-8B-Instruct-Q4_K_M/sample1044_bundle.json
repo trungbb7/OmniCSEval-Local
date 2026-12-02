@@ -1,0 +1,18 @@
+{
+  "summary": "A patient named Joe Bloggs (DOB: June 7, 1974) reports to Doctor Gohill from Babylon about experiencing chest discomfort for the past couple of hours. The discomfort began suddenly while gardening and feels like pressure, akin to someone sitting on his chest, rated around seven out of ten. He also reports shortness of breath, light-headedness, and difficulty with activities like climbing stairs or walking uphill. Joe mentions calf pain and leg swelling during these activities. His medical history includes high cholesterol and hypertension, though he does not take any medication. He smokes and has noticed nausea but no vomiting. The discomfort radiates to his left shoulder and arm. Doctor Gohill advises Joe to call an ambulance immediately due to concerns about potential heart issues. Doctor Gohill instructs Joe to stay calm, avoid medications, and prepare for the hospital visit. The doctor also informs Joe that paramedics will assess his heart and breathing, and he will be seen by a consultant upon arrival. Doctor Gohill assures Joe that he will be contacted by the hospital consultant shortly after arrival. Joe expresses gratitude and agrees to await the ambulance.",
+  "summ_sents": [
+    "A patient named Joe Bloggs (DOB: June 7, 1974) reports to Doctor Gohill from Babylon about experiencing chest discomfort for the past couple of hours",
+    "The discomfort began suddenly while gardening and feels like pressure, akin to someone sitting on his chest, rated around seven out of ten",
+    "He also reports shortness of breath, light-headedness, and difficulty with activities like climbing stairs or walking uphill",
+    "Joe mentions calf pain and leg swelling during these activities",
+    "His medical history includes high cholesterol and hypertension, though he does not take any medication",
+    "He smokes and has noticed nausea but no vomiting",
+    "The discomfort radiates to his left shoulder and arm",
+    "Doctor Gohill advises Joe to call an ambulance immediately due to concerns about potential heart issues",
+    "Doctor Gohill instructs Joe to stay calm, avoid medications, and prepare for the hospital visit",
+    "The doctor also informs Joe that paramedics will assess his heart and breathing, and he will be seen by a consultant upon arrival",
+    "Doctor Gohill assures Joe that he will be contacted by the hospital consultant shortly after arrival",
+    "Joe expresses gratitude and agrees to await the ambulance",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "The GP appointment begins with the doctor confirming the patient’s details (John Smith, 32 years old, residing at 4 Park Avenue, AB1CB2). The patient reports experiencing unusual symptoms over the past month and a half, including fatigue, pins and needles in the right hand, weakness in the right arm and leg, occasional nausea, and difficulty holding objects like a coffee cup during episodes. These episodes have increased in frequency from once a month to multiple times a day and last for a few days. The patient also mentions a slightly abnormal gait during these episodes. The doctor suspects transient ischemic attacks (TIAs) or mini-strokes due to the symptoms and family history of stroke (patient’s father had neck surgery to reduce stroke risk). The GP refers John to a TIA clinic for urgent assessment, including carotid artery ultrasound and brain scan. The patient is advised to contact the clinic within the next couple of days or seek emergency care if symptoms worsen. The doctor emphasizes the importance of following up promptly. The patient has no other medical conditions, takes aspirin (75mg daily) without prior GP knowledge, and is a plastic surgery doctor living with his wife. No allergies to medications except penicillin. The patient has no immediate questions and agrees to the plan.",
+  "summ_sents": [
+    "The GP appointment begins with the doctor confirming the patient’s details (John Smith, 32 years old, residing at 4 Park Avenue, AB1CB2)",
+    "The patient reports experiencing unusual symptoms over the past month and a half, including fatigue, pins and needles in the right hand, weakness in the right arm and leg, occasional nausea, and difficulty holding objects like a coffee cup during episodes",
+    "These episodes have increased in frequency from once a month to multiple times a day and last for a few days",
+    "The patient also mentions a slightly abnormal gait during these episodes",
+    "The doctor suspects transient ischemic attacks (TIAs) or mini-strokes due to the symptoms and family history of stroke (patient’s father had neck surgery to reduce stroke risk)",
+    "The GP refers John to a TIA clinic for urgent assessment, including carotid artery ultrasound and brain scan",
+    "The patient is advised to contact the clinic within the next couple of days or seek emergency care if symptoms worsen",
+    "The doctor emphasizes the importance of following up promptly",
+    "The patient has no other medical conditions, takes aspirin (75mg daily) without prior GP knowledge, and is a plastic surgery doctor living with his wife",
+    "No allergies to medications except penicillin",
+    "The patient has no immediate questions and agrees to the plan",
+    ""
+  ]
+}

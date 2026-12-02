@@ -1,0 +1,11 @@
+{
+  "summary": "A customer on Hulu Support inquired about the inability to choose individual episodes instead of automatically watching the next episode in a series. The customer initially mentioned a non-Roku device but later confirmed it was a Roku TV. The agent guided them to navigate to the show’s Details page, where Episodes should list all seasons/episodes. However, the customer reported that this option disappeared after an update. The agent directed them to report the issue via a provided link for further investigation.",
+  "summ_sents": [
+    "A customer on Hulu Support inquired about the inability to choose individual episodes instead of automatically watching the next episode in a series",
+    "The customer initially mentioned a non-Roku device but later confirmed it was a Roku TV",
+    "The agent guided them to navigate to the show’s Details page, where Episodes should list all seasons/episodes",
+    "However, the customer reported that this option disappeared after an update",
+    "The agent directed them to report the issue via a provided link for further investigation",
+    ""
+  ]
+}

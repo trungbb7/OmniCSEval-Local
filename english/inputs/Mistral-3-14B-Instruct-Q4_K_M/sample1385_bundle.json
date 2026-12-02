@@ -1,0 +1,12 @@
+{
+  "summary": "A 39-year-old patient visits the doctor to discuss a knee injury from twisting it on a trampoline in late August. The doctor reviews her MRI report, which reveals an ACL tear. The patient mentions long-term knee instability and past dislocations. The doctor suggests ACL repair surgery. The patient asks about infection risks, and the doctor assures it’s historically less than 1% with antibiotic use. The patient confirms she wants the surgery, which will be performed under general anesthesia.",
+  "summ_sents": [
+    "A 39-year-old patient visits the doctor to discuss a knee injury from twisting it on a trampoline in late August",
+    "The doctor reviews her MRI report, which reveals an ACL tear",
+    "The patient mentions long-term knee instability and past dislocations",
+    "The doctor suggests ACL repair surgery",
+    "The patient asks about infection risks, and the doctor assures it’s historically less than 1% with antibiotic use",
+    "The patient confirms she wants the surgery, which will be performed under general anesthesia",
+    ""
+  ]
+}

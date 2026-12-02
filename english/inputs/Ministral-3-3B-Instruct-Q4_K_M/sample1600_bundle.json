@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# welcomes #Person2# and expresses appreciation for the decor, then offers a drink. #Person2# declines and suggests making dinner. They begin preparing a meal together. #Person1# directs #Person2# to retrieve meat from the fridge (yellow container) and passes potatoes. #Person2# inquires about the menu, which includes dumplings, sweet and sour pork, beef with onions and green peppers, and tomato-sugar sides. #Person1# starts preparing the meat stuffing. #Person2# praises the dumplings, asks for the recipe, and mentions liking garlic and melon in the dish.",
+  "summ_sents": [
+    "#Person1# welcomes #Person2# and expresses appreciation for the decor, then offers a drink",
+    "#Person2# declines and suggests making dinner",
+    "They begin preparing a meal together",
+    "#Person1# directs #Person2# to retrieve meat from the fridge (yellow container) and passes potatoes",
+    "#Person2# inquires about the menu, which includes dumplings, sweet and sour pork, beef with onions and green peppers, and tomato-sugar sides",
+    "#Person1# starts preparing the meat stuffing",
+    "#Person2# praises the dumplings, asks for the recipe, and mentions liking garlic and melon in the dish",
+    ""
+  ]
+}

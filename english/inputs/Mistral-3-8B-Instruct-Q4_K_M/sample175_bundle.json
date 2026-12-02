@@ -1,0 +1,13 @@
+{
+  "summary": "A user requests train schedule assistance to travel from Cambridge to London Liverpool Street after 18:45 on Saturday, and the TR2166 train at 19:59 is suggested. The user confirms the train and inquires about the ticket price, which is £13.28. The assistant offers to book the ticket but the user declines. The user then asks for a 4-star guesthouse recommendation in London’s north with moderate pricing. The assistant suggests Acorn Guest House, confirming free parking and internet. The user declines booking but requests the guesthouse’s postcode (CB41DA) and phone number (01223353888). The conversation concludes with the user expressing gratitude and the assistant wishing them a good day.",
+  "summ_sents": [
+    "A user requests train schedule assistance to travel from Cambridge to London Liverpool Street after 18:45 on Saturday, and the TR2166 train at 19:59 is suggested",
+    "The user confirms the train and inquires about the ticket price, which is £13.28",
+    "The assistant offers to book the ticket but the user declines",
+    "The user then asks for a 4-star guesthouse recommendation in London’s north with moderate pricing",
+    "The assistant suggests Acorn Guest House, confirming free parking and internet",
+    "The user declines booking but requests the guesthouse’s postcode (CB41DA) and phone number (01223353888)",
+    "The conversation concludes with the user expressing gratitude and the assistant wishing them a good day",
+    ""
+  ]
+}

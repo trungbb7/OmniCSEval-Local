@@ -1,0 +1,14 @@
+{
+  "summary": "Person2 expresses interest in purchasing a dress. Person1 offers to assist and directs them to the register. Person2 chooses to pay by credit card but finds out Discover isn't accepted. Person1 confirms MasterCard and Visa are accepted. Person2 switches to Visa, but the payment is rejected. Person2 then successfully uses their MasterCard. Person1 processes the payment of $199.00 and provides a receipt. Both exchange pleasantries and conclude the transaction.",
+  "summ_sents": [
+    "Person2 expresses interest in purchasing a dress",
+    "Person1 offers to assist and directs them to the register",
+    "Person2 chooses to pay by credit card but finds out Discover isn't accepted",
+    "Person1 confirms MasterCard and Visa are accepted",
+    "Person2 switches to Visa, but the payment is rejected",
+    "Person2 then successfully uses their MasterCard",
+    "Person1 processes the payment of $199.00 and provides a receipt",
+    "Both exchange pleasantries and conclude the transaction",
+    ""
+  ]
+}

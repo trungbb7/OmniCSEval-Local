@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor begins by speaking with an elderly patient who has dementia and his son, who accompanies him. The patient occasionally forgets things but insists he knows his name and his children’s names. The son explains the patient lives in a cozy board and care facility. They visit the emergency room due to sudden severe stomach pain, which the son attributes to the patient’s usual fluctuating condition. The patient provides old medical reports, including a CT scan showing a dilated bladder with thick walls, suggesting outlet obstruction, along with bilateral hydronephrosis and hydroureter. The patient had received IV fluids and antibiotics from the ER. The son shares additional symptoms: difficulty and pain during urination, frequent bathroom visits, urinary accidents, and a recent fever. The doctor thanks the son for the detailed history, which aids in treatment.",
+  "summ_sents": [
+    "A doctor begins by speaking with an elderly patient who has dementia and his son, who accompanies him",
+    "The patient occasionally forgets things but insists he knows his name and his children’s names",
+    "The son explains the patient lives in a cozy board and care facility",
+    "They visit the emergency room due to sudden severe stomach pain, which the son attributes to the patient’s usual fluctuating condition",
+    "The patient provides old medical reports, including a CT scan showing a dilated bladder with thick walls, suggesting outlet obstruction, along with bilateral hydronephrosis and hydroureter",
+    "The patient had received IV fluids and antibiotics from the ER",
+    "The son shares additional symptoms: difficulty and pain during urination, frequent bathroom visits, urinary accidents, and a recent fever",
+    "The doctor thanks the son for the detailed history, which aids in treatment",
+    ""
+  ]
+}

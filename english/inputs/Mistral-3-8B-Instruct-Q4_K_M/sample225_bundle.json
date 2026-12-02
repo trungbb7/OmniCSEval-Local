@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor greets Matthew and inquires about his well-being, noting that he was brought in due to vision changes, particularly issues with his right eye. Matthew explains that he struggles with adjusting to dimly lit environments, such as restaurants, and has noticed straight lines appearing wavy, particularly in his office paneling and door frames, over the past three to four months. The doctor reviews Matthew’s medical history, which includes smoking about a pack a day, inconsistent use of blood pressure medication, and a history of high blood pressure. During the exam, the doctor finds that Matthew has wet (neovascular) age-related macular degeneration (AMD) in his right eye, characterized by abnormal blood vessel growth, subretinal fluid, exudate, and hemorrhage. The left eye shows retinal pigment epithelium (RPE) changes but no hemorrhage or subretinal fluid. The doctor confirms the diagnosis through diagnostic tests, including Optical Coherence Tomography (OCT) and fluorescein angiography. The doctor explains that wet AMD can cause severe vision loss due to leakage and bleeding from abnormal blood vessels, creating a central blind spot. The treatment plan involves monthly injections of Lucent (likely anti-VEGF therapy) into the vitreous of the right eye to slow vision decline. Matthew expresses concern about the injection but is reassured that it will not be painful due to numbing. The doctor schedules the first injection for that day and prepares to have the nurse assist with the procedure.",
+  "summ_sents": [
+    "The doctor greets Matthew and inquires about his well-being, noting that he was brought in due to vision changes, particularly issues with his right eye",
+    "Matthew explains that he struggles with adjusting to dimly lit environments, such as restaurants, and has noticed straight lines appearing wavy, particularly in his office paneling and door frames, over the past three to four months",
+    "The doctor reviews Matthew’s medical history, which includes smoking about a pack a day, inconsistent use of blood pressure medication, and a history of high blood pressure",
+    "During the exam, the doctor finds that Matthew has wet (neovascular) age-related macular degeneration (AMD) in his right eye, characterized by abnormal blood vessel growth, subretinal fluid, exudate, and hemorrhage",
+    "The left eye shows retinal pigment epithelium (RPE) changes but no hemorrhage or subretinal fluid",
+    "The doctor confirms the diagnosis through diagnostic tests, including Optical Coherence Tomography (OCT) and fluorescein angiography",
+    "The doctor explains that wet AMD can cause severe vision loss due to leakage and bleeding from abnormal blood vessels, creating a central blind spot",
+    "The treatment plan involves monthly injections of Lucent (likely anti-VEGF therapy) into the vitreous of the right eye to slow vision decline",
+    "Matthew expresses concern about the injection but is reassured that it will not be painful due to numbing",
+    "The doctor schedules the first injection for that day and prepares to have the nurse assist with the procedure",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "A customer visits a Tesco Express in Boar Lane, Leeds, and asks an assistant where the Bovril is, but the assistant claims never to have heard of it. The customer finds this amusing and mentions they’re not bothered about the product itself but the lack of knowledge. A Tesco agent offers to contact the store to address the issue and asks for a brief description of the assistant and the time of the visit. The agent later confirms that Bovril isn’t stocked at the Boar Lane store but is available at the Bond St Metro store. The customer humorously requests four cans of Brewdog Elvis Juice as compensation for using an Oxo cube instead, but the agent declines, only agreeing to log a suggestion for stocking Bovril locally.",
+  "summ_sents": [
+    "A customer visits a Tesco Express in Boar Lane, Leeds, and asks an assistant where the Bovril is, but the assistant claims never to have heard of it",
+    "The customer finds this amusing and mentions they’re not bothered about the product itself but the lack of knowledge",
+    "A Tesco agent offers to contact the store to address the issue and asks for a brief description of the assistant and the time of the visit",
+    "The agent later confirms that Bovril isn’t stocked at the Boar Lane store but is available at the Bond St Metro store",
+    "The customer humorously requests four cans of Brewdog Elvis Juice as compensation for using an Oxo cube instead, but the agent declines, only agreeing to log a suggestion for stocking Bovril locally",
+    ""
+  ]
+}

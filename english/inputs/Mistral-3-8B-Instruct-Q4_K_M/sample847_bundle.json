@@ -1,0 +1,11 @@
+{
+  "summary": "The patient, a right-handed individual, reports experiencing recurring episodes of dizziness and lightheadedness since visiting the dentist in May last year. During the dentist visit, no specific issue was mentioned, but shortly after leaving, she felt lightheaded for about two to three minutes and had to pull over. In November last year, she experienced vertigo while eating breakfast, which lasted around two to three minutes, causing nausea and vomiting, followed by a two-hour nap and subsequent recovery. In January, she also reported numbness in her right arm for approximately four to five hours. The patient denies any slurred speech, trouble swallowing, continuing weakness (other than the January incident), headaches, visual changes, or ongoing vertigo or lightheadedness.",
+  "summ_sents": [
+    "The patient, a right-handed individual, reports experiencing recurring episodes of dizziness and lightheadedness since visiting the dentist in May last year",
+    "During the dentist visit, no specific issue was mentioned, but shortly after leaving, she felt lightheaded for about two to three minutes and had to pull over",
+    "In November last year, she experienced vertigo while eating breakfast, which lasted around two to three minutes, causing nausea and vomiting, followed by a two-hour nap and subsequent recovery",
+    "In January, she also reported numbness in her right arm for approximately four to five hours",
+    "The patient denies any slurred speech, trouble swallowing, continuing weakness (other than the January incident), headaches, visual changes, or ongoing vertigo or lightheadedness",
+    ""
+  ]
+}

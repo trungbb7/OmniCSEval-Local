@@ -1,0 +1,15 @@
+{
+  "summary": "Matthew visits a specialist for chronic back pain that has worsened over the past month. The pain, described as electrical and radiating from his lower back (L4 vertebra) down his left leg, hip, calf, and into his big toe, is aggravated by standing, walking, coughing, and sneezing. He rates his current pain as 6/10 but mentions it can spike to 13/10. Lying down is the only relief, and he has been bedridden or using a cane due to weakness and dragging of his left foot. Matthew mentions a past injury from falling off a roof 30 years ago, which may have contributed to his condition. The doctor performs a physical exam, noting tenderness at L4, reduced strength (4/5) in his left leg, and intact reflexes and sensation. An MRI reveals a herniated L4-L5 disk with nerve root impingement. The doctor proposes an epidural steroid injection to reduce inflammation, followed by physical therapy and a follow-up in a month. Matthew agrees to the treatment plan.",
+  "summ_sents": [
+    "Matthew visits a specialist for chronic back pain that has worsened over the past month",
+    "The pain, described as electrical and radiating from his lower back (L4 vertebra) down his left leg, hip, calf, and into his big toe, is aggravated by standing, walking, coughing, and sneezing",
+    "He rates his current pain as 6/10 but mentions it can spike to 13/10",
+    "Lying down is the only relief, and he has been bedridden or using a cane due to weakness and dragging of his left foot",
+    "Matthew mentions a past injury from falling off a roof 30 years ago, which may have contributed to his condition",
+    "The doctor performs a physical exam, noting tenderness at L4, reduced strength (4/5) in his left leg, and intact reflexes and sensation",
+    "An MRI reveals a herniated L4-L5 disk with nerve root impingement",
+    "The doctor proposes an epidural steroid injection to reduce inflammation, followed by physical therapy and a follow-up in a month",
+    "Matthew agrees to the treatment plan",
+    ""
+  ]
+}

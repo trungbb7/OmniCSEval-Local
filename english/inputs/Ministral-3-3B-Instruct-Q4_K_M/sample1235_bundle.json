@@ -1,0 +1,16 @@
+{
+  "summary": "Customer from Arlington, VA reports no TV channels despite having working internet and an operational TV guide. Verizon agent asks if they receive channel-unavailable messages. Customer confirms they see these messages on both devices. Agent suggests rebooting one of the boxes to check if time updates correctly. Customer reports rebooting one box failed, as it only showed loading and reboot messages without internet guide. Agent advises reseating the coax cable. Customer denies both boxes experiencing simultaneous coax cable loosening. Agent inquires about the location of the main splitter. Customer declines further troubleshooting, instead decides to call local Verizon FIOS support. Customer directs agent to check for outages via a provided link.",
+  "summ_sents": [
+    "Customer from Arlington, VA reports no TV channels despite having working internet and an operational TV guide",
+    "Verizon agent asks if they receive channel-unavailable messages",
+    "Customer confirms they see these messages on both devices",
+    "Agent suggests rebooting one of the boxes to check if time updates correctly",
+    "Customer reports rebooting one box failed, as it only showed loading and reboot messages without internet guide",
+    "Agent advises reseating the coax cable",
+    "Customer denies both boxes experiencing simultaneous coax cable loosening",
+    "Agent inquires about the location of the main splitter",
+    "Customer declines further troubleshooting, instead decides to call local Verizon FIOS support",
+    "Customer directs agent to check for outages via a provided link",
+    ""
+  ]
+}

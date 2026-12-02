@@ -1,0 +1,14 @@
+{
+  "summary": "A customer expresses frustration with a recurring error (87% of the time) while using Cox’s OnDemand service. The agent first suggests resetting the box, but the customer confirms it doesn’t resolve the issue. The agent then asks if the box has been swapped before and offers to send a technician for further troubleshooting. The customer clarifies the error occurs mostly when trying to watch OnDemand content. The agent instructs the customer to unplug the box for 5 minutes and try again. If the error persists, a field technician visit may be needed to replace the box. The customer agrees to try the steps in the morning and will update the team. The agent assures 24/7 availability on Twitter for further assistance.",
+  "summ_sents": [
+    "A customer expresses frustration with a recurring error (87% of the time) while using Cox’s OnDemand service",
+    "The agent first suggests resetting the box, but the customer confirms it doesn’t resolve the issue",
+    "The agent then asks if the box has been swapped before and offers to send a technician for further troubleshooting",
+    "The customer clarifies the error occurs mostly when trying to watch OnDemand content",
+    "The agent instructs the customer to unplug the box for 5 minutes and try again",
+    "If the error persists, a field technician visit may be needed to replace the box",
+    "The customer agrees to try the steps in the morning and will update the team",
+    "The agent assures 24/7 availability on Twitter for further assistance",
+    ""
+  ]
+}

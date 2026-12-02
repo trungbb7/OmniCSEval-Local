@@ -1,0 +1,14 @@
+{
+  "summary": "A thirteen-year-old girl visits the doctor after falling off a swing at school, injuring her left elbow. The family had previously visited an Urgent Care where an x-ray revealed an incarcerated medial epicondyle fracture and a mildly angulated radial shaft break. The patient reports pain and new-onset burning/tingling in her arm, likely due to ulnar nerve pressure from the injury and attempted reduction. The doctor diagnoses the need for an Open Reduction Internal Fixation (ORIF) procedure to stabilize the elbow with pins, addressing both fractures. The family asks about risks, and the doctor explains a less than one percent infection risk due to prophylactic antibiotics, along with potential risks like bleeding, altered sensation, motion issues, and hardware failure. The patient will be under anesthesia during surgery. Hardware removal is expected in about a year or two after full healing. The family agrees to proceed with the surgery.",
+  "summ_sents": [
+    "A thirteen-year-old girl visits the doctor after falling off a swing at school, injuring her left elbow",
+    "The family had previously visited an Urgent Care where an x-ray revealed an incarcerated medial epicondyle fracture and a mildly angulated radial shaft break",
+    "The patient reports pain and new-onset burning/tingling in her arm, likely due to ulnar nerve pressure from the injury and attempted reduction",
+    "The doctor diagnoses the need for an Open Reduction Internal Fixation (ORIF) procedure to stabilize the elbow with pins, addressing both fractures",
+    "The family asks about risks, and the doctor explains a less than one percent infection risk due to prophylactic antibiotics, along with potential risks like bleeding, altered sensation, motion issues, and hardware failure",
+    "The patient will be under anesthesia during surgery",
+    "Hardware removal is expected in about a year or two after full healing",
+    "The family agrees to proceed with the surgery",
+    ""
+  ]
+}

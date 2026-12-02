@@ -1,0 +1,13 @@
+{
+  "summary": "Customer contacted Apple Support regarding incorrect artwork appearing on their iPhone during iTunes sync, despite artwork being correct in iTunes library on their PC. The issue manifested as random artwork changing on the phone but not on the device. Customer confirmed it happened with every album and non-Amazon Music content. Artwork was verified as correct (matching the MP3 file). Apple Support directed the customer to troubleshooting steps via provided links. Customer later reported finding a solution independently. Agent acknowledged resolution and offered continued support via DMs for future issues.",
+  "summ_sents": [
+    "Customer contacted Apple Support regarding incorrect artwork appearing on their iPhone during iTunes sync, despite artwork being correct in iTunes library on their PC",
+    "The issue manifested as random artwork changing on the phone but not on the device",
+    "Customer confirmed it happened with every album and non-Amazon Music content",
+    "Artwork was verified as correct (matching the MP3 file)",
+    "Apple Support directed the customer to troubleshooting steps via provided links",
+    "Customer later reported finding a solution independently",
+    "Agent acknowledged resolution and offered continued support via DMs for future issues",
+    ""
+  ]
+}

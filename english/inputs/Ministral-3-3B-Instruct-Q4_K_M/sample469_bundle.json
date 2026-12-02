@@ -1,0 +1,13 @@
+{
+  "summary": "During the visit, Doctor Taylor examines Mrs. Peterson for pain in her right upper leg, which she sustained while bowling. The patient describes accidentally hitting her leg with the bowling ball, causing minor bruising and soreness. She reports limited mobility, particularly difficulty walking, climbing stairs, and avoiding movement that aggravates the pain. Mrs. Peterson has a history of atopic eczema (treated with fluocinonide) and a previous colectomy due to diverticulitis. Her x-ray shows no fractures or swelling. The doctor diagnoses a contusion and prescribes Mobic 15 mg daily, recommends ice for pain relief, and advises monitoring for improvement within a week. If symptoms persist, she should return for further evaluation.",
+  "summ_sents": [
+    "During the visit, Doctor Taylor examines Mrs. Peterson for pain in her right upper leg, which she sustained while bowling",
+    "The patient describes accidentally hitting her leg with the bowling ball, causing minor bruising and soreness",
+    "She reports limited mobility, particularly difficulty walking, climbing stairs, and avoiding movement that aggravates the pain",
+    "Mrs. Peterson has a history of atopic eczema (treated with fluocinonide) and a previous colectomy due to diverticulitis",
+    "Her x-ray shows no fractures or swelling",
+    "The doctor diagnoses a contusion and prescribes Mobic 15 mg daily, recommends ice for pain relief, and advises monitoring for improvement within a week",
+    "If symptoms persist, she should return for further evaluation",
+    ""
+  ]
+}

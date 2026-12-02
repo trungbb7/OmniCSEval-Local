@@ -1,0 +1,12 @@
+{
+  "summary": "A 69-year-old male patient reports experiencing shortness of breath for three days. The symptoms include a persistent cough, frequent headaches, chest congestion on both sides (rated at a 3/10), and a low fever. Symptoms worsened with coughing but did not involve arm pain, numbness, tingling, or jaw pain. The patient had a similar episode about ten months ago, which came and went but has now intensified. Despite being physically strong, the patient acknowledges delaying the visit due to age and seeks medical attention. The doctor reassures the patient about the importance of regular check-ups.",
+  "summ_sents": [
+    "A 69-year-old male patient reports experiencing shortness of breath for three days",
+    "The symptoms include a persistent cough, frequent headaches, chest congestion on both sides (rated at a 3/10), and a low fever",
+    "Symptoms worsened with coughing but did not involve arm pain, numbness, tingling, or jaw pain",
+    "The patient had a similar episode about ten months ago, which came and went but has now intensified",
+    "Despite being physically strong, the patient acknowledges delaying the visit due to age and seeks medical attention",
+    "The doctor reassures the patient about the importance of regular check-ups",
+    ""
+  ]
+}

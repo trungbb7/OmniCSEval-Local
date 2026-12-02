@@ -1,0 +1,15 @@
+{
+  "summary": "Patient Maria Trabalotsa reports experiencing severe lip swelling and difficulty breathing after consuming a prawn soup around 7 PM. Doctor confirms her symptoms and suspects an allergic reaction. Patient mentions past history of similar reactions after consuming spicy food (possibly curry) while intoxicated, which included swelling and breathing difficulties. Maria has a peanut allergy and uses Salbutamol inhalers for asthma. Doctor notes she does not currently have antihistamines on hand. Doctor diagnoses a potential anaphylactic reaction and instructs Maria to call an ambulance immediately. She is accompanied by someone who finds antihistamines and calls emergency services (911). Doctor advises immediate use of antihistamines and directs Maria to seek urgent medical attention. Maria agrees to follow up with the hospital after treatment.",
+  "summ_sents": [
+    "Patient Maria Trabalotsa reports experiencing severe lip swelling and difficulty breathing after consuming a prawn soup around 7 PM",
+    "Doctor confirms her symptoms and suspects an allergic reaction",
+    "Patient mentions past history of similar reactions after consuming spicy food (possibly curry) while intoxicated, which included swelling and breathing difficulties",
+    "Maria has a peanut allergy and uses Salbutamol inhalers for asthma",
+    "Doctor notes she does not currently have antihistamines on hand",
+    "Doctor diagnoses a potential anaphylactic reaction and instructs Maria to call an ambulance immediately",
+    "She is accompanied by someone who finds antihistamines and calls emergency services (911)",
+    "Doctor advises immediate use of antihistamines and directs Maria to seek urgent medical attention",
+    "Maria agrees to follow up with the hospital after treatment",
+    ""
+  ]
+}

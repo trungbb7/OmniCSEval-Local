@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor reviews Brian’s case, a 58-year-old male with **congestive heart failure (CHF)** and **hypertension**, presenting for follow-up. Brian reports feeling fatigued, lightheaded, bloated occasionally, and short of breath with exertion since Labor Day (about five weeks). He also mentions mild chest cramps and a slight cough, attributing it to seasonal changes or construction stress. Doctor confirms Brian is compliant with medications and has been monitoring blood pressure at home with his wife’s help. Physical exam reveals **jugular venous distention (8 cm)**, **systolic ejection murmur (3/6)**, **fine crackles at lung bases**, and **1+ pitting edema in lower extremities**, indicating fluid retention. Chest X-ray shows **fluid in lungs**, and prior echocardiogram (4 months ago) reveals **reduced ejection fraction (45%)** and **mitral regurgitation**. Doctor adjusts **Lasix to 80 mg daily**, instructs Brian to **weigh himself daily** and **report weight gain or shortness of breath**, and orders **another echocardiogram**. For hypertension, Lisinopril 20 mg daily is continued, with instructions to **monitor BP at home** and report elevated readings. Doctor plans to follow up after test results.",
+  "summ_sents": [
+    "Doctor reviews Brian’s case, a 58-year-old male with **congestive heart failure (CHF)** and **hypertension**, presenting for follow-up",
+    "Brian reports feeling fatigued, lightheaded, bloated occasionally, and short of breath with exertion since Labor Day (about five weeks)",
+    "He also mentions mild chest cramps and a slight cough, attributing it to seasonal changes or construction stress",
+    "Doctor confirms Brian is compliant with medications and has been monitoring blood pressure at home with his wife’s help",
+    "Physical exam reveals **jugular venous distention (8 cm)**, **systolic ejection murmur (3/6)**, **fine crackles at lung bases**, and **1+ pitting edema in lower extremities**, indicating fluid retention",
+    "Chest X-ray shows **fluid in lungs**, and prior echocardiogram (4 months ago) reveals **reduced ejection fraction (45%)** and **mitral regurgitation**",
+    "Doctor adjusts **Lasix to 80 mg daily**, instructs Brian to **weigh himself daily** and **report weight gain or shortness of breath**, and orders **another echocardiogram**",
+    "For hypertension, Lisinopril 20 mg daily is continued, with instructions to **monitor BP at home** and report elevated readings",
+    "Doctor plans to follow up after test results",
+    ""
+  ]
+}

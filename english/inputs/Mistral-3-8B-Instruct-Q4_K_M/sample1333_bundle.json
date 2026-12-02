@@ -1,0 +1,15 @@
+{
+  "summary": "The conversation revolves around a group discussion involving a PhD student (PhD E), a professor (Professor B), and other PhD students (PhD A, PhD D, PhD C, Grad C) about the progress and future plans of a speech recognition system, particularly focusing on noise suppression and feature extraction techniques. The group had a meeting with Hynek to finalize the current state of the system and decide on future directions. Key updates include the implementation of Wiener filtering for noise suppression and the addition of a new feature network and VAD (Voice Activity Detection). The system currently ranks second in evaluations, but the group is considering adding a second stream of features (mel spectrum) to improve performance. The group discusses the use of CVS for code management and remote access via SSH. They also touch on the upcoming Wall Street Journal evaluation task, where they will use a system provided by Mississippi State University, which involves running tests on noisy speech data. Grad C presents an idea about clustering speech data into intermediate categories for better classification, which is discussed in terms of discriminative versus unsupervised approaches. The group debates the importance of phonemes versus words in speech recognition and the potential for higher-level mechanisms to improve robustness. The conversation ends with a general agreement to continue working on the system and potentially revisit the clustering approach with a focus on discriminative criteria.",
+  "summ_sents": [
+    "The conversation revolves around a group discussion involving a PhD student (PhD E), a professor (Professor B), and other PhD students (PhD A, PhD D, PhD C, Grad C) about the progress and future plans of a speech recognition system, particularly focusing on noise suppression and feature extraction techniques",
+    "The group had a meeting with Hynek to finalize the current state of the system and decide on future directions",
+    "Key updates include the implementation of Wiener filtering for noise suppression and the addition of a new feature network and VAD (Voice Activity Detection)",
+    "The system currently ranks second in evaluations, but the group is considering adding a second stream of features (mel spectrum) to improve performance",
+    "The group discusses the use of CVS for code management and remote access via SSH",
+    "They also touch on the upcoming Wall Street Journal evaluation task, where they will use a system provided by Mississippi State University, which involves running tests on noisy speech data",
+    "Grad C presents an idea about clustering speech data into intermediate categories for better classification, which is discussed in terms of discriminative versus unsupervised approaches",
+    "The group debates the importance of phonemes versus words in speech recognition and the potential for higher-level mechanisms to improve robustness",
+    "The conversation ends with a general agreement to continue working on the system and potentially revisit the clustering approach with a focus on discriminative criteria",
+    ""
+  ]
+}

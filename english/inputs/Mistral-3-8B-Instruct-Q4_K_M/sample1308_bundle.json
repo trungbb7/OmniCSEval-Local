@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Deen Mirza from Babylon initiates a consultation with John Doe (27 years old, born on November 17, 1991), who reports difficulty breathing, a wasp sting on his arm, a rash, slight swelling sensation in his lips, and a slightly odd feeling in his tongue. The doctor confirms the sting occurred minutes ago and assesses John’s symptoms for signs of anaphylaxis. John mentions occasional anxiety and panic attacks but no history of anaphylaxis or EpiPen use. The doctor examines John’s mouth and throat, finding no severe swelling or breathing compromise. John’s symptoms are identified as a localized allergic reaction to the sting, not a life-threatening allergic response. The doctor advises John to take over-the-counter antihistamines (e.g., Piriton or Chlorphenamine) for symptom relief. Instructions are given to monitor for signs of infection or worsening symptoms, such as spreading redness, heat, or difficulty breathing. John is reassured that he does not need allergy testing at this time but should seek medical attention if symptoms worsen. The doctor provides information about anaphylactic reactions and encourages John to reach out if he feels anxious or needs further reassurance. The consultation concludes with a reminder to return for further issues if needed.",
+  "summ_sents": [
+    "Doctor Deen Mirza from Babylon initiates a consultation with John Doe (27 years old, born on November 17, 1991), who reports difficulty breathing, a wasp sting on his arm, a rash, slight swelling sensation in his lips, and a slightly odd feeling in his tongue",
+    "The doctor confirms the sting occurred minutes ago and assesses John’s symptoms for signs of anaphylaxis",
+    "John mentions occasional anxiety and panic attacks but no history of anaphylaxis or EpiPen use",
+    "The doctor examines John’s mouth and throat, finding no severe swelling or breathing compromise",
+    "John’s symptoms are identified as a localized allergic reaction to the sting, not a life-threatening allergic response",
+    "The doctor advises John to take over-the-counter antihistamines (e.g., Piriton or Chlorphenamine) for symptom relief",
+    "Instructions are given to monitor for signs of infection or worsening symptoms, such as spreading redness, heat, or difficulty breathing",
+    "John is reassured that he does not need allergy testing at this time but should seek medical attention if symptoms worsen",
+    "The doctor provides information about anaphylactic reactions and encourages John to reach out if he feels anxious or needs further reassurance",
+    "The consultation concludes with a reminder to return for further issues if needed",
+    ""
+  ]
+}

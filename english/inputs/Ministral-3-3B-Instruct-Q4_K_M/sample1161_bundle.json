@@ -1,0 +1,14 @@
+{
+  "summary": "A patient, an eighteen-year-old girl, reports a recent injury to her right knee during tennis, occurring about three days prior. The injury involved a misstep during an awkward shot. She experiences significant pain and instability, fearing she might fall. She previously suffered an ACL tear in 2008. She underwent ACL reconstruction surgery by Doctor X. Her recovery was reportedly suboptimal, with persistent issues and reduced knee tightness. Her family and other doctors advised revision surgery by Doctor Y at the end of 2008. Following the revision, she followed all prescribed protocols and remained stable until this latest injury.",
+  "summ_sents": [
+    "A patient, an eighteen-year-old girl, reports a recent injury to her right knee during tennis, occurring about three days prior",
+    "The injury involved a misstep during an awkward shot",
+    "She experiences significant pain and instability, fearing she might fall",
+    "She previously suffered an ACL tear in 2008",
+    "She underwent ACL reconstruction surgery by Doctor X",
+    "Her recovery was reportedly suboptimal, with persistent issues and reduced knee tightness",
+    "Her family and other doctors advised revision surgery by Doctor Y at the end of 2008",
+    "Following the revision, she followed all prescribed protocols and remained stable until this latest injury",
+    ""
+  ]
+}

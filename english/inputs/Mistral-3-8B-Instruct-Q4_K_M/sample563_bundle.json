@@ -1,0 +1,12 @@
+{
+  "summary": "The patient reports long-standing leg swelling and numbness in their toes. They struggle with mobility due to significant weight gain and chronic pain, exacerbated by COPD, which causes shortness of breath when attempting to move. The patient denies chest pain or visual issues but describes persistent general pain. They take OxyContin for back pain. The patient also mentions recurrent sores on their legs that ooze. The doctor prepares to examine the leg sores.",
+  "summ_sents": [
+    "The patient reports long-standing leg swelling and numbness in their toes",
+    "They struggle with mobility due to significant weight gain and chronic pain, exacerbated by COPD, which causes shortness of breath when attempting to move",
+    "The patient denies chest pain or visual issues but describes persistent general pain",
+    "They take OxyContin for back pain",
+    "The patient also mentions recurrent sores on their legs that ooze",
+    "The doctor prepares to examine the leg sores",
+    ""
+  ]
+}

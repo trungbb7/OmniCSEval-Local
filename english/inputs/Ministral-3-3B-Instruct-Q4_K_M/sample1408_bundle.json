@@ -1,0 +1,14 @@
+{
+  "summary": "Customer reported a recurring **paper jam** error on their **HP DeskJet 3515** all-in-one printer. Agent initially asked for printer details and power cycling steps. Customer confirmed the printer model and tried a hard reset. Agent advised checking for obstructions in the input/output trays, cartridge area, and underneath the printer. Customer followed instructions but the issue persisted. Customer requested a technician visit. Agent directed the customer to send a private message for further assistance. Conversation ended with unresolved technical issue requiring additional support.",
+  "summ_sents": [
+    "Customer reported a recurring **paper jam** error on their **HP DeskJet 3515** all-in-one printer",
+    "Agent initially asked for printer details and power cycling steps",
+    "Customer confirmed the printer model and tried a hard reset",
+    "Agent advised checking for obstructions in the input/output trays, cartridge area, and underneath the printer",
+    "Customer followed instructions but the issue persisted",
+    "Customer requested a technician visit",
+    "Agent directed the customer to send a private message for further assistance",
+    "Conversation ended with unresolved technical issue requiring additional support",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A 45-year-old African American patient reports persistent pain in her left shoulder and neck for 1.5 years, which initially resolved on its own but later progressed. She now experiences pain in her right foot, numbness, tingling, and weakness in her legs, knees, elbows, and toes. Symptoms include wobbly legs, difficulty lifting her left leg, and discomfort in all sleeping positions. She had a nerve conduction study revealing radiculopathy and an MRI of the lower back showing no abnormalities. The patient began intense workouts in 2005 but recalls no specific injury. She consulted a primary care provider who ordered tests and a surgeon who suggested a decompression procedure, which she declined. Symptoms have gradually worsened, and she expresses reluctance toward surgery. No issues with bathroom function or positional relief were reported.",
+  "summ_sents": [
+    "A 45-year-old African American patient reports persistent pain in her left shoulder and neck for 1.5 years, which initially resolved on its own but later progressed",
+    "She now experiences pain in her right foot, numbness, tingling, and weakness in her legs, knees, elbows, and toes",
+    "Symptoms include wobbly legs, difficulty lifting her left leg, and discomfort in all sleeping positions",
+    "She had a nerve conduction study revealing radiculopathy and an MRI of the lower back showing no abnormalities",
+    "The patient began intense workouts in 2005 but recalls no specific injury",
+    "She consulted a primary care provider who ordered tests and a surgeon who suggested a decompression procedure, which she declined",
+    "Symptoms have gradually worsened, and she expresses reluctance toward surgery",
+    "No issues with bathroom function or positional relief were reported",
+    ""
+  ]
+}

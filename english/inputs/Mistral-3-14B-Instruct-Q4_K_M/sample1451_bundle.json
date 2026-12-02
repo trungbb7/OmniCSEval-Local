@@ -1,0 +1,17 @@
+{
+  "summary": "Lawrence visits the doctor due to persistent right elbow pain that developed over the past week. He attributes the pain to increased pottery and ceramics work during the pandemic. The pain, rated as a six out of ten, is localized to the inside of his elbow and occasionally radiates down his forearm but not into his shoulder. He denies any history of trauma or prior injury to the elbow. The pain disrupts his sleep and affects his ability to perform daily activities, especially lifting. Lawrence tried ibuprofen for relief but found it only mildly effective. During the physical exam, the doctor identifies tenderness at the medial epicondyle and pain during wrist pronation and resisted wrist flexion. X-rays show no fractures or bony abnormalities. The doctor diagnoses Lawrence with medial epicondylitis, an overuse injury affecting the tendons that bend the wrist. Treatment includes wearing a sling while awake, applying ice three times daily for twenty minutes, taking 600 mg of ibuprofen every six hours with food for a week, and avoiding pottery for a few weeks. A follow-up appointment is scheduled in one week to reassess progress.",
+  "summ_sents": [
+    "Lawrence visits the doctor due to persistent right elbow pain that developed over the past week",
+    "He attributes the pain to increased pottery and ceramics work during the pandemic",
+    "The pain, rated as a six out of ten, is localized to the inside of his elbow and occasionally radiates down his forearm but not into his shoulder",
+    "He denies any history of trauma or prior injury to the elbow",
+    "The pain disrupts his sleep and affects his ability to perform daily activities, especially lifting",
+    "Lawrence tried ibuprofen for relief but found it only mildly effective",
+    "During the physical exam, the doctor identifies tenderness at the medial epicondyle and pain during wrist pronation and resisted wrist flexion",
+    "X-rays show no fractures or bony abnormalities",
+    "The doctor diagnoses Lawrence with medial epicondylitis, an overuse injury affecting the tendons that bend the wrist",
+    "Treatment includes wearing a sling while awake, applying ice three times daily for twenty minutes, taking 600 mg of ibuprofen every six hours with food for a week, and avoiding pottery for a few weeks",
+    "A follow-up appointment is scheduled in one week to reassess progress",
+    ""
+  ]
+}

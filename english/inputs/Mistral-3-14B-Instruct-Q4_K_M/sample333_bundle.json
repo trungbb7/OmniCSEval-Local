@@ -1,0 +1,14 @@
+{
+  "summary": "A patient visits the doctor complaining of frequent lower respiratory infections, including coughing, mucus production, shortness of breath, and low-grade fever, occurring roughly every month or two over the past six months. The patient, a farmer, notes symptoms worsen specifically when unloading hay, a task they’ve recently taken on to help their brother, who isn’t experiencing similar issues. The patient has no history of allergies or smoking and doesn’t wear a mask while handling hay. During the physical exam, the doctor finds the patient breathing slightly fast with fine rales in the lungs and ground-glass opacities on a chest X-ray. The doctor diagnoses **hypersensitivity pneumonitis (farmer’s lung)**, caused by inhaling bacteria or mold in hay, triggering an allergic lung reaction. Treatment includes a short course of oral steroids to reduce lung inflammation, a CT scan, and pulmonary function tests to assess lung damage. The doctor advises avoiding hay exposure or, if unavoidable, wearing a respirator while handling it. The patient expresses concern about recurring infections, and the doctor reassures them this plan addresses the root cause while managing current symptoms.",
+  "summ_sents": [
+    "A patient visits the doctor complaining of frequent lower respiratory infections, including coughing, mucus production, shortness of breath, and low-grade fever, occurring roughly every month or two over the past six months",
+    "The patient, a farmer, notes symptoms worsen specifically when unloading hay, a task they’ve recently taken on to help their brother, who isn’t experiencing similar issues",
+    "The patient has no history of allergies or smoking and doesn’t wear a mask while handling hay",
+    "During the physical exam, the doctor finds the patient breathing slightly fast with fine rales in the lungs and ground-glass opacities on a chest X-ray",
+    "The doctor diagnoses **hypersensitivity pneumonitis (farmer’s lung)**, caused by inhaling bacteria or mold in hay, triggering an allergic lung reaction",
+    "Treatment includes a short course of oral steroids to reduce lung inflammation, a CT scan, and pulmonary function tests to assess lung damage",
+    "The doctor advises avoiding hay exposure or, if unavoidable, wearing a respirator while handling it",
+    "The patient expresses concern about recurring infections, and the doctor reassures them this plan addresses the root cause while managing current symptoms",
+    ""
+  ]
+}

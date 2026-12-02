@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reported frequent WiFi crashes, experiencing at least 20 disconnections daily. The router's internet light frequently turns red during these issues. The customer observed a persistent white world light and a white WiFi light on the router. These lights remain stable, but the system is expected to crash within the next 20 minutes as usual. The agent asked if the lights change during connection loss.",
+  "summ_sents": [
+    "A customer reported frequent WiFi crashes, experiencing at least 20 disconnections daily",
+    "The router's internet light frequently turns red during these issues",
+    "The customer observed a persistent white world light and a white WiFi light on the router",
+    "These lights remain stable, but the system is expected to crash within the next 20 minutes as usual",
+    "The agent asked if the lights change during connection loss",
+    ""
+  ]
+}

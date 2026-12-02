@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# requests a big pan that is both lightweight and has a handle that doesn’t get too hot after cooking. #Person2# initially suggests a heavy pan, then recommends an aluminum pan, which #Person1# finds insufficient due to handle heat. A revised pan with a heat-resistant plastic handle is proposed. #Person1# decides to purchase it, excited about its family appeal. Upon payment, #Person1# inquires about whether a lid is included, and #Person2# confirms it comes with the pan.",
+  "summ_sents": [
+    "#Person1# requests a big pan that is both lightweight and has a handle that doesn’t get too hot after cooking",
+    "#Person2# initially suggests a heavy pan, then recommends an aluminum pan, which #Person1# finds insufficient due to handle heat",
+    "A revised pan with a heat-resistant plastic handle is proposed",
+    "#Person1# decides to purchase it, excited about its family appeal",
+    "Upon payment, #Person1# inquires about whether a lid is included, and #Person2# confirms it comes with the pan",
+    ""
+  ]
+}

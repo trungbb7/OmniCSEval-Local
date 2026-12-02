@@ -1,0 +1,16 @@
+{
+  "summary": "Albert, a 62-year-old male with a past medical history of depression, type 2 diabetes, and a kidney transplant, presented to the emergency room due to elevated blood sugar levels and mild woozy symptoms over the weekend. His blood sugar was high, attributed to poor dietary monitoring during his mother’s recent hospital stay for a hip replacement. He reported feeling better after returning home and had since been more consistent with his diet. His kidney transplant and immunosuppressant medication were managed diligently, with stable kidney function. His depression was managed through meditation, though he expressed reluctance to pursue formal therapy. During the physical exam, mild 1+ lower extremity edema was noted. His recent hemoglobin A1c was elevated at 8, prompting a plan to increase his nighttime insulin dose (lantus) to 20 units and monitor blood sugar. Follow-up hemoglobin A1c was ordered in a couple months. He was referred back to Dr. Reyes for immunosuppression management. The doctor advised continued meditation for depression and instructed Albert to call if needed.",
+  "summ_sents": [
+    "Albert, a 62-year-old male with a past medical history of depression, type 2 diabetes, and a kidney transplant, presented to the emergency room due to elevated blood sugar levels and mild woozy symptoms over the weekend",
+    "His blood sugar was high, attributed to poor dietary monitoring during his mother’s recent hospital stay for a hip replacement",
+    "He reported feeling better after returning home and had since been more consistent with his diet",
+    "His kidney transplant and immunosuppressant medication were managed diligently, with stable kidney function",
+    "His depression was managed through meditation, though he expressed reluctance to pursue formal therapy",
+    "During the physical exam, mild 1+ lower extremity edema was noted",
+    "His recent hemoglobin A1c was elevated at 8, prompting a plan to increase his nighttime insulin dose (lantus) to 20 units and monitor blood sugar",
+    "Follow-up hemoglobin A1c was ordered in a couple months",
+    "He was referred back to Dr. Reyes for immunosuppression management",
+    "The doctor advised continued meditation for depression and instructed Albert to call if needed",
+    ""
+  ]
+}

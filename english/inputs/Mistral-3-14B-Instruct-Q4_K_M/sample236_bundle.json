@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 asks Person2 if they invited Beth to arrive around 7:00. Person2 confirms and checks the time, revealing it is almost 8. Person1 expresses concern about Beth’s absence. Person2 calls Beth but reaches her voicemail, suggesting she might not have turned on her phone. Person1 worries about a possible car breakdown or accident. Person2 suggests Beth may have simply forgotten. Person1 insists Beth wouldn’t forget, as they discussed it recently. They decide to start ordering without her.",
+  "summ_sents": [
+    "Person1 asks Person2 if they invited Beth to arrive around 7:00",
+    "Person2 confirms and checks the time, revealing it is almost 8",
+    "Person1 expresses concern about Beth’s absence",
+    "Person2 calls Beth but reaches her voicemail, suggesting she might not have turned on her phone",
+    "Person1 worries about a possible car breakdown or accident",
+    "Person2 suggests Beth may have simply forgotten",
+    "Person1 insists Beth wouldn’t forget, as they discussed it recently",
+    "They decide to start ordering without her",
+    ""
+  ]
+}

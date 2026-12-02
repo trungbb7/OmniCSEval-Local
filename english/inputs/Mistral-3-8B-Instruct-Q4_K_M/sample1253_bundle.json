@@ -1,0 +1,22 @@
+{
+  "summary": "Doctor initiates consultation with Jordan Roberts, a 49-year-old patient with a history of hypertension and palpitations. Jordan attributes his past ER visit to a panic attack triggered by caffeine and lack of breakfast. He reports no recurrence of palpitations since then. Jordan discusses his long-standing hypertension, family history, and current medications: Benicar HCT (40-25) and Amlodipine 10mg. His home blood pressure readings are consistently around 146-155. He mentions efforts to reduce salt intake and occasional treadmill exercise. During the physical exam, no abnormalities are found. Doctor notes Jordan’s resistant hypertension, as his blood pressure remains uncontrolled despite being on maximum doses of three medications. Jordan’s potassium level is noted as 4.0. Doctor suggests adding Spironolactone to address potential hormonal causes of resistant hypertension. Jordan is informed about potential side effects of Spironolactone, including electrolyte disturbances, dehydration, dizziness, and rare cases of gynecomastia. Follow-up is scheduled in two weeks to monitor blood pressure and electrolytes. Doctor mentions alternative treatments like renal denervation if medications fail. Jordan agrees to try Spironolactone and is provided with resources on the DASH diet and exercise. Doctor emphasizes the importance of controlling hypertension to prevent heart failure, kidney failure, and strokes. Jordan is informed about the potential risks and benefits of the next steps.",
+  "summ_sents": [
+    "Doctor initiates consultation with Jordan Roberts, a 49-year-old patient with a history of hypertension and palpitations",
+    "Jordan attributes his past ER visit to a panic attack triggered by caffeine and lack of breakfast",
+    "He reports no recurrence of palpitations since then",
+    "Jordan discusses his long-standing hypertension, family history, and current medications: Benicar HCT (40-25) and Amlodipine 10mg",
+    "His home blood pressure readings are consistently around 146-155",
+    "He mentions efforts to reduce salt intake and occasional treadmill exercise",
+    "During the physical exam, no abnormalities are found",
+    "Doctor notes Jordan’s resistant hypertension, as his blood pressure remains uncontrolled despite being on maximum doses of three medications",
+    "Jordan’s potassium level is noted as 4.0",
+    "Doctor suggests adding Spironolactone to address potential hormonal causes of resistant hypertension",
+    "Jordan is informed about potential side effects of Spironolactone, including electrolyte disturbances, dehydration, dizziness, and rare cases of gynecomastia",
+    "Follow-up is scheduled in two weeks to monitor blood pressure and electrolytes",
+    "Doctor mentions alternative treatments like renal denervation if medications fail",
+    "Jordan agrees to try Spironolactone and is provided with resources on the DASH diet and exercise",
+    "Doctor emphasizes the importance of controlling hypertension to prevent heart failure, kidney failure, and strokes",
+    "Jordan is informed about the potential risks and benefits of the next steps",
+    ""
+  ]
+}

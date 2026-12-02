@@ -1,0 +1,13 @@
+{
+  "summary": "User requests train options from Cambridge but finds over 200 possibilities, so the date and destination are adjusted to **Tuesday after 20:00** to **Birmingham New Street**. Assistant recommends **TR6319**, departing Cambridge at **20:01** and arriving at **22:44**. User confirms and books **3 seats** for **225.3 GBP**, payable at the station, with reference **VMZ1Y1EA**. User then asks for a **2-star hotel with free WiFi** in Birmingham, and assistant provides **3 options**: two moderately priced hotels in the **north** and one expensive hotel (**Express by Holiday Inn Cambridge**) in the **east**. User inquires about the expensive hotel and confirms it’s acceptable. Assistant offers to book it, but user declines, stating they’re just gathering info. Conversation ends with user expressing gratitude and no further requests.",
+  "summ_sents": [
+    "User requests train options from Cambridge but finds over 200 possibilities, so the date and destination are adjusted to **Tuesday after 20:00** to **Birmingham New Street**",
+    "Assistant recommends **TR6319**, departing Cambridge at **20:01** and arriving at **22:44**",
+    "User confirms and books **3 seats** for **225.3 GBP**, payable at the station, with reference **VMZ1Y1EA**",
+    "User then asks for a **2-star hotel with free WiFi** in Birmingham, and assistant provides **3 options**: two moderately priced hotels in the **north** and one expensive hotel (**Express by Holiday Inn Cambridge**) in the **east**",
+    "User inquires about the expensive hotel and confirms it’s acceptable",
+    "Assistant offers to book it, but user declines, stating they’re just gathering info",
+    "Conversation ends with user expressing gratitude and no further requests",
+    ""
+  ]
+}

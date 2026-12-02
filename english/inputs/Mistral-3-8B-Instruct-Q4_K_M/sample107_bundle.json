@@ -1,0 +1,18 @@
+{
+  "summary": "The doctor discusses the patient’s chronic back pain with the patient, Steven, which began around two years ago after a basketball injury involving a hard fall onto his back. The pain is severe (7/10), sharp and throbbing, radiating down his left leg, sometimes causing numbness in his toes. He also experiences occasional weakness when standing, incontinence once, and discomfort in certain positions (e.g., lying on his side feels better). Steven has tried physical therapy, injections, and pain medications with limited success. His lifestyle has become sedentary, and he has gained about 80 pounds in the past year. He has a history of smoking but quit. The doctor performs a physical exam, noting tenderness at the L4-L5 disk space and positive neurological findings. The MRI reveals a herniated disk at L4-L5 causing nerve compression (radiculopathy). The doctor recommends a corticosteroid injection to reduce inflammation and alleviate pain. Steven expresses anxiety about needles but agrees to try the injection, with potential pain medication if needed. The doctor advises scheduling the procedure and monitoring its effectiveness. Surgery is considered a last resort.",
+  "summ_sents": [
+    "The doctor discusses the patient’s chronic back pain with the patient, Steven, which began around two years ago after a basketball injury involving a hard fall onto his back",
+    "The pain is severe (7/10), sharp and throbbing, radiating down his left leg, sometimes causing numbness in his toes",
+    "He also experiences occasional weakness when standing, incontinence once, and discomfort in certain positions (e.g., lying on his side feels better)",
+    "Steven has tried physical therapy, injections, and pain medications with limited success",
+    "His lifestyle has become sedentary, and he has gained about 80 pounds in the past year",
+    "He has a history of smoking but quit",
+    "The doctor performs a physical exam, noting tenderness at the L4-L5 disk space and positive neurological findings",
+    "The MRI reveals a herniated disk at L4-L5 causing nerve compression (radiculopathy)",
+    "The doctor recommends a corticosteroid injection to reduce inflammation and alleviate pain",
+    "Steven expresses anxiety about needles but agrees to try the injection, with potential pain medication if needed",
+    "The doctor advises scheduling the procedure and monitoring its effectiveness",
+    "Surgery is considered a last resort",
+    ""
+  ]
+}

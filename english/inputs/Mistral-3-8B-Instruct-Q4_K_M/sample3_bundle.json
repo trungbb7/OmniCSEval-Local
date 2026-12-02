@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about affordable hotels in Cambridge’s West End, and the assistant suggests **The Cambridge Belfry** (4-star, free parking). The assistant offers to book a reservation but instead provides the hotel’s address (**Back Lane, Cambourne, CB23 6BW**). User also requests info on **Tandoori Palace** (Histon Road, Chesterton), which the assistant clarifies is an expensive Indian restaurant. User books a table for **5 people at 19:15 on Thursday** (reference: **8UISCCP3**). Assistant humorously suggests a taxi (yellow Tesla) with a fake number (07867620886). User confirms no further needs. Conversation ends.",
+  "summ_sents": [
+    "User inquires about affordable hotels in Cambridge’s West End, and the assistant suggests **The Cambridge Belfry** (4-star, free parking)",
+    "The assistant offers to book a reservation but instead provides the hotel’s address (**Back Lane, Cambourne, CB23 6BW**)",
+    "User also requests info on **Tandoori Palace** (Histon Road, Chesterton), which the assistant clarifies is an expensive Indian restaurant",
+    "User books a table for **5 people at 19:15 on Thursday** (reference: **8UISCCP3**)",
+    "Assistant humorously suggests a taxi (yellow Tesla) with a fake number (07867620886)",
+    "User confirms no further needs",
+    "Conversation ends",
+    ""
+  ]
+}

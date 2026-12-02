@@ -1,0 +1,12 @@
+{
+  "summary": "During the evaluation for COPD and emphysema, the patient reports their last visit was in March 2004. They currently reside in a nursing facility due to psychiatric hospitalization and dissatisfaction with their living situation. Despite this, they express a desire to return to their apartment but acknowledge their inability to manage independently. Their respiratory condition appears stable with persistent shortness of breath during activities. They mention a mild cough and mucus production since their last visit. No fever, chills, or chest pain are reported.",
+  "summ_sents": [
+    "During the evaluation for COPD and emphysema, the patient reports their last visit was in March 2004",
+    "They currently reside in a nursing facility due to psychiatric hospitalization and dissatisfaction with their living situation",
+    "Despite this, they express a desire to return to their apartment but acknowledge their inability to manage independently",
+    "Their respiratory condition appears stable with persistent shortness of breath during activities",
+    "They mention a mild cough and mucus production since their last visit",
+    "No fever, chills, or chest pain are reported",
+    ""
+  ]
+}

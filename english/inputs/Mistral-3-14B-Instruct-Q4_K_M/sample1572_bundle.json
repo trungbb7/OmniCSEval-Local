@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about museums in Cambridge and is told there are 23 options, with a preference for the Cambridge Museum of Technology. Assistant provides the museum’s phone number (01223368650) and address (The Old Pumping Station, Cheddars Lane). User requests a moderately priced British restaurant in the west of Cambridge. Assistant suggests **Saint Johns Chop House** and confirms a booking for **7 people at 18:30 on Wednesday**, with a reservation number (**O447NKTY**). User asks for a taxi to the restaurant, and a **blue BMW** is arranged with a pickup from the museum. Assistant provides the taxi’s contact number (**07601724141**). User confirms all needs are met and ends the conversation.",
+  "summ_sents": [
+    "User inquires about museums in Cambridge and is told there are 23 options, with a preference for the Cambridge Museum of Technology",
+    "Assistant provides the museum’s phone number (01223368650) and address (The Old Pumping Station, Cheddars Lane)",
+    "User requests a moderately priced British restaurant in the west of Cambridge",
+    "Assistant suggests **Saint Johns Chop House** and confirms a booking for **7 people at 18:30 on Wednesday**, with a reservation number (**O447NKTY**)",
+    "User asks for a taxi to the restaurant, and a **blue BMW** is arranged with a pickup from the museum",
+    "Assistant provides the taxi’s contact number (**07601724141**)",
+    "User confirms all needs are met and ends the conversation",
+    ""
+  ]
+}

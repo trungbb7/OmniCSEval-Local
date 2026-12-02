@@ -1,0 +1,18 @@
+{
+  "summary": "A team meeting is held to discuss the conceptual design of a new remote control prototype. The Project Manager introduces the meeting, clarifying roles and objectives, which include finalizing decisions on the prototype’s design and functionality. The Industrial Designer (Nathan) presents component design options, including energy sources (standard battery, solar cells, kinetic energy, lithium batteries), case materials (plastic, rubber, wood), and shapes (flat, curved, double curved). He also mentions the cost implications of a touch screen and suggests visible light signaling as a fun gimmick. The team discusses the feasibility of using lithium batteries and the preference for solar power for environmental reasons. Marketing (Sarah) presents market trends, emphasizing the demand for innovative, easy-to-use designs with organic shapes and natural colors. The User Interface Designer (Ron) discusses various interface concepts, including voice recognition, touch screens, and traditional buttons. The team debates the inclusion of a touch screen versus voice recognition, ultimately deciding to prioritize voice recognition due to lower costs and existing in-house technology. They also consider a non-traditional, tabletop remote design with voice control as a primary feature. The Project Manager assigns tasks: Nathan will focus on the basic look and feel of the remote, Ron will work on the interface layout and menu options, and both will collaborate on building a prototype. The team agrees to explore multiple case colors while maintaining a non-remote-like design. The next meeting will focus on developing the prototype based on these parameters.",
+  "summ_sents": [
+    "A team meeting is held to discuss the conceptual design of a new remote control prototype",
+    "The Project Manager introduces the meeting, clarifying roles and objectives, which include finalizing decisions on the prototype’s design and functionality",
+    "The Industrial Designer (Nathan) presents component design options, including energy sources (standard battery, solar cells, kinetic energy, lithium batteries), case materials (plastic, rubber, wood), and shapes (flat, curved, double curved)",
+    "He also mentions the cost implications of a touch screen and suggests visible light signaling as a fun gimmick",
+    "The team discusses the feasibility of using lithium batteries and the preference for solar power for environmental reasons",
+    "Marketing (Sarah) presents market trends, emphasizing the demand for innovative, easy-to-use designs with organic shapes and natural colors",
+    "The User Interface Designer (Ron) discusses various interface concepts, including voice recognition, touch screens, and traditional buttons",
+    "The team debates the inclusion of a touch screen versus voice recognition, ultimately deciding to prioritize voice recognition due to lower costs and existing in-house technology",
+    "They also consider a non-traditional, tabletop remote design with voice control as a primary feature",
+    "The Project Manager assigns tasks: Nathan will focus on the basic look and feel of the remote, Ron will work on the interface layout and menu options, and both will collaborate on building a prototype",
+    "The team agrees to explore multiple case colors while maintaining a non-remote-like design",
+    "The next meeting will focus on developing the prototype based on these parameters",
+    ""
+  ]
+}

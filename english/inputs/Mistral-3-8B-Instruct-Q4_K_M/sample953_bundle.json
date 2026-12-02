@@ -1,0 +1,20 @@
+{
+  "summary": "The doctor, Dax, begins the appointment by introducing himself to Logan, a 58-year-old male with a medical history of Type 2 Diabetes, Hypertension, and Osteoarthritis, who presents with lower back pain. The pain started after Logan and his daughter lifted heavy boxes improperly on Saturday, causing a popping sensation and immediate back pain that persisted. Logan tried over-the-counter pain relievers (Tylenol and ibuprofen) and ice, but the pain remained stubborn, particularly in his lower back. He experienced some tingling in his right toes until Sunday afternoon, but no other symptoms like chest pain, nausea, or fever. Logan’s blood pressure is slightly elevated in the office, and his hemoglobin A1c is elevated at 8. Physical examination reveals a slight systolic heart murmur and localized lumbar spine pain with flexion/extension, but no nerve compression (negative straight leg raise). The back X-ray shows no fractures or abnormalities. Dax diagnoses Logan with a lumbar strain from the heavy lifting. Prescriptions and recommendations include: Meloxicam 15 mg daily for pain, continued icing, avoiding strenuous activity, and referral to physical therapy. For diabetes management, Dax increases Logan’s Metformin to 1000 mg twice daily and schedules a repeat hemoglobin A1c in 6 months. Logan’s Lisinopril dose for hypertension is increased from 10 mg to 20 mg daily. Logan’s osteoarthritis in the knee is noted as stable, with no further action required. Logan has no immediate questions and agrees with the plan. The nurse will assist with discharge instructions.",
+  "summ_sents": [
+    "The doctor, Dax, begins the appointment by introducing himself to Logan, a 58-year-old male with a medical history of Type 2 Diabetes, Hypertension, and Osteoarthritis, who presents with lower back pain",
+    "The pain started after Logan and his daughter lifted heavy boxes improperly on Saturday, causing a popping sensation and immediate back pain that persisted",
+    "Logan tried over-the-counter pain relievers (Tylenol and ibuprofen) and ice, but the pain remained stubborn, particularly in his lower back",
+    "He experienced some tingling in his right toes until Sunday afternoon, but no other symptoms like chest pain, nausea, or fever",
+    "Logan’s blood pressure is slightly elevated in the office, and his hemoglobin A1c is elevated at 8",
+    "Physical examination reveals a slight systolic heart murmur and localized lumbar spine pain with flexion/extension, but no nerve compression (negative straight leg raise)",
+    "The back X-ray shows no fractures or abnormalities",
+    "Dax diagnoses Logan with a lumbar strain from the heavy lifting",
+    "Prescriptions and recommendations include: Meloxicam 15 mg daily for pain, continued icing, avoiding strenuous activity, and referral to physical therapy",
+    "For diabetes management, Dax increases Logan’s Metformin to 1000 mg twice daily and schedules a repeat hemoglobin A1c in 6 months",
+    "Logan’s Lisinopril dose for hypertension is increased from 10 mg to 20 mg daily",
+    "Logan’s osteoarthritis in the knee is noted as stable, with no further action required",
+    "Logan has no immediate questions and agrees with the plan",
+    "The nurse will assist with discharge instructions",
+    ""
+  ]
+}

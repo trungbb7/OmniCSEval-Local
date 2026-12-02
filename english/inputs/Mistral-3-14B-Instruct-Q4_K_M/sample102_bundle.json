@@ -1,0 +1,15 @@
+{
+  "summary": "Person1 asks Person2 about the budget for their week-long trip to Las Angeles for a conference. Person2 states the total budget is $5,000 and offers to provide a detailed breakdown. Person2 explains the budget includes $2,000 for airline tickets ($500 per person for four attendees). They also budgeted $800 for accommodations ($80 per night per room for five days, with two people sharing each room). Person1 questions the accommodation cost, noting it’s higher than expected due to inflated prices during the conference. Person2 then details $800 for food expenses ($25 per person per day for four people). Additionally, $400 is allocated for incidentals like take fees and tips. Person1 points out the total so far is $4,000 and asks about the remaining $1,000. Person2 clarifies the remaining amount is a buffer for unexpected expenses, emphasizing it’s better to have extra funds.",
+  "summ_sents": [
+    "Person1 asks Person2 about the budget for their week-long trip to Las Angeles for a conference",
+    "Person2 states the total budget is $5,000 and offers to provide a detailed breakdown",
+    "Person2 explains the budget includes $2,000 for airline tickets ($500 per person for four attendees)",
+    "They also budgeted $800 for accommodations ($80 per night per room for five days, with two people sharing each room)",
+    "Person1 questions the accommodation cost, noting it’s higher than expected due to inflated prices during the conference",
+    "Person2 then details $800 for food expenses ($25 per person per day for four people)",
+    "Additionally, $400 is allocated for incidentals like take fees and tips",
+    "Person1 points out the total so far is $4,000 and asks about the remaining $1,000",
+    "Person2 clarifies the remaining amount is a buffer for unexpected expenses, emphasizing it’s better to have extra funds",
+    ""
+  ]
+}

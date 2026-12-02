@@ -1,0 +1,16 @@
+{
+  "summary": "A patient named Alan visits the doctor complaining of persistent left shoulder pain for the last three weeks. The pain is constant, worsens with movement or pressure, and has affected his sleep. Alan denies any history of trauma, falls, or direct injury to the shoulder but mentions recent strenuous activity involving renovations in his basement. He has tried Tylenol and icing initially, but the pain remains severe and limits his ability to move his arm overhead or lift objects. The doctor performs a physical exam and finds tenderness at the greater tuberosity of the humerus, limited active and passive range of motion, but no fractures or neurovascular issues on X-ray. The doctor diagnoses Alan with likely rotator cuff tendinopathy. An MRI is ordered to rule out other issues. Alan is referred to physical therapy for six to eight weeks to strengthen the shoulder muscles. The doctor suggests continuing Tylenol for pain relief and mentions a possible steroid injection if symptoms do not improve. Alan expresses concern about long-term pain but is reassured that most patients improve with rehab and can return to their active lifestyle.",
+  "summ_sents": [
+    "A patient named Alan visits the doctor complaining of persistent left shoulder pain for the last three weeks",
+    "The pain is constant, worsens with movement or pressure, and has affected his sleep",
+    "Alan denies any history of trauma, falls, or direct injury to the shoulder but mentions recent strenuous activity involving renovations in his basement",
+    "He has tried Tylenol and icing initially, but the pain remains severe and limits his ability to move his arm overhead or lift objects",
+    "The doctor performs a physical exam and finds tenderness at the greater tuberosity of the humerus, limited active and passive range of motion, but no fractures or neurovascular issues on X-ray",
+    "The doctor diagnoses Alan with likely rotator cuff tendinopathy",
+    "An MRI is ordered to rule out other issues",
+    "Alan is referred to physical therapy for six to eight weeks to strengthen the shoulder muscles",
+    "The doctor suggests continuing Tylenol for pain relief and mentions a possible steroid injection if symptoms do not improve",
+    "Alan expresses concern about long-term pain but is reassured that most patients improve with rehab and can return to their active lifestyle",
+    ""
+  ]
+}

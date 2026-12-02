@@ -1,0 +1,22 @@
+{
+  "summary": "Patient John Smith, aged 32, presents with concerning symptoms including fatigue, weakness, pins and needles/numbness in his right hand, occasional arm weakness, and a slightly altered gait. His symptoms have worsened over the past month and a half, becoming more frequent (initially weekly, now daily). He also reports difficulty holding a cup and a sensation of something in his throat during episodes. No current issues with swallowing, speaking, or vision. Family history includes a father who had a neck operation to reduce stroke risk. No prior history of strokes or mini-strokes. Patient takes 75mg aspirin daily (self-prescribed). No other illnesses or allergies. Works as a plastic surgeon, lives with wife, and does not smoke. Doctor suspects possible transient ischemic attacks (TIAs) or mini-strokes. Immediate plan: Referral to stroke/TIA clinic. Tests include carotid artery ultrasound and brain scan. Urgent follow-up expected within 1-2 days. If symptoms recur persistently, patient should attend A&E. Patient instructed to contact clinic if appointment is delayed. Doctor leaves PALS and TIA clinic numbers for follow-up.",
+  "summ_sents": [
+    "Patient John Smith, aged 32, presents with concerning symptoms including fatigue, weakness, pins and needles/numbness in his right hand, occasional arm weakness, and a slightly altered gait",
+    "His symptoms have worsened over the past month and a half, becoming more frequent (initially weekly, now daily)",
+    "He also reports difficulty holding a cup and a sensation of something in his throat during episodes",
+    "No current issues with swallowing, speaking, or vision",
+    "Family history includes a father who had a neck operation to reduce stroke risk",
+    "No prior history of strokes or mini-strokes",
+    "Patient takes 75mg aspirin daily (self-prescribed)",
+    "No other illnesses or allergies",
+    "Works as a plastic surgeon, lives with wife, and does not smoke",
+    "Doctor suspects possible transient ischemic attacks (TIAs) or mini-strokes",
+    "Immediate plan: Referral to stroke/TIA clinic",
+    "Tests include carotid artery ultrasound and brain scan",
+    "Urgent follow-up expected within 1-2 days",
+    "If symptoms recur persistently, patient should attend A&E",
+    "Patient instructed to contact clinic if appointment is delayed",
+    "Doctor leaves PALS and TIA clinic numbers for follow-up",
+    ""
+  ]
+}

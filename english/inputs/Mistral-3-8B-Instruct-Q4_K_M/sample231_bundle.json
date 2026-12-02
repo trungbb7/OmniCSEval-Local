@@ -1,0 +1,12 @@
+{
+  "summary": "A sixty-one-year-old Caucasian male with long-standing, previously untreated diabetes presents to his doctor with redness, swelling, itchiness, and worsening pain in his right foot. The symptoms developed after working in his garage. He previously visited ABCD General Hospital ER, where imaging revealed a foreign body in his foot. The doctor identifies the external symptoms as cellulitis, a skin infection. The doctor recommends an irrigation debridement procedure to clean the infection and remove the foreign body. The patient agrees with the proposed treatment.",
+  "summ_sents": [
+    "A sixty-one-year-old Caucasian male with long-standing, previously untreated diabetes presents to his doctor with redness, swelling, itchiness, and worsening pain in his right foot",
+    "The symptoms developed after working in his garage",
+    "He previously visited ABCD General Hospital ER, where imaging revealed a foreign body in his foot",
+    "The doctor identifies the external symptoms as cellulitis, a skin infection",
+    "The doctor recommends an irrigation debridement procedure to clean the infection and remove the foreign body",
+    "The patient agrees with the proposed treatment",
+    ""
+  ]
+}

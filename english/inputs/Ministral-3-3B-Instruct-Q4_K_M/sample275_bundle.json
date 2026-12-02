@@ -1,0 +1,24 @@
+{
+  "summary": "Betty Hill, born 2/21/1968, presents with a past medical history of uterine fibroids and anemia. She was referred from the ER for esophagitis. Her initial chief complaint was chest pain that occurred in early October 2020. The pain was sharp, centered behind the breastbone, and lasted for four days. It was relieved by nothing and required ER evaluation. ER findings were normal after EKG and blood tests. They suspected GI-related causes, leading to her referral for GI evaluation. She reported no heartburn history but noted pain worsened with eating and swallowing difficulties. These symptoms resolved within three days after ER visit. She had a history of gallbladder removal several years prior. Physical exam revealed mild upper abdominal tenderness. Her weight-loss efforts and no abdominal issues were noted. Family history of GI problems was noncontributory. She mentioned job stress during the episode. Possible etiologies include GERD, dyspepsia, esophagitis, musculoskeletal issues, and anxiety. Doctor suspected an anxiety attack due to job stress. Plan was to monitor symptoms and consider an EGD if symptoms recurred. Patient opted to self-monitor and call if symptoms return.",
+  "summ_sents": [
+    "Betty Hill, born 2/21/1968, presents with a past medical history of uterine fibroids and anemia",
+    "She was referred from the ER for esophagitis",
+    "Her initial chief complaint was chest pain that occurred in early October 2020",
+    "The pain was sharp, centered behind the breastbone, and lasted for four days",
+    "It was relieved by nothing and required ER evaluation",
+    "ER findings were normal after EKG and blood tests",
+    "They suspected GI-related causes, leading to her referral for GI evaluation",
+    "She reported no heartburn history but noted pain worsened with eating and swallowing difficulties",
+    "These symptoms resolved within three days after ER visit",
+    "She had a history of gallbladder removal several years prior",
+    "Physical exam revealed mild upper abdominal tenderness",
+    "Her weight-loss efforts and no abdominal issues were noted",
+    "Family history of GI problems was noncontributory",
+    "She mentioned job stress during the episode",
+    "Possible etiologies include GERD, dyspepsia, esophagitis, musculoskeletal issues, and anxiety",
+    "Doctor suspected an anxiety attack due to job stress",
+    "Plan was to monitor symptoms and consider an EGD if symptoms recurred",
+    "Patient opted to self-monitor and call if symptoms return",
+    ""
+  ]
+}

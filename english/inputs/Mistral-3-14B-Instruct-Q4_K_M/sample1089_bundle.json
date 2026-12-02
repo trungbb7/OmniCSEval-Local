@@ -1,0 +1,15 @@
+{
+  "summary": "Emily visits the doctor reporting sudden visual distortions and blurring of vision. The doctor confirms these symptoms, noting difficulty reading, perceiving straight lines as crooked, and trouble adjusting to dim lights. Emily mentions she smokes a pack of cigarettes daily and inconsistently monitors her blood pressure. During the eye exam, the doctor finds posterior chamber intraocular lenses in both eyes, drusen deposits, retinal thickening, subretinal fluid, and exudates in the right eye, along with hemorrhage. The left eye shows drusen and retinal attachment without hemorrhage or fluid. Diagnostic tests (OCT and fluorescein angiography) reveal drusen, retinal pigment epithelium changes, subretinal fluid, and choroidal neovascular membranes, confirming neovascular (wet) age-related macular degeneration (AMD). The doctor explains that wet AMD causes severe vision loss due to abnormal blood vessel growth leaking fluid and blood. Treatment involves monthly intravitreal injections of Lucentis to slow vision decline, though progression may still occur. Emily has no questions and agrees to the treatment plan.",
+  "summ_sents": [
+    "Emily visits the doctor reporting sudden visual distortions and blurring of vision",
+    "The doctor confirms these symptoms, noting difficulty reading, perceiving straight lines as crooked, and trouble adjusting to dim lights",
+    "Emily mentions she smokes a pack of cigarettes daily and inconsistently monitors her blood pressure",
+    "During the eye exam, the doctor finds posterior chamber intraocular lenses in both eyes, drusen deposits, retinal thickening, subretinal fluid, and exudates in the right eye, along with hemorrhage",
+    "The left eye shows drusen and retinal attachment without hemorrhage or fluid",
+    "Diagnostic tests (OCT and fluorescein angiography) reveal drusen, retinal pigment epithelium changes, subretinal fluid, and choroidal neovascular membranes, confirming neovascular (wet) age-related macular degeneration (AMD)",
+    "The doctor explains that wet AMD causes severe vision loss due to abnormal blood vessel growth leaking fluid and blood",
+    "Treatment involves monthly intravitreal injections of Lucentis to slow vision decline, though progression may still occur",
+    "Emily has no questions and agrees to the treatment plan",
+    ""
+  ]
+}

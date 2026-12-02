@@ -1,0 +1,14 @@
+{
+  "summary": "A customer at **@116021 44 Beach Dr, Little Compton, RI**, urgently reports an issue with their TVs displaying a message, prompting an agent (@287193, StephanieA) to assist. The agent checks if the problem occurs on all TVs and confirms it does. StephanieA asks if the cable connects directly from the wall to the mini box without a splitter, to which the customer replies yes. The agent attempts a remote reset of the mini box but the issue persists. StephanieA instructs the customer to swap the cable ends (wall connection and mini box) but this also fails. Since troubleshooting steps don’t resolve the problem, the agent suggests scheduling an appointment for a technician visit. The customer, frustrated and renting the property, refuses to schedule an appointment, expressing anger and a desire for the next tenants to face the same issue. StephanieA apologizes for the inconvenience and offers 24/7 support if the customer changes their mind. The conversation ends without resolution.",
+  "summ_sents": [
+    "A customer at **@116021 44 Beach Dr, Little Compton, RI**, urgently reports an issue with their TVs displaying a message, prompting an agent (@287193, StephanieA) to assist",
+    "The agent checks if the problem occurs on all TVs and confirms it does",
+    "StephanieA asks if the cable connects directly from the wall to the mini box without a splitter, to which the customer replies yes",
+    "The agent attempts a remote reset of the mini box but the issue persists",
+    "StephanieA instructs the customer to swap the cable ends (wall connection and mini box) but this also fails",
+    "Since troubleshooting steps don’t resolve the problem, the agent suggests scheduling an appointment for a technician visit",
+    "The customer, frustrated and renting the property, refuses to schedule an appointment, expressing anger and a desire for the next tenants to face the same issue",
+    "StephanieA apologizes for the inconvenience and offers 24/7 support if the customer changes their mind",
+    "The conversation ends without resolution."
+  ]
+}

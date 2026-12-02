@@ -1,0 +1,15 @@
+{
+  "summary": "A 28-year-old female patient, Diane, presents for an emergency room follow-up due to elevated blood pressure (reaching nearly 200) after a fall during a walk with her boyfriend, accompanied by a headache. Her past medical history includes depression and hypertension. Diane reports frequent spikes in blood pressure, often during travel when she skips monitoring or proper meals. She has been taking lisinopril but admits she doesn’t consistently track her blood pressure during travel. Diane’s support system is strong, with regular therapy (once weekly) and close relationships with her boyfriend, mother, and brother. Her physical exam reveals a mild systolic ejection murmur, trace bilateral pitting edema, and elevated blood pressure. Key findings include chronic hypertension, a stable heart murmur from a slightly leaky valve, and no acute symptoms like chest pain or shortness of breath. Doctor’s plan includes increasing Diane’s lisinopril to 40 mg daily, monitoring via patient portal, and reassurance that no new antidepressant medication is needed for her depression. Diane has no questions and agrees to the plan.",
+  "summ_sents": [
+    "A 28-year-old female patient, Diane, presents for an emergency room follow-up due to elevated blood pressure (reaching nearly 200) after a fall during a walk with her boyfriend, accompanied by a headache",
+    "Her past medical history includes depression and hypertension",
+    "Diane reports frequent spikes in blood pressure, often during travel when she skips monitoring or proper meals",
+    "She has been taking lisinopril but admits she doesn’t consistently track her blood pressure during travel",
+    "Diane’s support system is strong, with regular therapy (once weekly) and close relationships with her boyfriend, mother, and brother",
+    "Her physical exam reveals a mild systolic ejection murmur, trace bilateral pitting edema, and elevated blood pressure",
+    "Key findings include chronic hypertension, a stable heart murmur from a slightly leaky valve, and no acute symptoms like chest pain or shortness of breath",
+    "Doctor’s plan includes increasing Diane’s lisinopril to 40 mg daily, monitoring via patient portal, and reassurance that no new antidepressant medication is needed for her depression",
+    "Diane has no questions and agrees to the plan",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A 50-year-old man presents with a severe ankle injury after falling about ten feet onto his left foot. The doctor notes no gross deformity but identifies a fracture of the talus (heel bone). Specifically diagnosed as a Grade I V Hawkins fracture. The patient is neurovascularly intact. The doctor recommends surgery due to weak blood flow risking avascular necrosis (bone death). Surgery will be performed under anesthesia. Patient agrees to proceed. Infection risk is less than 1%, with antibiotics used to prevent contamination.",
+  "summ_sents": [
+    "A 50-year-old man presents with a severe ankle injury after falling about ten feet onto his left foot",
+    "The doctor notes no gross deformity but identifies a fracture of the talus (heel bone)",
+    "Specifically diagnosed as a Grade I V Hawkins fracture",
+    "The patient is neurovascularly intact",
+    "The doctor recommends surgery due to weak blood flow risking avascular necrosis (bone death)",
+    "Surgery will be performed under anesthesia",
+    "Patient agrees to proceed",
+    "Infection risk is less than 1%, with antibiotics used to prevent contamination",
+    ""
+  ]
+}

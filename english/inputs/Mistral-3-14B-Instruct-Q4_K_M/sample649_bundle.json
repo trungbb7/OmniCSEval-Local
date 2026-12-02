@@ -1,0 +1,14 @@
+{
+  "summary": "Dr. James greets Ms. Hill and introduces her to Dragon, his assistant, explaining she is a 41-year-old female patient. Ms. Hill reports pain at the tip of her right middle finger, which occurred after a minor car accident four or five days prior. She explains she was rear-ended at a four-way stop while texting, got angry, and hit the car ceiling while flipping off the other driver. Dr. James confirms the injury is isolated to the finger and examines her. He reviews her X-ray, diagnosing a distal phalanx fracture of her right middle finger. Dr. James prescribes tramadol (50 mg every six hours as needed for two days) and fits her with a finger splint. Ms. Hill asks if tramadol is safe with her digoxin for atrial fibrillation, and Dr. James confirms it is. She has no further questions, and Dr. James concludes the visit.",
+  "summ_sents": [
+    "Dr. James greets Ms. Hill and introduces her to Dragon, his assistant, explaining she is a 41-year-old female patient",
+    "Ms. Hill reports pain at the tip of her right middle finger, which occurred after a minor car accident four or five days prior",
+    "She explains she was rear-ended at a four-way stop while texting, got angry, and hit the car ceiling while flipping off the other driver",
+    "Dr. James confirms the injury is isolated to the finger and examines her",
+    "He reviews her X-ray, diagnosing a distal phalanx fracture of her right middle finger",
+    "Dr. James prescribes tramadol (50 mg every six hours as needed for two days) and fits her with a finger splint",
+    "Ms. Hill asks if tramadol is safe with her digoxin for atrial fibrillation, and Dr. James confirms it is",
+    "She has no further questions, and Dr. James concludes the visit",
+    ""
+  ]
+}

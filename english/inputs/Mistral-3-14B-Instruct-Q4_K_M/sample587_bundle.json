@@ -1,0 +1,12 @@
+{
+  "summary": "User initially asks for restaurant recommendations in Cambridge but clarifies they need train information instead. They request a train from Cambridge to Leicester on Saturday after 18:00 for 8 people. I provide details for the **TR6034** train, departing at **18:21** and arriving at **20:06**, with a reference number **NYXZ1SOR** and a total fee of **£241.92** payable at the station. User then asks for a moderate-priced Italian restaurant in the east of Cambridge. I suggest **Pizza Hut Fen Ditton** and confirm a reservation for **8 people at 11:30 on Saturday**, providing the reference number **FA6IDT91**. User thanks for the help.",
+  "summ_sents": [
+    "User initially asks for restaurant recommendations in Cambridge but clarifies they need train information instead",
+    "They request a train from Cambridge to Leicester on Saturday after 18:00 for 8 people",
+    "I provide details for the **TR6034** train, departing at **18:21** and arriving at **20:06**, with a reference number **NYXZ1SOR** and a total fee of **£241.92** payable at the station",
+    "User then asks for a moderate-priced Italian restaurant in the east of Cambridge",
+    "I suggest **Pizza Hut Fen Ditton** and confirm a reservation for **8 people at 11:30 on Saturday**, providing the reference number **FA6IDT91**",
+    "User thanks for the help",
+    ""
+  ]
+}

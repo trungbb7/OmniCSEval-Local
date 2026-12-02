@@ -1,0 +1,15 @@
+{
+  "summary": "Patient Anna reports experiencing persistent right-sided back pain and blood in urine for about a week, which moved slightly to the lower right side. The pain was constant, with mild nausea but no fever, vomiting, or urination pain. She had a family history of kidney stones (dad had them) but this was her first episode. Her pediatrician referred her due to concern over possible kidney stones. Doctor performed a physical exam and ordered a CT scan. Findings: A kidney stone (0.5 cm) in the proximal right ureter, no hydronephrosis. Doctor’s plan: Increase fluid intake, prescribe ibuprofen for pain management, provide a urine strainer, and order BMP, urinalysis, and urine culture. Follow-up in 1–2 weeks if symptoms persist. Further options discussed if stone doesn’t pass, including lithotripsy.",
+  "summ_sents": [
+    "Patient Anna reports experiencing persistent right-sided back pain and blood in urine for about a week, which moved slightly to the lower right side",
+    "The pain was constant, with mild nausea but no fever, vomiting, or urination pain",
+    "She had a family history of kidney stones (dad had them) but this was her first episode",
+    "Her pediatrician referred her due to concern over possible kidney stones",
+    "Doctor performed a physical exam and ordered a CT scan",
+    "Findings: A kidney stone (0.5 cm) in the proximal right ureter, no hydronephrosis",
+    "Doctor’s plan: Increase fluid intake, prescribe ibuprofen for pain management, provide a urine strainer, and order BMP, urinalysis, and urine culture",
+    "Follow-up in 1–2 weeks if symptoms persist",
+    "Further options discussed if stone doesn’t pass, including lithotripsy",
+    ""
+  ]
+}

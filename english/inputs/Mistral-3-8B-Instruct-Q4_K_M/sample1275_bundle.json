@@ -1,0 +1,17 @@
+{
+  "summary": "A 45-year-old African American patient discusses persistent symptoms with a doctor. The patient reports having had pain in the left shoulder and neck for the last year and a half, which resolved once but has returned along with new pain in the right foot. The patient started an intense workout regimen in November 2005, but cannot recall any specific injury. Symptoms have progressed, including numbness and tingling in the right middle toe, knees, left middle toe, and elbows. The patient had a nerve conduction study revealing radiculopathy and an MRI of the lower back showing normal results. The patient experiences weakness and instability in the legs, including wobbly knees and difficulty lifting the left leg. Symptoms have gradually worsened over time. The patient has seen another surgeon who suggested a decompression procedure but is reluctant to undergo surgery. The patient has had two MRIs of the neck previously discussed with the doctor. No specific triggers for symptoms were identified, and bathroom function remains unaffected. Pain persists in all positions.",
+  "summ_sents": [
+    "A 45-year-old African American patient discusses persistent symptoms with a doctor",
+    "The patient reports having had pain in the left shoulder and neck for the last year and a half, which resolved once but has returned along with new pain in the right foot",
+    "The patient started an intense workout regimen in November 2005, but cannot recall any specific injury",
+    "Symptoms have progressed, including numbness and tingling in the right middle toe, knees, left middle toe, and elbows",
+    "The patient had a nerve conduction study revealing radiculopathy and an MRI of the lower back showing normal results",
+    "The patient experiences weakness and instability in the legs, including wobbly knees and difficulty lifting the left leg",
+    "Symptoms have gradually worsened over time",
+    "The patient has seen another surgeon who suggested a decompression procedure but is reluctant to undergo surgery",
+    "The patient has had two MRIs of the neck previously discussed with the doctor",
+    "No specific triggers for symptoms were identified, and bathroom function remains unaffected",
+    "Pain persists in all positions",
+    ""
+  ]
+}

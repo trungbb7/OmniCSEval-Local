@@ -1,0 +1,11 @@
+{
+  "summary": "User requests help locating **The Lensfield Hotel**, and the assistant provides its address as **53-57 Lensfield Road, Cambridge** with the postcode **CB2 1EN**. User then asks about **Kettle’s Yard**, a museum in Cambridge, and receives its phone number (**01223 748100**), address (**Castle Street**), and confirmation of **no entrance fee**. The user books a taxi from **Kettle’s Yard** to **The Lensfield Hotel** for **23:45**, and the assistant confirms a **Grey Honda** will pick them up. The assistant provides the taxi’s contact number (**07210 623485**). The user ends the conversation, thanking the assistant.",
+  "summ_sents": [
+    "User requests help locating **The Lensfield Hotel**, and the assistant provides its address as **53-57 Lensfield Road, Cambridge** with the postcode **CB2 1EN**",
+    "User then asks about **Kettle’s Yard**, a museum in Cambridge, and receives its phone number (**01223 748100**), address (**Castle Street**), and confirmation of **no entrance fee**",
+    "The user books a taxi from **Kettle’s Yard** to **The Lensfield Hotel** for **23:45**, and the assistant confirms a **Grey Honda** will pick them up",
+    "The assistant provides the taxi’s contact number (**07210 623485**)",
+    "The user ends the conversation, thanking the assistant",
+    ""
+  ]
+}

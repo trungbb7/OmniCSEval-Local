@@ -1,0 +1,17 @@
+{
+  "summary": "A group of researchers and graduate students discuss various technical aspects of speech recognition and signal processing on a conference call. They start by addressing issues from a meeting with Hynek, which Professor A missed. Key topics include downsampling problems, filter lengths, and online normalization, with a focus on improving feature vectors and handling latency. PhD C mentions that they plan to experiment with stricter low-pass filtering and consider the delay in mean estimation for normalization. Professor A highlights the need for better coordination between teams and mentions issues with latency management. PhD D discusses initial results with spectral subtraction for noise removal, noting that experiments are ongoing. Grad F talks about plans to test echo cancellation and channel normalization, delegating some tasks to Espen. The conversation shifts to exploring different feature representations for robustness, referencing Larry Saul’s work on sonorant detection and multi-band channels. PhD B shares plans to optimize the HTK back-end for the Aurora task, focusing on adjusting the number of states per model to match word lengths, and analyzing model durations. They discuss the feasibility of using simpler models and the potential for batch processing in MATLAB, with Grad E suggesting Octave as a free alternative. Professor A concludes by emphasizing the importance of maintaining a list of tasks and the eventual adoption of standards.",
+  "summ_sents": [
+    "A group of researchers and graduate students discuss various technical aspects of speech recognition and signal processing on a conference call",
+    "They start by addressing issues from a meeting with Hynek, which Professor A missed",
+    "Key topics include downsampling problems, filter lengths, and online normalization, with a focus on improving feature vectors and handling latency",
+    "PhD C mentions that they plan to experiment with stricter low-pass filtering and consider the delay in mean estimation for normalization",
+    "Professor A highlights the need for better coordination between teams and mentions issues with latency management",
+    "PhD D discusses initial results with spectral subtraction for noise removal, noting that experiments are ongoing",
+    "Grad F talks about plans to test echo cancellation and channel normalization, delegating some tasks to Espen",
+    "The conversation shifts to exploring different feature representations for robustness, referencing Larry Saul’s work on sonorant detection and multi-band channels",
+    "PhD B shares plans to optimize the HTK back-end for the Aurora task, focusing on adjusting the number of states per model to match word lengths, and analyzing model durations",
+    "They discuss the feasibility of using simpler models and the potential for batch processing in MATLAB, with Grad E suggesting Octave as a free alternative",
+    "Professor A concludes by emphasizing the importance of maintaining a list of tasks and the eventual adoption of standards",
+    ""
+  ]
+}

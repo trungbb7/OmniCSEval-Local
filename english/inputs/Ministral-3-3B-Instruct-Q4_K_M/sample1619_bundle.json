@@ -1,0 +1,11 @@
+{
+  "summary": "A patient, now 88 years old, was referred by Doctor X (primary physician) and sees Doctors Y (for chronic lymphocytic leukemia) and Z (for heart-related issues). The patient reports experiencing worsening shortness of breath and difficulty breathing for the past week, particularly at night and upon waking. This morning, they also noted morning wheezing. During the examination, the doctor notes mild peripheral edema. The patient denies chest discomfort, acute pain, left arm pain, dizziness, fainting, or loss of control.",
+  "summ_sents": [
+    "A patient, now 88 years old, was referred by Doctor X (primary physician) and sees Doctors Y (for chronic lymphocytic leukemia) and Z (for heart-related issues)",
+    "The patient reports experiencing worsening shortness of breath and difficulty breathing for the past week, particularly at night and upon waking",
+    "This morning, they also noted morning wheezing",
+    "During the examination, the doctor notes mild peripheral edema",
+    "The patient denies chest discomfort, acute pain, left arm pain, dizziness, fainting, or loss of control",
+    ""
+  ]
+}

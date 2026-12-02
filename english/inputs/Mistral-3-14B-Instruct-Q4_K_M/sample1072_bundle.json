@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 compliments Person2 on their appearance, to which Person2 responds by saying they keep in shape. Person1 asks if Person2 exercises often, and Person2 confirms, mentioning they prefer swimming. Person2 reveals they like backstroke the most, though they are better at freestyle but usually use breaststroke to avoid getting tired. Person1 agrees that butterfly stroke is the hardest to learn, and Person2 concurs, admitting they are not good at it. Person2 invites Person1 to go swimming on Saturday, but Person1 declines, saying they cannot swim and are heavy in the water.",
+  "summ_sents": [
+    "Person1 compliments Person2 on their appearance, to which Person2 responds by saying they keep in shape",
+    "Person1 asks if Person2 exercises often, and Person2 confirms, mentioning they prefer swimming",
+    "Person2 reveals they like backstroke the most, though they are better at freestyle but usually use breaststroke to avoid getting tired",
+    "Person1 agrees that butterfly stroke is the hardest to learn, and Person2 concurs, admitting they are not good at it",
+    "Person2 invites Person1 to go swimming on Saturday, but Person1 declines, saying they cannot swim and are heavy in the water",
+    ""
+  ]
+}

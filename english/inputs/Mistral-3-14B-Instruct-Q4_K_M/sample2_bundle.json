@@ -1,0 +1,19 @@
+{
+  "summary": "Michael visits a specialist due to left-sided back pain that his primary care physician (PCP) was concerned about, prompting a CT scan. The doctor begins by asking about the nature of Michael’s pain, which varies between sharp and dull and is primarily localized to the left side. Michael mentions no significant changes in fatigue or appetite but reports increased water consumption and nighttime urination. He is an active individual, occasionally riding a bike, and is doing well in school. Michael has a history of recurrent strep throat and sore throats, with four episodes in the last five months. His brother smokes, which Michael has advised against. During the physical exam, the doctor finds no abnormalities in Michael’s throat, neck, lungs, or heart, and no tenderness in his back or abdomen. The CT scan reveals potential signs of **glomerulonephritis**, a kidney condition possibly linked to recurrent strep infections. The doctor refers Michael to an ENT for possible tonsillectomy to reduce strep episodes and orders several lab tests (lipid panel, urinalysis, comprehensive metabolic panel, complete blood count, vitamin D, and thyroid-stimulating hormone). Michael expresses concern about the cost of tests, but the doctor assures him they are covered by his mother’s insurance. The doctor suggests Michael get the tests done as soon as possible, offering a note to excuse him from class and work. Michael mentions changing jobs with no insurance, and the doctor humorously warns about salt intake due to potential kidney concerns. Michael confirms no shots are needed today and agrees to return in a week for results, with the option of a phone follow-up if results are normal.",
+  "summ_sents": [
+    "Michael visits a specialist due to left-sided back pain that his primary care physician (PCP) was concerned about, prompting a CT scan",
+    "The doctor begins by asking about the nature of Michael’s pain, which varies between sharp and dull and is primarily localized to the left side",
+    "Michael mentions no significant changes in fatigue or appetite but reports increased water consumption and nighttime urination",
+    "He is an active individual, occasionally riding a bike, and is doing well in school",
+    "Michael has a history of recurrent strep throat and sore throats, with four episodes in the last five months",
+    "His brother smokes, which Michael has advised against",
+    "During the physical exam, the doctor finds no abnormalities in Michael’s throat, neck, lungs, or heart, and no tenderness in his back or abdomen",
+    "The CT scan reveals potential signs of **glomerulonephritis**, a kidney condition possibly linked to recurrent strep infections",
+    "The doctor refers Michael to an ENT for possible tonsillectomy to reduce strep episodes and orders several lab tests (lipid panel, urinalysis, comprehensive metabolic panel, complete blood count, vitamin D, and thyroid-stimulating hormone)",
+    "Michael expresses concern about the cost of tests, but the doctor assures him they are covered by his mother’s insurance",
+    "The doctor suggests Michael get the tests done as soon as possible, offering a note to excuse him from class and work",
+    "Michael mentions changing jobs with no insurance, and the doctor humorously warns about salt intake due to potential kidney concerns",
+    "Michael confirms no shots are needed today and agrees to return in a week for results, with the option of a phone follow-up if results are normal",
+    ""
+  ]
+}

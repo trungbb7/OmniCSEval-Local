@@ -1,0 +1,9 @@
+{
+  "summary": "A customer using an iPhone 7 with the latest software update reports that specific songs downloaded from Apple Music via the Music app keep uninstalling after playing, forcing them to reinstall the songs repeatedly. The Apple Support agent confirms the issue pertains to songs, not the app itself. The agent inquires if the songs were downloaded for offline listening and whether the download was done via Wi-Fi or cellular, requesting the customer to respond privately via a provided link.",
+  "summ_sents": [
+    "A customer using an iPhone 7 with the latest software update reports that specific songs downloaded from Apple Music via the Music app keep uninstalling after playing, forcing them to reinstall the songs repeatedly",
+    "The Apple Support agent confirms the issue pertains to songs, not the app itself",
+    "The agent inquires if the songs were downloaded for offline listening and whether the download was done via Wi-Fi or cellular, requesting the customer to respond privately via a provided link",
+    ""
+  ]
+}

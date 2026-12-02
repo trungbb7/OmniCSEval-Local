@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 asks Person2 about their previous job. Person2 explains they worked in a small machinery factory but found it dull and lacking in responsibility, so they decided to change jobs. Person1 inquires why they chose their company. Person2 mentions seeing the company’s advertisement and believes working there will improve their abilities. Person1 asks what they know about the company. Person2 shares details about the company being the fourth largest machine producer globally, founded in the US in 1980, and known for using advanced technology.",
+  "summ_sents": [
+    "Person1 asks Person2 about their previous job",
+    "Person2 explains they worked in a small machinery factory but found it dull and lacking in responsibility, so they decided to change jobs",
+    "Person1 inquires why they chose their company",
+    "Person2 mentions seeing the company’s advertisement and believes working there will improve their abilities",
+    "Person1 asks what they know about the company",
+    "Person2 shares details about the company being the fourth largest machine producer globally, founded in the US in 1980, and known for using advanced technology",
+    ""
+  ]
+}

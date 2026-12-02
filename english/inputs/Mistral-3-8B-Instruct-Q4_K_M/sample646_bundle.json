@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor greets **Paul Edwards**, a 59-year-old HIV-positive patient with hypogonadism, last seen in November 2020. The patient is currently on **1 mL every 10 days of testosterone**, with levels previously below 300 and now consistently above 1,500. He also takes **half a 5 mg finasteride pill daily** and **2.5 mg of Cialis daily**, increasing to 5 mg on workout days. Paul reports feeling better overall, noting improved energy, sleep, and bloodwork, particularly a significant reduction in triglycerides from 265 to 145 mg/dL. His PSA remains stable at 0.6. The doctor examines him and finds no concerns with heart or lungs. Paul mentions concerns about **gynecomastia** and inquires about **indole-3-carbinol (broccoli extract)** for estrogen control, but the doctor notes his estradiol levels are normal. The doctor advises against increasing testosterone dose from 140 mg to 175 mg due to risks of elevated peaks (>1,500) and blood thickness. Paul agrees and expresses gratitude for the discussion. The doctor prescribes more **Cialis and finasteride**, preferring paper prescriptions, and notes Paul’s pharmacy remains Walmart.",
+  "summ_sents": [
+    "The doctor greets **Paul Edwards**, a 59-year-old HIV-positive patient with hypogonadism, last seen in November 2020",
+    "The patient is currently on **1 mL every 10 days of testosterone**, with levels previously below 300 and now consistently above 1,500",
+    "He also takes **half a 5 mg finasteride pill daily** and **2.5 mg of Cialis daily**, increasing to 5 mg on workout days",
+    "Paul reports feeling better overall, noting improved energy, sleep, and bloodwork, particularly a significant reduction in triglycerides from 265 to 145 mg/dL",
+    "His PSA remains stable at 0.6",
+    "The doctor examines him and finds no concerns with heart or lungs",
+    "Paul mentions concerns about **gynecomastia** and inquires about **indole-3-carbinol (broccoli extract)** for estrogen control, but the doctor notes his estradiol levels are normal",
+    "The doctor advises against increasing testosterone dose from 140 mg to 175 mg due to risks of elevated peaks (>1,500) and blood thickness",
+    "Paul agrees and expresses gratitude for the discussion",
+    "The doctor prescribes more **Cialis and finasteride**, preferring paper prescriptions, and notes Paul’s pharmacy remains Walmart",
+    ""
+  ]
+}

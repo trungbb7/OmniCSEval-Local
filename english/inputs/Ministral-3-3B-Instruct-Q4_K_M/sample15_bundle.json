@@ -1,0 +1,19 @@
+{
+  "summary": "A 67-year-old patient, Matthew, reported a recent injury to his right shoulder, which began around four days prior, following a tackle in football. The pain was localized to the posterior shoulder near the acromioclavicular joint. He experienced discomfort with movements like lifting his arm to touch his ear, abduction, and supination. He avoided heavy lifting but noted mild difficulty with tasks like picking up a box. No numbness, tingling, neck pain, or other joint issues were reported. Past medical history included an appendectomy four years ago. No prior shoulder injuries were mentioned. Vital signs were normal, with no fever or signs of trauma. Physical exam revealed tenderness at the AC joint, reduced range of motion, and pain with arm movements. An X-ray confirmed an acute acromioclavicular joint fracture. Doctor’s plan included a sling, meloxicam (15 mg/day), a follow-up CAT scan, and physical therapy. Matthew was advised to avoid tackle football and recommended to strengthen his shoulder to prevent future surgery. He was cleared for flag football in the future.",
+  "summ_sents": [
+    "A 67-year-old patient, Matthew, reported a recent injury to his right shoulder, which began around four days prior, following a tackle in football",
+    "The pain was localized to the posterior shoulder near the acromioclavicular joint",
+    "He experienced discomfort with movements like lifting his arm to touch his ear, abduction, and supination",
+    "He avoided heavy lifting but noted mild difficulty with tasks like picking up a box",
+    "No numbness, tingling, neck pain, or other joint issues were reported",
+    "Past medical history included an appendectomy four years ago",
+    "No prior shoulder injuries were mentioned",
+    "Vital signs were normal, with no fever or signs of trauma",
+    "Physical exam revealed tenderness at the AC joint, reduced range of motion, and pain with arm movements",
+    "An X-ray confirmed an acute acromioclavicular joint fracture",
+    "Doctor’s plan included a sling, meloxicam (15 mg/day), a follow-up CAT scan, and physical therapy",
+    "Matthew was advised to avoid tackle football and recommended to strengthen his shoulder to prevent future surgery",
+    "He was cleared for flag football in the future",
+    ""
+  ]
+}

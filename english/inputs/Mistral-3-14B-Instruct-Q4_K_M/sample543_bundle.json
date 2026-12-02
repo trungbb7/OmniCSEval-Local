@@ -1,0 +1,16 @@
+{
+  "summary": "A patient named Virginia visits the doctor to discuss a knee injury sustained seven days prior while playing basketball, where she fell to the ground after being bumped by another player named Jerry. The patient reports pain and swelling on the inside of her right knee, with no audible pop at the time of injury. She initially applied ice and an ACE wrap but was unable to continue playing. The doctor examines her knee, noting swelling, effusion (fluid buildup), and pain on palpation of the medial aspect, but no fractures on the recent X-ray. The doctor suspects a medial collateral ligament (MCL) strain and advises rest, an ACE wrap, a knee brace, and physical therapy. The patient is prescribed meloxicam (15 mg daily) to replace her current NSAIDs (Mobic/Advil) for pain and swelling. The doctor emphasizes continuing light activity like walking and monitoring blood sugar levels due to her diabetes. Virginia asks when she can return to playing basketball, and the doctor advises waiting at least seven days for a follow-up to reassess swelling and possibly order further imaging (CT/MRI). The doctor also mentions Virginia’s family’s sports store and offers to check out equipment for his own activities. The visit concludes with scheduling a follow-up in seven days.",
+  "summ_sents": [
+    "A patient named Virginia visits the doctor to discuss a knee injury sustained seven days prior while playing basketball, where she fell to the ground after being bumped by another player named Jerry",
+    "The patient reports pain and swelling on the inside of her right knee, with no audible pop at the time of injury",
+    "She initially applied ice and an ACE wrap but was unable to continue playing",
+    "The doctor examines her knee, noting swelling, effusion (fluid buildup), and pain on palpation of the medial aspect, but no fractures on the recent X-ray",
+    "The doctor suspects a medial collateral ligament (MCL) strain and advises rest, an ACE wrap, a knee brace, and physical therapy",
+    "The patient is prescribed meloxicam (15 mg daily) to replace her current NSAIDs (Mobic/Advil) for pain and swelling",
+    "The doctor emphasizes continuing light activity like walking and monitoring blood sugar levels due to her diabetes",
+    "Virginia asks when she can return to playing basketball, and the doctor advises waiting at least seven days for a follow-up to reassess swelling and possibly order further imaging (CT/MRI)",
+    "The doctor also mentions Virginia’s family’s sports store and offers to check out equipment for his own activities",
+    "The visit concludes with scheduling a follow-up in seven days",
+    ""
+  ]
+}

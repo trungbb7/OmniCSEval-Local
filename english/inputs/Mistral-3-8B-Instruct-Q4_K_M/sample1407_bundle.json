@@ -1,0 +1,12 @@
+{
+  "summary": "The user initially searches for a restaurant in the center of town serving food from the Americas, but none are found. They then request Italian restaurants, and nine are located in the central area. The user selects Zizzi at 47-53 Regent Street without a specified price range. The user also books a train from Kings Lynn to Cambridge for six people, departing on Monday (though mistakenly mentioned as Friday), arriving at 08:58. The booking reference number is S080H7HT, with a total fee of 58.8 GBP payable at the station. The user confirms no further assistance is needed.",
+  "summ_sents": [
+    "The user initially searches for a restaurant in the center of town serving food from the Americas, but none are found",
+    "They then request Italian restaurants, and nine are located in the central area",
+    "The user selects Zizzi at 47-53 Regent Street without a specified price range",
+    "The user also books a train from Kings Lynn to Cambridge for six people, departing on Monday (though mistakenly mentioned as Friday), arriving at 08:58",
+    "The booking reference number is S080H7HT, with a total fee of 58.8 GBP payable at the station",
+    "The user confirms no further assistance is needed",
+    ""
+  ]
+}

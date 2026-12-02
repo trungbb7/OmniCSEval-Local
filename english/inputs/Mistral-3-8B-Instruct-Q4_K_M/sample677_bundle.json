@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacts VerizonSupport reporting a WiFi outage and a malfunctioning troubleshooter. The agent (@306919) confirms the router’s internet light is red but notes that TV and phone services remain functional. The agent suggests checking for maintenance and guides the customer to reboot the BBU (second unit from the left) by holding the Alarm Silence button for 15 seconds. The customer mentions repeatedly needing to reboot the ONT and expresses concern about a nearby exposed telecommunication box with exposed coax and fiber optic wires. The agent directs the customer to initiate a secure chat with an agent. The customer asks about the meaning of the letters (e.g., ^JRA, ^TXA) at the end of the agent’s tweets, to which the agent responds that they are Verizon’s digital signature. The conversation concludes with the customer acknowledging the explanation",
+  "summ_sents": [
+    "A customer contacts VerizonSupport reporting a WiFi outage and a malfunctioning troubleshooter",
+    "The agent (@306919) confirms the router’s internet light is red but notes that TV and phone services remain functional",
+    "The agent suggests checking for maintenance and guides the customer to reboot the BBU (second unit from the left) by holding the Alarm Silence button for 15 seconds",
+    "The customer mentions repeatedly needing to reboot the ONT and expresses concern about a nearby exposed telecommunication box with exposed coax and fiber optic wires",
+    "The agent directs the customer to initiate a secure chat with an agent",
+    "The customer asks about the meaning of the letters (e.g., ^JRA, ^TXA) at the end of the agent’s tweets, to which the agent responds that they are Verizon’s digital signature",
+    "The conversation concludes with the customer acknowledging the explanation"
+  ]
+}

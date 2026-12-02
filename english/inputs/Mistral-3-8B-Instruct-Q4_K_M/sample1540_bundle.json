@@ -1,0 +1,14 @@
+{
+  "summary": "Customer **Joe** requests that Adobe Creative Cloud (CC) stay minimized upon opening the app. AdobeCare suggests pinning the app to the menu bar via the three-dot menu next to the profile picture. Joe confirms the suggestion but states it doesn’t work, sharing a screenshot showing Photoshop hijacking his computer during launch. AdobeCare agent @357513 asks if Joe uses dual monitors and suggests resetting Photoshop preferences. Joe asks if Adobe has tried recreating the issue. The agent escalates the issue to an expert. Later, the expert confirms it’s a known bug, logged as an issue, and Adobe’s team is working on a fix. Joe expresses gratitude and hopes for a resolution in the next update.",
+  "summ_sents": [
+    "Customer **Joe** requests that Adobe Creative Cloud (CC) stay minimized upon opening the app",
+    "AdobeCare suggests pinning the app to the menu bar via the three-dot menu next to the profile picture",
+    "Joe confirms the suggestion but states it doesn’t work, sharing a screenshot showing Photoshop hijacking his computer during launch",
+    "AdobeCare agent @357513 asks if Joe uses dual monitors and suggests resetting Photoshop preferences",
+    "Joe asks if Adobe has tried recreating the issue",
+    "The agent escalates the issue to an expert",
+    "Later, the expert confirms it’s a known bug, logged as an issue, and Adobe’s team is working on a fix",
+    "Joe expresses gratitude and hopes for a resolution in the next update",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A customer reported a cable TV outage, with their mom calling Verizon Support (@115722) and waiting over an hour on hold. The issue was isolated to TV service only. Upon troubleshooting, no video/picture errors were detected. The agent suggested checking for a 'channel unavailable' error, which could indicate a poor coax/splitter connection. All TVs in the home experienced the same issue. The customer confirmed the location of their main splitter. The agent advised securing the splitter connection and attempting a reset of the home network. The customer reset the backup battery and waited 5 minutes to reboot the router, but the issue persisted. The agent instructed the customer to follow up via direct message.",
+  "summ_sents": [
+    "A customer reported a cable TV outage, with their mom calling Verizon Support (@115722) and waiting over an hour on hold",
+    "The issue was isolated to TV service only",
+    "Upon troubleshooting, no video/picture errors were detected",
+    "The agent suggested checking for a 'channel unavailable' error, which could indicate a poor coax/splitter connection",
+    "All TVs in the home experienced the same issue",
+    "The customer confirmed the location of their main splitter",
+    "The agent advised securing the splitter connection and attempting a reset of the home network",
+    "The customer reset the backup battery and waited 5 minutes to reboot the router, but the issue persisted",
+    "The agent instructed the customer to follow up via direct message",
+    ""
+  ]
+}

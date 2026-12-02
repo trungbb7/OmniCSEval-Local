@@ -1,0 +1,21 @@
+{
+  "summary": "The doctor initiates a conversation with Anna, a 26-year-old female patient with a medical history of epilepsy, depression, and peptic ulcer disease, who presents with left elbow pain. The patient describes persistent pain, stiffness, and swelling in her left elbow, which is her non-dominant hand, likely due to repetitive typing motions. The doctor examines Anna and notes erythema, edema, warmth, and pain upon palpation of the olecranon, along with pain during flexion and extension. Vital signs are normal. The doctor reviews Anna’s X-ray results, which show no elbow fracture. The patient mentions nasal congestion from allergies but denies other systemic symptoms like fever, chest pain, or abdominal issues. The doctor discusses Anna’s epilepsy, noting she hasn’t had a seizure in a year and continues taking Keppra. Anna reports ongoing but manageable depression, with therapy helping but still feeling stressed. Her peptic ulcer disease is stable post-procedure and endoscopy shows resolved gastritis. The doctor diagnoses Anna with olecranon bursitis due to repetitive trauma and prescribes meloxicam 15 mg daily, rest, and ice for her elbow. For epilepsy, the doctor continues Keppra 500 mg twice daily and orders a refill. For depression, Anna agrees to trial Lexapro 10 mg daily. For peptic ulcer disease, she continues Protonix 40 mg daily before meals. Anna has no further questions and schedules a follow-up in a couple of weeks. The nurse will assist with final details before discharge.",
+  "summ_sents": [
+    "The doctor initiates a conversation with Anna, a 26-year-old female patient with a medical history of epilepsy, depression, and peptic ulcer disease, who presents with left elbow pain",
+    "The patient describes persistent pain, stiffness, and swelling in her left elbow, which is her non-dominant hand, likely due to repetitive typing motions",
+    "The doctor examines Anna and notes erythema, edema, warmth, and pain upon palpation of the olecranon, along with pain during flexion and extension",
+    "Vital signs are normal",
+    "The doctor reviews Anna’s X-ray results, which show no elbow fracture",
+    "The patient mentions nasal congestion from allergies but denies other systemic symptoms like fever, chest pain, or abdominal issues",
+    "The doctor discusses Anna’s epilepsy, noting she hasn’t had a seizure in a year and continues taking Keppra",
+    "Anna reports ongoing but manageable depression, with therapy helping but still feeling stressed",
+    "Her peptic ulcer disease is stable post-procedure and endoscopy shows resolved gastritis",
+    "The doctor diagnoses Anna with olecranon bursitis due to repetitive trauma and prescribes meloxicam 15 mg daily, rest, and ice for her elbow",
+    "For epilepsy, the doctor continues Keppra 500 mg twice daily and orders a refill",
+    "For depression, Anna agrees to trial Lexapro 10 mg daily",
+    "For peptic ulcer disease, she continues Protonix 40 mg daily before meals",
+    "Anna has no further questions and schedules a follow-up in a couple of weeks",
+    "The nurse will assist with final details before discharge",
+    ""
+  ]
+}

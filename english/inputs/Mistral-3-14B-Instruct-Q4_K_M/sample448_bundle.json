@@ -1,0 +1,12 @@
+{
+  "summary": "User requests a taxi to leave after 15:45. Assistant asks for pickup location, and user specifies **Gandhi**. Assistant asks for destination, and user confirms **ADC Theatre**. User reiterates preferred departure time (**after 15:45**). Assistant confirms booking: grey Audi arriving post-15:45 with contact number **07461616519**. User ends conversation, and assistant wishes them a great day.",
+  "summ_sents": [
+    "User requests a taxi to leave after 15:45",
+    "Assistant asks for pickup location, and user specifies **Gandhi**",
+    "Assistant asks for destination, and user confirms **ADC Theatre**",
+    "User reiterates preferred departure time (**after 15:45**)",
+    "Assistant confirms booking: grey Audi arriving post-15:45 with contact number **07461616519**",
+    "User ends conversation, and assistant wishes them a great day",
+    ""
+  ]
+}

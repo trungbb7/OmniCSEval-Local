@@ -1,0 +1,15 @@
+{
+  "summary": "Louis, a 58-year-old male, visits for a follow-up after experiencing severe shortness of breath during a hot, humid tennis game on Saturday, which he feared was a heart attack. His wife took him to the ER, where tests showed no acute issues. He felt lightheaded and dizzy about six hours after returning home but felt fine the next day. Louis reports being diligent with his heart failure medications and generally adhering to a low-salt diet, though he occasionally indulges. His recent medical history includes cataract surgery three months ago and skin cancer removal five months ago, both of which have healed without complications. During the physical exam, his blood pressure is found to be elevated, and the doctor notes fine crackles in his lungs and trace lower extremity edema. His ECG shows stable left ventricular hypertrophy, and his echocardiogram reveals stable but slightly reduced heart pumping function. The doctor concludes that Louis’s shortness of breath was likely due to an exacerbation of his heart failure, possibly triggered by dietary indiscretion (eating salty food). Prescriptions are updated to include an additional dose of Lasix (80 mg once daily) and the initiation of Carvedilol (25 mg twice daily). The doctor confirms no changes are needed for his cataract or skin cancer follow-up care.",
+  "summ_sents": [
+    "Louis, a 58-year-old male, visits for a follow-up after experiencing severe shortness of breath during a hot, humid tennis game on Saturday, which he feared was a heart attack. His wife took him to the ER, where tests showed no acute issues",
+    "He felt lightheaded and dizzy about six hours after returning home but felt fine the next day",
+    "Louis reports being diligent with his heart failure medications and generally adhering to a low-salt diet, though he occasionally indulges",
+    "His recent medical history includes cataract surgery three months ago and skin cancer removal five months ago, both of which have healed without complications",
+    "During the physical exam, his blood pressure is found to be elevated, and the doctor notes fine crackles in his lungs and trace lower extremity edema",
+    "His ECG shows stable left ventricular hypertrophy, and his echocardiogram reveals stable but slightly reduced heart pumping function",
+    "The doctor concludes that Louis’s shortness of breath was likely due to an exacerbation of his heart failure, possibly triggered by dietary indiscretion (eating salty food)",
+    "Prescriptions are updated to include an additional dose of Lasix (80 mg once daily) and the initiation of Carvedilol (25 mg twice daily)",
+    "The doctor confirms no changes are needed for his cataract or skin cancer follow-up care",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about a theater recommendation without a specific location preference. Assistant suggests ADC Theatre in the city center and provides its address (Park Street, postcode CB5 8AS) and phone number (01223 300085). User requests help booking a train from Cambridge to Peterborough for Monday. Assistant finds a train departing Cambridge at 17:06 (noted as 5:06 in the original, likely a typo for 17:06) and arriving in Peterborough at 18:56 (noted as 5:56, likely a typo for 18:56). Booking is confirmed for 7 people at a total cost of £115.50, payable at the station, with reference number **U0JGF786**.",
+  "summ_sents": [
+    "User inquires about a theater recommendation without a specific location preference",
+    "Assistant suggests ADC Theatre in the city center and provides its address (Park Street, postcode CB5 8AS) and phone number (01223 300085)",
+    "User requests help booking a train from Cambridge to Peterborough for Monday",
+    "Assistant finds a train departing Cambridge at 17:06 (noted as 5:06 in the original, likely a typo for 17:06) and arriving in Peterborough at 18:56 (noted as 5:56, likely a typo for 18:56)",
+    "Booking is confirmed for 7 people at a total cost of £115.50, payable at the station, with reference number **U0JGF786**",
+    ""
+  ]
+}

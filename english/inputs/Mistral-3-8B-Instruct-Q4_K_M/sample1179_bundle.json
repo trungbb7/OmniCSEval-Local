@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor initiates a discussion with Michelle, a 31-year-old female with a history of type 2 diabetes and hypertension, who presents with symptoms and a positive Lyme disease titer. The patient reports feeling fatigued, lacking energy, experiencing swollen and painful joints (especially elbows), body aches, nausea, and a reduced appetite. She also mentions a bull’s-eye rash on her abdomen, which is warm but not tender. Michelle had a recent insect bite while hiking. Her blood sugars have been fluctuating slightly but are otherwise within range, and her blood pressure remains well-controlled with lisinopril and dietary adjustments. The doctor performs a physical exam, confirming swollen and tender elbow joints and a non-tender bull’s-eye rash. Lab results show an elevated Lyme titer, with no other concerning abnormalities. The doctor diagnoses early Lyme disease and prescribes doxycycline for three weeks, with a follow-up appointment scheduled. Additional tests ordered include a hemoglobin A1c for diabetes management and a lipid panel. The doctor confirms continuation of lisinopril for hypertension and refills the prescription. Michelle has no further questions and is scheduled for a follow-up visit.",
+  "summ_sents": [
+    "The doctor initiates a discussion with Michelle, a 31-year-old female with a history of type 2 diabetes and hypertension, who presents with symptoms and a positive Lyme disease titer",
+    "The patient reports feeling fatigued, lacking energy, experiencing swollen and painful joints (especially elbows), body aches, nausea, and a reduced appetite",
+    "She also mentions a bull’s-eye rash on her abdomen, which is warm but not tender",
+    "Michelle had a recent insect bite while hiking",
+    "Her blood sugars have been fluctuating slightly but are otherwise within range, and her blood pressure remains well-controlled with lisinopril and dietary adjustments",
+    "The doctor performs a physical exam, confirming swollen and tender elbow joints and a non-tender bull’s-eye rash",
+    "Lab results show an elevated Lyme titer, with no other concerning abnormalities",
+    "The doctor diagnoses early Lyme disease and prescribes doxycycline for three weeks, with a follow-up appointment scheduled",
+    "Additional tests ordered include a hemoglobin A1c for diabetes management and a lipid panel",
+    "The doctor confirms continuation of lisinopril for hypertension and refills the prescription",
+    "Michelle has no further questions and is scheduled for a follow-up visit",
+    ""
+  ]
+}

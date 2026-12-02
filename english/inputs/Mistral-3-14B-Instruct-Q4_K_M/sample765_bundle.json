@@ -1,0 +1,24 @@
+{
+  "summary": "A patient consults Doctor Smith from Babylon regarding a severe, persistent headache that started suddenly three days ago. The headache is blinding, all-over but stronger over the right eye, and is not fully relieved by Ibuprofen. The patient experiences light sensitivity, occasional shooting lights in vision, and mild nausea but no vomiting. The pain is rated around 8 out of 10, occasionally reducing to 5. It does not wake the patient at night but is present upon waking. The headache worsens slightly with quick movements or position changes. The patient has no history of similar severe headaches, no recent cold symptoms, allergies, or travel. They take the birth control pill, started a year ago with no noted side effects or increased headache frequency. Blood pressure was checked a year ago and was normal. The patient drinks alcohol occasionally but does not smoke. No family history of similar symptoms except the patient’s mother suffers from migraines with vomiting. Doctor Smith suspects a migraine-type headache but recommends a neurological examination due to its prolonged duration. A stronger prescription medication and Paracetamol are prescribed. The patient is advised to book an appointment for a full examination, including blood pressure check. If symptoms worsen or change, they should seek emergency care. The patient is instructed to take the new medication with food. The doctor mentions the birth control pill may need adjustment if migraines are confirmed. The patient confirms understanding and agrees to book an appointment.",
+  "summ_sents": [
+    "A patient consults Doctor Smith from Babylon regarding a severe, persistent headache that started suddenly three days ago",
+    "The headache is blinding, all-over but stronger over the right eye, and is not fully relieved by Ibuprofen",
+    "The patient experiences light sensitivity, occasional shooting lights in vision, and mild nausea but no vomiting",
+    "The pain is rated around 8 out of 10, occasionally reducing to 5",
+    "It does not wake the patient at night but is present upon waking",
+    "The headache worsens slightly with quick movements or position changes",
+    "The patient has no history of similar severe headaches, no recent cold symptoms, allergies, or travel",
+    "They take the birth control pill, started a year ago with no noted side effects or increased headache frequency",
+    "Blood pressure was checked a year ago and was normal",
+    "The patient drinks alcohol occasionally but does not smoke",
+    "No family history of similar symptoms except the patient’s mother suffers from migraines with vomiting",
+    "Doctor Smith suspects a migraine-type headache but recommends a neurological examination due to its prolonged duration",
+    "A stronger prescription medication and Paracetamol are prescribed",
+    "The patient is advised to book an appointment for a full examination, including blood pressure check",
+    "If symptoms worsen or change, they should seek emergency care",
+    "The patient is instructed to take the new medication with food",
+    "The doctor mentions the birth control pill may need adjustment if migraines are confirmed",
+    "The patient confirms understanding and agrees to book an appointment",
+    ""
+  ]
+}

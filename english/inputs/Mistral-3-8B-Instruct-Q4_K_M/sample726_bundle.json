@@ -1,0 +1,9 @@
+{
+  "summary": "Mike Williams from Smiths Retailers contacts Benson Software’s customer service regarding CD players received last week, claiming they only got 50 despite ordering 150. The representative checks records and confirms the order was actually for 50. Apologizing for the confusion, Benson Software agrees to send the remaining 100 units promptly.",
+  "summ_sents": [
+    "Mike Williams from Smiths Retailers contacts Benson Software’s customer service regarding CD players received last week, claiming they only got 50 despite ordering 150",
+    "The representative checks records and confirms the order was actually for 50",
+    "Apologizing for the confusion, Benson Software agrees to send the remaining 100 units promptly",
+    ""
+  ]
+}

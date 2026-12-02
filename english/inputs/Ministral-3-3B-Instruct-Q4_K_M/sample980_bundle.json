@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# questions why #Person2# is carrying an umbrella, assuming it’s for rain, since it’s not supposed to rain that day. #Person2# clarifies that the umbrella is used for sun protection, as it’s hot and cloudy. #Person1# expresses surprise, unaware of the umbrella’s historical use for sun shielding, originally invented by the Chinese. #Person2# humorously admits they get easily sunburnt and rely on sunscreen.",
+  "summ_sents": [
+    "#Person1# questions why #Person2# is carrying an umbrella, assuming it’s for rain, since it’s not supposed to rain that day",
+    "#Person2# clarifies that the umbrella is used for sun protection, as it’s hot and cloudy",
+    "#Person1# expresses surprise, unaware of the umbrella’s historical use for sun shielding, originally invented by the Chinese",
+    "#Person2# humorously admits they get easily sunburnt and rely on sunscreen",
+    ""
+  ]
+}

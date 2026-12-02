@@ -1,0 +1,15 @@
+{
+  "summary": "Veronica informs Erica that she has sent files via WeTransfer. Erica acknowledges and thanks her. Veronica asks Erica to check if the files work fine. Erica later reports that the video file has artifacts at the beginning. Veronica initially denies seeing the issue but then realizes the problem after Erica shares a GIF. Erica requests a reexport of the video. Veronica agrees to redo it and estimates a 30-minute wait. Erica reassures her it’s okay and appreciates catching the issue early. Veronica apologizes and confirms she’ll fix it.",
+  "summ_sents": [
+    "Veronica informs Erica that she has sent files via WeTransfer",
+    "Erica acknowledges and thanks her",
+    "Veronica asks Erica to check if the files work fine",
+    "Erica later reports that the video file has artifacts at the beginning",
+    "Veronica initially denies seeing the issue but then realizes the problem after Erica shares a GIF",
+    "Erica requests a reexport of the video",
+    "Veronica agrees to redo it and estimates a 30-minute wait",
+    "Erica reassures her it’s okay and appreciates catching the issue early",
+    "Veronica apologizes and confirms she’ll fix it",
+    ""
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "summary": "A team meeting is held to discuss the design and features of a new remote control for televisions. The Project Manager welcomes everyone back and introduces Poppy, the Industrial Designer, who begins by apologizing for being late and receiving emails late. Poppy outlines the remote control’s purpose: allowing users to control their TV from anywhere in the room, enhancing flexibility. She proposes several unique features including illuminated or glow-in-the-dark buttons for visibility in the dark, and an alarm system to locate the remote if lost. Poppy also introduces the concept of using shape-memory alloys for environmental sustainability, allowing the remote to be easily disassembled for recycling at the end of its life. The Project Manager raises concerns about the cost and feasibility of this feature, and Poppy explains that the alloys would self-destruct upon heating, simplifying disassembly. The team agrees to investigate the financial implications further. Poppy then presents a basic circuit diagram for the remote control, which includes a rechargeable battery and infrared signaling. The User Interface Designer, Tara, presents next, discussing the functional design of the remote. She compares a multifunctional remote (for multiple devices) with a single-function remote (for TV only). The team agrees on a single-function remote for simplicity, international compatibility, and cost-effectiveness. Genevieve, the Marketing representative, presents her findings on user preferences and frustrations. Key points include that 75% of users find current remotes ugly, 80% would pay more for a stylish remote, and most users only use 10% of the buttons. She highlights the importance of durability for frequently used buttons like channel and volume controls. Genevieve also discusses the potential for voice recognition, an LCD screen, and teletext features. The team decides against voice recognition and teletext due to complexity and outdated relevance, respectively. The Project Manager announces management decisions to exclude DVD/VCR controls and teletext. The team discusses the importance of brand recognition, deciding to incorporate the company logo and color scheme into the design. They agree on an alarm system for locating the remote, with a small adhesive device on the TV. The team decides on tactile buttons with raised numbers for accessibility and durability. They opt for self-illuminating buttons that light up briefly upon use, instead of constant glow-in-the-dark features. Marketing suggests interchangeable faceplates for personalization, similar to mobile phone covers. The team agrees to explore this idea further. The Project Manager concludes the meeting, suggesting further research on the environmental impact feature and setting up a follow-up discussion over lunch.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design and features of a new remote control for televisions",
+    "The Project Manager welcomes everyone back and introduces Poppy, the Industrial Designer, who begins by apologizing for being late and receiving emails late",
+    "Poppy outlines the remote control’s purpose: allowing users to control their TV from anywhere in the room, enhancing flexibility",
+    "She proposes several unique features including illuminated or glow-in-the-dark buttons for visibility in the dark, and an alarm system to locate the remote if lost",
+    "Poppy also introduces the concept of using shape-memory alloys for environmental sustainability, allowing the remote to be easily disassembled for recycling at the end of its life",
+    "The Project Manager raises concerns about the cost and feasibility of this feature, and Poppy explains that the alloys would self-destruct upon heating, simplifying disassembly",
+    "The team agrees to investigate the financial implications further",
+    "Poppy then presents a basic circuit diagram for the remote control, which includes a rechargeable battery and infrared signaling",
+    "The User Interface Designer, Tara, presents next, discussing the functional design of the remote",
+    "She compares a multifunctional remote (for multiple devices) with a single-function remote (for TV only)",
+    "The team agrees on a single-function remote for simplicity, international compatibility, and cost-effectiveness",
+    "Genevieve, the Marketing representative, presents her findings on user preferences and frustrations",
+    "Key points include that 75% of users find current remotes ugly, 80% would pay more for a stylish remote, and most users only use 10% of the buttons",
+    "She highlights the importance of durability for frequently used buttons like channel and volume controls",
+    "Genevieve also discusses the potential for voice recognition, an LCD screen, and teletext features",
+    "The team decides against voice recognition and teletext due to complexity and outdated relevance, respectively",
+    "The Project Manager announces management decisions to exclude DVD/VCR controls and teletext",
+    "The team discusses the importance of brand recognition, deciding to incorporate the company logo and color scheme into the design",
+    "They agree on an alarm system for locating the remote, with a small adhesive device on the TV",
+    "The team decides on tactile buttons with raised numbers for accessibility and durability",
+    "They opt for self-illuminating buttons that light up briefly upon use, instead of constant glow-in-the-dark features",
+    "Marketing suggests interchangeable faceplates for personalization, similar to mobile phone covers",
+    "The team agrees to explore this idea further",
+    "The Project Manager concludes the meeting, suggesting further research on the environmental impact feature and setting up a follow-up discussion over lunch",
+    ""
+  ]
+}

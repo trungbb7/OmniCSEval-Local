@@ -1,0 +1,12 @@
+{
+  "summary": "A customer (@769085) tweeted at Delta Airlines about difficulties changing their flight reservation, as the airline repeatedly promised to call but failed to do so. The customer was past the fee-free change window and hadn’t received any updates. A Delta agent responded by asking for the confirmation number via Direct Message (DM). The customer sent the DM and later thanked Delta for resolving the issue just in time. However, the customer later mentioned they hadn’t received confirmation of the cancellation or the return of their miles/money. The agent clarified that the mileage redeposit was requested the previous day but would take **3-5 business days** to reflect in their account.",
+  "summ_sents": [
+    "A customer (@769085) tweeted at Delta Airlines about difficulties changing their flight reservation, as the airline repeatedly promised to call but failed to do so",
+    "The customer was past the fee-free change window and hadn’t received any updates",
+    "A Delta agent responded by asking for the confirmation number via Direct Message (DM)",
+    "The customer sent the DM and later thanked Delta for resolving the issue just in time",
+    "However, the customer later mentioned they hadn’t received confirmation of the cancellation or the return of their miles/money",
+    "The agent clarified that the mileage redeposit was requested the previous day but would take **3-5 business days** to reflect in their account",
+    ""
+  ]
+}

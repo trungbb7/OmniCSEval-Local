@@ -1,0 +1,12 @@
+{
+  "summary": "Customer Justin inquired about his First Class upgrade request status for flights tomorrow. The agent confirmed that complimentary upgrades were not selected initially. Justin was added to the First Class waitlist for the MSP to DCA flight but not for the SEA to MSP flight. Customer noted that upgrade preferences were set in his profile but did not auto-populate. Agent acknowledged the discrepancy and promised to research the SEA to MSP flight status. Customer confirmed he only saw the upgrade listed for the third leg (DCA).",
+  "summ_sents": [
+    "Customer Justin inquired about his First Class upgrade request status for flights tomorrow",
+    "The agent confirmed that complimentary upgrades were not selected initially",
+    "Justin was added to the First Class waitlist for the MSP to DCA flight but not for the SEA to MSP flight",
+    "Customer noted that upgrade preferences were set in his profile but did not auto-populate",
+    "Agent acknowledged the discrepancy and promised to research the SEA to MSP flight status",
+    "Customer confirmed he only saw the upgrade listed for the third leg (DCA)",
+    ""
+  ]
+}

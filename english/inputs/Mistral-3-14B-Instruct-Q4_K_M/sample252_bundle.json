@@ -1,0 +1,15 @@
+{
+  "summary": "A doctor is gathering a detailed medical history from a patient regarding a genetic condition involving an imperforated anus and penile curvature. The patient confirms having surgery shortly after birth, though they don’t recall all procedures but have a list of most surgeries. The patient’s symptoms began in 1970 with a severe UTI during hospitalization. In 1988, they underwent surgery to remove tissue from the anus due to blockage and had a procedure on the penis shaft. A cystoscopy in January 1991 addressed another blockage. In 2001, a normal colonoscopy was followed by a prostate biopsy revealing severe inflammation, though the cause was never explained. The patient had repeated surgeries in their late 20s (ages 27–28) for the same newborn procedure and a third surgery at age 70 for penile shaft correction. Unrelated surgeries included a left rotator cuff repair with acromioplasty and distal clavicle resection in 2001, and a left inguinal hernia repair with mesh in 2003. The patient experienced a serious complication—a blood clot that traveled to their lungs.",
+  "summ_sents": [
+    "A doctor is gathering a detailed medical history from a patient regarding a genetic condition involving an imperforated anus and penile curvature",
+    "The patient confirms having surgery shortly after birth, though they don’t recall all procedures but have a list of most surgeries",
+    "The patient’s symptoms began in 1970 with a severe UTI during hospitalization",
+    "In 1988, they underwent surgery to remove tissue from the anus due to blockage and had a procedure on the penis shaft",
+    "A cystoscopy in January 1991 addressed another blockage",
+    "In 2001, a normal colonoscopy was followed by a prostate biopsy revealing severe inflammation, though the cause was never explained",
+    "The patient had repeated surgeries in their late 20s (ages 27–28) for the same newborn procedure and a third surgery at age 70 for penile shaft correction",
+    "Unrelated surgeries included a left rotator cuff repair with acromioplasty and distal clavicle resection in 2001, and a left inguinal hernia repair with mesh in 2003",
+    "The patient experienced a serious complication—a blood clot that traveled to their lungs",
+    ""
+  ]
+}

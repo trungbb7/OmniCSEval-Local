@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor consults a guest clinician about an eleven-month-old patient previously diagnosed with stage two neuroblastoma in the left adrenal gland at six weeks old. The tumor was fully resected, showed no N Myc amplification, and had favorable Shimada histology. A second primary neuroblastoma with favorable Shimada histology was later found in the right adrenal gland. The patient is currently undergoing chemotherapy per protocol P9641, which includes carboplatin, cyclophosphamide, and doxorubicin, with the last session on May 21, 2007. Due to neutropenia, the patient received daily G-CSF to support recovery before the second cycle. The doctor then speaks with the mother, who reports her son had a stuffy nose but no fever, reduced appetite temporarily, nausea, vomiting, or issues with peeing or pooping. Upon examination, the doctor identifies symptoms of thrush and prescribes fluconazole to treat the fungal infection. The mother expresses gratitude for the care and notes her son is gradually improving.",
+  "summ_sents": [
+    "A doctor consults a guest clinician about an eleven-month-old patient previously diagnosed with stage two neuroblastoma in the left adrenal gland at six weeks old",
+    "The tumor was fully resected, showed no N Myc amplification, and had favorable Shimada histology",
+    "A second primary neuroblastoma with favorable Shimada histology was later found in the right adrenal gland",
+    "The patient is currently undergoing chemotherapy per protocol P9641, which includes carboplatin, cyclophosphamide, and doxorubicin, with the last session on May 21, 2007",
+    "Due to neutropenia, the patient received daily G-CSF to support recovery before the second cycle",
+    "The doctor then speaks with the mother, who reports her son had a stuffy nose but no fever, reduced appetite temporarily, nausea, vomiting, or issues with peeing or pooping",
+    "Upon examination, the doctor identifies symptoms of thrush and prescribes fluconazole to treat the fungal infection",
+    "The mother expresses gratitude for the care and notes her son is gradually improving",
+    ""
+  ]
+}

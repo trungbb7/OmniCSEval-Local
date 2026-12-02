@@ -1,0 +1,13 @@
+{
+  "summary": "A customer reports to **@XboxSupport** that they are no longer receiving notifications on their Xbox, despite checking settings and performing a hard restart. The support agent instructs the customer to perform a **soft factory reset** while keeping games and content. The customer confirms they tried this but still face the issue. The agent then asks if other profiles on the console receive notifications normally, to which the customer responds that they are the only profile on the console. The agent suggests removing the profile, power cycling the console, and signing back in. The customer attempts this but still experiences no notifications. The conversation ends without a resolution.",
+  "summ_sents": [
+    "A customer reports to **@XboxSupport** that they are no longer receiving notifications on their Xbox, despite checking settings and performing a hard restart",
+    "The support agent instructs the customer to perform a **soft factory reset** while keeping games and content",
+    "The customer confirms they tried this but still face the issue",
+    "The agent then asks if other profiles on the console receive notifications normally, to which the customer responds that they are the only profile on the console",
+    "The agent suggests removing the profile, power cycling the console, and signing back in",
+    "The customer attempts this but still experiences no notifications",
+    "The conversation ends without a resolution",
+    ""
+  ]
+}

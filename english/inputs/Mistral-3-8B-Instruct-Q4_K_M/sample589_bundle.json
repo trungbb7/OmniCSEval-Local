@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor initiates a consultation with Mister X Y Z, a 41-year-old Chevron employee residing in Angola. The patient reports a sudden injury to his leg during basketball on Month DD, YYYY, describing a 'pop' in the back of his leg. He was diagnosed by a local doctor with a ruptured Achilles tendon. Mister X Y Z has been using crutches and avoiding weight-bearing since the injury. He denies any prior pain or symptoms before the incident. His current treatment involves only an aspirin daily for general health due to extensive travel. He rates his pain as minimal today with slight swelling.",
+  "summ_sents": [
+    "Doctor initiates a consultation with Mister X Y Z, a 41-year-old Chevron employee residing in Angola",
+    "The patient reports a sudden injury to his leg during basketball on Month DD, YYYY, describing a 'pop' in the back of his leg",
+    "He was diagnosed by a local doctor with a ruptured Achilles tendon",
+    "Mister X Y Z has been using crutches and avoiding weight-bearing since the injury",
+    "He denies any prior pain or symptoms before the incident",
+    "His current treatment involves only an aspirin daily for general health due to extensive travel",
+    "He rates his pain as minimal today with slight swelling",
+    ""
+  ]
+}

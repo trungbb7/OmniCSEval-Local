@@ -1,0 +1,13 @@
+{
+  "summary": "Sam asks Person2 (Sam) about their band’s performance at the student center this Friday night, to which Sam confirms it starts at 7:30 PM and lasts for an hour. Sam reveals this will be their last performance as they’re leaving the band due to time conflicts with their studies. Person1 expresses surprise, asking if Sam doesn’t love music, to which Sam explains they prioritize academics to secure a spot in a good college. Person1 inquires about the band’s reaction, and Sam shares that while they’re sad, they respect Sam’s decision and have found a replacement guitarist. Person1 worries Sam will give up music entirely, but Sam assures they’ll join another band after college. Person1 approves of Sam’s decision, emphasizing that studies come first. Sam thanks Person1 and wishes them a good time at the performance.",
+  "summ_sents": [
+    "Sam asks Person2 (Sam) about their band’s performance at the student center this Friday night, to which Sam confirms it starts at 7:30 PM and lasts for an hour",
+    "Sam reveals this will be their last performance as they’re leaving the band due to time conflicts with their studies",
+    "Person1 expresses surprise, asking if Sam doesn’t love music, to which Sam explains they prioritize academics to secure a spot in a good college",
+    "Person1 inquires about the band’s reaction, and Sam shares that while they’re sad, they respect Sam’s decision and have found a replacement guitarist",
+    "Person1 worries Sam will give up music entirely, but Sam assures they’ll join another band after college",
+    "Person1 approves of Sam’s decision, emphasizing that studies come first",
+    "Sam thanks Person1 and wishes them a good time at the performance",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor Bryan introduces himself and asks how he is feeling, noting he is a little sore. Bryan explains he injured his lower right back five days ago while helping move a refrigerator, recalling his past history of a discectomy. He has been taking ibuprofen and a combination of ibuprofen and Tylenol for pain relief. He denies any leg pain, numbness, tingling, bladder or bowel issues, chest pain, shortness of breath, nausea, or vomiting. During the physical exam, the doctor finds localized pain, decreased flexibility, and a positive straight leg raise on Bryan’s right side, but no significant neurological deficits. The doctor orders an X-ray and labs, which show no fractures or abnormalities. The doctor diagnoses Bryan with a lumbar strain and plans to order an MRI for further evaluation. Prescriptions include meloxicam 15 mg daily and ultram 50 mg every four hours as needed. Bryan is referred to physical therapy following the MRI results. The doctor advises Bryan to discontinue ibuprofen and can continue Tylenol if needed. Bryan has no further questions and leaves with instructions to call if needed.",
+  "summ_sents": [
+    "Doctor Bryan introduces himself and asks how he is feeling, noting he is a little sore",
+    "Bryan explains he injured his lower right back five days ago while helping move a refrigerator, recalling his past history of a discectomy",
+    "He has been taking ibuprofen and a combination of ibuprofen and Tylenol for pain relief",
+    "He denies any leg pain, numbness, tingling, bladder or bowel issues, chest pain, shortness of breath, nausea, or vomiting",
+    "During the physical exam, the doctor finds localized pain, decreased flexibility, and a positive straight leg raise on Bryan’s right side, but no significant neurological deficits",
+    "The doctor orders an X-ray and labs, which show no fractures or abnormalities",
+    "The doctor diagnoses Bryan with a lumbar strain and plans to order an MRI for further evaluation",
+    "Prescriptions include meloxicam 15 mg daily and ultram 50 mg every four hours as needed",
+    "Bryan is referred to physical therapy following the MRI results",
+    "The doctor advises Bryan to discontinue ibuprofen and can continue Tylenol if needed",
+    "Bryan has no further questions and leaves with instructions to call if needed",
+    ""
+  ]
+}

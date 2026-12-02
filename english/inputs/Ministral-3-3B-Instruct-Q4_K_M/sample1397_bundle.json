@@ -1,0 +1,13 @@
+{
+  "summary": "User seeks recommendations for visiting colleges in Cambridge. The closest college is Christ’s College, located centrally. Provided Christ’s College’s phone number: 01223334900. Requested a moderately priced European restaurant in the South. Recommended Restaurant Alimentum at 152-154 Hills Road. Booked a table for 7 on Saturday at 19:00. Provided Alimentum’s address and phone number: 0152-154 Hills Road, 01223413000.",
+  "summ_sents": [
+    "User seeks recommendations for visiting colleges in Cambridge",
+    "The closest college is Christ’s College, located centrally",
+    "Provided Christ’s College’s phone number: 01223334900",
+    "Requested a moderately priced European restaurant in the South",
+    "Recommended Restaurant Alimentum at 152-154 Hills Road",
+    "Booked a table for 7 on Saturday at 19:00",
+    "Provided Alimentum’s address and phone number: 0152-154 Hills Road, 01223413000",
+    ""
+  ]
+}

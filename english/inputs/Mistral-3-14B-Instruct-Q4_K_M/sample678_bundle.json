@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# asks what they can do to help. #Person2# reports filing a complaint about being robbed. #Person1# inquires about the incident timing, and #Person2# states it happened this morning. #Person1# asks what was stolen, and #Person2# confirms their wallet and cell phone were taken. #Person1# asks if #Person2# saw the robber’s face, and #Person2# confirms they did. #Person1# asks if #Person2# could identify the robber in a line-up, and #Person2# says it would be easy.",
+  "summ_sents": [
+    "#Person1# asks what they can do to help",
+    "#Person2# reports filing a complaint about being robbed",
+    "#Person1# inquires about the incident timing, and #Person2# states it happened this morning",
+    "#Person1# asks what was stolen, and #Person2# confirms their wallet and cell phone were taken",
+    "#Person1# asks if #Person2# saw the robber’s face, and #Person2# confirms they did",
+    "#Person1# asks if #Person2# could identify the robber in a line-up, and #Person2# says it would be easy",
+    ""
+  ]
+}

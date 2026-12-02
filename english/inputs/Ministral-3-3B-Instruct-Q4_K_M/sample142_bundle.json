@@ -1,0 +1,17 @@
+{
+  "summary": "A patient with a history of small cell lung cancer, which has metastasized to the femurs, lumbar spine, and pelvis. has undergone multiple rounds of chemotherapy and radiation treatments., though she lost track of the exact number.. She completed ten radiation sessions for pain management.. Currently, she experiences severe, radiating pain primarily in her lower right back., radiating down to her right leg and knee., with both areas rated at a ten on a pain scale of zero to ten.. The pain is exacerbated by prolonged sitting. and standing., and she also reports numbness and sharp pain in her feet.. She is currently on a regimen of narcotics for pain relief..",
+  "summ_sents": [
+    "A patient with a history of small cell lung cancer, which has metastasized to the femurs, lumbar spine, and pelvis",
+    "has undergone multiple rounds of chemotherapy and radiation treatments",
+    ", though she lost track of the exact number",
+    ". She completed ten radiation sessions for pain management",
+    ". Currently, she experiences severe, radiating pain primarily in her lower right back",
+    ", radiating down to her right leg and knee",
+    ", with both areas rated at a ten on a pain scale of zero to ten",
+    ". The pain is exacerbated by prolonged sitting",
+    "and standing",
+    ", and she also reports numbness and sharp pain in her feet",
+    ". She is currently on a regimen of narcotics for pain relief",
+    "."
+  ]
+}

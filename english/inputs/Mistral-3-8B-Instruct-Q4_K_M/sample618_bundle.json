@@ -1,0 +1,12 @@
+{
+  "summary": "Person2# contacts IBA Bank regarding a lost card and speaks with Claire. Person1# instructs Person2# to fill out detailed forms to initiate a new card. Person2# asks if they can receive the new card immediately. Person1# informs Person2# that the full procedure takes up to 7 days. Person2# expresses concern about accessing funds during this period. Person1# explains that Person2# can withdraw money over the counter with proper ID but cannot use ATMs without the new card, restricting withdrawals to working hours.",
+  "summ_sents": [
+    "Person2# contacts IBA Bank regarding a lost card and speaks with Claire",
+    "Person1# instructs Person2# to fill out detailed forms to initiate a new card",
+    "Person2# asks if they can receive the new card immediately",
+    "Person1# informs Person2# that the full procedure takes up to 7 days",
+    "Person2# expresses concern about accessing funds during this period",
+    "Person1# explains that Person2# can withdraw money over the counter with proper ID but cannot use ATMs without the new card, restricting withdrawals to working hours",
+    ""
+  ]
+}

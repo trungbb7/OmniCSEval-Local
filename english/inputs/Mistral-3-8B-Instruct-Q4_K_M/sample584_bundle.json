@@ -1,0 +1,20 @@
+{
+  "summary": "The conversation revolves around a group discussing a **wizard-of-Oz (WOZ) experiment** for testing a system that assists users with tasks like navigation and information retrieval. They conducted a test with a human (Litonya) pretending to be a system and then a human, observing how she interacted with the tasks. Key issues identified include the need for a shorter reading task, clearer instructions, and better introduction for the wizard. They also discussed the need to refine tasks to avoid unnecessary rephrasing and to switch tasks between system and human interactions for balanced data. The group plans to hire Fey as a paid assistant to help organize subjects and refine tasks. They also discussed the **tiramisu tasting contest** planned for the weekend, which Grad D is organizing. Grad A mentions visiting his parents in the South Bay. The conversation then shifts to a **belief-net design** for a system (M-3-L) that helps users with tasks like navigation, involving concepts like Trajector, Source, Path, Goal, and Context. Grad A presents a conceptual belief-net structure, which Professor B critiques for potential combinatorial complexity. Professor B suggests simplifying the belief-net by focusing on key decision variables and ensuring each node is narrow enough to avoid combinatorial explosion. Grad D proposes using a cognitive dispatcher to manage and combine object trees for task completion. The group discusses the potential for reusing cognitive-linguistic insights across different tasks, aiming for a generalized representation. They also touch on the need for a decoupled architecture that allows for modular updates. The meeting concludes with plans to continue discussions in the same location, focusing on visual aids and problem-solving.",
+  "summ_sents": [
+    "The conversation revolves around a group discussing a **wizard-of-Oz (WOZ) experiment** for testing a system that assists users with tasks like navigation and information retrieval",
+    "They conducted a test with a human (Litonya) pretending to be a system and then a human, observing how she interacted with the tasks",
+    "Key issues identified include the need for a shorter reading task, clearer instructions, and better introduction for the wizard",
+    "They also discussed the need to refine tasks to avoid unnecessary rephrasing and to switch tasks between system and human interactions for balanced data",
+    "The group plans to hire Fey as a paid assistant to help organize subjects and refine tasks",
+    "They also discussed the **tiramisu tasting contest** planned for the weekend, which Grad D is organizing",
+    "Grad A mentions visiting his parents in the South Bay",
+    "The conversation then shifts to a **belief-net design** for a system (M-3-L) that helps users with tasks like navigation, involving concepts like Trajector, Source, Path, Goal, and Context",
+    "Grad A presents a conceptual belief-net structure, which Professor B critiques for potential combinatorial complexity",
+    "Professor B suggests simplifying the belief-net by focusing on key decision variables and ensuring each node is narrow enough to avoid combinatorial explosion",
+    "Grad D proposes using a cognitive dispatcher to manage and combine object trees for task completion",
+    "The group discusses the potential for reusing cognitive-linguistic insights across different tasks, aiming for a generalized representation",
+    "They also touch on the need for a decoupled architecture that allows for modular updates",
+    "The meeting concludes with plans to continue discussions in the same location, focusing on visual aids and problem-solving",
+    ""
+  ]
+}

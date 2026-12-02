@@ -1,0 +1,15 @@
+{
+  "summary": "Dr. Eugene Walker, a 61-year-old male, presents for a routine follow-up for chronic medical conditions. He underwent an aortic valve replacement and ascending aortic aneurysm repair on 1/22/2013. His recent blood work (4/10/2021) showed elevated alkaline phosphatase (156), elevated cholesterol (total 247, HDL 66, LDL 166), and normal TSH and CBC. Mr. Walker reports increased fatigue post-biking (20-30 miles) and difficulty keeping up with his friend Tyler. His last stress test was in September 2019, and he hasn’t visited Hopkins recently. He mentions pursed-lip breathing while walking, a small nodule on his right epididymis, and occasional snoring. Dr. Walker orders an echocardiogram, stress test, alkaline phosphatase/ALT labs, pulmonary function tests (PFTs), and a urology referral for the testicular nodule. He recommends vaccines (MMR, shingles) and a wellness visit in one year. Mr. Walker is instructed to follow up sooner if needed.",
+  "summ_sents": [
+    "Dr. Eugene Walker, a 61-year-old male, presents for a routine follow-up for chronic medical conditions",
+    "He underwent an aortic valve replacement and ascending aortic aneurysm repair on 1/22/2013",
+    "His recent blood work (4/10/2021) showed elevated alkaline phosphatase (156), elevated cholesterol (total 247, HDL 66, LDL 166), and normal TSH and CBC",
+    "Mr. Walker reports increased fatigue post-biking (20-30 miles) and difficulty keeping up with his friend Tyler",
+    "His last stress test was in September 2019, and he hasn’t visited Hopkins recently",
+    "He mentions pursed-lip breathing while walking, a small nodule on his right epididymis, and occasional snoring",
+    "Dr. Walker orders an echocardiogram, stress test, alkaline phosphatase/ALT labs, pulmonary function tests (PFTs), and a urology referral for the testicular nodule",
+    "He recommends vaccines (MMR, shingles) and a wellness visit in one year",
+    "Mr. Walker is instructed to follow up sooner if needed",
+    ""
+  ]
+}

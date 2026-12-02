@@ -1,0 +1,10 @@
+{
+  "summary": "User asks for a train from Stevenage to Cambridge on Wednesday, needing to arrive by 08:00. Assistant finds **TR9448**, leaving Stevenage at **05:54** and arriving at **06:43**, costing **£12.80 per ticket**. User also inquires about **Whale of a Time**, an entertainment venue in the West, and gets its phone number (**01954781018**). User confirms no further details are needed and thanks the assistant.",
+  "summ_sents": [
+    "User asks for a train from Stevenage to Cambridge on Wednesday, needing to arrive by 08:00",
+    "Assistant finds **TR9448**, leaving Stevenage at **05:54** and arriving at **06:43**, costing **£12.80 per ticket**",
+    "User also inquires about **Whale of a Time**, an entertainment venue in the West, and gets its phone number (**01954781018**)",
+    "User confirms no further details are needed and thanks the assistant",
+    ""
+  ]
+}

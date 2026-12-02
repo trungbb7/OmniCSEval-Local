@@ -1,0 +1,14 @@
+{
+  "summary": "A patient visits a doctor for a check-up, initially discussing their recent move to a rural area and their hunting activities. The patient mentions they have a refrigerator full of venison and shares that they’ve noticed increased shortness of breath, which they initially attribute to allergies. The patient describes sudden episodes of breathlessness, watery eyes, and occasional use of an inhaler prescribed by urgent care. The doctor conducts a physical exam, noting faint wheezing in the patient’s lungs but no signs of distress or rash. The doctor diagnoses the patient with newly identified allergic asthma and prescribes an albuterol inhaler for immediate symptom relief and Singulair (10 mg) as a daily preventative. The doctor recommends allergy testing (starting with skin tests) to identify triggers and discusses potential immunotherapy if needed. The patient asks if they should bring their cat to the appointment, and the doctor confirms they should. The patient has no other symptoms like nausea, vomiting, or swelling, and the doctor schedules a follow-up for allergy testing.",
+  "summ_sents": [
+    "A patient visits a doctor for a check-up, initially discussing their recent move to a rural area and their hunting activities",
+    "The patient mentions they have a refrigerator full of venison and shares that they’ve noticed increased shortness of breath, which they initially attribute to allergies",
+    "The patient describes sudden episodes of breathlessness, watery eyes, and occasional use of an inhaler prescribed by urgent care",
+    "The doctor conducts a physical exam, noting faint wheezing in the patient’s lungs but no signs of distress or rash",
+    "The doctor diagnoses the patient with newly identified allergic asthma and prescribes an albuterol inhaler for immediate symptom relief and Singulair (10 mg) as a daily preventative",
+    "The doctor recommends allergy testing (starting with skin tests) to identify triggers and discusses potential immunotherapy if needed",
+    "The patient asks if they should bring their cat to the appointment, and the doctor confirms they should",
+    "The patient has no other symptoms like nausea, vomiting, or swelling, and the doctor schedules a follow-up for allergy testing",
+    ""
+  ]
+}

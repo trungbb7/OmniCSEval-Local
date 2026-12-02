@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor introduces himself to Ralph, a 62-year-old male with a history of depression, hypertension, and a prior lobectomy, discussing his annual exam. Ralph mentions recent stressors, including seasonal allergies and his daughter moving to college, but reports overall stability. He reports managing his depression well with Prozac (20 mg daily) but has occasional lapses with Norvasc on weekends. Ralph describes mild exertional shortness of breath and chest pounding during runs, especially in humid conditions, but denies other concerning symptoms. The doctor finds Ralph’s blood pressure well-controlled at 120/80, with a slight systolic murmur and clear lungs. Lab results, including EKG and chest X-ray, are normal. The doctor’s plan includes: ordering a Prozac refill, discontinuing follow-up with the surgeon for the lobectomy, scheduling an echocardiogram for the murmur, and ordering routine bloodwork. The visit concludes with the doctor’s encouragement and instructions for follow-up via the patient portal.",
+  "summ_sents": [
+    "The doctor introduces himself to Ralph, a 62-year-old male with a history of depression, hypertension, and a prior lobectomy, discussing his annual exam",
+    "Ralph mentions recent stressors, including seasonal allergies and his daughter moving to college, but reports overall stability",
+    "He reports managing his depression well with Prozac (20 mg daily) but has occasional lapses with Norvasc on weekends",
+    "Ralph describes mild exertional shortness of breath and chest pounding during runs, especially in humid conditions, but denies other concerning symptoms",
+    "The doctor finds Ralph’s blood pressure well-controlled at 120/80, with a slight systolic murmur and clear lungs",
+    "Lab results, including EKG and chest X-ray, are normal",
+    "The doctor’s plan includes: ordering a Prozac refill, discontinuing follow-up with the surgeon for the lobectomy, scheduling an echocardiogram for the murmur, and ordering routine bloodwork",
+    "The visit concludes with the doctor’s encouragement and instructions for follow-up via the patient portal",
+    ""
+  ]
+}

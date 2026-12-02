@@ -1,0 +1,13 @@
+{
+  "summary": "Mary visits the doctor complaining about a recurring ulcer on her right hip, similar to a previous one that took three treatment cycles to heal. The doctor confirms it is a pressure ulcer (pressure sore) on the right trochanter area (outer hip) caused by prolonged wheelchair use, with Mary spending about 16 hours daily in her wheelchair. She mentions residual spina bifida as the underlying cause of her condition. Mary shares she recently turned 30 while mostly confined to her wheelchair. The ulcer has persisted for several weeks, prompting her to seek medical attention. She reports no fever or chills or other symptoms. The doctor emphasizes the need for treatment.",
+  "summ_sents": [
+    "Mary visits the doctor complaining about a recurring ulcer on her right hip, similar to a previous one that took three treatment cycles to heal",
+    "The doctor confirms it is a pressure ulcer (pressure sore) on the right trochanter area (outer hip) caused by prolonged wheelchair use, with Mary spending about 16 hours daily in her wheelchair",
+    "She mentions residual spina bifida as the underlying cause of her condition",
+    "Mary shares she recently turned 30 while mostly confined to her wheelchair",
+    "The ulcer has persisted for several weeks, prompting her to seek medical attention",
+    "She reports no fever or chills or other symptoms",
+    "The doctor emphasizes the need for treatment",
+    ""
+  ]
+}

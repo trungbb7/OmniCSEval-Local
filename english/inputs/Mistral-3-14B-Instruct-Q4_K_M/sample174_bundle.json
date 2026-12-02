@@ -1,0 +1,16 @@
+{
+  "summary": "A group of graduates (Grad A, B, C, D) discusses a Bayesian network model designed to classify user intentions based on their language input. They explore the structure of the model, which includes observed features like prosody, discourse, verb choice, and hidden variables such as whether the user is a tourist, in a hurry, or doing business. The conversation revolves around refining the model, including the addition of a middle layer to better capture hidden variables and improve inference. Grad B demonstrates the model using JavaBayes, a tool for creating Bayesian networks, and they encounter issues with the software’s interface and functionality. They discuss potential improvements, such as adding more nodes for features like 'has door' and refining the structure to better reflect real-world scenarios. Grad A explains the broader context of the project, which involves data collection for a system called SmartKom, aimed at understanding user intentions in a more naturalistic setting. They plan to conduct a trial run for data collection with Liz as the first subject and Fey as the wizard. The group also discusses the need to collect richer language data and the potential for the model to be applied to various tasks, including navigation and visual inspection. Grad A emphasizes the importance of not over-constraining the data collection process to allow for the discovery of new phenomena. They conclude by planning to refine the model further and explore alternative Bayesian network tools.",
+  "summ_sents": [
+    "A group of graduates (Grad A, B, C, D) discusses a Bayesian network model designed to classify user intentions based on their language input",
+    "They explore the structure of the model, which includes observed features like prosody, discourse, verb choice, and hidden variables such as whether the user is a tourist, in a hurry, or doing business",
+    "The conversation revolves around refining the model, including the addition of a middle layer to better capture hidden variables and improve inference",
+    "Grad B demonstrates the model using JavaBayes, a tool for creating Bayesian networks, and they encounter issues with the software’s interface and functionality",
+    "They discuss potential improvements, such as adding more nodes for features like 'has door' and refining the structure to better reflect real-world scenarios",
+    "Grad A explains the broader context of the project, which involves data collection for a system called SmartKom, aimed at understanding user intentions in a more naturalistic setting",
+    "They plan to conduct a trial run for data collection with Liz as the first subject and Fey as the wizard",
+    "The group also discusses the need to collect richer language data and the potential for the model to be applied to various tasks, including navigation and visual inspection",
+    "Grad A emphasizes the importance of not over-constraining the data collection process to allow for the discovery of new phenomena",
+    "They conclude by planning to refine the model further and explore alternative Bayesian network tools",
+    ""
+  ]
+}

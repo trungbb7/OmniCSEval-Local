@@ -1,0 +1,10 @@
+{
+  "summary": "Customer Brandon reports repeated issues creating a Spotify account across multiple devices (Firefox, Chrome, iPhone) with the error 'oops something went wrong' or an endless spinner. The agent suggests clearing browser cache/cookies and resetting Chrome to defaults, but the issue persists even in Incognito mode. Brandon confirms the problem occurs in the USA, with the iPhone app showing 'an unknown error has occurred'. After sharing screenshots of the errors (desktop and mobile), the agent requests the email address for further investigation via DM.",
+  "summ_sents": [
+    "Customer Brandon reports repeated issues creating a Spotify account across multiple devices (Firefox, Chrome, iPhone) with the error 'oops something went wrong' or an endless spinner",
+    "The agent suggests clearing browser cache/cookies and resetting Chrome to defaults, but the issue persists even in Incognito mode",
+    "Brandon confirms the problem occurs in the USA, with the iPhone app showing 'an unknown error has occurred'",
+    "After sharing screenshots of the errors (desktop and mobile), the agent requests the email address for further investigation via DM",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about a British food restaurant in the city center. Assistant suggests The Oak Bistro on Lensfield Road. User asks about its price range, and it is confirmed as moderate. User requests a table for 3 at 11:00 on Friday, but The Oak Bistro is fully booked. Assistant finds an alternative, Restaurant One Seven, and books a table with reference number XXZ4D253. User expresses gratitude and ends the conversation.",
+  "summ_sents": [
+    "User inquires about a British food restaurant in the city center",
+    "Assistant suggests The Oak Bistro on Lensfield Road",
+    "User asks about its price range, and it is confirmed as moderate",
+    "User requests a table for 3 at 11:00 on Friday, but The Oak Bistro is fully booked",
+    "Assistant finds an alternative, Restaurant One Seven, and books a table with reference number XXZ4D253",
+    "User expresses gratitude and ends the conversation",
+    ""
+  ]
+}

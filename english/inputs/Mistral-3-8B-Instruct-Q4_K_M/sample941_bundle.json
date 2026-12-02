@@ -1,0 +1,10 @@
+{
+  "summary": "A passenger (#Person2#) arrives at the airport to check in for their flight, but is informed by the airline staff (#Person1#) that their flight has been cancelled due to mechanical issues. The staff apologizes for the inconvenience and offers two options: immediate rebooking on a later flight this evening on a first-come-first-served basis with no guarantee, or staying overnight in a hotel with a flight the next morning. The passenger chooses the hotel option and agrees to wait until the following day. The staff proceeds to book the passenger’s flight for tomorrow morning.",
+  "summ_sents": [
+    "A passenger (#Person2#) arrives at the airport to check in for their flight, but is informed by the airline staff (#Person1#) that their flight has been cancelled due to mechanical issues",
+    "The staff apologizes for the inconvenience and offers two options: immediate rebooking on a later flight this evening on a first-come-first-served basis with no guarantee, or staying overnight in a hotel with a flight the next morning",
+    "The passenger chooses the hotel option and agrees to wait until the following day",
+    "The staff proceeds to book the passenger’s flight for tomorrow morning",
+    ""
+  ]
+}

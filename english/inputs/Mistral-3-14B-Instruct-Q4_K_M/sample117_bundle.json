@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports their Amazon parcel was incorrectly delivered to a neighbor (address 70) instead of their requested neighbor (address 26) despite being at home. The customer expresses frustration that no one knocked at their door or left a note. The agent apologizes and asks if the parcel was retrieved, confirming it was. The agent requests details about the carrier and past delivery experiences, but the customer is unaware of the carrier and insists prior deliveries were successful. The agent directs the customer to provide feedback via a link. The customer complies and thanks the agent.",
+  "summ_sents": [
+    "A customer reports their Amazon parcel was incorrectly delivered to a neighbor (address 70) instead of their requested neighbor (address 26) despite being at home",
+    "The customer expresses frustration that no one knocked at their door or left a note",
+    "The agent apologizes and asks if the parcel was retrieved, confirming it was",
+    "The agent requests details about the carrier and past delivery experiences, but the customer is unaware of the carrier and insists prior deliveries were successful",
+    "The agent directs the customer to provide feedback via a link",
+    "The customer complies and thanks the agent",
+    ""
+  ]
+}

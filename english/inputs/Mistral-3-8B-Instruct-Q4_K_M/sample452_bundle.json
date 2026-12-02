@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a moderately-priced British restaurant in Cambridge centre, and The Oak Bistro on Lensfield Road is suggested but found fully booked. User confirms they want another recommendation. User successfully books a table at Restaurant One Seven for three people at 11:00 AM on Friday, with reference number XXZ4D253. User thanks and ends the conversation. Assistant concludes with a farewell message.",
+  "summ_sents": [
+    "User requests a moderately-priced British restaurant in Cambridge centre, and The Oak Bistro on Lensfield Road is suggested but found fully booked",
+    "User confirms they want another recommendation",
+    "User successfully books a table at Restaurant One Seven for three people at 11:00 AM on Friday, with reference number XXZ4D253",
+    "User thanks and ends the conversation",
+    "Assistant concludes with a farewell message",
+    ""
+  ]
+}

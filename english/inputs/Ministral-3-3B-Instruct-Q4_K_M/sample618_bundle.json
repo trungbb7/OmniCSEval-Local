@@ -1,0 +1,13 @@
+{
+  "summary": "#Person2# reports losing their bank card to #Person1# at IBA Bank. The bank instructs them to fill out detailed forms for a new card. #Person2# asks if they can get a replacement immediately. #Person1# clarifies that processing may take up to 7 days. #Person2# expresses concern about financial needs during this period. #Person1# suggests bringing ID for over-the-counter withdrawals (limited to working hours). Without the new card, ATM withdrawals are not possible.",
+  "summ_sents": [
+    "#Person2# reports losing their bank card to #Person1# at IBA Bank",
+    "The bank instructs them to fill out detailed forms for a new card",
+    "#Person2# asks if they can get a replacement immediately",
+    "#Person1# clarifies that processing may take up to 7 days",
+    "#Person2# expresses concern about financial needs during this period",
+    "#Person1# suggests bringing ID for over-the-counter withdrawals (limited to working hours)",
+    "Without the new card, ATM withdrawals are not possible",
+    ""
+  ]
+}

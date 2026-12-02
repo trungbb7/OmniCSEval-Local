@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation revolves around several key topics in a research meeting involving automatic speech recognition and transcription tasks. The group discusses the use of an earplug microphone for recording, noting it is wired and functional. They debate the process for obtaining participant consent for releasing transcribed meeting data, with concerns about ensuring participants are adequately notified and have sufficient time to respond. The group decides to send a follow-up email to participants to confirm receipt of the consent form and to set a clear deadline for responses. They also discuss the need for better headphones for transcription tasks, with Jane recommending a specific brand. The meeting touches on disk space issues, with plans to move data from an individual hard drive to a new server with additional storage. Professor B mentions an upcoming annual report for DARPA, which needs to be prepared by July. The group briefly touches on the status of automatic transcription and plans to revisit it next week. The meeting concludes with a discussion about upcoming conferences, including an ISCA workshop on prosody in speech recognition, where they have an accepted abstract. The participants also discuss the need to review automatic alignments of speech data and the next steps for processing new data. The meeting ends with a light-hearted note about Professor B’s car needing a wash.",
+  "summ_sents": [
+    "The conversation revolves around several key topics in a research meeting involving automatic speech recognition and transcription tasks",
+    "The group discusses the use of an earplug microphone for recording, noting it is wired and functional",
+    "They debate the process for obtaining participant consent for releasing transcribed meeting data, with concerns about ensuring participants are adequately notified and have sufficient time to respond",
+    "The group decides to send a follow-up email to participants to confirm receipt of the consent form and to set a clear deadline for responses",
+    "They also discuss the need for better headphones for transcription tasks, with Jane recommending a specific brand",
+    "The meeting touches on disk space issues, with plans to move data from an individual hard drive to a new server with additional storage",
+    "Professor B mentions an upcoming annual report for DARPA, which needs to be prepared by July",
+    "The group briefly touches on the status of automatic transcription and plans to revisit it next week",
+    "The meeting concludes with a discussion about upcoming conferences, including an ISCA workshop on prosody in speech recognition, where they have an accepted abstract",
+    "The participants also discuss the need to review automatic alignments of speech data and the next steps for processing new data",
+    "The meeting ends with a light-hearted note about Professor B’s car needing a wash."
+  ]
+}

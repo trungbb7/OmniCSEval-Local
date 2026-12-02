@@ -1,0 +1,12 @@
+{
+  "summary": "A customer (@31270) contacts Idea Care support complaining that when their phone shows 'out of coverage' or 'switched off,' the message appears in Gujarati instead of Marathi. The customer clarifies that their number (9594406936) is in Mumbai (Maharashtra), not Gujarat. They request the message language to be changed from Gujarati to Marathi. The agent (@386581) initially clarifies that Mumbai is in Maharashtra and suggests dialing 12345 or 198 for further assistance. The customer insists that the issue persists and repeatedly asks for the Gujarati message to be changed to Marathi. The agent (@386581) finally suggests selecting the language while dialing the customer care helpline, but the customer remains unsatisfied and keeps requesting the change. The conversation ends without a resolution.",
+  "summ_sents": [
+    "A customer (@31270) contacts Idea Care support complaining that when their phone shows 'out of coverage' or 'switched off,' the message appears in Gujarati instead of Marathi",
+    "The customer clarifies that their number (9594406936) is in Mumbai (Maharashtra), not Gujarat",
+    "They request the message language to be changed from Gujarati to Marathi",
+    "The agent (@386581) initially clarifies that Mumbai is in Maharashtra and suggests dialing 12345 or 198 for further assistance",
+    "The customer insists that the issue persists and repeatedly asks for the Gujarati message to be changed to Marathi",
+    "The agent (@386581) finally suggests selecting the language while dialing the customer care helpline, but the customer remains unsatisfied and keeps requesting the change",
+    "The conversation ends without a resolution."
+  ]
+}

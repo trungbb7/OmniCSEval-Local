@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor greets Dennis, who is a new patient, and inquires about his reason for the visit. Dennis mentions he is training for a triathlon and experiences pain in the back of his right heel and calf, particularly after workouts or upon waking up. The doctor learns that Dennis trains five days a week with a routine involving a 10-kilometer run in the morning, cycling for 45 minutes to an hour at lunchtime, and swimming for 30 minutes to an hour in the evening, with long runs or bike rides on weekends. Dennis admits he does not stretch or warm up properly. The doctor performs a physical examination and identifies Dennis’s condition as Achilles tendinitis, likely due to overuse. The doctor advises Dennis to stop training for a week or two, take ibuprofen (3 tablets every six hours) for inflammation, and attend physical therapy sessions to learn proper stretching and strengthening exercises. The doctor schedules a follow-up appointment in seven to ten days to monitor progress. The conversation concludes with a light-hearted discussion about sports, with the doctor mentioning a recent Pittsburgh Penguins hockey game and Dennis sharing his background in Detroit hockey.",
+  "summ_sents": [
+    "The doctor greets Dennis, who is a new patient, and inquires about his reason for the visit. Dennis mentions he is training for a triathlon and experiences pain in the back of his right heel and calf, particularly after workouts or upon waking up",
+    "The doctor learns that Dennis trains five days a week with a routine involving a 10-kilometer run in the morning, cycling for 45 minutes to an hour at lunchtime, and swimming for 30 minutes to an hour in the evening, with long runs or bike rides on weekends",
+    "Dennis admits he does not stretch or warm up properly",
+    "The doctor performs a physical examination and identifies Dennis’s condition as Achilles tendinitis, likely due to overuse",
+    "The doctor advises Dennis to stop training for a week or two, take ibuprofen (3 tablets every six hours) for inflammation, and attend physical therapy sessions to learn proper stretching and strengthening exercises",
+    "The doctor schedules a follow-up appointment in seven to ten days to monitor progress",
+    "The conversation concludes with a light-hearted discussion about sports, with the doctor mentioning a recent Pittsburgh Penguins hockey game and Dennis sharing his background in Detroit hockey",
+    ""
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "summary": "A 31-year-old patient visits a physical therapy (PT) office after being referred due to a fall that occurred on October 3rd, 2008. The patient tripped over their dog’s toy, causing their left foot to invert. Imaging (X-rays and MRI) was done, but results were described as unremarkable. Despite wearing a walking boot for about a month, the patient still experiences severe pain that prevents them from engaging in normal activities.",
+  "summ_sents": [
+    "A 31-year-old patient visits a physical therapy (PT) office after being referred due to a fall that occurred on October 3rd, 2008",
+    "The patient tripped over their dog’s toy, causing their left foot to invert",
+    "Imaging (X-rays and MRI) was done, but results were described as unremarkable",
+    "Despite wearing a walking boot for about a month, the patient still experiences severe pain that prevents them from engaging in normal activities",
+    ""
+  ]
+}

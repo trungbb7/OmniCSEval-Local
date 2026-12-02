@@ -1,0 +1,15 @@
+{
+  "summary": "A user requests assistance in finding a **3-star hotel with free Wi-Fi in Cambridge**, preferring the **centre of town** and a **moderate price range**. Initially, no suitable hotels are found in the centre. The user then asks for options in the **west**. **Hobsons House** is suggested as a suitable guesthouse with free parking and a phone number provided (01223304906). The user then inquires about an **architecture-related attraction near the hotel**. No matching architecture attraction is found. The user then asks for **museums in the area**. **Cafe Jello Gallery** is recommended as a free-entry museum with the following details: phone number (01223312112), postcode (CB30AF), and address (13 Magdalene Street). Finally, a **taxi service** is arranged for the user, with a **blue BMW** and contact number (07359941913) to transport them from Cafe Jello by 4 PM.",
+  "summ_sents": [
+    "A user requests assistance in finding a **3-star hotel with free Wi-Fi in Cambridge**, preferring the **centre of town** and a **moderate price range**",
+    "Initially, no suitable hotels are found in the centre",
+    "The user then asks for options in the **west**",
+    "**Hobsons House** is suggested as a suitable guesthouse with free parking and a phone number provided (01223304906)",
+    "The user then inquires about an **architecture-related attraction near the hotel**",
+    "No matching architecture attraction is found",
+    "The user then asks for **museums in the area**",
+    "**Cafe Jello Gallery** is recommended as a free-entry museum with the following details: phone number (01223312112), postcode (CB30AF), and address (13 Magdalene Street)",
+    "Finally, a **taxi service** is arranged for the user, with a **blue BMW** and contact number (07359941913) to transport them from Cafe Jello by 4 PM",
+    ""
+  ]
+}

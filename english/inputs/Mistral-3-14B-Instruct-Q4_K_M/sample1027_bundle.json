@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 greets Person2, who mentions having a cold but assures it’s not serious. Person2 shares they’re planning an end-of-term party with live music, asking if Person1 is listening to a CD. Person1 clarifies it’s their 10-year-old brother practicing guitar daily. Person2 jokingly asks if the brother is free to play at the party, but Person1 playfully declines, noting his age.",
+  "summ_sents": [
+    "Person1 greets Person2, who mentions having a cold but assures it’s not serious",
+    "Person2 shares they’re planning an end-of-term party with live music, asking if Person1 is listening to a CD",
+    "Person1 clarifies it’s their 10-year-old brother practicing guitar daily",
+    "Person2 jokingly asks if the brother is free to play at the party, but Person1 playfully declines, noting his age",
+    ""
+  ]
+}

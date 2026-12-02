@@ -1,0 +1,11 @@
+{
+  "summary": "A patient visits the doctor due to urgent concerns about recurring dizzy spells, including general dizziness and vertigo, accompanied by lightheadedness. The patient also reports intermittent headaches, neck pain, muscle aches, and new bruises on their right calf, along with a rash. No fever, chills, or diarrhea has been experienced, but the patient mentions occasional chest tightness and left shoulder discomfort. The dizziness sometimes causes nausea, though vomiting hasn’t occurred. The doctor inquires about blood sugar levels due to a history of gestational diabetes, and the patient reports a recent reading of 155 after lunch.",
+  "summ_sents": [
+    "A patient visits the doctor due to urgent concerns about recurring dizzy spells, including general dizziness and vertigo, accompanied by lightheadedness",
+    "The patient also reports intermittent headaches, neck pain, muscle aches, and new bruises on their right calf, along with a rash",
+    "No fever, chills, or diarrhea has been experienced, but the patient mentions occasional chest tightness and left shoulder discomfort",
+    "The dizziness sometimes causes nausea, though vomiting hasn’t occurred",
+    "The doctor inquires about blood sugar levels due to a history of gestational diabetes, and the patient reports a recent reading of 155 after lunch",
+    ""
+  ]
+}

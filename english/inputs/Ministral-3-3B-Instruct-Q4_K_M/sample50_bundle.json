@@ -1,0 +1,19 @@
+{
+  "summary": "During the annual exam, Martha, a 50-year-old female with a past medical history of congestive heart failure, depression, and hypertension, reports feeling well overall. She mentions traveling recently, hiking, and enjoying fall foliage. Her physical activity and vaccination status are noted positively. The doctor confirms Martha’s adherence to a low-sodium diet and medication regimen for her heart failure and depression. However, Martha admits occasional forgetfulness about her blood pressure medication, particularly during stressful work periods. Her blood pressure readings are elevated, and she experiences occasional stress-induced spikes. The doctor notes a systolic ejection murmur and mild lower extremity edema during the physical exam. Key findings include a low ejection fraction (45%) on the echocardiogram and mild mitral regurgitation. The doctor plans to increase Martha’s lisinopril dose to 40 mg/day and add lasix (20 mg/day) to manage fluid retention. She is advised to monitor her blood pressure daily for a week to assess further medication needs. The doctor confirms no need for antidepressant medication this year. A repeat echocardiogram and mammogram are scheduled. Martha asks if she can take all her pills simultaneously, and the doctor confirms it is acceptable.",
+  "summ_sents": [
+    "During the annual exam, Martha, a 50-year-old female with a past medical history of congestive heart failure, depression, and hypertension, reports feeling well overall",
+    "She mentions traveling recently, hiking, and enjoying fall foliage",
+    "Her physical activity and vaccination status are noted positively",
+    "The doctor confirms Martha’s adherence to a low-sodium diet and medication regimen for her heart failure and depression",
+    "However, Martha admits occasional forgetfulness about her blood pressure medication, particularly during stressful work periods",
+    "Her blood pressure readings are elevated, and she experiences occasional stress-induced spikes",
+    "The doctor notes a systolic ejection murmur and mild lower extremity edema during the physical exam",
+    "Key findings include a low ejection fraction (45%) on the echocardiogram and mild mitral regurgitation",
+    "The doctor plans to increase Martha’s lisinopril dose to 40 mg/day and add lasix (20 mg/day) to manage fluid retention",
+    "She is advised to monitor her blood pressure daily for a week to assess further medication needs",
+    "The doctor confirms no need for antidepressant medication this year",
+    "A repeat echocardiogram and mammogram are scheduled",
+    "Martha asks if she can take all her pills simultaneously, and the doctor confirms it is acceptable",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about moderate-priced restaurants in Cambridge centre, expressing interest in Italian cuisine for three people on Thursday at 13:30. The assistant suggests Pizza Express and confirms the booking with a reference number (0FOAJA8A). User requests train assistance from Norwich to Cambridge, aiming to arrive by 08:00 on Thursday. Assistant books a train (TR4387) departing Norwich at 07:35 for three, with a total cost of £52.80 payable at the station and a reference number (5K7P12XZ). User thanks the assistant and expresses gratitude for the help.",
+  "summ_sents": [
+    "User inquires about moderate-priced restaurants in Cambridge centre, expressing interest in Italian cuisine for three people on Thursday at 13:30",
+    "The assistant suggests Pizza Express and confirms the booking with a reference number (0FOAJA8A)",
+    "User requests train assistance from Norwich to Cambridge, aiming to arrive by 08:00 on Thursday",
+    "Assistant books a train (TR4387) departing Norwich at 07:35 for three, with a total cost of £52.80 payable at the station and a reference number (5K7P12XZ)",
+    "User thanks the assistant and expresses gratitude for the help",
+    ""
+  ]
+}

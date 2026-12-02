@@ -1,0 +1,15 @@
+{
+  "summary": "The patient and their doctor, Dr. Evelyn, discuss Katherine, a twin born at 4 lbs 8 oz and 3 lbs 13 oz respectively. Katherine had early challenges like feeding difficulties, temperature regulation issues, and respiratory pauses during eating. She was diagnosed with a rare chromosomal syndrome (Smith-Magenis Syndrome) after delays in sitting, walking, and crawling. Katherine underwent extensive therapies including feeding therapy, occupational therapy, physical therapy, speech therapy, audiology, ophthalmology, and orthopedics. Her twin, also a girl, is healthy and similar in size. The family, living in Dallas, is concerned about potential kidney and urinary tract anomalies associated with the syndrome. Dr. Evelyn orders a kidney ultrasound to screen for congenital anomalies. Katherine is 2 months old and shows signs of mild hypotonia. Follow-up will be at the town center in Georgia if abnormalities are found.",
+  "summ_sents": [
+    "The patient and their doctor, Dr. Evelyn, discuss Katherine, a twin born at 4 lbs 8 oz and 3 lbs 13 oz respectively",
+    "Katherine had early challenges like feeding difficulties, temperature regulation issues, and respiratory pauses during eating",
+    "She was diagnosed with a rare chromosomal syndrome (Smith-Magenis Syndrome) after delays in sitting, walking, and crawling",
+    "Katherine underwent extensive therapies including feeding therapy, occupational therapy, physical therapy, speech therapy, audiology, ophthalmology, and orthopedics",
+    "Her twin, also a girl, is healthy and similar in size",
+    "The family, living in Dallas, is concerned about potential kidney and urinary tract anomalies associated with the syndrome",
+    "Dr. Evelyn orders a kidney ultrasound to screen for congenital anomalies",
+    "Katherine is 2 months old and shows signs of mild hypotonia",
+    "Follow-up will be at the town center in Georgia if abnormalities are found",
+    ""
+  ]
+}

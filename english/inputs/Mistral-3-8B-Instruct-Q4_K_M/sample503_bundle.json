@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Smith from Babylon initiates a consultation with Susan, confirming her name as Susan, date of birth as 4th October 1974, and partial address (Redbridge Street, SW22HZ). The doctor asks if Susan is in a private place for the consultation, to which she confirms. Susan reports experiencing pain while urinating for six days, accompanied by a foul-smelling discharge and blood spots in her urine. She also describes intermittent lower abdominal pain rated at seven on a scale of ten, which comes and goes. Susan mentions having regular periods and a history of IBS, but no recent changes in bowel habits or weight loss. She currently takes Mebeverine (200mg three times a day) and is allergic to Clindamycin. The doctor suspects a urinary tract infection (UTI) and prescribes a three-day course of antibiotics, advising Susan to drink plenty of water, consume cranberry juice, and use urine acidity sachets. Susan is instructed to pick up her prescription from Knightsbridge Practice pharmacy, which may take an hour. She is advised to seek further medical attention if symptoms worsen, if she develops a fever, or if she experiences recurrent issues. Susan confirms she has no further questions and plans to collect her medication at lunchtime.",
+  "summ_sents": [
+    "Doctor Smith from Babylon initiates a consultation with Susan, confirming her name as Susan, date of birth as 4th October 1974, and partial address (Redbridge Street, SW22HZ)",
+    "The doctor asks if Susan is in a private place for the consultation, to which she confirms",
+    "Susan reports experiencing pain while urinating for six days, accompanied by a foul-smelling discharge and blood spots in her urine",
+    "She also describes intermittent lower abdominal pain rated at seven on a scale of ten, which comes and goes",
+    "Susan mentions having regular periods and a history of IBS, but no recent changes in bowel habits or weight loss",
+    "She currently takes Mebeverine (200mg three times a day) and is allergic to Clindamycin",
+    "The doctor suspects a urinary tract infection (UTI) and prescribes a three-day course of antibiotics, advising Susan to drink plenty of water, consume cranberry juice, and use urine acidity sachets",
+    "Susan is instructed to pick up her prescription from Knightsbridge Practice pharmacy, which may take an hour",
+    "She is advised to seek further medical attention if symptoms worsen, if she develops a fever, or if she experiences recurrent issues",
+    "Susan confirms she has no further questions and plans to collect her medication at lunchtime",
+    ""
+  ]
+}

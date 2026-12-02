@@ -1,0 +1,18 @@
+{
+  "summary": "A 49-year-old female patient, Stephanie, presents with fatigue and dizziness over the past few months, despite previously managing daily activities normally. Her symptoms include persistent tiredness and occasional lightheadedness without passing out. She reports no recent blood in stools, dark stools, heavy menstrual bleeding, weight loss, or fever. Her past medical history includes congestive heart failure (CHF), kidney stones, and prior colonoscopy showing mild diverticulosis without complications. Her recent echocardiogram shows a low ejection fraction of 45% with moderate mitral regurgitation. Her current hemoglobin level is low at 8.2. Key findings from the physical exam include a systolic ejection murmur and trace-to-one-plus pitting edema in her ankles. Doctor’s assessment and plan include:. 1. **Anemia**: Ordering additional labs (anemia profile) and referring her to gastroenterology for an endoscopy and colonoscopy to investigate possible causes. 2. **Congestive Heart Failure**: Starting Lasix 40 mg daily, continuing Toprol 50 mg and Lisinopril 10 mg daily, advising strict salt restriction, daily weight monitoring, and calling if weight gain occurs. 3. **Kidney Stones**: Monitoring diet and hydration, recommending no immediate intervention. Doctor emphasizes follow-up if any concerns arise.",
+  "summ_sents": [
+    "A 49-year-old female patient, Stephanie, presents with fatigue and dizziness over the past few months, despite previously managing daily activities normally",
+    "Her symptoms include persistent tiredness and occasional lightheadedness without passing out",
+    "She reports no recent blood in stools, dark stools, heavy menstrual bleeding, weight loss, or fever",
+    "Her past medical history includes congestive heart failure (CHF), kidney stones, and prior colonoscopy showing mild diverticulosis without complications",
+    "Her recent echocardiogram shows a low ejection fraction of 45% with moderate mitral regurgitation",
+    "Her current hemoglobin level is low at 8.2",
+    "Key findings from the physical exam include a systolic ejection murmur and trace-to-one-plus pitting edema in her ankles",
+    "Doctor’s assessment and plan include:",
+    "1. **Anemia**: Ordering additional labs (anemia profile) and referring her to gastroenterology for an endoscopy and colonoscopy to investigate possible causes",
+    "2. **Congestive Heart Failure**: Starting Lasix 40 mg daily, continuing Toprol 50 mg and Lisinopril 10 mg daily, advising strict salt restriction, daily weight monitoring, and calling if weight gain occurs",
+    "3. **Kidney Stones**: Monitoring diet and hydration, recommending no immediate intervention",
+    "Doctor emphasizes follow-up if any concerns arise",
+    ""
+  ]
+}

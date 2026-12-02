@@ -1,0 +1,10 @@
+{
+  "summary": "User plans a trip to Cambridge from Bishops Stortford and seeks train options. Assistant finds a suitable train (TR9891) departing after 18:00 and books a ticket for one person with reference #6K7A74SN. User requests a table reservation at Nandos City Centre for 21:00 on Saturday, which is confirmed with reference RMJ6DTL. Both bookings are finalized, and the user ends the conversation.",
+  "summ_sents": [
+    "User plans a trip to Cambridge from Bishops Stortford and seeks train options",
+    "Assistant finds a suitable train (TR9891) departing after 18:00 and books a ticket for one person with reference #6K7A74SN",
+    "User requests a table reservation at Nandos City Centre for 21:00 on Saturday, which is confirmed with reference RMJ6DTL",
+    "Both bookings are finalized, and the user ends the conversation",
+    ""
+  ]
+}

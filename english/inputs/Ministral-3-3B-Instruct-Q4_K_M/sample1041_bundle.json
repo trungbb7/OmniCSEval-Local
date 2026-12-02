@@ -1,0 +1,16 @@
+{
+  "summary": "The patient, Mason, reported experiencing sudden right-sided back pain about a week prior while working in the barn, which radiated almost to the groin. Initially attributed to hay handling, the pain was accompanied by sweating and nausea. A CT scan confirmed a kidney stone (0.5 cm) in the proximal right ureter with no evidence of hydronephrosis. No history of kidney stones, though his father had them. Pain was intermittent post-diagnosis, with no recent flare-ups. No blood in urine or fever. Physical exam showed mild right-sided abdominal tenderness. Doctor’s plan included increased fluid intake, oxycodone for pain, Tylenol for breakthrough pain, continued urine straining, BMP, urinalysis, and urine culture. Follow-up scheduled in 1–2 weeks. If the stone hasn’t passed, further options like lithotripsy could be discussed.",
+  "summ_sents": [
+    "The patient, Mason, reported experiencing sudden right-sided back pain about a week prior while working in the barn, which radiated almost to the groin",
+    "Initially attributed to hay handling, the pain was accompanied by sweating and nausea",
+    "A CT scan confirmed a kidney stone (0.5 cm) in the proximal right ureter with no evidence of hydronephrosis",
+    "No history of kidney stones, though his father had them",
+    "Pain was intermittent post-diagnosis, with no recent flare-ups",
+    "No blood in urine or fever",
+    "Physical exam showed mild right-sided abdominal tenderness",
+    "Doctor’s plan included increased fluid intake, oxycodone for pain, Tylenol for breakthrough pain, continued urine straining, BMP, urinalysis, and urine culture",
+    "Follow-up scheduled in 1–2 weeks",
+    "If the stone hasn’t passed, further options like lithotripsy could be discussed",
+    ""
+  ]
+}

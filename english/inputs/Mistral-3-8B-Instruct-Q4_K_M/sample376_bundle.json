@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor Cruz evaluates **Miss Edwards** (correction: **Mr. Edwards**), a 54-year-old male, for **facial pain** in the right cheekbone area, described as **stabbing, shooting, and excruciating**. The pain has persisted for **2–3 months**, triggered by **temperature changes (cold/wind)** and **sudden onset**, lasting **minutes to an hour**. He denies **numbness, tingling, weakness, or vision changes** on the affected side, though he reports **mild numbness** during the physical exam. Past medical history is unremarkable for **MS, brain tumors, or migraines**, though he occasionally experiences **occasional headaches**. Pain severity is rated **10/10** at peak. MRI reveals **compression of the trigeminal nerve** by a blood vessel, suggestive of **trigeminal neuralgia**. Doctor Cruz discusses **first-line treatment with Tegretol (carbamazepine)** to reduce nerve excitability. Potential side effects include **memory loss, tingling, imbalance, skin reactions, and genetic considerations (Eustachian descent)**. Genetic testing is recommended before starting Tegretol. Follow-up scheduled in **one month** to assess response. If medications fail, **surgical decompression** of the nerve may be considered. Prescription for Tegretol sent to pharmacy. Patient agrees to follow-up in a month.",
+  "summ_sents": [
+    "Doctor Cruz evaluates **Miss Edwards** (correction: **Mr. Edwards**), a 54-year-old male, for **facial pain** in the right cheekbone area, described as **stabbing, shooting, and excruciating**",
+    "The pain has persisted for **2–3 months**, triggered by **temperature changes (cold/wind)** and **sudden onset**, lasting **minutes to an hour**",
+    "He denies **numbness, tingling, weakness, or vision changes** on the affected side, though he reports **mild numbness** during the physical exam",
+    "Past medical history is unremarkable for **MS, brain tumors, or migraines**, though he occasionally experiences **occasional headaches**",
+    "Pain severity is rated **10/10** at peak",
+    "MRI reveals **compression of the trigeminal nerve** by a blood vessel, suggestive of **trigeminal neuralgia**",
+    "Doctor Cruz discusses **first-line treatment with Tegretol (carbamazepine)** to reduce nerve excitability",
+    "Potential side effects include **memory loss, tingling, imbalance, skin reactions, and genetic considerations (Eustachian descent)**",
+    "Genetic testing is recommended before starting Tegretol",
+    "Follow-up scheduled in **one month** to assess response",
+    "If medications fail, **surgical decompression** of the nerve may be considered",
+    "Prescription for Tegretol sent to pharmacy",
+    "Patient agrees to follow-up in a month",
+    ""
+  ]
+}

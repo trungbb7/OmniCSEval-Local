@@ -1,0 +1,16 @@
+{
+  "summary": "The team holds a conceptual design meeting for a new TV remote control, targeting 15-35-year-olds with a focus on simplicity, affordability (12.5p cost), and corporate branding. The key requirements include volume, power, number keys, channel navigation, and speech recognition, with a preference for rechargeable batteries and a docking station as selling points. Sarah presents market research showing competitors' remotes cost €20-60, and suggests a trendy, organic design with spongy fruit/vegetable-themed interchangeable sleeves for personalization. Kate discusses technical constraints, including energy sources (battery, kinetic, solar), case materials (plastic, rubber, titanium), and interface options (push buttons, scroll buttons, LCD displays). The group agrees on a kinetic energy source for convenience and eco-friendliness, despite cost uncertainties. They decide on a rubber case with a spongy feel (potentially with a hard plastic inner shell) and a simple push-button interface with a circular layout (up, down, left, right, enter). The remote will display menus on the TV screen instead of having an LCD. Marketing suggests naming it after fruits (e.g., banana) or using abstract designs. The next steps involve creating prototypes with Play-Doh and assigning tasks: Kate for look/feel design, Steph for UI design, and Sarah for product evaluation. The meeting ends with a reminder that the next session starts in 30 minutes.",
+  "summ_sents": [
+    "The team holds a conceptual design meeting for a new TV remote control, targeting 15-35-year-olds with a focus on simplicity, affordability (12.5p cost), and corporate branding",
+    "The key requirements include volume, power, number keys, channel navigation, and speech recognition, with a preference for rechargeable batteries and a docking station as selling points",
+    "Sarah presents market research showing competitors' remotes cost €20-60, and suggests a trendy, organic design with spongy fruit/vegetable-themed interchangeable sleeves for personalization",
+    "Kate discusses technical constraints, including energy sources (battery, kinetic, solar), case materials (plastic, rubber, titanium), and interface options (push buttons, scroll buttons, LCD displays)",
+    "The group agrees on a kinetic energy source for convenience and eco-friendliness, despite cost uncertainties",
+    "They decide on a rubber case with a spongy feel (potentially with a hard plastic inner shell) and a simple push-button interface with a circular layout (up, down, left, right, enter)",
+    "The remote will display menus on the TV screen instead of having an LCD",
+    "Marketing suggests naming it after fruits (e.g., banana) or using abstract designs",
+    "The next steps involve creating prototypes with Play-Doh and assigning tasks: Kate for look/feel design, Steph for UI design, and Sarah for product evaluation",
+    "The meeting ends with a reminder that the next session starts in 30 minutes",
+    ""
+  ]
+}

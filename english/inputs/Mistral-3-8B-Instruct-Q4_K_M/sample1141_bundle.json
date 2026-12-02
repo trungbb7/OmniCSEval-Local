@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about train options from Cambridge to Bishops Stortford, specifically looking for a Monday departure with an arrival by 18:45. The assistant suggests Train TR4283, leaving Cambridge at 05:29 and arriving at Bishops Stortford at 06:07, with a travel time of 38 minutes and a cost of £10.10. User confirms the booking for the train. User requests a recommendation for a cheap Chinese restaurant in the town centre, leading to a reservation at Charlie Chan for Monday at 10:30 for 8 people, with a reference number (IFJMBKLI). User thanks the assistant and ends the conversation.",
+  "summ_sents": [
+    "User inquires about train options from Cambridge to Bishops Stortford, specifically looking for a Monday departure with an arrival by 18:45",
+    "The assistant suggests Train TR4283, leaving Cambridge at 05:29 and arriving at Bishops Stortford at 06:07, with a travel time of 38 minutes and a cost of £10.10",
+    "User confirms the booking for the train",
+    "User requests a recommendation for a cheap Chinese restaurant in the town centre, leading to a reservation at Charlie Chan for Monday at 10:30 for 8 people, with a reference number (IFJMBKLI)",
+    "User thanks the assistant and ends the conversation",
+    ""
+  ]
+}

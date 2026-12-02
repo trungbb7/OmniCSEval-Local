@@ -1,0 +1,11 @@
+{
+  "summary": "A traveler needs a train departing from Stansted Airport on Wednesday with an arrival in Cambridge by 20:45. The train reference is 4FQ0OYNJ. The cost for the train is £10.10. They also require a three-star hotel for 7 people for 4 nights starting Wednesday. The Gonville Hotel (reference 7JS42213) is available.",
+  "summ_sents": [
+    "A traveler needs a train departing from Stansted Airport on Wednesday with an arrival in Cambridge by 20:45",
+    "The train reference is 4FQ0OYNJ",
+    "The cost for the train is £10.10",
+    "They also require a three-star hotel for 7 people for 4 nights starting Wednesday",
+    "The Gonville Hotel (reference 7JS42213) is available",
+    ""
+  ]
+}

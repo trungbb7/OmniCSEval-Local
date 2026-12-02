@@ -1,0 +1,12 @@
+{
+  "summary": "A customer (@116549) reports that Amazon canceled their pre-order for an Xbox One X without warning. The customer (@AmazonHelp) clarifies that Amazon sent an email stating the payment card was declined, but the account was recently breached, resulting in a new card. The agent (@423984) explains that orders with payment issues cancel if the payment isn’t updated within 3 days, despite the email being only 1 day old. The customer is frustrated, stating the cancellation happened too quickly and that they’re now unable to receive the item on the promised date. The customer asks why they can’t re-order the exact same unit, noting that the pre-order was available and should still be fulfillable. The customer expresses frustration and feels they are now 'screwed' due to the cancellation.",
+  "summ_sents": [
+    "A customer (@116549) reports that Amazon canceled their pre-order for an Xbox One X without warning",
+    "The customer (@AmazonHelp) clarifies that Amazon sent an email stating the payment card was declined, but the account was recently breached, resulting in a new card",
+    "The agent (@423984) explains that orders with payment issues cancel if the payment isn’t updated within 3 days, despite the email being only 1 day old",
+    "The customer is frustrated, stating the cancellation happened too quickly and that they’re now unable to receive the item on the promised date",
+    "The customer asks why they can’t re-order the exact same unit, noting that the pre-order was available and should still be fulfillable",
+    "The customer expresses frustration and feels they are now 'screwed' due to the cancellation",
+    ""
+  ]
+}

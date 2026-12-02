@@ -1,0 +1,14 @@
+{
+  "summary": "A customer expresses frustration over a failed delivery of an order. They initially searched online for solutions, unsure if canceling and reordering would resolve their issue of not receiving the original item for a return. The customer learns that only the replacement order arrived today, not the original. They printed a return slip for the missing item. Amazon acknowledges the non-delivery via email and offers a full refund. The agent assists by guiding the customer to contact support via phone or chat for further help. The customer confirms the replacement was delivered and thanks the support team. The conversation concludes with the agent offering continued assistance if needed.",
+  "summ_sents": [
+    "A customer expresses frustration over a failed delivery of an order",
+    "They initially searched online for solutions, unsure if canceling and reordering would resolve their issue of not receiving the original item for a return",
+    "The customer learns that only the replacement order arrived today, not the original",
+    "They printed a return slip for the missing item",
+    "Amazon acknowledges the non-delivery via email and offers a full refund",
+    "The agent assists by guiding the customer to contact support via phone or chat for further help",
+    "The customer confirms the replacement was delivered and thanks the support team",
+    "The conversation concludes with the agent offering continued assistance if needed",
+    ""
+  ]
+}

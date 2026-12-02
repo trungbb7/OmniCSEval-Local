@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor greets the patient and confirms her as an established dermatology patient last seen on July 13th, 2004. Doctor updates records by asking about age (29) and origin (Vietnam). Patient is referred from ABC for reevaluation of hand eczema. Doctor verifies past treatments (Aristocort cream, Cetaphil cream, moisturizing creams/lotions) as correct. Patient confirms using Cetaphil cleansing lotion but reports persistent dryness, cracking, and burning pain upon application. Doctor inquires about marital status (single) and employment (currently unemployed). Patient mentions wearing gloves but struggles with ongoing symptoms.",
+  "summ_sents": [
+    "Doctor greets the patient and confirms her as an established dermatology patient last seen on July 13th, 2004",
+    "Doctor updates records by asking about age (29) and origin (Vietnam)",
+    "Patient is referred from ABC for reevaluation of hand eczema",
+    "Doctor verifies past treatments (Aristocort cream, Cetaphil cream, moisturizing creams/lotions) as correct",
+    "Patient confirms using Cetaphil cleansing lotion but reports persistent dryness, cracking, and burning pain upon application",
+    "Doctor inquires about marital status (single) and employment (currently unemployed)",
+    "Patient mentions wearing gloves but struggles with ongoing symptoms",
+    ""
+  ]
+}

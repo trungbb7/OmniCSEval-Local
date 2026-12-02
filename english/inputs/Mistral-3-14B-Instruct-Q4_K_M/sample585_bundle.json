@@ -1,0 +1,13 @@
+{
+  "summary": "A 50-year-old man visits ABCD General Hospital ED after falling approximately 10 feet off his liner and landing on his left foot. The doctor examines his ankle and confirms no gross deformity or dislocation. X-rays reveal a Grade I-V Hawkins fracture of the talus (heel bone), with no neurovascular damage. The patient reports no other pain from the fall. Due to poor blood flow to the bone, the doctor recommends surgery to prevent avascular necrosis (bone death). The patient asks about risks, and the doctor explains infection risks are less than 1% with antibiotic use. The patient consents to surgery under anesthesia.",
+  "summ_sents": [
+    "A 50-year-old man visits ABCD General Hospital ED after falling approximately 10 feet off his liner and landing on his left foot",
+    "The doctor examines his ankle and confirms no gross deformity or dislocation",
+    "X-rays reveal a Grade I-V Hawkins fracture of the talus (heel bone), with no neurovascular damage",
+    "The patient reports no other pain from the fall",
+    "Due to poor blood flow to the bone, the doctor recommends surgery to prevent avascular necrosis (bone death)",
+    "The patient asks about risks, and the doctor explains infection risks are less than 1% with antibiotic use",
+    "The patient consents to surgery under anesthesia",
+    ""
+  ]
+}

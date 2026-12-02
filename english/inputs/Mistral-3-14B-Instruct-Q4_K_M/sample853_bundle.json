@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor reviews Albert’s medical history, a 62-year-old male with depression, type 2 diabetes, and a kidney transplant, during an ER follow-up visit. Albert explains his recent ER visit was due to elevated blood sugar, feeling woozy, and poor diet management while caring for his hospitalized mother. He admits to inconsistent weekend diet adherence and occasional stress but feels better after the ER visit. Doctor notes Albert’s current blood sugar is 162 (fasting) and his HbA1c is elevated at 8. Plan includes increasing Lantus insulin to 20 units at night and monitoring blood sugar, with a follow-up HbA1c in a couple months. Albert reports managing depression well with meditation and declines medication/therapy for now. Kidney transplant function is stable, and he remains compliant with immunosuppression meds. Doctor refers him back to Dr. Reyes for immunosuppression management. Physical exam shows no distress, clear lungs, and mild lower extremity edema. Doctor concludes with a plan to monitor hyperglycemia, depression, and kidney transplant status. Nurse will check Albert out before discharge.",
+  "summ_sents": [
+    "Doctor reviews Albert’s medical history, a 62-year-old male with depression, type 2 diabetes, and a kidney transplant, during an ER follow-up visit",
+    "Albert explains his recent ER visit was due to elevated blood sugar, feeling woozy, and poor diet management while caring for his hospitalized mother",
+    "He admits to inconsistent weekend diet adherence and occasional stress but feels better after the ER visit",
+    "Doctor notes Albert’s current blood sugar is 162 (fasting) and his HbA1c is elevated at 8",
+    "Plan includes increasing Lantus insulin to 20 units at night and monitoring blood sugar, with a follow-up HbA1c in a couple months",
+    "Albert reports managing depression well with meditation and declines medication/therapy for now",
+    "Kidney transplant function is stable, and he remains compliant with immunosuppression meds",
+    "Doctor refers him back to Dr",
+    "Reyes for immunosuppression management",
+    "Physical exam shows no distress, clear lungs, and mild lower extremity edema",
+    "Doctor concludes with a plan to monitor hyperglycemia, depression, and kidney transplant status",
+    "Nurse will check Albert out before discharge",
+    ""
+  ]
+}

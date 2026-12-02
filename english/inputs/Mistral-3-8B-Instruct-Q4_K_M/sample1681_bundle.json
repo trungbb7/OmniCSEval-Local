@@ -1,0 +1,14 @@
+{
+  "summary": "The Project Manager, Sebastian, initiates the kick-off meeting for a new project to design a **trendy, original, and user-friendly remote control**. The team consists of Sebastian (Project Manager), Michael (User Interface Designer), Guillermo (Marketing Expert), and Hemant (Industrial Designer). The meeting starts with a brief introduction and an agenda overview, focusing on familiarizing everyone with the tools in the meeting room, particularly the whiteboard. Each team member draws their favorite animal to practice using the whiteboard: Michael draws a spider, Guillermo initially mentions a panther but later clarifies it’s a friendly panther, and Hemant draws an elephant. The Project Manager then shifts to discussing the project’s financial targets, including a selling price of **25 Euros** and a projected profit of **50 million Euros**. The team debates whether the remote control should be **stand-alone or universal**, with Michael suggesting further market research to determine consumer expectations. The Project Manager assigns tasks for the next steps: functional design, technical functions, and user requirements specs. The meeting concludes with a plan for a follow-up meeting to discuss findings and next steps.",
+  "summ_sents": [
+    "The Project Manager, Sebastian, initiates the kick-off meeting for a new project to design a **trendy, original, and user-friendly remote control**",
+    "The team consists of Sebastian (Project Manager), Michael (User Interface Designer), Guillermo (Marketing Expert), and Hemant (Industrial Designer)",
+    "The meeting starts with a brief introduction and an agenda overview, focusing on familiarizing everyone with the tools in the meeting room, particularly the whiteboard",
+    "Each team member draws their favorite animal to practice using the whiteboard: Michael draws a spider, Guillermo initially mentions a panther but later clarifies it’s a friendly panther, and Hemant draws an elephant",
+    "The Project Manager then shifts to discussing the project’s financial targets, including a selling price of **25 Euros** and a projected profit of **50 million Euros**",
+    "The team debates whether the remote control should be **stand-alone or universal**, with Michael suggesting further market research to determine consumer expectations",
+    "The Project Manager assigns tasks for the next steps: functional design, technical functions, and user requirements specs",
+    "The meeting concludes with a plan for a follow-up meeting to discuss findings and next steps",
+    ""
+  ]
+}

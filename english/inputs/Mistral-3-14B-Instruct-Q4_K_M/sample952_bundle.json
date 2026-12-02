@@ -1,0 +1,11 @@
+{
+  "summary": "A customer expressed frustration on Twitter at IHGService after spending an hour trying to book a room, only to find that the advertised rate on IHG’s official website at 11 AM CST was not honored by either the main reservations line or the hotel. The customer shared a screenshot of the rate but the agent confirmed the hotel had no record of the advertised rate, stating the lowest available rate was $314.67 per night plus tax. The agent insisted the rate was not posted on the hotel’s website or any third-party site, despite the customer clarifying it was on IHG’s own site. The customer insisted this was false advertising and demanded the advertised rate be honored, while the agent repeatedly directed them to call the hotel directly for immediate assistance.",
+  "summ_sents": [
+    "A customer expressed frustration on Twitter at IHGService after spending an hour trying to book a room, only to find that the advertised rate on IHG’s official website at 11 AM CST was not honored by either the main reservations line or the hotel",
+    "The customer shared a screenshot of the rate but the agent confirmed the hotel had no record of the advertised rate, stating the lowest available rate was $314",
+    "67 per night plus tax",
+    "The agent insisted the rate was not posted on the hotel’s website or any third-party site, despite the customer clarifying it was on IHG’s own site",
+    "The customer insisted this was false advertising and demanded the advertised rate be honored, while the agent repeatedly directed them to call the hotel directly for immediate assistance",
+    ""
+  ]
+}

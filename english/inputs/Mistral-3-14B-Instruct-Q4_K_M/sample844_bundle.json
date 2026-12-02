@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor conducts a thorough examination of the patient. The patient denies experiencing fever, chills, sweating, abnormal weight changes, chest pain, shortness of breath, palpitations, numbness, tingling, fainting, blurred or double vision, hearing difficulties, allergies, sneezing, runny nose, indigestion, heartburn, blood in stool, diarrhea, vomiting, or frequent thirst. The patient’s urine test shows no pus cells or blood, and they report no pain, blood, or abnormal frequency while urinating, including no nighttime interruptions. The patient also denies coughing, cold symptoms, sputum, wheezing, lesions, mood swings, depression, anxiety, joint pain, heat or cold intolerance, difficulty swallowing, or abnormal skin lesions. The patient confirms normal bleeding and no easy bruising. The doctor finds no visible erythema in joints or abnormalities in lymph nodes. Overall, the patient reports no significant symptoms or concerns.",
+  "summ_sents": [
+    "The doctor conducts a thorough examination of the patient",
+    "The patient denies experiencing fever, chills, sweating, abnormal weight changes, chest pain, shortness of breath, palpitations, numbness, tingling, fainting, blurred or double vision, hearing difficulties, allergies, sneezing, runny nose, indigestion, heartburn, blood in stool, diarrhea, vomiting, or frequent thirst",
+    "The patient’s urine test shows no pus cells or blood, and they report no pain, blood, or abnormal frequency while urinating, including no nighttime interruptions",
+    "The patient also denies coughing, cold symptoms, sputum, wheezing, lesions, mood swings, depression, anxiety, joint pain, heat or cold intolerance, difficulty swallowing, or abnormal skin lesions",
+    "The patient confirms normal bleeding and no easy bruising",
+    "The doctor finds no visible erythema in joints or abnormalities in lymph nodes",
+    "Overall, the patient reports no significant symptoms or concerns",
+    ""
+  ]
+}

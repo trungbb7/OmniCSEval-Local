@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# offers to assist #Person2# who requests a book titled *'The Origin of Law'* by 'Professor Felix of Harvard' about law. #Person2# mentions the book is unavailable and asks if it will be restocked next week, but feels this is too late as they need it urgently. #Person1# suggests leaving a phone number for notification upon restocking, but #Person2# declines. The conversation ends with #Person1# politely bidding farewell.",
+  "summ_sents": [
+    "#Person1# offers to assist #Person2# who requests a book titled *'The Origin of Law'* by 'Professor Felix of Harvard' about law",
+    "#Person2# mentions the book is unavailable and asks if it will be restocked next week, but feels this is too late as they need it urgently",
+    "#Person1# suggests leaving a phone number for notification upon restocking, but #Person2# declines",
+    "The conversation ends with #Person1# politely bidding farewell",
+    ""
+  ]
+}

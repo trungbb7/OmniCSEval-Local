@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor examines George, a landscaper, who reports experiencing numbness, tingling, and pain in his left wrist and hand for several months. The symptoms started gradually and are more noticeable at night, often causing his fingers to fall asleep. George mentions weakness and occasional dropping of objects due to reduced sensation. The doctor performs a physical exam, noting reduced grip strength and a positive Tinel’s sign in both hands, suggesting bilateral carpal tunnel syndrome. The doctor attributes the condition to repetitive motions from his landscaping work. Treatment plan includes activity modification to reduce repetitive motions, wearing a wrist splint, taking ibuprofen (600 mg every six hours), and a follow-up visit in two weeks. The doctor also mentions potential further diagnostic testing (EMG) or surgical intervention if needed. George agrees to the plan and mentions his company specializes in yard maintenance and upkeep, but they occasionally handle backyard rehab projects. The doctor expresses interest in hiring George for some elaborate backyard landscaping work. George has no further questions and is discharged with a follow-up appointment in two weeks.",
+  "summ_sents": [
+    "The doctor examines George, a landscaper, who reports experiencing numbness, tingling, and pain in his left wrist and hand for several months",
+    "The symptoms started gradually and are more noticeable at night, often causing his fingers to fall asleep",
+    "George mentions weakness and occasional dropping of objects due to reduced sensation",
+    "The doctor performs a physical exam, noting reduced grip strength and a positive Tinel’s sign in both hands, suggesting bilateral carpal tunnel syndrome",
+    "The doctor attributes the condition to repetitive motions from his landscaping work",
+    "Treatment plan includes activity modification to reduce repetitive motions, wearing a wrist splint, taking ibuprofen (600 mg every six hours), and a follow-up visit in two weeks",
+    "The doctor also mentions potential further diagnostic testing (EMG) or surgical intervention if needed",
+    "George agrees to the plan and mentions his company specializes in yard maintenance and upkeep, but they occasionally handle backyard rehab projects",
+    "The doctor expresses interest in hiring George for some elaborate backyard landscaping work",
+    "George has no further questions and is discharged with a follow-up appointment in two weeks",
+    ""
+  ]
+}

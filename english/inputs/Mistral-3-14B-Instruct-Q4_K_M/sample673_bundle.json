@@ -1,0 +1,12 @@
+{
+  "summary": "A guest clinician begins gathering medical history from a patient. The patient reports having Crohn’s disease for approximately 25–30 years and last had a colonoscopy four years ago, prompting the clinician to consult the doctor for further recommendations. The patient also discloses a four-year history of diabetes, managed with insulin, along with high blood pressure, high cholesterol, and heart disease, including a previously placed stent. Additional conditions include arthritis—attributed to Crohn’s—and current treatment for depression. The patient mentions a past surgery for kidney stone removal 25 years ago. The clinician confirms all details and informs the patient the doctor will be in shortly.",
+  "summ_sents": [
+    "A guest clinician begins gathering medical history from a patient",
+    "The patient reports having Crohn’s disease for approximately 25–30 years and last had a colonoscopy four years ago, prompting the clinician to consult the doctor for further recommendations",
+    "The patient also discloses a four-year history of diabetes, managed with insulin, along with high blood pressure, high cholesterol, and heart disease, including a previously placed stent",
+    "Additional conditions include arthritis—attributed to Crohn’s—and current treatment for depression",
+    "The patient mentions a past surgery for kidney stone removal 25 years ago",
+    "The clinician confirms all details and informs the patient the doctor will be in shortly",
+    ""
+  ]
+}

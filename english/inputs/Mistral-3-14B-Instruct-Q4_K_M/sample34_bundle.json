@@ -1,0 +1,19 @@
+{
+  "summary": "Grad D shares upcoming travel plans to Sicily and Germany for work-related meetings and personal reasons, including dropping off his son and meeting with key personnel. Grad B and Grad E discuss the logistical details and joke about the timing of his return. Grad D introduces a novel idea of having a system generate questions based on understanding utterances, enabling self-dialogue to improve robustness and learning. The group debates the feasibility and complexity of this approach, with concerns about computational resources and the difficulty of generating appropriate utterances. Grad D proposes using a Bayesian network to model intentions and discourse, with input nodes derived from parsed utterances and ontology. Grad A, Grad B, and Grad E discuss the structure of the system, focusing on how to represent and infer speaker intentions from utterances like 'where is X'. They explore the idea of distinguishing between intentions like seeking information versus wanting to go to a location. Grad D emphasizes the importance of designing a system that can dynamically observe and interpret discourse history. The group plans to write a paper for an interdisciplinary conference on cognitively and neurally motivated architectures, focusing on their Bayesian network approach. They discuss the paper’s content, including an example of parsing and interpreting 'where is X' questions. Grad D mentions the upcoming internal workshop in Sicily and the potential for new data collection with a replacement for the current wizard. Grad E expresses interest in analyzing the collected data for language modeling. The group agrees to further discuss the paper and system design in the following meeting.",
+  "summ_sents": [
+    "Grad D shares upcoming travel plans to Sicily and Germany for work-related meetings and personal reasons, including dropping off his son and meeting with key personnel",
+    "Grad B and Grad E discuss the logistical details and joke about the timing of his return",
+    "Grad D introduces a novel idea of having a system generate questions based on understanding utterances, enabling self-dialogue to improve robustness and learning",
+    "The group debates the feasibility and complexity of this approach, with concerns about computational resources and the difficulty of generating appropriate utterances",
+    "Grad D proposes using a Bayesian network to model intentions and discourse, with input nodes derived from parsed utterances and ontology",
+    "Grad A, Grad B, and Grad E discuss the structure of the system, focusing on how to represent and infer speaker intentions from utterances like 'where is X'",
+    "They explore the idea of distinguishing between intentions like seeking information versus wanting to go to a location",
+    "Grad D emphasizes the importance of designing a system that can dynamically observe and interpret discourse history",
+    "The group plans to write a paper for an interdisciplinary conference on cognitively and neurally motivated architectures, focusing on their Bayesian network approach",
+    "They discuss the paper’s content, including an example of parsing and interpreting 'where is X' questions",
+    "Grad D mentions the upcoming internal workshop in Sicily and the potential for new data collection with a replacement for the current wizard",
+    "Grad E expresses interest in analyzing the collected data for language modeling",
+    "The group agrees to further discuss the paper and system design in the following meeting",
+    ""
+  ]
+}

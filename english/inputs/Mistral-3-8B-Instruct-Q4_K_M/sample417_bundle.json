@@ -1,0 +1,13 @@
+{
+  "summary": "An 85-year-old patient visits the doctor reporting persistent, irritating muscle pain in the right buttocks region, possibly radiating from the lower back or spine. The doctor inquires about the nature of the pain, confirming it is localized to the right side. The patient mentions their last renal clinic visit was four months prior and notes significant improvement in managing high blood pressure with current medication, with no side effects. The patient denies other symptoms such as nausea, vomiting, diarrhea, weakness, dizziness, constipation, stomach pain, shortness of breath, chest pain, or breathing issues during sleep or lying down. The patient has tried Tylenol for the pain with partial relief. The doctor prescribes stronger medication for a week and suggests X-rays if the pain persists. The patient expresses gratitude and leaves feeling reassured.",
+  "summ_sents": [
+    "An 85-year-old patient visits the doctor reporting persistent, irritating muscle pain in the right buttocks region, possibly radiating from the lower back or spine",
+    "The doctor inquires about the nature of the pain, confirming it is localized to the right side",
+    "The patient mentions their last renal clinic visit was four months prior and notes significant improvement in managing high blood pressure with current medication, with no side effects",
+    "The patient denies other symptoms such as nausea, vomiting, diarrhea, weakness, dizziness, constipation, stomach pain, shortness of breath, chest pain, or breathing issues during sleep or lying down",
+    "The patient has tried Tylenol for the pain with partial relief",
+    "The doctor prescribes stronger medication for a week and suggests X-rays if the pain persists",
+    "The patient expresses gratitude and leaves feeling reassured",
+    ""
+  ]
+}

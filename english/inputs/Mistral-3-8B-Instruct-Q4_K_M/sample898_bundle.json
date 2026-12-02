@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about a train from Cambridge to Kings Lynn departing after 19:30 on Friday, but clarifies they actually need to go to Ely and arrive by 18:00. The closest train available is at 16:07, and the user books a ticket for two people with a reference number (KGRZSK8S) and a fare of 8.8 GBP payable at the station. User then asks for suggestions for a sporting event up north, but the assistant suggests searching for a park instead. Milton Country Park is suggested as a free option. User confirms and ends the conversation happily.",
+  "summ_sents": [
+    "User inquires about a train from Cambridge to Kings Lynn departing after 19:30 on Friday, but clarifies they actually need to go to Ely and arrive by 18:00",
+    "The closest train available is at 16:07, and the user books a ticket for two people with a reference number (KGRZSK8S) and a fare of 8.8 GBP payable at the station",
+    "User then asks for suggestions for a sporting event up north, but the assistant suggests searching for a park instead",
+    "Milton Country Park is suggested as a free option",
+    "User confirms and ends the conversation happily",
+    ""
+  ]
+}

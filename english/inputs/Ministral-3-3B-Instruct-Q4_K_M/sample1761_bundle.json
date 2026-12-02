@@ -1,0 +1,14 @@
+{
+  "summary": "A 53-year-old patient presents with multiple complaints. including severe hernia pain, lower extremity pain (which has improved), nausea, vomiting, and possible blood in stool. Guest family reports additional concerns. such as frequent tingling and numbness in the past. The patient has a history of strokes (CVA), peripheral vascular disease, heart failure, and multiple episodes of bowel ischemia. Doctor notes the patient is currently taking Coumadin for atrial fibrillation. though it is noted to be subtherapeutic. The patient’s wife expresses significant worry due to the cumulative medical issues.",
+  "summ_sents": [
+    "A 53-year-old patient presents with multiple complaints",
+    "including severe hernia pain, lower extremity pain (which has improved), nausea, vomiting, and possible blood in stool",
+    "Guest family reports additional concerns",
+    "such as frequent tingling and numbness in the past",
+    "The patient has a history of strokes (CVA), peripheral vascular disease, heart failure, and multiple episodes of bowel ischemia",
+    "Doctor notes the patient is currently taking Coumadin for atrial fibrillation",
+    "though it is noted to be subtherapeutic",
+    "The patient’s wife expresses significant worry due to the cumulative medical issues",
+    ""
+  ]
+}

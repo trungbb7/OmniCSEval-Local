@@ -1,0 +1,18 @@
+{
+  "summary": "Graduate student G identifies that repeatedly starting and stopping the system causes crashes, so they will avoid that. Postdoc B discusses a potential collaboration with Lokendra on analyzing inference structures in speech, highlighting examples like interpreting metaphors and causal inferences from phrases like 'ahead of the game'. Professor E suggests prioritizing research discussions over procedural matters in meetings. PhD D shares findings on acoustic events in meetings, noting 1000 events in 12 minutes, including overlaps, breaths, and nonspeech sounds. The group discusses the feasibility of using close-talking mike data to infer overlaps and the need for manual marking of overlaps for ground truth. Grad G mentions having a script to extract digit sections for transcription. Professor E proposes exploring block echo cancellation for improving far-field microphone data. Concerns about anonymity and the use of names in transcripts are raised, with a consensus to avoid mentioning names unless necessary. The group discusses data collection strategies, including recording more meetings, exploring collaborations with local radio stations, and the potential for staged discussions. PhD C suggests recording more casual meetings and chats for data collection. Grad G mentions the need to manage disk space and wrap up the meeting. The group agrees to continue recording meetings and explore additional data sources.",
+  "summ_sents": [
+    "Graduate student G identifies that repeatedly starting and stopping the system causes crashes, so they will avoid that",
+    "Postdoc B discusses a potential collaboration with Lokendra on analyzing inference structures in speech, highlighting examples like interpreting metaphors and causal inferences from phrases like 'ahead of the game'",
+    "Professor E suggests prioritizing research discussions over procedural matters in meetings",
+    "PhD D shares findings on acoustic events in meetings, noting 1000 events in 12 minutes, including overlaps, breaths, and nonspeech sounds",
+    "The group discusses the feasibility of using close-talking mike data to infer overlaps and the need for manual marking of overlaps for ground truth",
+    "Grad G mentions having a script to extract digit sections for transcription",
+    "Professor E proposes exploring block echo cancellation for improving far-field microphone data",
+    "Concerns about anonymity and the use of names in transcripts are raised, with a consensus to avoid mentioning names unless necessary",
+    "The group discusses data collection strategies, including recording more meetings, exploring collaborations with local radio stations, and the potential for staged discussions",
+    "PhD C suggests recording more casual meetings and chats for data collection",
+    "Grad G mentions the need to manage disk space and wrap up the meeting",
+    "The group agrees to continue recording meetings and explore additional data sources",
+    ""
+  ]
+}

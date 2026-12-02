@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor reviews James’s medical history, a 57-year-old male with coronary artery disease and lupus, presenting today with bilateral knee pain. James reports knee pain worsening over the last three to four days, particularly stiff and sore in the mornings and by dinner time, with no swelling or redness initially but mild inflammation noticed upon closer inspection. He denies other joint pain, fever, fatigue, or injury, attributing the pain to increased biking activity. Doctor confirms James is compliant with daily aspirin for heart disease and has no issues with Crestor. No recent symptoms related to lupus, with stable kidney function. Physical exam reveals bilateral knee edema, slight erythema, effusion in the right knee, and decreased range of motion. Vital signs, heart, and lungs appear normal, with no new cardiac concerns on EKG. Doctor suspects a possible lupus flare-up and orders an autoimmune panel. For coronary artery disease management, doctor orders a lipid panel and echocardiogram. James has no questions, and the nurse will assist with follow-up.",
+  "summ_sents": [
+    "Doctor reviews James’s medical history, a 57-year-old male with coronary artery disease and lupus, presenting today with bilateral knee pain",
+    "James reports knee pain worsening over the last three to four days, particularly stiff and sore in the mornings and by dinner time, with no swelling or redness initially but mild inflammation noticed upon closer inspection",
+    "He denies other joint pain, fever, fatigue, or injury, attributing the pain to increased biking activity",
+    "Doctor confirms James is compliant with daily aspirin for heart disease and has no issues with Crestor",
+    "No recent symptoms related to lupus, with stable kidney function",
+    "Physical exam reveals bilateral knee edema, slight erythema, effusion in the right knee, and decreased range of motion",
+    "Vital signs, heart, and lungs appear normal, with no new cardiac concerns on EKG",
+    "Doctor suspects a possible lupus flare-up and orders an autoimmune panel",
+    "For coronary artery disease management, doctor orders a lipid panel and echocardiogram",
+    "James has no questions, and the nurse will assist with follow-up",
+    ""
+  ]
+}

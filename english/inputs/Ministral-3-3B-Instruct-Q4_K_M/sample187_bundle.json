@@ -1,0 +1,16 @@
+{
+  "summary": "Patient John Jones, a diabetic with a history of five to six years, presents with symptoms of a cold and cough lasting approximately five days. Symptoms include a dry, hacking cough, a runny nose, mild throat redness, occasional muscle aches, chills, and a headache. No blood in phlegm, shortness of breath, or wheezing. He takes regular medications: metformin (for diabetes) and lisinopril (for blood pressure control). Blood sugar and blood pressure readings are within normal ranges. Doctor confirms it appears to be a viral infection. Recommends using over-the-counter cough suppressants (Night Nurse, Day Nurse) if needed. Advises monitoring for worsening symptoms (e.g., shortness of breath, symptoms lasting beyond three weeks). No prescription required. Patient agrees and thanks the doctor.",
+  "summ_sents": [
+    "Patient John Jones, a diabetic with a history of five to six years, presents with symptoms of a cold and cough lasting approximately five days",
+    "Symptoms include a dry, hacking cough, a runny nose, mild throat redness, occasional muscle aches, chills, and a headache",
+    "No blood in phlegm, shortness of breath, or wheezing",
+    "He takes regular medications: metformin (for diabetes) and lisinopril (for blood pressure control)",
+    "Blood sugar and blood pressure readings are within normal ranges",
+    "Doctor confirms it appears to be a viral infection",
+    "Recommends using over-the-counter cough suppressants (Night Nurse, Day Nurse) if needed",
+    "Advises monitoring for worsening symptoms (e.g., shortness of breath, symptoms lasting beyond three weeks)",
+    "No prescription required",
+    "Patient agrees and thanks the doctor",
+    ""
+  ]
+}

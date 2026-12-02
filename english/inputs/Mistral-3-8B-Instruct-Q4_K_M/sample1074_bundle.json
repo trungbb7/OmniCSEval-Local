@@ -1,0 +1,14 @@
+{
+  "summary": "A customer (@116245) expresses dissatisfaction with Argos services, calling them 'shit'. The customer initially contacts an agent (@116245) but receives no response. Another agent (@126239, Zeeshan) asks for more details via DM. A third agent (@ArgosHelpers, LJ) attempts to engage the customer (@ArgosHelpers) on the conversation thread, requesting order details, name, address, and postcode. The customer responds by stating they will reply via DM. The agent (@ArgosHelpers, LJ) follows up to check if the customer saw their response. The customer confirms they will reply via DM. The conversation ends without further action on the thread.",
+  "summ_sents": [
+    "A customer (@116245) expresses dissatisfaction with Argos services, calling them 'shit'",
+    "The customer initially contacts an agent (@116245) but receives no response",
+    "Another agent (@126239, Zeeshan) asks for more details via DM",
+    "A third agent (@ArgosHelpers, LJ) attempts to engage the customer (@ArgosHelpers) on the conversation thread, requesting order details, name, address, and postcode",
+    "The customer responds by stating they will reply via DM",
+    "The agent (@ArgosHelpers, LJ) follows up to check if the customer saw their response",
+    "The customer confirms they will reply via DM",
+    "The conversation ends without further action on the thread",
+    ""
+  ]
+}

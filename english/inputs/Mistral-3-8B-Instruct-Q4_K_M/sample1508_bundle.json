@@ -1,0 +1,13 @@
+{
+  "summary": "Person1# asks Person2# about the location of Q-Duck, a roast-duck store they recall being near the second intersection. Person2# confirms it was Q-Duck but mentions the store has relocated long ago. Person1# reflects on how much the area has changed over the past decade, noting it used to be sparse with few stores but now features supermarkets, shopping malls, and department stores. Person2# humorously admits they dislike shopping malls but find supermarkets overwhelming, as they often get lost. Person1# shares a similar experience of getting lost in the past due to a lack of English directions. Person2# inquires if directions have improved. Person1# responds that while there are more English signs now, they are often accompanied by incorrect spellings.",
+  "summ_sents": [
+    "Person1# asks Person2# about the location of Q-Duck, a roast-duck store they recall being near the second intersection",
+    "Person2# confirms it was Q-Duck but mentions the store has relocated long ago",
+    "Person1# reflects on how much the area has changed over the past decade, noting it used to be sparse with few stores but now features supermarkets, shopping malls, and department stores",
+    "Person2# humorously admits they dislike shopping malls but find supermarkets overwhelming, as they often get lost",
+    "Person1# shares a similar experience of getting lost in the past due to a lack of English directions",
+    "Person2# inquires if directions have improved",
+    "Person1# responds that while there are more English signs now, they are often accompanied by incorrect spellings",
+    ""
+  ]
+}

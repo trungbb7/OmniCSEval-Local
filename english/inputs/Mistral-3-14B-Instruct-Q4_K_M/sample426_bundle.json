@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor conducts an acne follow-up for 14-year-old patient Matthew Rogers (DOB: 5/24/2007). Initially prescribed clindamycin lotion, tretinoin cream, and benzoyl peroxide wash (4-5% for face, 5-10% for chest/back) at last visit on 3/3/21. Doctor confirms Matthew’s consistent use of benzoyl peroxide wash and tretinoin cream at night, along with sunscreen/moisturizer. No reported redness, peeling, dryness, or irritation from medications. Matthew admits to not using the higher-strength benzoyl peroxide wash on his chest/back, though acne there hasn’t bothered him. Face acne shows significant improvement, but mild flare remains on back. Doctor praises progress and confirms current face regimen is effective. Recommends PanOxyl 10% benzoyl peroxide wash for chest/back if acne worsens there. Provides samples/coupons for PanOxyl 10% and renews prescriptions: clindamycin (11 refills) and tretinoin (3 refills). Schedules annual follow-up to monitor treatment. Physical exam notes scattered inflammatory papules/pustules on upper back/posterior shoulders and <5 inflammatory lesions on face. Acne vulgaris on face is improved/well-controlled, but mild flare on back. Doctor advises continuing current face treatment and initiating PanOxyl 10% wash for back. Matthew leaves satisfied with progress and instructions.",
+  "summ_sents": [
+    "Doctor conducts an acne follow-up for 14-year-old patient Matthew Rogers (DOB: 5/24/2007)",
+    "Initially prescribed clindamycin lotion, tretinoin cream, and benzoyl peroxide wash (4-5% for face, 5-10% for chest/back) at last visit on 3/3/21",
+    "Doctor confirms Matthew’s consistent use of benzoyl peroxide wash and tretinoin cream at night, along with sunscreen/moisturizer",
+    "No reported redness, peeling, dryness, or irritation from medications",
+    "Matthew admits to not using the higher-strength benzoyl peroxide wash on his chest/back, though acne there hasn’t bothered him",
+    "Face acne shows significant improvement, but mild flare remains on back",
+    "Doctor praises progress and confirms current face regimen is effective",
+    "Recommends PanOxyl 10% benzoyl peroxide wash for chest/back if acne worsens there",
+    "Provides samples/coupons for PanOxyl 10% and renews prescriptions: clindamycin (11 refills) and tretinoin (3 refills)",
+    "Schedules annual follow-up to monitor treatment",
+    "Physical exam notes scattered inflammatory papules/pustules on upper back/posterior shoulders and <5 inflammatory lesions on face",
+    "Acne vulgaris on face is improved/well-controlled, but mild flare on back",
+    "Doctor advises continuing current face treatment and initiating PanOxyl 10% wash for back",
+    "Matthew leaves satisfied with progress and instructions",
+    ""
+  ]
+}

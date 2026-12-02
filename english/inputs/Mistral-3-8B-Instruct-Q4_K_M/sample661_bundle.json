@@ -1,0 +1,14 @@
+{
+  "summary": "A summary of the CNN news segment includes the following key points. Guatemala’s President Otto Pérez Molina faces an arrest warrant for alleged bribery involving tax reductions for importing companies, with Congress stripping him of immunity. Farmers in France are staging a massive tractor protest in Paris to protest falling food prices and cheap imports threatening their livelihoods, despite an emergency relief package of over $670 million. U.S. President Barack Obama gains sufficient Senate support to sustain his veto on the Iran nuclear deal, with Secretary of State John Kerry emphasizing verification over trust. A car bomb in Syria’s Latakia kills at least 10 people and wounds 25, with no group claiming responsibility. The U.S. is targeting senior ISIS leaders with drone strikes, killing key figures like Junaid Hussain and Haji Mutazz, using a combination of CIA intelligence and special forces. President Obama concludes his trip to Alaska, emphasizing climate change impacts and urging global action to protect regions like Bristol Bay. The segment also briefly mentions German efforts to welcome refugees awaiting asylum decisions.",
+  "summ_sents": [
+    "A summary of the CNN news segment includes the following key points",
+    "Guatemala’s President Otto Pérez Molina faces an arrest warrant for alleged bribery involving tax reductions for importing companies, with Congress stripping him of immunity",
+    "Farmers in France are staging a massive tractor protest in Paris to protest falling food prices and cheap imports threatening their livelihoods, despite an emergency relief package of over $670 million",
+    "U.S. President Barack Obama gains sufficient Senate support to sustain his veto on the Iran nuclear deal, with Secretary of State John Kerry emphasizing verification over trust",
+    "A car bomb in Syria’s Latakia kills at least 10 people and wounds 25, with no group claiming responsibility",
+    "The U.S. is targeting senior ISIS leaders with drone strikes, killing key figures like Junaid Hussain and Haji Mutazz, using a combination of CIA intelligence and special forces",
+    "President Obama concludes his trip to Alaska, emphasizing climate change impacts and urging global action to protect regions like Bristol Bay",
+    "The segment also briefly mentions German efforts to welcome refugees awaiting asylum decisions",
+    ""
+  ]
+}

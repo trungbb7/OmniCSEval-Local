@@ -1,0 +1,16 @@
+{
+  "summary": "The doctor and patient discuss Anna’s diagnosis of a kidney stone, which was confirmed by a CT scan showing a 0.5 cm stone in the proximal right ureter. Anna reports experiencing constant right-sided back pain for about a week, which has moved slightly downward, along with blood in her urine but no pain while urinating. She has taken ibuprofen for pain relief, though it hasn’t fully alleviated the discomfort. Anna also mentions mild nausea but no vomiting, fever, or chills. Her father had kidney stones in the past, but this is her first occurrence. The doctor’s assessment confirms the stone’s location without obstruction or infection. The treatment plan includes increased fluid intake, ibuprofen for pain, and a urine strainer to monitor stone passage. Lab tests (BMP, urinalysis, urine culture) are ordered to check for infection. Follow-up in one to two weeks is scheduled to reassess symptoms and consider further treatment like lithotripsy if needed. Anna has no further questions.",
+  "summ_sents": [
+    "The doctor and patient discuss Anna’s diagnosis of a kidney stone, which was confirmed by a CT scan showing a 0.5 cm stone in the proximal right ureter",
+    "Anna reports experiencing constant right-sided back pain for about a week, which has moved slightly downward, along with blood in her urine but no pain while urinating",
+    "She has taken ibuprofen for pain relief, though it hasn’t fully alleviated the discomfort",
+    "Anna also mentions mild nausea but no vomiting, fever, or chills",
+    "Her father had kidney stones in the past, but this is her first occurrence",
+    "The doctor’s assessment confirms the stone’s location without obstruction or infection",
+    "The treatment plan includes increased fluid intake, ibuprofen for pain, and a urine strainer to monitor stone passage",
+    "Lab tests (BMP, urinalysis, urine culture) are ordered to check for infection",
+    "Follow-up in one to two weeks is scheduled to reassess symptoms and consider further treatment like lithotripsy if needed",
+    "Anna has no further questions",
+    ""
+  ]
+}

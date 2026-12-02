@@ -1,0 +1,14 @@
+{
+  "summary": "#Person1# and #Person2# discussed their track and field experiences. Both had strengths in different events: #Person1# excelled in long jump, sprints (100m and 200m), and javelin. #Person2# was skilled in hurdles and discus. #Person1# admitted struggles with discus accuracy and hurdles, while #Person2# mentioned being good at high jump (though #Person1# clarified they were better at long jump). #Person1# achieved regional championships in the 100m and 200m sprints, though regional discus/javelin competitions were less successful. They both competed at the national level: #Person1# made finals in sprints but finished last. #Person2# had regional second/third placements but never won. #Person1# was proud of making finals despite not winning.",
+  "summ_sents": [
+    "#Person1# and #Person2# discussed their track and field experiences",
+    "Both had strengths in different events: #Person1# excelled in long jump, sprints (100m and 200m), and javelin",
+    "#Person2# was skilled in hurdles and discus",
+    "#Person1# admitted struggles with discus accuracy and hurdles, while #Person2# mentioned being good at high jump (though #Person1# clarified they were better at long jump)",
+    "#Person1# achieved regional championships in the 100m and 200m sprints, though regional discus/javelin competitions were less successful",
+    "They both competed at the national level: #Person1# made finals in sprints but finished last",
+    "#Person2# had regional second/third placements but never won",
+    "#Person1# was proud of making finals despite not winning",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "User requested a **cheap Italian restaurant** in the north. They chose **Da Vinci Pizzeria**. Booked a reservation for **7 people at 11:00 on Monday**. Reference number provided: **MTHF8EE1**. Asked about **local swimming pools**. Preferred **Kings Hedges Learner Pool**. Provided postcode: **CB42XH**. No further assistance needed.",
+  "summ_sents": [
+    "User requested a **cheap Italian restaurant** in the north",
+    "They chose **Da Vinci Pizzeria**",
+    "Booked a reservation for **7 people at 11:00 on Monday**",
+    "Reference number provided: **MTHF8EE1**",
+    "Asked about **local swimming pools**",
+    "Preferred **Kings Hedges Learner Pool**",
+    "Provided postcode: **CB42XH**",
+    "No further assistance needed",
+    ""
+  ]
+}

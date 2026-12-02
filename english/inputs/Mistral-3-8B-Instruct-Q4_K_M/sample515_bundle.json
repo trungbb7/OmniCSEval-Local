@@ -1,0 +1,18 @@
+{
+  "summary": "The doctor initiates the visit by noting Zachary’s left elbow pain, which began the previous day, extending from the elbow up to the neck and down the arm. Zachary is right-handed and denies any specific trauma or unusual activity, though he mowed the lawn. He reports a dull, aching heaviness in the arm and has taken Motrin with limited relief. The doctor also checks Zachary’s blood pressure, which is elevated at 150/90, compared to his usual 125/72. Zachary’s hypertension is managed with Norvasc, and his diet is reportedly improved. For diabetes, Zachary’s A1c was 7.2, and he is on metformin, though he does not regularly check his blood sugar. Zachary also reports intermittent chest pain, radiating to his neck, which started the previous day and coincides with the arm pain. The doctor hears a new heart murmur and suspects a possible mild heart attack due to the symptoms. The doctor plans to perform an EKG, administer aspirin and nitroglycerin, and potentially call 911 for further evaluation. Zachary mentions his brother, a heart doctor, who suggested it might not be heart-related, referencing a previous case involving digestive issues. The doctor emphasizes the urgency of the EKG and further testing. Zachary agrees to the plan and thanks the doctor.",
+  "summ_sents": [
+    "The doctor initiates the visit by noting Zachary’s left elbow pain, which began the previous day, extending from the elbow up to the neck and down the arm",
+    "Zachary is right-handed and denies any specific trauma or unusual activity, though he mowed the lawn",
+    "He reports a dull, aching heaviness in the arm and has taken Motrin with limited relief",
+    "The doctor also checks Zachary’s blood pressure, which is elevated at 150/90, compared to his usual 125/72",
+    "Zachary’s hypertension is managed with Norvasc, and his diet is reportedly improved",
+    "For diabetes, Zachary’s A1c was 7.2, and he is on metformin, though he does not regularly check his blood sugar",
+    "Zachary also reports intermittent chest pain, radiating to his neck, which started the previous day and coincides with the arm pain",
+    "The doctor hears a new heart murmur and suspects a possible mild heart attack due to the symptoms",
+    "The doctor plans to perform an EKG, administer aspirin and nitroglycerin, and potentially call 911 for further evaluation",
+    "Zachary mentions his brother, a heart doctor, who suggested it might not be heart-related, referencing a previous case involving digestive issues",
+    "The doctor emphasizes the urgency of the EKG and further testing",
+    "Zachary agrees to the plan and thanks the doctor",
+    ""
+  ]
+}

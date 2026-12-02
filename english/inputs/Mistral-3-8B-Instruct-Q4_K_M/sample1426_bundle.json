@@ -1,0 +1,21 @@
+{
+  "summary": "The doctor greets John and begins by discussing his medical history, which includes kidney stones, migraines, and reflux. John reports experiencing back pain that started on the right side and has shifted to the left over the past four days. Initially intermittent, the pain has become constant and severe over the last 48 hours. He has been taking Tylenol with little relief. John also mentions noticing blood in his urine and experiencing dizziness and lightheadedness during physical exertion. He has some abdominal pain as well. The doctor notes that John has been compliant with his migraine medication (Imitrex) and has been managing his reflux diet well, though he has been ordering take-out due to his current pain. On physical exam, John shows tenderness in the right costovertebral angle (CVA) and right lower quadrant of the abdomen. His blood pressure is slightly elevated, likely due to pain. Lab results show a slightly elevated creatinine, suggesting possible obstruction from a kidney stone. Abdominal X-rays indicate a possible kidney stone. The doctor’s assessment concludes that John is likely experiencing a recurrence of kidney stones. The plan includes ordering a CT scan without contrast of the abdomen and pelvis, prescribing Ultram 50 mg every six hours as needed for pain, and advising John to increase fluid intake and strain his urine. The doctor also confirms a refill for John’s protonix (40 mg daily) for reflux. The nurse will schedule the CT scan, and the doctor will follow up with John in a day or two. John is instructed to call if his symptoms worsen.",
+  "summ_sents": [
+    "The doctor greets John and begins by discussing his medical history, which includes kidney stones, migraines, and reflux. John reports experiencing back pain that started on the right side and has shifted to the left over the past four days",
+    "Initially intermittent, the pain has become constant and severe over the last 48 hours",
+    "He has been taking Tylenol with little relief",
+    "John also mentions noticing blood in his urine and experiencing dizziness and lightheadedness during physical exertion",
+    "He has some abdominal pain as well",
+    "The doctor notes that John has been compliant with his migraine medication (Imitrex) and has been managing his reflux diet well, though he has been ordering take-out due to his current pain",
+    "On physical exam, John shows tenderness in the right costovertebral angle (CVA) and right lower quadrant of the abdomen",
+    "His blood pressure is slightly elevated, likely due to pain",
+    "Lab results show a slightly elevated creatinine, suggesting possible obstruction from a kidney stone",
+    "Abdominal X-rays indicate a possible kidney stone",
+    "The doctor’s assessment concludes that John is likely experiencing a recurrence of kidney stones",
+    "The plan includes ordering a CT scan without contrast of the abdomen and pelvis, prescribing Ultram 50 mg every six hours as needed for pain, and advising John to increase fluid intake and strain his urine",
+    "The doctor also confirms a refill for John’s protonix (40 mg daily) for reflux",
+    "The nurse will schedule the CT scan, and the doctor will follow up with John in a day or two",
+    "John is instructed to call if his symptoms worsen",
+    ""
+  ]
+}

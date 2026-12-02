@@ -1,0 +1,16 @@
+{
+  "summary": "The meeting focused on the functional design of a remote control, primarily targeting a simplified **TV remote** due to management priorities for market readiness and cost efficiency. The core objectives included addressing user frustrations such as remote loss, usability complexity, and ergonomic discomfort. Key findings from usability studies highlighted that 75% of users find traditional remotes ugly and 80% would pay more for a more aesthetically pleasing design. Major user frustrations included difficulty finding the remote, learning curve complexity, and wrist strain from prolonged use. The team agreed on prioritizing simplicity: essential buttons (volume, mute, on/off, channel navigation, and a previous channel button). Proposed design elements included a wheel for incremental channel navigation, a backlit feature for visibility in dark rooms, and a focus on reducing unnecessary buttons. Speech recognition was dismissed due to development time constraints (~8 months), despite its appeal for younger users. The decision was made to exclude advanced features like LCD displays and teletext surfing, keeping the design minimal and cost-effective. Action items included emailing presentations to the project manager for review before the next meeting. Technical issues with file sharing were resolved by sending documents via email.",
+  "summ_sents": [
+    "The meeting focused on the functional design of a remote control, primarily targeting a simplified **TV remote** due to management priorities for market readiness and cost efficiency",
+    "The core objectives included addressing user frustrations such as remote loss, usability complexity, and ergonomic discomfort",
+    "Key findings from usability studies highlighted that 75% of users find traditional remotes ugly and 80% would pay more for a more aesthetically pleasing design",
+    "Major user frustrations included difficulty finding the remote, learning curve complexity, and wrist strain from prolonged use",
+    "The team agreed on prioritizing simplicity: essential buttons (volume, mute, on/off, channel navigation, and a previous channel button)",
+    "Proposed design elements included a wheel for incremental channel navigation, a backlit feature for visibility in dark rooms, and a focus on reducing unnecessary buttons",
+    "Speech recognition was dismissed due to development time constraints (~8 months), despite its appeal for younger users",
+    "The decision was made to exclude advanced features like LCD displays and teletext surfing, keeping the design minimal and cost-effective",
+    "Action items included emailing presentations to the project manager for review before the next meeting",
+    "Technical issues with file sharing were resolved by sending documents via email",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "Customer inquires about the next train from Euston to Milton Keynes. Agent confirms services have resumed after reopening. Customer asks if a replacement bus service still runs from Luton Main to Milton Keynes. Agent suggests checking with station staff. Customer arrives at Luton Main and finds no staff or bus service, so takes a taxi. Agent apologizes and directs customer to claim delay repayment via the train operator’s website. Customer confirms they will send a taxi receipt for reimbursement.",
+  "summ_sents": [
+    "Customer inquires about the next train from Euston to Milton Keynes",
+    "Agent confirms services have resumed after reopening",
+    "Customer asks if a replacement bus service still runs from Luton Main to Milton Keynes",
+    "Agent suggests checking with station staff",
+    "Customer arrives at Luton Main and finds no staff or bus service, so takes a taxi",
+    "Agent apologizes and directs customer to claim delay repayment via the train operator’s website",
+    "Customer confirms they will send a taxi receipt for reimbursement",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "Person2 expresses interest in applying to Person1’s company because it aligns with their strengths and growth opportunities. They’ve researched the company thoroughly in advance. While they’ve applied to other companies recently, they’re most satisfied with this one. Though they prefer a role matching their major, they’re willing to adapt and excel in any assigned task. They emphasize long-term commitment as long as the job fits their expectations. Salary is not their primary concern.",
+  "summ_sents": [
+    "Person2 expresses interest in applying to Person1’s company because it aligns with their strengths and growth opportunities",
+    "They’ve researched the company thoroughly in advance",
+    "While they’ve applied to other companies recently, they’re most satisfied with this one",
+    "Though they prefer a role matching their major, they’re willing to adapt and excel in any assigned task",
+    "They emphasize long-term commitment as long as the job fits their expectations",
+    "Salary is not their primary concern",
+    ""
+  ]
+}

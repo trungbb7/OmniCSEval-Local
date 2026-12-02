@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Neil reports a delayed flight from Newcastle (NCL) to London due to fog, causing him to miss his connecting flight to Chicago. The British Airways agent apologizes and explains that Heathrow staff will assist with rebooking upon arrival but cannot reroute via Amsterdam or Dublin. Neil expresses frustration over a 3+ hour queue to rebook and criticizes the lack of customer care support. The agent acknowledges the frustration but states that staff are working to rebook passengers quickly. Neil responds by suggesting that more staff should be deployed after a 4-hour wait.",
+  "summ_sents": [
+    "Customer Neil reports a delayed flight from Newcastle (NCL) to London due to fog, causing him to miss his connecting flight to Chicago",
+    "The British Airways agent apologizes and explains that Heathrow staff will assist with rebooking upon arrival but cannot reroute via Amsterdam or Dublin",
+    "Neil expresses frustration over a 3+ hour queue to rebook and criticizes the lack of customer care support",
+    "The agent acknowledges the frustration but states that staff are working to rebook passengers quickly",
+    "Neil responds by suggesting that more staff should be deployed after a 4-hour wait",
+    ""
+  ]
+}

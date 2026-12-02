@@ -1,0 +1,13 @@
+{
+  "summary": "Customer expresses dissatisfaction with Argos service. Agent @126239 initially requests complaint details via DM. Customer asks ArgosHelpers for a reply. Agent @126239 confirms they will handle the complaint on the platform and requests order number, name, address, and postcode details. Customer replies to DM. Agent @LJ inquires if the customer received their response. Customer directs the agent to DM them. Conversation concludes without further interaction",
+  "summ_sents": [
+    "Customer expresses dissatisfaction with Argos service",
+    "Agent @126239 initially requests complaint details via DM",
+    "Customer asks ArgosHelpers for a reply",
+    "Agent @126239 confirms they will handle the complaint on the platform and requests order number, name, address, and postcode details",
+    "Customer replies to DM",
+    "Agent @LJ inquires if the customer received their response",
+    "Customer directs the agent to DM them",
+    "Conversation concludes without further interaction"
+  ]
+}

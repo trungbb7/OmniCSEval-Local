@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about a Monday train from an unspecified location to Cambridge to visit local restaurants, specifying a preference to arrive by 12:15 PM. The assistant suggests a 7:17 AM departure from London King’s Cross for 5 people, costing £118 payable at the station, with reference number **SUKSS2J6**. User confirms booking. Assistant provides details about **Golden House**, a budget-friendly Chinese restaurant in Cambridge’s city centre at 12 Lensfield Road, including its phone number (018427513771) and low price range. User confirms no further details needed. Conversation ends with a farewell.",
+  "summ_sents": [
+    "User inquires about a Monday train from an unspecified location to Cambridge to visit local restaurants, specifying a preference to arrive by 12:15 PM",
+    "The assistant suggests a 7:17 AM departure from London King’s Cross for 5 people, costing £118 payable at the station, with reference number **SUKSS2J6**",
+    "User confirms booking",
+    "Assistant provides details about **Golden House**, a budget-friendly Chinese restaurant in Cambridge’s city centre at 12 Lensfield Road, including its phone number (018427513771) and low price range",
+    "User confirms no further details needed",
+    "Conversation ends with a farewell",
+    ""
+  ]
+}

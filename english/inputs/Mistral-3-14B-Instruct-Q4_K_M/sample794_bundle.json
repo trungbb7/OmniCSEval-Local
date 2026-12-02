@@ -1,0 +1,19 @@
+{
+  "summary": "Gregory visits the doctor due to a nonhealing foot ulcer that has persisted for about two months. The ulcer recently became red and started draining, causing concern. Gregory suspects he got it from walking barefoot on Dewey Beach. He mentions occasional throbbing pain but no severe discomfort. The doctor notes redness, drainage, and swelling around a 1x2-inch wound on the top of his right foot near the fifth metatarsophalangeal joint. No bone infection (osteomyelitis) or necrosis is observed. The doctor diagnoses a skin infection and plans to perform a debridement to remove dead tissue. Clindamycin (400 mg twice daily for seven days) is prescribed to treat the infection. An ankle-brachial index (ABI) test will be ordered to assess blood flow. A surgical shoe will be provided to reduce pressure on the ulcer. Gregory’s diabetes (A1c around 10) is identified as a major factor in the slow healing. The doctor advises following up in two weeks for reassessment and possible additional debridement. Gregory is instructed to call the office if symptoms worsen or to seek urgent care/ER if signs of severe infection (e.g., fever, blackening) develop.",
+  "summ_sents": [
+    "Gregory visits the doctor due to a nonhealing foot ulcer that has persisted for about two months",
+    "The ulcer recently became red and started draining, causing concern",
+    "Gregory suspects he got it from walking barefoot on Dewey Beach",
+    "He mentions occasional throbbing pain but no severe discomfort",
+    "The doctor notes redness, drainage, and swelling around a 1x2-inch wound on the top of his right foot near the fifth metatarsophalangeal joint",
+    "No bone infection (osteomyelitis) or necrosis is observed",
+    "The doctor diagnoses a skin infection and plans to perform a debridement to remove dead tissue",
+    "Clindamycin (400 mg twice daily for seven days) is prescribed to treat the infection",
+    "An ankle-brachial index (ABI) test will be ordered to assess blood flow",
+    "A surgical shoe will be provided to reduce pressure on the ulcer",
+    "Gregory’s diabetes (A1c around 10) is identified as a major factor in the slow healing",
+    "The doctor advises following up in two weeks for reassessment and possible additional debridement",
+    "Gregory is instructed to call the office if symptoms worsen or to seek urgent care/ER if signs of severe infection (e.g., fever, blackening) develop",
+    ""
+  ]
+}

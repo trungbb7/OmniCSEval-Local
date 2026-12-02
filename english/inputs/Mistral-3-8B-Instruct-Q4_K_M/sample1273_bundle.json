@@ -1,0 +1,21 @@
+{
+  "summary": "The meeting revolves around the development of a new remote control for televisions, focusing on key decisions and requirements. The project manager outlines several critical points. The team decides not to support teletext due to its obsolescence and replaces it with internet-based features. The target audience is narrowed down to individuals younger than forty, with a focus on a trendy and user-friendly design. The corporate image must be recognizable through color and slogans. The team discusses two types of remote controls: a multi-function remote with many possibilities but a lack of user-friendliness, and an ease-of-use remote with fewer functions but better user-friendliness. The industrial designer explains the basic design and components of the remote control, emphasizing the use of infrared technology. The marketing expert highlights that most remote control functions are rarely used, with volume and channel selection being the most critical. The team considers adding a 'find remote control' feature, exploring options like clapping, sound signals, and voice recognition. Voice recognition is seen as a potential solution for both channel selection and finding the remote control, despite concerns about cost and battery life. The team decides to focus on a simple design with essential functions like volume control, program selection, and dual-channel watching. The inclusion of ten-digit buttons is debated, with a preference for voice recognition due to its potential to enhance user experience and simplify the design. The industrial designer suggests using a cradle for recharging batteries to mitigate battery life concerns. The meeting concludes with a plan to revisit decisions in the next meeting, with each team member tasked with specific follow-up actions. The project manager assigns tasks: the user interface designer to prepare a user interface concept, the industrial designer to provide a components concept, and the marketing expert to continue market research. The team agrees to take a lunch break before continuing with individual work.",
+  "summ_sents": [
+    "The meeting revolves around the development of a new remote control for televisions, focusing on key decisions and requirements. The project manager outlines several critical points",
+    "The team decides not to support teletext due to its obsolescence and replaces it with internet-based features",
+    "The target audience is narrowed down to individuals younger than forty, with a focus on a trendy and user-friendly design",
+    "The corporate image must be recognizable through color and slogans",
+    "The team discusses two types of remote controls: a multi-function remote with many possibilities but a lack of user-friendliness, and an ease-of-use remote with fewer functions but better user-friendliness",
+    "The industrial designer explains the basic design and components of the remote control, emphasizing the use of infrared technology",
+    "The marketing expert highlights that most remote control functions are rarely used, with volume and channel selection being the most critical",
+    "The team considers adding a 'find remote control' feature, exploring options like clapping, sound signals, and voice recognition",
+    "Voice recognition is seen as a potential solution for both channel selection and finding the remote control, despite concerns about cost and battery life",
+    "The team decides to focus on a simple design with essential functions like volume control, program selection, and dual-channel watching",
+    "The inclusion of ten-digit buttons is debated, with a preference for voice recognition due to its potential to enhance user experience and simplify the design",
+    "The industrial designer suggests using a cradle for recharging batteries to mitigate battery life concerns",
+    "The meeting concludes with a plan to revisit decisions in the next meeting, with each team member tasked with specific follow-up actions",
+    "The project manager assigns tasks: the user interface designer to prepare a user interface concept, the industrial designer to provide a components concept, and the marketing expert to continue market research",
+    "The team agrees to take a lunch break before continuing with individual work",
+    ""
+  ]
+}

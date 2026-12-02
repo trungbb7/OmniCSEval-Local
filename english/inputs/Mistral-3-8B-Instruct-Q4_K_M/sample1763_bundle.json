@@ -1,0 +1,9 @@
+{
+  "summary": "A customer reports frequent WiFi crashes, occurring at least 20 times daily, accompanied by the router’s internet light turning red or blinking continuously. The customer also mentions seeing a world light and a WiFi light currently glowing white, but anticipates another crash within the next 20 minutes. The agent inquires whether the router lights change during connection loss. The conversation ends without a resolution or further troubleshooting steps.",
+  "summ_sents": [
+    "A customer reports frequent WiFi crashes, occurring at least 20 times daily, accompanied by the router’s internet light turning red or blinking continuously",
+    "The customer also mentions seeing a world light and a WiFi light currently glowing white, but anticipates another crash within the next 20 minutes",
+    "The agent inquires whether the router lights change during connection loss",
+    "The conversation ends without a resolution or further troubleshooting steps."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "#Person1# requests #Person2# to drive them to the station tomorrow morning. #Person2# agrees and confirms the departure time of 7:30 AM. #Person1# mentions needing to leave an hour early for the station. #Person2# notes they’ll use a smaller car due to limited luggage (one large and two small bags). #Person1# plans to travel to Beijing first, then fly to Shenzhen three days later. #Person2# clarifies they’ll only see #Person1# off at the entrance, not enter the waiting room. #Person1# agrees to call #Person2# at 7:00 AM the next day for confirmation. #Person2# asks when #Person1# will return from Shenzhen, confirming they’ll pick them up next Tuesday. #Person1# confirms their return is exactly a week later.",
+  "summ_sents": [
+    "#Person1# requests #Person2# to drive them to the station tomorrow morning",
+    "#Person2# agrees and confirms the departure time of 7:30 AM",
+    "#Person1# mentions needing to leave an hour early for the station",
+    "#Person2# notes they’ll use a smaller car due to limited luggage (one large and two small bags)",
+    "#Person1# plans to travel to Beijing first, then fly to Shenzhen three days later",
+    "#Person2# clarifies they’ll only see #Person1# off at the entrance, not enter the waiting room",
+    "#Person1# agrees to call #Person2# at 7:00 AM the next day for confirmation",
+    "#Person2# asks when #Person1# will return from Shenzhen, confirming they’ll pick them up next Tuesday",
+    "#Person1# confirms their return is exactly a week later",
+    ""
+  ]
+}

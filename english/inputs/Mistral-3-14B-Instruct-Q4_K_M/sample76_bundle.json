@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about train options to Cambridge on Friday, specifying a departure from Leicester after 12:15. Assistant confirms a train from Leicester at 13:09 arriving in Cambridge at 14:54, with Train ID **TR4625**. User requests a modern European restaurant recommendation, and the assistant suggests **The River Bar Steakhouse and Grill** in the city center. Assistant provides the restaurant’s phone number (**01223307030**) and postcode (**CB5 8AQ**). User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User inquires about train options to Cambridge on Friday, specifying a departure from Leicester after 12:15",
+    "Assistant confirms a train from Leicester at 13:09 arriving in Cambridge at 14:54, with Train ID **TR4625**",
+    "User requests a modern European restaurant recommendation, and the assistant suggests **The River Bar Steakhouse and Grill** in the city center",
+    "Assistant provides the restaurant’s phone number (**01223307030**) and postcode (**CB5 8AQ**)",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

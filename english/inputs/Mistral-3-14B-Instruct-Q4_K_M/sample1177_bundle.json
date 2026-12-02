@@ -1,0 +1,21 @@
+{
+  "summary": "A patient consults Doctor Jacob via Babylon regarding sudden onset of breathing difficulties. The patient, born on 14th November 1996 and residing at 28 Great Road SW19 1EZ, reports shortness of breath, wheezing, and coughing that began 2–3 days prior while running. Symptoms persist even with brisk walking and are not relieved by their blue Salbutamol inhaler. The patient uses Salbutamol as needed and a brown Clenil inhaler (likely a preventer) twice daily. They also mention taking Cetraben and Hydrocortisone for eczema-like symptoms, though no personal history of eczema is confirmed. No sputum production is reported. The patient has not been hospitalized for asthma in years and last had an asthma review two years ago. Their asthma was previously well-controlled. The patient occasionally uses a peak flow meter, with a normal reading of around 380. They have hay fever but no known medication allergies. Doctor Jacob advises increasing the Clenil inhaler to four puffs twice daily and using Salbutamol every 2–4 hours as needed. If symptoms worsen, the patient is instructed to seek emergency care at A&E. A face-to-face GP appointment is scheduled for further assessment, including chest examination and peak flow testing. Antibiotics or steroids may be prescribed if needed. The patient confirms understanding and thanks the doctor.",
+  "summ_sents": [
+    "A patient consults Doctor Jacob via Babylon regarding sudden onset of breathing difficulties",
+    "The patient, born on 14th November 1996 and residing at 28 Great Road SW19 1EZ, reports shortness of breath, wheezing, and coughing that began 2–3 days prior while running",
+    "Symptoms persist even with brisk walking and are not relieved by their blue Salbutamol inhaler",
+    "The patient uses Salbutamol as needed and a brown Clenil inhaler (likely a preventer) twice daily",
+    "They also mention taking Cetraben and Hydrocortisone for eczema-like symptoms, though no personal history of eczema is confirmed",
+    "No sputum production is reported",
+    "The patient has not been hospitalized for asthma in years and last had an asthma review two years ago",
+    "Their asthma was previously well-controlled",
+    "The patient occasionally uses a peak flow meter, with a normal reading of around 380",
+    "They have hay fever but no known medication allergies",
+    "Doctor Jacob advises increasing the Clenil inhaler to four puffs twice daily and using Salbutamol every 2–4 hours as needed",
+    "If symptoms worsen, the patient is instructed to seek emergency care at A&E",
+    "A face-to-face GP appointment is scheduled for further assessment, including chest examination and peak flow testing",
+    "Antibiotics or steroids may be prescribed if needed",
+    "The patient confirms understanding and thanks the doctor",
+    ""
+  ]
+}

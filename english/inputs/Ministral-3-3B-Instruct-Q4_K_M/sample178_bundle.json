@@ -1,0 +1,20 @@
+{
+  "summary": "A 62-year-old male patient, Andrew, with a past medical history of a kidney transplant (due to polycystic kidneys), hypothyroidism, and arthritis, presents with acute joint pain in both knees after moving heavy boxes over the weekend. The pain is equally severe in both knees, attributed to repetitive strain and weight, with no specific injury reported. Andrew reports mild Tylenol relief and some discomfort interfering with sleep but no systemic symptoms (fever, chills, nausea, etc.). His kidney transplant is stable with regular immunosuppressive medication, and hypothyroidism is well-controlled on synthroid. Physical exam reveals a two-out-of-six systolic ejection murmur (stable), right knee edema, erythema, pain on palpation, and decreased range of motion. X-ray shows no acute fracture. Lab results indicate normal white blood cell count and good kidney function. Doctor’s assessment: acute arthritis flare-up. Prescribed ultram 50mg every 6 hours PRN. Ordered autoimmune panel and thyroid labs. Advised to rest and monitor symptoms. If symptoms persist, further imaging and physical therapy referral planned. Continued synthroid for hypothyroidism. No questions from Andrew.",
+  "summ_sents": [
+    "A 62-year-old male patient, Andrew, with a past medical history of a kidney transplant (due to polycystic kidneys), hypothyroidism, and arthritis, presents with acute joint pain in both knees after moving heavy boxes over the weekend",
+    "The pain is equally severe in both knees, attributed to repetitive strain and weight, with no specific injury reported",
+    "Andrew reports mild Tylenol relief and some discomfort interfering with sleep but no systemic symptoms (fever, chills, nausea, etc.)",
+    "His kidney transplant is stable with regular immunosuppressive medication, and hypothyroidism is well-controlled on synthroid",
+    "Physical exam reveals a two-out-of-six systolic ejection murmur (stable), right knee edema, erythema, pain on palpation, and decreased range of motion",
+    "X-ray shows no acute fracture",
+    "Lab results indicate normal white blood cell count and good kidney function",
+    "Doctor’s assessment: acute arthritis flare-up",
+    "Prescribed ultram 50mg every 6 hours PRN",
+    "Ordered autoimmune panel and thyroid labs",
+    "Advised to rest and monitor symptoms",
+    "If symptoms persist, further imaging and physical therapy referral planned",
+    "Continued synthroid for hypothyroidism",
+    "No questions from Andrew",
+    ""
+  ]
+}

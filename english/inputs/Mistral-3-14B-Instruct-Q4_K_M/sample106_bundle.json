@@ -1,0 +1,13 @@
+{
+  "summary": "User asks for help finding a moderately priced modern European restaurant. Assistant suggests Galleria, which the user approves. Assistant books a table for 1 person at 18:30 on Thursday at Galleria, with a 15-minute reservation and reference number **3G88NRTV**. User requests train booking from Leicester to Cambridge by 12:30 on Thursday. Assistant identifies the closest train (TR2058), arriving at 11:54, and books it. Booking confirmation includes reference number **R7U78R0G** and a fee of **37.79 GBP** payable at the station. User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User asks for help finding a moderately priced modern European restaurant",
+    "Assistant suggests Galleria, which the user approves",
+    "Assistant books a table for 1 person at 18:30 on Thursday at Galleria, with a 15-minute reservation and reference number **3G88NRTV**",
+    "User requests train booking from Leicester to Cambridge by 12:30 on Thursday",
+    "Assistant identifies the closest train (TR2058), arriving at 11:54, and books it",
+    "Booking confirmation includes reference number **R7U78R0G** and a fee of **37.79 GBP** payable at the station",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

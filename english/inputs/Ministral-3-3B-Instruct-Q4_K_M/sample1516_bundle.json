@@ -1,0 +1,13 @@
+{
+  "summary": "A patient, who is forty-one years old and works at ABC, reports slipping on spilled oil two days prior. The fall primarily affected his left shoulder, causing pain in the back. The right shoulder initially hurt severely but has since resolved. No pain or weakness is reported in the front of the shoulder. Symptoms have improved slightly over the last two days, with better range of motion. The patient was able to engage in swimming activities without significant issues. He has taken Advil for pain relief.",
+  "summ_sents": [
+    "A patient, who is forty-one years old and works at ABC, reports slipping on spilled oil two days prior",
+    "The fall primarily affected his left shoulder, causing pain in the back",
+    "The right shoulder initially hurt severely but has since resolved",
+    "No pain or weakness is reported in the front of the shoulder",
+    "Symptoms have improved slightly over the last two days, with better range of motion",
+    "The patient was able to engage in swimming activities without significant issues",
+    "He has taken Advil for pain relief",
+    ""
+  ]
+}

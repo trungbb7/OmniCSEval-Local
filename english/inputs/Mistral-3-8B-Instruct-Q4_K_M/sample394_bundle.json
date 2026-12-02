@@ -1,0 +1,13 @@
+{
+  "summary": "The conversation involves a group of graduate students and a professor discussing various technical and organizational aspects of their research project, primarily centered around natural language processing, dialogue systems, and cognitive semantics. They tackle issues like channel assignments, system configurations, and the integration of different software components. Key topics include the development of a formalism for linguistic constructions, the use of Bayesian networks for discourse understanding, and the handling of pragmatic inferences. They discuss the 'where is X?' construction, debating whether its meaning is semantic or pragmatic, and how to incorporate discourse history into their system. The group also plans a meeting schedule, settling on Mondays at 2 PM for their regular discussions. They touch on the implementation of their ideas, the role of Hans Boas as a liaison to linguists, and the need for a paper addressing broader linguistic communities. The conversation ends with light-hearted remarks about a dance game (Dance Dance Revolution) and plans for weekend activities.",
+  "summ_sents": [
+    "The conversation involves a group of graduate students and a professor discussing various technical and organizational aspects of their research project, primarily centered around natural language processing, dialogue systems, and cognitive semantics",
+    "They tackle issues like channel assignments, system configurations, and the integration of different software components",
+    "Key topics include the development of a formalism for linguistic constructions, the use of Bayesian networks for discourse understanding, and the handling of pragmatic inferences",
+    "They discuss the 'where is X?' construction, debating whether its meaning is semantic or pragmatic, and how to incorporate discourse history into their system",
+    "The group also plans a meeting schedule, settling on Mondays at 2 PM for their regular discussions",
+    "They touch on the implementation of their ideas, the role of Hans Boas as a liaison to linguists, and the need for a paper addressing broader linguistic communities",
+    "The conversation ends with light-hearted remarks about a dance game (Dance Dance Revolution) and plans for weekend activities",
+    ""
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "summary": "A 44-year-old female (MRN: 113322) presents six weeks post-right medial unicompartmental knee arthroplasty (unicompartmental knee replacement). She reports minimal pain, no major issues, and persistent mild numbness over the knee area. The numbness is expected to resolve gradually as nerve healing progresses. The physical exam reveals a healed surgical scar, mild swelling, and tenderness at the incision site. Range of motion is noted as 0° to 120°. Radiographs show stable implants with no signs of loosening or early complications. The patient’s gait is antalgic with a slight limp and decreased velocity, but no assistive device is required. The doctor confirms the surgery went well, emphasizing continued physical therapy (PT) for strength, range of motion, and endurance. She advises against heavy lifting (>5–10 lbs) and prolonged standing/sitting. The patient is temporarily unable to return to her UPS job (requiring steps) but can sit with breaks. A six-week excuse note will be provided for work. She is cleared for driving once she feels safe and reflexes return (~six weeks). The doctor schedules a follow-up in six weeks to reassess progress and discuss return to work. The patient agrees to continue PT and expresses satisfaction with her recovery.",
+  "summ_sents": [
+    "A 44-year-old female (MRN: 113322) presents six weeks post-right medial unicompartmental knee arthroplasty (unicompartmental knee replacement)",
+    "She reports minimal pain, no major issues, and persistent mild numbness over the knee area",
+    "The numbness is expected to resolve gradually as nerve healing progresses",
+    "The physical exam reveals a healed surgical scar, mild swelling, and tenderness at the incision site",
+    "Range of motion is noted as 0° to 120°",
+    "Radiographs show stable implants with no signs of loosening or early complications",
+    "The patient’s gait is antalgic with a slight limp and decreased velocity, but no assistive device is required",
+    "The doctor confirms the surgery went well, emphasizing continued physical therapy (PT) for strength, range of motion, and endurance",
+    "She advises against heavy lifting (>5–10 lbs) and prolonged standing/sitting",
+    "The patient is temporarily unable to return to her UPS job (requiring steps) but can sit with breaks",
+    "A six-week excuse note will be provided for work",
+    "She is cleared for driving once she feels safe and reflexes return (~six weeks)",
+    "The doctor schedules a follow-up in six weeks to reassess progress and discuss return to work",
+    "The patient agrees to continue PT and expresses satisfaction with her recovery",
+    ""
+  ]
+}

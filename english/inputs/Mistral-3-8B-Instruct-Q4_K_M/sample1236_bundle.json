@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor initiates an allergy evaluation for a 34-year-old patient with a history of an allergic reaction treated at A B C Medical Center, which required hospitalization and follow-up recommendations from ER and kidney doctors. The patient confirms the event, noting an unknown cause of swelling around the eye on May 3, 2008, during a transfer to X Y Z Medical Center. The doctor reveals the allergic reaction was likely due to Keflex, administered during dialysis for a dialysis shunt infection. The patient acknowledges Keflex but is unsure why it was given. The doctor inquires about allergies, and the patient reports grass, pollen, and environmental/inhalant allergies, with no history of life-threatening reactions or swelling from food or touch. The patient is on Atenolol for high blood pressure and received corticosteroid and antihistamine therapy during the hospital stay without further complications.",
+  "summ_sents": [
+    "The doctor initiates an allergy evaluation for a 34-year-old patient with a history of an allergic reaction treated at A B C Medical Center, which required hospitalization and follow-up recommendations from ER and kidney doctors",
+    "The patient confirms the event, noting an unknown cause of swelling around the eye on May 3, 2008, during a transfer to X Y Z Medical Center",
+    "The doctor reveals the allergic reaction was likely due to Keflex, administered during dialysis for a dialysis shunt infection",
+    "The patient acknowledges Keflex but is unsure why it was given",
+    "The doctor inquires about allergies, and the patient reports grass, pollen, and environmental/inhalant allergies, with no history of life-threatening reactions or swelling from food or touch",
+    "The patient is on Atenolol for high blood pressure and received corticosteroid and antihistamine therapy during the hospital stay without further complications",
+    ""
+  ]
+}

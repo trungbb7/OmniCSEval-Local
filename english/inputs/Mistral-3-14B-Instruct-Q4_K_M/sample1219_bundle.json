@@ -1,0 +1,14 @@
+{
+  "summary": "Alexis visits the doctor complaining of numbness and tingling in their right hand, which has been persistent for about six months but worsening over the last month. The symptoms include pain while typing and using a mouse, with numbness and tingling affecting the thumb, index, and middle fingers. Pain is relieved by resting and taking ibuprofen, but the numbness persists. The doctor examines Alexis’s hand and finds pain during wrist flexion and extension, reduced grip strength, and a positive Tinel’s sign. Based on these findings, the doctor diagnoses carpal tunnel syndrome. The treatment plan includes wearing a wrist splint at night, increasing ibuprofen to 600 mg four times a day, and undergoing an EMG/nerve conduction study. If conservative treatments fail, surgery to release the nerve compression may be considered. Alexis prefers starting with therapy and agrees to the plan.",
+  "summ_sents": [
+    "Alexis visits the doctor complaining of numbness and tingling in their right hand, which has been persistent for about six months but worsening over the last month",
+    "The symptoms include pain while typing and using a mouse, with numbness and tingling affecting the thumb, index, and middle fingers",
+    "Pain is relieved by resting and taking ibuprofen, but the numbness persists",
+    "The doctor examines Alexis’s hand and finds pain during wrist flexion and extension, reduced grip strength, and a positive Tinel’s sign",
+    "Based on these findings, the doctor diagnoses carpal tunnel syndrome",
+    "The treatment plan includes wearing a wrist splint at night, increasing ibuprofen to 600 mg four times a day, and undergoing an EMG/nerve conduction study",
+    "If conservative treatments fail, surgery to release the nerve compression may be considered",
+    "Alexis prefers starting with therapy and agrees to the plan",
+    ""
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "summary": "Doctor greets Natalie and confirms her well-being. Natalie responds positively and introduces herself to Dax, the medical assistant. Doctor summarizes Natalie’s background: a 39-year-old female with high blood pressure, diabetes, and a history of ACL repair. Natalie mentions recent routine blood work revealed elevated blood sugar levels despite no symptoms. Doctor inquires about symptoms like chest pain, shortness of breath, nausea, or urinary issues, to which Natalie responds negatively. Doctor notes Natalie is currently on 1000 mg of metformin for diabetes. Natalie reports no issues with urination or diet, stating she has been monitoring her diet, weight, and exercising regularly. Doctor checks Natalie’s hemoglobin A1c, which is elevated at 8.1, indicating poor diabetes control. Doctor decides to add Jardiance (10 mg/day) to Natalie’s medication regimen and orders additional labs (CBC, CMP, lipid panel). Natalie’s blood pressure is stable, and she is monitoring it at home. Doctor confirms Natalie’s knee (post-ACL repair) is doing well with her exercise regimen. Doctor performs a physical exam, noting a systolic ejection murmur but no other concerning findings. Doctor finalizes the plan: adding Jardiance, continuing lisinopril for blood pressure, and maintaining current knee care. Natalie has no further questions. Doctor finalizes the medical note.",
+  "summ_sents": [
+    "Doctor greets Natalie and confirms her well-being",
+    "Natalie responds positively and introduces herself to Dax, the medical assistant",
+    "Doctor summarizes Natalie’s background: a 39-year-old female with high blood pressure, diabetes, and a history of ACL repair",
+    "Natalie mentions recent routine blood work revealed elevated blood sugar levels despite no symptoms",
+    "Doctor inquires about symptoms like chest pain, shortness of breath, nausea, or urinary issues, to which Natalie responds negatively",
+    "Doctor notes Natalie is currently on 1000 mg of metformin for diabetes",
+    "Natalie reports no issues with urination or diet, stating she has been monitoring her diet, weight, and exercising regularly",
+    "Doctor checks Natalie’s hemoglobin A1c, which is elevated at 8.1, indicating poor diabetes control",
+    "Doctor decides to add Jardiance (10 mg/day) to Natalie’s medication regimen and orders additional labs (CBC, CMP, lipid panel)",
+    "Natalie’s blood pressure is stable, and she is monitoring it at home",
+    "Doctor confirms Natalie’s knee (post-ACL repair) is doing well with her exercise regimen",
+    "Doctor performs a physical exam, noting a systolic ejection murmur but no other concerning findings",
+    "Doctor finalizes the plan: adding Jardiance, continuing lisinopril for blood pressure, and maintaining current knee care",
+    "Natalie has no further questions",
+    "Doctor finalizes the medical note",
+    ""
+  ]
+}

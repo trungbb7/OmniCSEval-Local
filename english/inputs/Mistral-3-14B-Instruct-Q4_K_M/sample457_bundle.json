@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor examines 33-year-old Janet for joint pain, primarily in both knees, which she attributes to increased stair workouts. Janet mentions no other joint pain but reveals a past rotator cuff repair in her right shoulder two years ago with no recent issues. She denies fever, chills, pins and needles, swelling, nausea, vomiting, chest pain, or shortness of breath. Janet has diabetes with controlled blood sugars and high blood pressure managed with Norvasc (5 mg daily). During the physical exam, the doctor notes Janet’s blood pressure is elevated but otherwise finds her neck, thyroid, heart, lungs, and abdomen normal. Janet’s left knee shows mild redness (erythema), swelling (edema), and effusion, with reduced flexion and extension but normal lower extremity strength. X-ray of the left knee appears normal, suggesting possible strain. Lab results show no elevated white blood cell count, ruling out infection. Her A1c is slightly elevated but not severe, so her current diabetes regimen (metformin 500 mg twice daily) will continue. Doctor orders meloxicam 15 mg daily for knee pain, physical therapy referral, and autoimmune profile tests. Janet is advised to monitor her blood pressure at home and report results in a few weeks. A lipid profile is also ordered. Janet has no further questions and the nurse will assist her afterward.",
+  "summ_sents": [
+    "Doctor examines 33-year-old Janet for joint pain, primarily in both knees, which she attributes to increased stair workouts",
+    "Janet mentions no other joint pain but reveals a past rotator cuff repair in her right shoulder two years ago with no recent issues",
+    "She denies fever, chills, pins and needles, swelling, nausea, vomiting, chest pain, or shortness of breath",
+    "Janet has diabetes with controlled blood sugars and high blood pressure managed with Norvasc (5 mg daily)",
+    "During the physical exam, the doctor notes Janet’s blood pressure is elevated but otherwise finds her neck, thyroid, heart, lungs, and abdomen normal",
+    "Janet’s left knee shows mild redness (erythema), swelling (edema), and effusion, with reduced flexion and extension but normal lower extremity strength",
+    "X-ray of the left knee appears normal, suggesting possible strain",
+    "Lab results show no elevated white blood cell count, ruling out infection",
+    "Her A1c is slightly elevated but not severe, so her current diabetes regimen (metformin 500 mg twice daily) will continue",
+    "Doctor orders meloxicam 15 mg daily for knee pain, physical therapy referral, and autoimmune profile tests",
+    "Janet is advised to monitor her blood pressure at home and report results in a few weeks",
+    "A lipid profile is also ordered",
+    "Janet has no further questions and the nurse will assist her afterward",
+    ""
+  ]
+}

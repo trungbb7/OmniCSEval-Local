@@ -1,0 +1,15 @@
+{
+  "summary": "Kyle visits a specialist due to abnormal lab results from his primary care physician (PCP), specifically a low immunoglobulin A (IgA) level. The doctor explains that IgA is an antibody that helps fight infections and that Kyle’s level is slightly below normal. Kyle mentions frequent colds that linger but denies frequent abdominal infections or a family history of immune deficiencies. Kyle also has recently been diagnosed with type 2 diabetes and is on metformin. The doctor performs a physical exam, finding no concerning abnormalities. The doctor confirms the IgA deficiency is common and often asymptomatic, but Kyle should watch for persistent or severe infections. Additional blood work will be ordered to check other antibodies. Kyle is advised to inform medical staff about his IgA deficiency if he requires blood products in the future. The doctor reassures Kyle that he does not need to be overly concerned at this time.",
+  "summ_sents": [
+    "Kyle visits a specialist due to abnormal lab results from his primary care physician (PCP), specifically a low immunoglobulin A (IgA) level",
+    "The doctor explains that IgA is an antibody that helps fight infections and that Kyle’s level is slightly below normal",
+    "Kyle mentions frequent colds that linger but denies frequent abdominal infections or a family history of immune deficiencies",
+    "Kyle also has recently been diagnosed with type 2 diabetes and is on metformin",
+    "The doctor performs a physical exam, finding no concerning abnormalities",
+    "The doctor confirms the IgA deficiency is common and often asymptomatic, but Kyle should watch for persistent or severe infections",
+    "Additional blood work will be ordered to check other antibodies",
+    "Kyle is advised to inform medical staff about his IgA deficiency if he requires blood products in the future",
+    "The doctor reassures Kyle that he does not need to be overly concerned at this time",
+    ""
+  ]
+}

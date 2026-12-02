@@ -1,0 +1,16 @@
+{
+  "summary": "A team of four members—Marketing, User Interface Designer, Industrial Designer, and Project Manager (Martin)—attends a kick-off meeting to design a new remote control. The meeting starts with technical issues as Marketing struggles to wake up and use their laptop, while the Industrial Designer loses their screen. The Project Manager introduces the agenda, including acquaintance activities, tool training, project plan discussion, and closing. The team gets acquainted with smart-board tools, practicing by drawing their favorite animals and describing their characteristics. Marketing draws a penguin, User Interface Designer draws a bird, and Industrial Designer draws a cat. The Project Manager then discusses project finance, setting a selling price of €25 and a profit aim of €15 million, with a production cost cap of €12.50 per remote control. The team brainstorms about the remote control’s features, focusing on user-friendliness, grouping buttons logically, and including functions for TV, VCR, and DVD players. They emphasize simplicity and broad market appeal, avoiding unnecessary complexity. The Project Manager assigns tasks: the Industrial Designer handles the working design, the User Interface Designer focuses on technical functions and usability, and the Marketing Expert addresses user requirements. The meeting concludes ahead of schedule, with the next meeting set in thirty minutes.",
+  "summ_sents": [
+    "A team of four members—Marketing, User Interface Designer, Industrial Designer, and Project Manager (Martin)—attends a kick-off meeting to design a new remote control",
+    "The meeting starts with technical issues as Marketing struggles to wake up and use their laptop, while the Industrial Designer loses their screen",
+    "The Project Manager introduces the agenda, including acquaintance activities, tool training, project plan discussion, and closing",
+    "The team gets acquainted with smart-board tools, practicing by drawing their favorite animals and describing their characteristics",
+    "Marketing draws a penguin, User Interface Designer draws a bird, and Industrial Designer draws a cat",
+    "The Project Manager then discusses project finance, setting a selling price of €25 and a profit aim of €15 million, with a production cost cap of €12.50 per remote control",
+    "The team brainstorms about the remote control’s features, focusing on user-friendliness, grouping buttons logically, and including functions for TV, VCR, and DVD players",
+    "They emphasize simplicity and broad market appeal, avoiding unnecessary complexity",
+    "The Project Manager assigns tasks: the Industrial Designer handles the working design, the User Interface Designer focuses on technical functions and usability, and the Marketing Expert addresses user requirements",
+    "The meeting concludes ahead of schedule, with the next meeting set in thirty minutes",
+    ""
+  ]
+}

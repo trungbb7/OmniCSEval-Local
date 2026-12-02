@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor greets Mister X Y Z and inquires about his well-being, to which the patient responds that he wouldn’t be there if he were doing well. Doctor asks for his age, and the patient states he is 41 years old. Doctor asks about his current job, and the patient mentions he works for Chevron. Doctor confirms his residence in Angola, which the patient affirms. Patient explains he injured his leg playing basketball on Month DD, YYYY, feeling a pop in the back of his leg. Doctor asks if he consulted another doctor, and the patient confirms a diagnosis of a ruptured Achilles tendon. Patient describes his treatment so far—using crutches and keeping weight off the leg. Doctor inquires about prior pain, and the patient denies any. Doctor asks about medication, and the patient mentions taking only an aspirin daily due to travel. Finally, the patient rates his pain as minimal today, with slight swelling.",
+  "summ_sents": [
+    "Doctor greets Mister X Y Z and inquires about his well-being, to which the patient responds that he wouldn’t be there if he were doing well",
+    "Doctor asks for his age, and the patient states he is 41 years old",
+    "Doctor asks about his current job, and the patient mentions he works for Chevron",
+    "Doctor confirms his residence in Angola, which the patient affirms",
+    "Patient explains he injured his leg playing basketball on Month DD, YYYY, feeling a pop in the back of his leg",
+    "Doctor asks if he consulted another doctor, and the patient confirms a diagnosis of a ruptured Achilles tendon",
+    "Patient describes his treatment so far—using crutches and keeping weight off the leg",
+    "Doctor inquires about prior pain, and the patient denies any",
+    "Doctor asks about medication, and the patient mentions taking only an aspirin daily due to travel",
+    "Finally, the patient rates his pain as minimal today, with slight swelling",
+    ""
+  ]
+}

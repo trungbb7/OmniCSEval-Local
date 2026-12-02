@@ -1,0 +1,16 @@
+{
+  "summary": "The patient, referred to as Betty, visits the doctor complaining of persistent left shoulder pain that has lasted for a few weeks. Betty mentions she is active and has been renovating her basement, but denies any specific trauma to the shoulder. The pain is constant, worsens with movement or pressure, and prevents her from sleeping on her left side. She has been taking extra-strength Tylenol, which reduces her pain from a 7 to a 2-3. The doctor performs a physical exam and reviews vitals, noting limited range of motion, tenderness at the greater tuberosity of the humerus, and no signs of fractures or neurovascular issues on X-ray. The doctor diagnoses rotator cuff tendinopathy and orders an MRI for further evaluation. A referral to physical therapy for six to eight weeks is made, with Tylenol to be taken as needed. The doctor assures Betty that the pain is likely to improve with physical therapy and a conservative approach. Betty expresses concern about her active lifestyle but remains open to the treatment plan. The doctor schedules a follow-up appointment in two weeks.",
+  "summ_sents": [
+    "The patient, referred to as Betty, visits the doctor complaining of persistent left shoulder pain that has lasted for a few weeks",
+    "Betty mentions she is active and has been renovating her basement, but denies any specific trauma to the shoulder",
+    "The pain is constant, worsens with movement or pressure, and prevents her from sleeping on her left side",
+    "She has been taking extra-strength Tylenol, which reduces her pain from a 7 to a 2-3",
+    "The doctor performs a physical exam and reviews vitals, noting limited range of motion, tenderness at the greater tuberosity of the humerus, and no signs of fractures or neurovascular issues on X-ray",
+    "The doctor diagnoses rotator cuff tendinopathy and orders an MRI for further evaluation",
+    "A referral to physical therapy for six to eight weeks is made, with Tylenol to be taken as needed",
+    "The doctor assures Betty that the pain is likely to improve with physical therapy and a conservative approach",
+    "Betty expresses concern about her active lifestyle but remains open to the treatment plan",
+    "The doctor schedules a follow-up appointment in two weeks",
+    ""
+  ]
+}

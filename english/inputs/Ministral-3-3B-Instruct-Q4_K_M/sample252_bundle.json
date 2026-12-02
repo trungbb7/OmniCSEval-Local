@@ -1,0 +1,17 @@
+{
+  "summary": "The patient reports a history of a genetic condition involving an imperforated anus and penis curvature. They underwent surgery shortly after birth. Their medical history includes several surgeries related to their condition:. In 1970, they were hospitalized for a UTI, marking the onset of symptoms. In 1988, tissue removal from the anus for a blockage and an operation on the penis shaft were performed. In January 1991, a cystoscopy was done to remove another blockage. In 2001, a colonoscopy was normal, followed by a prostate biopsy showing severe inflammation without a specified cause. The patient had repeated surgeries at ages 27–28 and a third correction at age 70. Additional unrelated surgeries included a left rotator cuff repair with acromioplasty and distal clavicle resection in 2001. And a left inguinal hernia repair with MESH in 2003. The patient experienced a complication during surgery: a blood clot that traveled to the lungs.",
+  "summ_sents": [
+    "The patient reports a history of a genetic condition involving an imperforated anus and penis curvature",
+    "They underwent surgery shortly after birth",
+    "Their medical history includes several surgeries related to their condition:",
+    "In 1970, they were hospitalized for a UTI, marking the onset of symptoms",
+    "In 1988, tissue removal from the anus for a blockage and an operation on the penis shaft were performed",
+    "In January 1991, a cystoscopy was done to remove another blockage",
+    "In 2001, a colonoscopy was normal, followed by a prostate biopsy showing severe inflammation without a specified cause",
+    "The patient had repeated surgeries at ages 27–28 and a third correction at age 70",
+    "Additional unrelated surgeries included a left rotator cuff repair with acromioplasty and distal clavicle resection in 2001",
+    "And a left inguinal hernia repair with MESH in 2003",
+    "The patient experienced a complication during surgery: a blood clot that traveled to the lungs",
+    ""
+  ]
+}

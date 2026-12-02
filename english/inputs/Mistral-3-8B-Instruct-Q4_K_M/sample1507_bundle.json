@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Dax introduces himself to Bruce, a 60-year-old male with a history of depression, type 2 diabetes, and hypertension, discussing his follow-up visit. Bruce mentions feeling stressed due to recent family gatherings and the upcoming holiday season, though he had a pleasant Thanksgiving. He shares his efforts to manage depression through outdoor walks during summer but struggles with the cold weather and seeks alternative strategies. Bruce reports managing his diabetes and blood pressure reasonably well, though his diet was less controlled during the holidays. He confirms taking his prescribed medications (metformin and lisinopril) and using a blood pressure cuff at home. During the physical exam, Dax notes a minor heart murmur and mild swelling in Bruce’s legs, attributing the latter to recent dietary changes. The EKG results are unremarkable. Dax identifies Bruce’s hemoglobin A1c as elevated at 8% and plans to increase metformin dosage to 1000 mg twice daily. He refers Bruce to psychiatry for talk therapy for depression, orders another hemoglobin A1c test, a lipid panel, and an echocardiogram for further evaluation of the heart murmur. Bruce has no questions and the nurse will follow up for discharge.",
+  "summ_sents": [
+    "Doctor Dax introduces himself to Bruce, a 60-year-old male with a history of depression, type 2 diabetes, and hypertension, discussing his follow-up visit",
+    "Bruce mentions feeling stressed due to recent family gatherings and the upcoming holiday season, though he had a pleasant Thanksgiving",
+    "He shares his efforts to manage depression through outdoor walks during summer but struggles with the cold weather and seeks alternative strategies",
+    "Bruce reports managing his diabetes and blood pressure reasonably well, though his diet was less controlled during the holidays",
+    "He confirms taking his prescribed medications (metformin and lisinopril) and using a blood pressure cuff at home",
+    "During the physical exam, Dax notes a minor heart murmur and mild swelling in Bruce’s legs, attributing the latter to recent dietary changes",
+    "The EKG results are unremarkable",
+    "Dax identifies Bruce’s hemoglobin A1c as elevated at 8% and plans to increase metformin dosage to 1000 mg twice daily",
+    "He refers Bruce to psychiatry for talk therapy for depression, orders another hemoglobin A1c test, a lipid panel, and an echocardiogram for further evaluation of the heart murmur",
+    "Bruce has no questions and the nurse will follow up for discharge",
+    ""
+  ]
+}

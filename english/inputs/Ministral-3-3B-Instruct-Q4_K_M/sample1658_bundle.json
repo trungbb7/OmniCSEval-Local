@@ -1,0 +1,19 @@
+{
+  "summary": "Patient Joshua reports experiencing recurrent kidney stone pain for the past two weeks, beginning in the right flank and radiating to the groin. The pain fluctuates, worsening with dehydration or physical activity. It occasionally radiates to the testicle but resolves afterward. Joshua has used ibuprofen to manage pain, rating it mostly between 1–4/10. He has a history of kidney stones, including prior self-passage (within a week) and surgeries. Family history also includes kidney stones. Physical exam reveals mild tenderness in the right costovertebral angle (CVA). CT scan confirms a 0.5 cm stone in the proximal right ureter with no signs of obstruction or kidney swelling. Doctor prescribes tramadol for stronger pain relief and advises continued ibuprofen. Orders include a BMP, urinalysis, and urine culture to rule out infection. Follow-up in 1–2 weeks if symptoms persist or the stone remains. Patient agrees to use a urinary strainer and plans to continue hydration. Doctor mentions lithotripsy as a future option if needed.",
+  "summ_sents": [
+    "Patient Joshua reports experiencing recurrent kidney stone pain for the past two weeks, beginning in the right flank and radiating to the groin",
+    "The pain fluctuates, worsening with dehydration or physical activity",
+    "It occasionally radiates to the testicle but resolves afterward",
+    "Joshua has used ibuprofen to manage pain, rating it mostly between 1–4/10",
+    "He has a history of kidney stones, including prior self-passage (within a week) and surgeries",
+    "Family history also includes kidney stones",
+    "Physical exam reveals mild tenderness in the right costovertebral angle (CVA)",
+    "CT scan confirms a 0.5 cm stone in the proximal right ureter with no signs of obstruction or kidney swelling",
+    "Doctor prescribes tramadol for stronger pain relief and advises continued ibuprofen",
+    "Orders include a BMP, urinalysis, and urine culture to rule out infection",
+    "Follow-up in 1–2 weeks if symptoms persist or the stone remains",
+    "Patient agrees to use a urinary strainer and plans to continue hydration",
+    "Doctor mentions lithotripsy as a future option if needed",
+    ""
+  ]
+}

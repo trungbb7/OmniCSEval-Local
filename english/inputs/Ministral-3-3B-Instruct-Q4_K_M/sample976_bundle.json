@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# greets the doctor and shares recent concerns about fatigue, frequent dozing during meetings, office hours, and meals. #Person2# inquires about the duration of these symptoms. #Person1# mentions it has been happening for about two months, including a recent embarrassing incident where he dozed off during a crucial meeting, leading to his dismissal. #Person1# reports his appetite remains good and he has gained two pounds. #Person2# instructs #Person1# to unbutton his shirt and orders laboratory examinations (blood test and during test). #Person1# agrees to return the following week at 4 PM to review the results.",
+  "summ_sents": [
+    "#Person1# greets the doctor and shares recent concerns about fatigue, frequent dozing during meetings, office hours, and meals",
+    "#Person2# inquires about the duration of these symptoms",
+    "#Person1# mentions it has been happening for about two months, including a recent embarrassing incident where he dozed off during a crucial meeting, leading to his dismissal",
+    "#Person1# reports his appetite remains good and he has gained two pounds",
+    "#Person2# instructs #Person1# to unbutton his shirt and orders laboratory examinations (blood test and during test)",
+    "#Person1# agrees to return the following week at 4 PM to review the results",
+    ""
+  ]
+}

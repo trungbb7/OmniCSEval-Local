@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about Kirkwood House, a guesthouse in the north, and assistant confirms it as a 4-star, moderately-priced hotel with free parking and internet. User requests the hotel’s address and phone number, which are provided as 172 Chesterton Road and 01223306283. User asks for the postal code, which is given as CB41DA. User declines booking but then requests train information from Cambridge to London Liverpool Street by 18:00 on Monday. Assistant suggests train TR3602 departing at 15:59 and arriving at 17:27. User confirms booking for 8 people, and assistant provides a reference number (JGX91DYB) and total fee of 132.8 GBP payable at the station. User ends the conversation, and assistant offers further assistance if needed.",
+  "summ_sents": [
+    "User inquires about Kirkwood House, a guesthouse in the north, and assistant confirms it as a 4-star, moderately-priced hotel with free parking and internet",
+    "User requests the hotel’s address and phone number, which are provided as 172 Chesterton Road and 01223306283",
+    "User asks for the postal code, which is given as CB41DA",
+    "User declines booking but then requests train information from Cambridge to London Liverpool Street by 18:00 on Monday",
+    "Assistant suggests train TR3602 departing at 15:59 and arriving at 17:27",
+    "User confirms booking for 8 people, and assistant provides a reference number (JGX91DYB) and total fee of 132.8 GBP payable at the station",
+    "User ends the conversation, and assistant offers further assistance if needed",
+    ""
+  ]
+}

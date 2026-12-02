@@ -1,0 +1,21 @@
+{
+  "summary": "The meeting between the **Project Manager**, **Marketing Expert (Ruud)**, **User Interface Designer (Roo)**, and **Industrial Designer (Sebastian)** focused on developing a **universal, trendy, and user-friendly remote control** for a **B2C market**, targeting a selling price of **25 Euros** with a projected profit of **50 million Euros** (internationally).. The product should be **interoperable**, controlling multiple devices (TVs, D_V_D players, radios, cell phones, etc.) via **infrared and Bluetooth**.. Key design and functional goals included:. 1. **Technical and Functional Design Stages**: Functional design (user requirements), technical functional design (remote’s control capabilities), and working design (technical execution).. 2. **User-Friendly Features**:.   - **Ease of Use**: Universal remote for broad compatibility, no need for manufacturer-specific remotes..   - **Interactivity**: Avoid pointing at devices; consider **touch-sensitive controls** (e.g., joystick-like movement) or **glow-in-the-dark buttons** for visibility in low light..   - **Durability**: Ensure **non-fading button markings** and **reliable button feedback** without visual dependency..   - **Power Efficiency**: Prefer **rechargeable batteries** or **low-power modes** (e.g., lighting only active buttons).. 3. **Industrial Designer’s Inputs**:.   - Emphasized **technical feasibility** and **cost constraints** (≤12.50 Euros production cost)..   - Proposed **display functionality** on the remote for visibility of functions, though cost-effective solutions (e.g., simple black/white buttons) were preferred..   - Advocated for **Bluetooth** alongside infrared for broader device compatibility, despite power consumption concerns.. 4. **Marketing Expert’s Inputs**: Confirmed the need for **infrared compatibility** due to widespread device adoption, aligning with the **user interface designer’s** earlier point about pointing limitations.. The meeting concluded with a **30-minute break** and individual tasks assigned for further discussion in the next session..",
+  "summ_sents": [
+    "The meeting between the **Project Manager**, **Marketing Expert (Ruud)**, **User Interface Designer (Roo)**, and **Industrial Designer (Sebastian)** focused on developing a **universal, trendy, and user-friendly remote control** for a **B2C market**, targeting a selling price of **25 Euros** with a projected profit of **50 million Euros** (internationally).",
+    "The product should be **interoperable**, controlling multiple devices (TVs, D_V_D players, radios, cell phones, etc.) via **infrared and Bluetooth**.",
+    "Key design and functional goals included:",
+    "1. **Technical and Functional Design Stages**: Functional design (user requirements), technical functional design (remote’s control capabilities), and working design (technical execution).",
+    "2. **User-Friendly Features**:",
+    "- **Ease of Use**: Universal remote for broad compatibility, no need for manufacturer-specific remotes.",
+    "- **Interactivity**: Avoid pointing at devices; consider **touch-sensitive controls** (e.g., joystick-like movement) or **glow-in-the-dark buttons** for visibility in low light.",
+    "- **Durability**: Ensure **non-fading button markings** and **reliable button feedback** without visual dependency.",
+    "- **Power Efficiency**: Prefer **rechargeable batteries** or **low-power modes** (e.g., lighting only active buttons).",
+    "3. **Industrial Designer’s Inputs**:",
+    "- Emphasized **technical feasibility** and **cost constraints** (≤12.50 Euros production cost).",
+    "- Proposed **display functionality** on the remote for visibility of functions, though cost-effective solutions (e.g., simple black/white buttons) were preferred.",
+    "- Advocated for **Bluetooth** alongside infrared for broader device compatibility, despite power consumption concerns.",
+    "4. **Marketing Expert’s Inputs**: Confirmed the need for **infrared compatibility** due to widespread device adoption, aligning with the **user interface designer’s** earlier point about pointing limitations.",
+    "The meeting concluded with a **30-minute break** and individual tasks assigned for further discussion in the next session.",
+    ""
+  ]
+}

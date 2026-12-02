@@ -1,0 +1,9 @@
+{
+  "summary": "The doctor inquires about the patient’s family size, learning they have four healthy children. The patient mentions their father died at age 69 from a cerebrovascular accident (CVA) and their mother died at age 79 due to a sudden cardiac arrest. The patient reveals they were the youngest of twelve siblings, having lost six siblings—four to diabetes, one brother at age 72 from an undetermined cause, and one sister whose cause of death was never determined.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s family size, learning they have four healthy children",
+    "The patient mentions their father died at age 69 from a cerebrovascular accident (CVA) and their mother died at age 79 due to a sudden cardiac arrest",
+    "The patient reveals they were the youngest of twelve siblings, having lost six siblings—four to diabetes, one brother at age 72 from an undetermined cause, and one sister whose cause of death was never determined",
+    ""
+  ]
+}

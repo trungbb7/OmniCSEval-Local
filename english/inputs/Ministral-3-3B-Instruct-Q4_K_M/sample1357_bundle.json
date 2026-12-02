@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# expresses uncertainty about accepting a new job posted yesterday. They mention potential benefits like career advancement and improved benefits. However, they also acknowledge concerns such as perceived boredom and a slight pay decrease. #Person2# agrees that career changes have pros and cons. They suggest the trade-off of a modest pay reduction for better benefits might be worthwhile. Ultimately, #Person2# encourages #Person1# to apply for the position.",
+  "summ_sents": [
+    "#Person1# expresses uncertainty about accepting a new job posted yesterday",
+    "They mention potential benefits like career advancement and improved benefits",
+    "However, they also acknowledge concerns such as perceived boredom and a slight pay decrease",
+    "#Person2# agrees that career changes have pros and cons",
+    "They suggest the trade-off of a modest pay reduction for better benefits might be worthwhile",
+    "Ultimately, #Person2# encourages #Person1# to apply for the position",
+    ""
+  ]
+}

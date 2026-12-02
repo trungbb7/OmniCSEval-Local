@@ -1,0 +1,23 @@
+{
+  "summary": "A team meeting is held to discuss and decide on key concepts for a new remote control design. The Project Manager outlines the meeting structure, focusing on components, materials, user interface, and marketing trends. The Industrial Designer presents options using a whiteboard, starting with a brief overview of remote control internals. Key components discussed include the circuit board, chip, transistor, LED device, and printed circuit board configurations. Battery options are explored: simple batteries, dynamos (wind-up), kinetic energy, and solar cells. The team agrees to exclude hand dynamos due to impracticality but keeps kinetic energy as an option. Case shapes are discussed: flat, single-sided curved, and double-sided curved, with a preference for curved designs. Material options include plastic, rubber, wood, and titanium, with wood and titanium being ruled out due to practicality and design constraints. User Interface Designer presents findings on user interface preferences, emphasizing simplicity, voice recognition, and LCD displays. The team decides on an LCD display with a spinning wheel for navigation, excluding traditional push-buttons except for essential functions like channel numbers. Marketing trends highlight the importance of innovative, visually appealing designs, with inspiration drawn from organic shapes like fruits and vegetables. The team decides on a rubber case with a curved design, flat on one side, and incorporates company colors for buttons. Advanced integrated circuits are chosen to support LCDs and voice recognition. The final concept includes a simple battery, advanced chip, rubber case with a curved design, push-buttons on the outside, and an LCD with a spinning wheel and voice recognition on the inside. The team assigns tasks: Industrial Designer to work on look and feel design, User Interface Designer to focus on UI design, and Marketing Expert to handle product evaluation. They will also collaborate on a prototype using modeling clay. The meeting concludes with a reminder to upload presentations to the project documents folder.",
+  "summ_sents": [
+    "A team meeting is held to discuss and decide on key concepts for a new remote control design",
+    "The Project Manager outlines the meeting structure, focusing on components, materials, user interface, and marketing trends",
+    "The Industrial Designer presents options using a whiteboard, starting with a brief overview of remote control internals",
+    "Key components discussed include the circuit board, chip, transistor, LED device, and printed circuit board configurations",
+    "Battery options are explored: simple batteries, dynamos (wind-up), kinetic energy, and solar cells",
+    "The team agrees to exclude hand dynamos due to impracticality but keeps kinetic energy as an option",
+    "Case shapes are discussed: flat, single-sided curved, and double-sided curved, with a preference for curved designs",
+    "Material options include plastic, rubber, wood, and titanium, with wood and titanium being ruled out due to practicality and design constraints",
+    "User Interface Designer presents findings on user interface preferences, emphasizing simplicity, voice recognition, and LCD displays",
+    "The team decides on an LCD display with a spinning wheel for navigation, excluding traditional push-buttons except for essential functions like channel numbers",
+    "Marketing trends highlight the importance of innovative, visually appealing designs, with inspiration drawn from organic shapes like fruits and vegetables",
+    "The team decides on a rubber case with a curved design, flat on one side, and incorporates company colors for buttons",
+    "Advanced integrated circuits are chosen to support LCDs and voice recognition",
+    "The final concept includes a simple battery, advanced chip, rubber case with a curved design, push-buttons on the outside, and an LCD with a spinning wheel and voice recognition on the inside",
+    "The team assigns tasks: Industrial Designer to work on look and feel design, User Interface Designer to focus on UI design, and Marketing Expert to handle product evaluation",
+    "They will also collaborate on a prototype using modeling clay",
+    "The meeting concludes with a reminder to upload presentations to the project documents folder",
+    ""
+  ]
+}

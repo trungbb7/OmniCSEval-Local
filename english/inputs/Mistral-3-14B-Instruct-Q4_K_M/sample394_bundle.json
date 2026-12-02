@@ -1,0 +1,20 @@
+{
+  "summary": "A group of graduate students and a professor discuss technical and organizational details of a project involving natural language processing, dialogue systems, and cognitive semantics. They start by troubleshooting a channel/microphone numbering issue, confirming that Grad D’s solution is correct. Grad E reports progress on integrating different Bayesian network tools and mentions a potential collaboration with an external researcher, Irina Gurevich, for ontology-based discourse history analysis. The group discusses the 'where is X?' construction, debating whether it should be treated as a single construction with pragmatic implications or two separate constructions for location and path. They explore methods for handling discourse history, including using ontologies and thesauruses to dynamically update probabilities in Bayesian networks. Professor C emphasizes the need to formalize the constructions and understand the role of construal in the system. Grad A and Grad B discuss the use of indefinite pronouns in WH-questions, drawing parallels to Skolemization in logic. They decide to meet on Monday at 2 PM to review an intermediate version of the formalism and merge it with Grad E’s construal ideas. Grad E will finalize his thesis proposal by the end of next week. The group also discusses scheduling regular meetings, settling on Monday at 2 PM for the next week. They touch on the implementation of the system, including the use of semantic constraints for parsing and the potential for over-generation. Grad B mentions a suggestion from Johno about not using constraints for selection, which could simplify the parsing strategy. The conversation concludes with plans to implement and test the system, with Grad B, Grad A, and Professor C agreeing to meet separately to discuss implementation details. Grad B mentions his hobby of Dance Dance Revolution, which is humorously noted by the group.",
+  "summ_sents": [
+    "A group of graduate students and a professor discuss technical and organizational details of a project involving natural language processing, dialogue systems, and cognitive semantics",
+    "They start by troubleshooting a channel/microphone numbering issue, confirming that Grad D’s solution is correct",
+    "Grad E reports progress on integrating different Bayesian network tools and mentions a potential collaboration with an external researcher, Irina Gurevich, for ontology-based discourse history analysis",
+    "The group discusses the 'where is X?' construction, debating whether it should be treated as a single construction with pragmatic implications or two separate constructions for location and path",
+    "They explore methods for handling discourse history, including using ontologies and thesauruses to dynamically update probabilities in Bayesian networks",
+    "Professor C emphasizes the need to formalize the constructions and understand the role of construal in the system",
+    "Grad A and Grad B discuss the use of indefinite pronouns in WH-questions, drawing parallels to Skolemization in logic",
+    "They decide to meet on Monday at 2 PM to review an intermediate version of the formalism and merge it with Grad E’s construal ideas",
+    "Grad E will finalize his thesis proposal by the end of next week",
+    "The group also discusses scheduling regular meetings, settling on Monday at 2 PM for the next week",
+    "They touch on the implementation of the system, including the use of semantic constraints for parsing and the potential for over-generation",
+    "Grad B mentions a suggestion from Johno about not using constraints for selection, which could simplify the parsing strategy",
+    "The conversation concludes with plans to implement and test the system, with Grad B, Grad A, and Professor C agreeing to meet separately to discuss implementation details",
+    "Grad B mentions his hobby of Dance Dance Revolution, which is humorously noted by the group",
+    ""
+  ]
+}

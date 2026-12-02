@@ -1,0 +1,12 @@
+{
+  "summary": "A 13-year-old patient and his family seek a second opinion regarding a left knee issue initially diagnosed with OCD (Osteochondral Defect) from an MRI at Sierra Pacific Orthopedic Group. The doctor confirms the diagnosis and recommends surgery due to gross instability of the fragment. The family inquires about the risks of infection, which the doctor states is less than 1% and managed with antibiotics. Other potential risks include bleeding, changes in sensation/motion, failure to relieve pain or restore cartilage, need for further procedures, and possible early arthritis. The patient’s family agrees with the recommendation and confirms they want to proceed with surgery. The procedure will be performed under general anesthesia, ensuring the patient will be asleep and pain-free throughout.",
+  "summ_sents": [
+    "A 13-year-old patient and his family seek a second opinion regarding a left knee issue initially diagnosed with OCD (Osteochondral Defect) from an MRI at Sierra Pacific Orthopedic Group",
+    "The doctor confirms the diagnosis and recommends surgery due to gross instability of the fragment",
+    "The family inquires about the risks of infection, which the doctor states is less than 1% and managed with antibiotics",
+    "Other potential risks include bleeding, changes in sensation/motion, failure to relieve pain or restore cartilage, need for further procedures, and possible early arthritis",
+    "The patient’s family agrees with the recommendation and confirms they want to proceed with surgery",
+    "The procedure will be performed under general anesthesia, ensuring the patient will be asleep and pain-free throughout",
+    ""
+  ]
+}

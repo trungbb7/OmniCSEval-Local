@@ -1,0 +1,22 @@
+{
+  "summary": "The team holds a meeting to discuss the functional design of a new remote control project named **Mando**. The Project Manager starts by reviewing the minutes of the previous meeting, where the decision on whether to create a universal or specific remote control was pending. They decide to name the project **Mando**, inspired by its Spanish meaning ('control') and its cool, Latino-sounding appeal in English. The team agrees to focus on a TV-specific remote control. The Marketing Expert presents a report highlighting key user requirements. Users find current remotes ugly and are willing to pay more for a fancier design. Concerns about **RSI (Repetitive Strain Injury)** and losing remotes are noted. Younger users are more interested in new technologies. The remote should be neither too small nor too big, and should fit hand shapes, potentially offering designs for both left and right-handed users. The UI Expert discusses the benefits of a **scroll wheel** for channel navigation and an **LCD screen** for displaying program information instead of channel numbers. The Industrial Designer proposes a design with a **power button, switch, and LED indicator**, along with options for **speech recognition** and **scroll wheel interfaces**. The team debates the feasibility of **speech recognition** and **LCD screens** within the **25 Euro price point**. The Project Manager decides against speech recognition due to reliability concerns. The LCD screen option remains open for discussion. The team is tasked with further research on components, user interface, and trends. The next meeting will focus on deciding the direction for the LCD screen feature.",
+  "summ_sents": [
+    "The team holds a meeting to discuss the functional design of a new remote control project named **Mando**",
+    "The Project Manager starts by reviewing the minutes of the previous meeting, where the decision on whether to create a universal or specific remote control was pending",
+    "They decide to name the project **Mando**, inspired by its Spanish meaning ('control') and its cool, Latino-sounding appeal in English",
+    "The team agrees to focus on a TV-specific remote control",
+    "The Marketing Expert presents a report highlighting key user requirements",
+    "Users find current remotes ugly and are willing to pay more for a fancier design",
+    "Concerns about **RSI (Repetitive Strain Injury)** and losing remotes are noted",
+    "Younger users are more interested in new technologies",
+    "The remote should be neither too small nor too big, and should fit hand shapes, potentially offering designs for both left and right-handed users",
+    "The UI Expert discusses the benefits of a **scroll wheel** for channel navigation and an **LCD screen** for displaying program information instead of channel numbers",
+    "The Industrial Designer proposes a design with a **power button, switch, and LED indicator**, along with options for **speech recognition** and **scroll wheel interfaces**",
+    "The team debates the feasibility of **speech recognition** and **LCD screens** within the **25 Euro price point**",
+    "The Project Manager decides against speech recognition due to reliability concerns",
+    "The LCD screen option remains open for discussion",
+    "The team is tasked with further research on components, user interface, and trends",
+    "The next meeting will focus on deciding the direction for the LCD screen feature",
+    ""
+  ]
+}

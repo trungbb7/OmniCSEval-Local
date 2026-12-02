@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor discusses the patient’s 58-year-old age and confirms her self-identified race as white. The patient reports persistent knee pain for years, specifically in the right knee, which has undergone two arthroscopic surgeries. The doctor inquires about the patient’s adherence to conservative treatments (anti-inflammatories, rest, and activity modifications), to which the patient admits no improvement. The doctor reviews imaging results, diagnosing the patient with severe collapsing valgus degenerative osteoarthritis, highlighting significant wear in the lateral (outside) compartment of the knee and some arthritis in the medial (inside) compartment. The patient confirms understanding of the lateral compartment’s location. The doctor notes the knee’s ability to flex and extend fully but detects laxity (instability) on both sides.",
+  "summ_sents": [
+    "The doctor discusses the patient’s 58-year-old age and confirms her self-identified race as white",
+    "The patient reports persistent knee pain for years, specifically in the right knee, which has undergone two arthroscopic surgeries",
+    "The doctor inquires about the patient’s adherence to conservative treatments (anti-inflammatories, rest, and activity modifications), to which the patient admits no improvement",
+    "The doctor reviews imaging results, diagnosing the patient with severe collapsing valgus degenerative osteoarthritis, highlighting significant wear in the lateral (outside) compartment of the knee and some arthritis in the medial (inside) compartment",
+    "The patient confirms understanding of the lateral compartment’s location",
+    "The doctor notes the knee’s ability to flex and extend fully but detects laxity (instability) on both sides",
+    ""
+  ]
+}

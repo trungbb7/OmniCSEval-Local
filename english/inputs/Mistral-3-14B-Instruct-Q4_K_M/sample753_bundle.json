@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor reviews James’s medical history and current symptoms with him. James, a 57-year-old male with congestive heart failure and type 2 diabetes, presents with acute back pain after a golf-related injury (popping sensation and strain during backswing). He reports taking Tylenol and ibuprofen, applying ice/heat with limited relief, and experiencing lingering pain with some right leg weakness (dropped foot sensation) that slightly improved but remains. Doctor notes no history of recent falls or trauma, but James had lower back surgery 10 years ago. Vital signs are normal. Physical exam reveals lumbar pain at L5, decreased range of motion, and a positive straight leg raise, with mild right leg weakness (4/5 strength). X-ray shows no abnormalities in lumbar spine alignment. Doctor diagnoses an acute lumbar strain and prescribes meloxicam 15 mg daily, recommends physical therapy, and orders an MRI if symptoms persist. For diabetes, hemoglobin A1c is elevated at 8, so metformin is increased to 1,000 mg twice daily, with a follow-up A1c test in a few months. Heart failure management remains stable, with a lisinopril refill ordered. Nurse will assist with check-out, and a follow-up visit is scheduled in 2 weeks. James has no further questions.",
+  "summ_sents": [
+    "Doctor reviews James’s medical history and current symptoms with him",
+    "James, a 57-year-old male with congestive heart failure and type 2 diabetes, presents with acute back pain after a golf-related injury (popping sensation and strain during backswing)",
+    "He reports taking Tylenol and ibuprofen, applying ice/heat with limited relief, and experiencing lingering pain with some right leg weakness (dropped foot sensation) that slightly improved but remains",
+    "Doctor notes no history of recent falls or trauma, but James had lower back surgery 10 years ago",
+    "Vital signs are normal",
+    "Physical exam reveals lumbar pain at L5, decreased range of motion, and a positive straight leg raise, with mild right leg weakness (4/5 strength)",
+    "X-ray shows no abnormalities in lumbar spine alignment",
+    "Doctor diagnoses an acute lumbar strain and prescribes meloxicam 15 mg daily, recommends physical therapy, and orders an MRI if symptoms persist",
+    "For diabetes, hemoglobin A1c is elevated at 8, so metformin is increased to 1,000 mg twice daily, with a follow-up A1c test in a few months",
+    "Heart failure management remains stable, with a lisinopril refill ordered",
+    "Nurse will assist with check-out, and a follow-up visit is scheduled in 2 weeks",
+    "James has no further questions",
+    ""
+  ]
+}

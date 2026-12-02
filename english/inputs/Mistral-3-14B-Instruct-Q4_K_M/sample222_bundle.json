@@ -1,0 +1,12 @@
+{
+  "summary": "User plans a trip to Cambridge and requests train booking from Leicester. Assistant finds a suitable train (TR4625) leaving Leicester at 13:09 and arriving in Cambridge at 14:54 on Friday, costing 75.59 GBP for 2 people. User books the train and asks for a hotel in the east with free parking. Assistant suggests and books the **Holiday Inn Express Cambridge** for 3 nights (Friday onward) for 2 people. Booking confirmed with reference MTML5ASG. User confirms no further requests and ends the conversation.",
+  "summ_sents": [
+    "User plans a trip to Cambridge and requests train booking from Leicester",
+    "Assistant finds a suitable train (TR4625) leaving Leicester at 13:09 and arriving in Cambridge at 14:54 on Friday, costing 75.59 GBP for 2 people",
+    "User books the train and asks for a hotel in the east with free parking",
+    "Assistant suggests and books the **Holiday Inn Express Cambridge** for 3 nights (Friday onward) for 2 people",
+    "Booking confirmed with reference MTML5ASG",
+    "User confirms no further requests and ends the conversation",
+    ""
+  ]
+}

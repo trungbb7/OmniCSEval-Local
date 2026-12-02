@@ -1,0 +1,11 @@
+{
+  "summary": "A customer expressed frustration with SprintCare’s customer service, highlighting that despite having multiple employees, only two were actively assisting customers. The customer initially sought help via chat but later mentioned being at a physical store with eight employees seemingly idle. SprintCare agents responded by directing the customer to submit store details via DM and reassuring them that their concerns would be addressed. A resolution supervisor and supervisor NP followed up, encouraging the customer to elaborate via DM and confirming they would investigate. The conversation concluded with a reminder to submit feedback online if the issue was resolved at the store.",
+  "summ_sents": [
+    "A customer expressed frustration with SprintCare’s customer service, highlighting that despite having multiple employees, only two were actively assisting customers",
+    "The customer initially sought help via chat but later mentioned being at a physical store with eight employees seemingly idle",
+    "SprintCare agents responded by directing the customer to submit store details via DM and reassuring them that their concerns would be addressed",
+    "A resolution supervisor and supervisor NP followed up, encouraging the customer to elaborate via DM and confirming they would investigate",
+    "The conversation concluded with a reminder to submit feedback online if the issue was resolved at the store",
+    ""
+  ]
+}

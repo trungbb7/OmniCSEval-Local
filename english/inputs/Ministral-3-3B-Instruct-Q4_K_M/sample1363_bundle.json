@@ -1,0 +1,13 @@
+{
+  "summary": "A patient aged 49, identifying as white, was referred for medical evaluation due to persistent leg issues. The patient reported severe back-of-the-left-thigh pain sustained during an unspecified event (referred to as 'A B C D'). Additionally, they experienced knee pain from a boat accident, leading to a helicopter rescue and emergency surgery at X Y Z Hospital. Upon examination, the doctor noted full-thickness skin grafting and external fixation for a large defect in the left posterior thigh. The graft site showed hypergranulation tissues around the healing area in the gluteal fold. The patient reported no symptoms of infection, such as fever. The doctor confirmed no active infection but advised further observation of the graft site.",
+  "summ_sents": [
+    "A patient aged 49, identifying as white, was referred for medical evaluation due to persistent leg issues",
+    "The patient reported severe back-of-the-left-thigh pain sustained during an unspecified event (referred to as 'A B C D')",
+    "Additionally, they experienced knee pain from a boat accident, leading to a helicopter rescue and emergency surgery at X Y Z Hospital",
+    "Upon examination, the doctor noted full-thickness skin grafting and external fixation for a large defect in the left posterior thigh",
+    "The graft site showed hypergranulation tissues around the healing area in the gluteal fold",
+    "The patient reported no symptoms of infection, such as fever",
+    "The doctor confirmed no active infection but advised further observation of the graft site",
+    ""
+  ]
+}

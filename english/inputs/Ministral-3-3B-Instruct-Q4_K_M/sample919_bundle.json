@@ -1,0 +1,12 @@
+{
+  "summary": "Kim requests the list of upcoming exams from Paul. Paul provides the schedule as follows: Monday at 10 AM for society, Tuesday at 11 AM for government. On Wednesday, Paul offers two options: 10 AM for history or 3 PM for audio. Kim expresses gratitude and suggests studying together. Paul proposes meeting after work, which ends at 3 PM, and Kim confirms she is free after that. They agree to meet at Karma at 4 PM.",
+  "summ_sents": [
+    "Kim requests the list of upcoming exams from Paul",
+    "Paul provides the schedule as follows: Monday at 10 AM for society, Tuesday at 11 AM for government",
+    "On Wednesday, Paul offers two options: 10 AM for history or 3 PM for audio",
+    "Kim expresses gratitude and suggests studying together",
+    "Paul proposes meeting after work, which ends at 3 PM, and Kim confirms she is free after that",
+    "They agree to meet at Karma at 4 PM",
+    ""
+  ]
+}

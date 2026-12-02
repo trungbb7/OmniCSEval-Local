@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor praises Miss K for her improved blood pressure, noting significant progress despite her previously uncontrolled **refractory hypertension**. The doctor mentions her last visit’s discussion about scheduling an appointment with an internal medicine doctor at her senior center, but Miss K admits she forgot about it. The doctor emphasizes the importance of rescheduling this appointment. Miss K agrees to set up the appointment immediately. The doctor notes her GFR is below sixty percent, indicating improvement. Overall, Miss K feels better, and the doctor reassures her of her progress while stressing the need for the follow-up visit.",
+  "summ_sents": [
+    "The doctor praises Miss K for her improved blood pressure, noting significant progress despite her previously uncontrolled **refractory hypertension**",
+    "The doctor mentions her last visit’s discussion about scheduling an appointment with an internal medicine doctor at her senior center, but Miss K admits she forgot about it",
+    "The doctor emphasizes the importance of rescheduling this appointment",
+    "Miss K agrees to set up the appointment immediately",
+    "The doctor notes her GFR is below sixty percent, indicating improvement",
+    "Overall, Miss K feels better, and the doctor reassures her of her progress while stressing the need for the follow-up visit",
+    ""
+  ]
+}

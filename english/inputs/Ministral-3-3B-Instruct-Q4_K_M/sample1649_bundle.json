@@ -1,0 +1,12 @@
+{
+  "summary": "A 43-year-old female patient, Mrs. Martinez, reports pain in her distal radius (near the wrist) after playing tennis and accidentally hitting the top of the tennis net pole. The pain was accompanied by mild swelling but no numbness. She has past medical history including allergies (using Flonase) and a past trauma from a stabbing incident (later clarified as a fall while using a rake). During examination, the doctor notes tenderness over the distal radius, particularly with wrist flexion and thumb stress. No fractures are observed on the X-ray. The doctor diagnoses a strain/contusion and prescribes conservative treatment: ice for pain/swelling, Motrin (800 mg three times daily with food), and advises follow-up if symptoms persist beyond one week.",
+  "summ_sents": [
+    "A 43-year-old female patient, Mrs. Martinez, reports pain in her distal radius (near the wrist) after playing tennis and accidentally hitting the top of the tennis net pole",
+    "The pain was accompanied by mild swelling but no numbness",
+    "She has past medical history including allergies (using Flonase) and a past trauma from a stabbing incident (later clarified as a fall while using a rake)",
+    "During examination, the doctor notes tenderness over the distal radius, particularly with wrist flexion and thumb stress",
+    "No fractures are observed on the X-ray",
+    "The doctor diagnoses a strain/contusion and prescribes conservative treatment: ice for pain/swelling, Motrin (800 mg three times daily with food), and advises follow-up if symptoms persist beyond one week",
+    ""
+  ]
+}

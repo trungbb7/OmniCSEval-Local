@@ -1,0 +1,12 @@
+{
+  "summary": "A customer named Elle asks why she can’t choose individual episodes to watch on Hulu instead of automatically watching the next episode in a series, mentioning she likes rewatching episodes. The support agent (@hulu_support) confirms that re-watching episodes is possible on Roku devices and instructs her to press * and select details for an episode listing. Elle clarifies she’s not using a standard Roku but a Roku TV. The agent then explains that on a Roku TV, clicking a show should display a Details section with an Episodes tab listing all seasons and episodes. Elle responds that this feature isn’t working since an update. The agent directs her to follow up via a provided support link for further investigation.",
+  "summ_sents": [
+    "A customer named Elle asks why she can’t choose individual episodes to watch on Hulu instead of automatically watching the next episode in a series, mentioning she likes rewatching episodes",
+    "The support agent (@hulu_support) confirms that re-watching episodes is possible on Roku devices and instructs her to press * and select details for an episode listing",
+    "Elle clarifies she’s not using a standard Roku but a Roku TV",
+    "The agent then explains that on a Roku TV, clicking a show should display a Details section with an Episodes tab listing all seasons and episodes",
+    "Elle responds that this feature isn’t working since an update",
+    "The agent directs her to follow up via a provided support link for further investigation",
+    ""
+  ]
+}

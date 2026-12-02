@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor examines Barbara for a persistent itchy scalp issue, accompanied by dandruff and scaling, which has worsened over the past six months. Barbara reports no rashes elsewhere on her body, no recent changes in hair products (except for long-term hair dye), and no significant joint pain, fever, or weight loss. She mentions her sister also has a dry scalp. Doctor notes Barbara’s vital signs are normal. Upon examination, the doctor observes erythematous (red), scaly plaques on Barbara’s scalp. Doctor diagnoses Barbara with **scalp psoriasis**. Prescription provided: Clobetasol 0.05% solution to be applied twice daily (morning and night) to affected areas. Instructions to continue using T-Gel shampoo for ongoing scalp care. Doctor emphasizes that scalp psoriasis has no cure but can be managed with flare-ups treated with prescribed steroids. Follow-up scheduled in three months or sooner if symptoms worsen. Barbara confirms understanding and agrees to the treatment plan.",
+  "summ_sents": [
+    "Doctor examines Barbara for a persistent itchy scalp issue, accompanied by dandruff and scaling, which has worsened over the past six months",
+    "Barbara reports no rashes elsewhere on her body, no recent changes in hair products (except for long-term hair dye), and no significant joint pain, fever, or weight loss",
+    "She mentions her sister also has a dry scalp",
+    "Doctor notes Barbara’s vital signs are normal",
+    "Upon examination, the doctor observes erythematous (red), scaly plaques on Barbara’s scalp",
+    "Doctor diagnoses Barbara with **scalp psoriasis**",
+    "Prescription provided: Clobetasol 0.05% solution to be applied twice daily (morning and night) to affected areas",
+    "Instructions to continue using T-Gel shampoo for ongoing scalp care",
+    "Doctor emphasizes that scalp psoriasis has no cure but can be managed with flare-ups treated with prescribed steroids",
+    "Follow-up scheduled in three months or sooner if symptoms worsen",
+    "Barbara confirms understanding and agrees to the treatment plan",
+    ""
+  ]
+}

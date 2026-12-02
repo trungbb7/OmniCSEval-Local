@@ -1,0 +1,16 @@
+{
+  "summary": "Person1# reads James his Miranda rights, and James acknowledges understanding. Person1# asks for James’s name, and James responds that his name is James. Person1# inquires about James’s nationality, and James states he is American. Person1# asks about James’s relationship with the victim, and James replies he doesn’t know him. Person1# inquires why James attacked the victim, and James explains he intervened when the victim grabbed his bag and ran away, leading to a confrontation. Person1# asks how many times James stabbed the victim, and James admits stabbing the victim’s belly three times. Person1# asks if James knew his actions could cause serious injury or death, and James acknowledges knowing but claims he couldn’t control himself. Person1# inquires if James intended to kill the victim, and James denies premeditation, stating the victim provoked the incident. James requests to see his attorney and asks for the attorney’s contact information. Person1# agrees to contact the attorney using the provided number.",
+  "summ_sents": [
+    "Person1# reads James his Miranda rights, and James acknowledges understanding",
+    "Person1# asks for James’s name, and James responds that his name is James",
+    "Person1# inquires about James’s nationality, and James states he is American",
+    "Person1# asks about James’s relationship with the victim, and James replies he doesn’t know him",
+    "Person1# inquires why James attacked the victim, and James explains he intervened when the victim grabbed his bag and ran away, leading to a confrontation",
+    "Person1# asks how many times James stabbed the victim, and James admits stabbing the victim’s belly three times",
+    "Person1# asks if James knew his actions could cause serious injury or death, and James acknowledges knowing but claims he couldn’t control himself",
+    "Person1# inquires if James intended to kill the victim, and James denies premeditation, stating the victim provoked the incident",
+    "James requests to see his attorney and asks for the attorney’s contact information",
+    "Person1# agrees to contact the attorney using the provided number",
+    ""
+  ]
+}

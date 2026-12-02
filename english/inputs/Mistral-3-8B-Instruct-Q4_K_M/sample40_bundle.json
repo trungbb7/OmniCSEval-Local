@@ -1,0 +1,10 @@
+{
+  "summary": "User requests train booking from Peterborough to Cambridge for Monday, arriving by 18:15, and specifies needing tickets for five people. Assistant confirms train **TR3021** departing at 05:19, books tickets for £82.50 (reference: **CWLKMZER**). User then asks for a sports facility in the East, and assistant provides **Colville Road, Cherry Hinton (CB1 9EJ)** with phone number **01223576412**. User confirms no further assistance needed, and assistant wishes them a pleasant visit to Cambridge.",
+  "summ_sents": [
+    "User requests train booking from Peterborough to Cambridge for Monday, arriving by 18:15, and specifies needing tickets for five people",
+    "Assistant confirms train **TR3021** departing at 05:19, books tickets for £82.50 (reference: **CWLKMZER**)",
+    "User then asks for a sports facility in the East, and assistant provides **Colville Road, Cherry Hinton (CB1 9EJ)** with phone number **01223576412**",
+    "User confirms no further assistance needed, and assistant wishes them a pleasant visit to Cambridge",
+    ""
+  ]
+}

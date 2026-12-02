@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor initiates the conversation by confirming the patient’s age (34 years old) and ethnicity (African American). The patient mentions they are seeking a follow-up visit without an acute complaint but reports a persistent muscle sprain in their upper back. The patient attributes the issue to weightlifting. The doctor inquires about the impact on work, and the patient states it does not interfere with their job as a housekeeper. The patient reports mild sleep disturbances due to the pain. The patient rates their pain as a 2–4 out of 10, with occasional spikes to a 4. They manage the pain with over-the-counter medications. The patient denies any other complaints, loss of strength or balance, or signs of infection. The doctor concludes the conversation by ruling out severe issues like infection or neurological symptoms.",
+  "summ_sents": [
+    "The doctor initiates the conversation by confirming the patient’s age (34 years old) and ethnicity (African American)",
+    "The patient mentions they are seeking a follow-up visit without an acute complaint but reports a persistent muscle sprain in their upper back",
+    "The patient attributes the issue to weightlifting",
+    "The doctor inquires about the impact on work, and the patient states it does not interfere with their job as a housekeeper",
+    "The patient reports mild sleep disturbances due to the pain",
+    "The patient rates their pain as a 2–4 out of 10, with occasional spikes to a 4",
+    "They manage the pain with over-the-counter medications",
+    "The patient denies any other complaints, loss of strength or balance, or signs of infection",
+    "The doctor concludes the conversation by ruling out severe issues like infection or neurological symptoms",
+    ""
+  ]
+}

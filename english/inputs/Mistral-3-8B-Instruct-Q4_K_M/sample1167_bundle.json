@@ -1,0 +1,12 @@
+{
+  "summary": "During a general wellness check, the patient—a 78-year-old man—discusses his improved mobility post-surgery, including a right knee replacement and back surgery, noting no pain and an active lifestyle. He enjoys traveling extensively, such as a recent cruise. The doctor inquires about common symptoms like chest pain, shortness of breath, coughing fits, or irregular heartbeat, to which the patient responds negatively, except for mild shortness of breath when walking up stairs, which he considers normal. The patient confirms regular monitoring for Crohn’s disease with another specialist and scheduled prostate checks. He also mentions no swelling in his ankles despite extensive walking, attributing his active lifestyle to quitting smoking ten years ago. The doctor praises the patient’s proactive health management.",
+  "summ_sents": [
+    "During a general wellness check, the patient—a 78-year-old man—discusses his improved mobility post-surgery, including a right knee replacement and back surgery, noting no pain and an active lifestyle",
+    "He enjoys traveling extensively, such as a recent cruise",
+    "The doctor inquires about common symptoms like chest pain, shortness of breath, coughing fits, or irregular heartbeat, to which the patient responds negatively, except for mild shortness of breath when walking up stairs, which he considers normal",
+    "The patient confirms regular monitoring for Crohn’s disease with another specialist and scheduled prostate checks",
+    "He also mentions no swelling in his ankles despite extensive walking, attributing his active lifestyle to quitting smoking ten years ago",
+    "The doctor praises the patient’s proactive health management",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A customer reports their Verizon Fios WiFi is down and the troubleshooter is malfunctioning. The agent asks if the internet light is red after rebooting the router and checks if other Fios services (TV and phone) are working, which they are. The agent suspects maintenance and asks about the location of the BBU (Broadband Unit) for a reboot. The customer confirms they have the second BBU from the left and is instructed to hold down the Alarm Silence button for 15 seconds. After the reboot, the agent directs the customer to check for outages on Verizon’s website. The customer suspects their ONT (Optical Network Terminal) might be faulty due to repeated issues and mentions a concerning exposed telecommunications box on their street. The agent then directs the customer to a secure chat link for further assistance. The customer also asks about the meaning of the letters (e.g., ^JRA, ^TXA) at the bottom of the agent’s tweets, which the agent explains are their digital signatures.",
+  "summ_sents": [
+    "A customer reports their Verizon Fios WiFi is down and the troubleshooter is malfunctioning",
+    "The agent asks if the internet light is red after rebooting the router and checks if other Fios services (TV and phone) are working, which they are",
+    "The agent suspects maintenance and asks about the location of the BBU (Broadband Unit) for a reboot",
+    "The customer confirms they have the second BBU from the left and is instructed to hold down the Alarm Silence button for 15 seconds",
+    "After the reboot, the agent directs the customer to check for outages on Verizon’s website",
+    "The customer suspects their ONT (Optical Network Terminal) might be faulty due to repeated issues and mentions a concerning exposed telecommunications box on their street",
+    "The agent then directs the customer to a secure chat link for further assistance",
+    "The customer also asks about the meaning of the letters (e.g., ^JRA, ^TXA) at the bottom of the agent’s tweets, which the agent explains are their digital signatures",
+    ""
+  ]
+}

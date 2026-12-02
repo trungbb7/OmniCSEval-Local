@@ -1,0 +1,21 @@
+{
+  "summary": "Professor A joins a meeting via radio channel and catches up with the group on missed discussions with Hynek. They review key technical points including downsampling issues, filter lengths, and online normalization problems. The group discusses the lack of low-pass filtering before downsampling and the need to examine the modulation spectrum. Hynek suggested trying to account for the delay in recursion for mean estimation. Communication gaps and time constraints are identified as reasons for latency issues. Professor A emphasizes the need for better coordination between teams. Grad E and PhD D discuss noise removal techniques, including spectral subtraction, and mention ongoing experiments with Italian databases. Grad F shares progress on echo cancellation and channel normalization, mentioning plans to delegate some tasks to Espen. Professor A highlights the need for cleaner close-miked recordings and mentions Dan Ellis’s work on echo cancellation techniques. PhD B discusses experiments to improve the Aurora task back-end recognizer, focusing on adjusting the number of states in HMMs for Italian digits. He plans to analyze transition probabilities and expected durations of models. The group discusses the use of simpler models and the potential trade-offs with computational resources. Plans for next week include establishing a new baseline with minor modifications and continuing work on spectral subtraction and MSG. PhD B seeks advice on running MATLAB in batch mode and learns about Octave as an alternative. The conversation concludes with a general agreement to continue current tasks and improve coordination.",
+  "summ_sents": [
+    "Professor A joins a meeting via radio channel and catches up with the group on missed discussions with Hynek",
+    "They review key technical points including downsampling issues, filter lengths, and online normalization problems",
+    "The group discusses the lack of low-pass filtering before downsampling and the need to examine the modulation spectrum",
+    "Hynek suggested trying to account for the delay in recursion for mean estimation",
+    "Communication gaps and time constraints are identified as reasons for latency issues",
+    "Professor A emphasizes the need for better coordination between teams",
+    "Grad E and PhD D discuss noise removal techniques, including spectral subtraction, and mention ongoing experiments with Italian databases",
+    "Grad F shares progress on echo cancellation and channel normalization, mentioning plans to delegate some tasks to Espen",
+    "Professor A highlights the need for cleaner close-miked recordings and mentions Dan Ellis’s work on echo cancellation techniques",
+    "PhD B discusses experiments to improve the Aurora task back-end recognizer, focusing on adjusting the number of states in HMMs for Italian digits",
+    "He plans to analyze transition probabilities and expected durations of models",
+    "The group discusses the use of simpler models and the potential trade-offs with computational resources",
+    "Plans for next week include establishing a new baseline with minor modifications and continuing work on spectral subtraction and MSG",
+    "PhD B seeks advice on running MATLAB in batch mode and learns about Octave as an alternative",
+    "The conversation concludes with a general agreement to continue current tasks and improve coordination",
+    ""
+  ]
+}

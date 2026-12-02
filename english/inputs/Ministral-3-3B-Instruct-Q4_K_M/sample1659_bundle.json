@@ -1,0 +1,17 @@
+{
+  "summary": "Nicole Miller, aged 74, is scheduled for a follow-up due to chronic congestive heart failure (CHF) with diastolic dysfunction. Her condition has stabilized with adjustments to her medications: torsemide 20 mg daily and lisinopril 10 mg daily. She lost approximately 3.5 pounds since April, showing improved symptoms like reduced bathroom urgency. She reported leg cramps, which she managed with pickle juice. Her blood work shows stable potassium (3.9), normal creatinine (0.7), and a slightly elevated BUN (23). The doctor recommends magnesium supplementation (targeting 2 mg/L) to stabilize her heart muscle. Key pre-surgery preparations include discontinuing clopidogrel for 1 week before knee replacement on June 24. She is due for a colonoscopy soon, prioritized due to upcoming insurance changes. The doctor confirms her A1C is 5.1, suggesting no immediate need for further testing. She is advised to repeat an EKG today and complete a pre-op exam within two weeks. Surgery options include county surgical services or Valley Medical at Springfield.",
+  "summ_sents": [
+    "Nicole Miller, aged 74, is scheduled for a follow-up due to chronic congestive heart failure (CHF) with diastolic dysfunction",
+    "Her condition has stabilized with adjustments to her medications: torsemide 20 mg daily and lisinopril 10 mg daily",
+    "She lost approximately 3.5 pounds since April, showing improved symptoms like reduced bathroom urgency",
+    "She reported leg cramps, which she managed with pickle juice",
+    "Her blood work shows stable potassium (3.9), normal creatinine (0.7), and a slightly elevated BUN (23)",
+    "The doctor recommends magnesium supplementation (targeting 2 mg/L) to stabilize her heart muscle",
+    "Key pre-surgery preparations include discontinuing clopidogrel for 1 week before knee replacement on June 24",
+    "She is due for a colonoscopy soon, prioritized due to upcoming insurance changes",
+    "The doctor confirms her A1C is 5.1, suggesting no immediate need for further testing",
+    "She is advised to repeat an EKG today and complete a pre-op exam within two weeks",
+    "Surgery options include county surgical services or Valley Medical at Springfield",
+    ""
+  ]
+}

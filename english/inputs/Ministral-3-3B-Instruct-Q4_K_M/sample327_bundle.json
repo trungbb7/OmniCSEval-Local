@@ -1,0 +1,13 @@
+{
+  "summary": "#Person2# requests assistance in mailing a package to Saint Louis, Missouri, for an urgent delivery. The package is a birthday gift for their mother, arriving the next day. They specify it must be sent overnight. The cost is $32.50, and they prefer cash payment. The package contains a box of chocolates and a cup, with a request to mark it as fragile. #Person1# confirms the details, including the route via Memphis. Provides a receipt and wishes them a great day.",
+  "summ_sents": [
+    "#Person2# requests assistance in mailing a package to Saint Louis, Missouri, for an urgent delivery",
+    "The package is a birthday gift for their mother, arriving the next day",
+    "They specify it must be sent overnight",
+    "The cost is $32.50, and they prefer cash payment",
+    "The package contains a box of chocolates and a cup, with a request to mark it as fragile",
+    "#Person1# confirms the details, including the route via Memphis",
+    "Provides a receipt and wishes them a great day",
+    ""
+  ]
+}

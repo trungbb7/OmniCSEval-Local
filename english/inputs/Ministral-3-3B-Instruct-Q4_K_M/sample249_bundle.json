@@ -1,0 +1,19 @@
+{
+  "summary": "A pediatric visit was conducted for Randy Gutierrez, born on 8/10/2000. Randy has been experiencing symptoms for approximately one day, starting around supper last night. Symptoms include a runny and stuffy nose with clear mucus, a mild cough (not barking), and ear pulling. Randy has a low-grade fever (100.3°F), maintains some appetite (7 oz from bottle last night, minimal this morning), and appears irritable with difficulty sleeping. His older sister and a playdate with a child who had a sinus infection suggest possible viral exposure. No antibiotics are prescribed initially, but fluids, rest, and monitoring for worsening symptoms (e.g., barking cough) are advised. Randy’s medication regimen includes saline mist, Tylenol, baby Vicks on feet, and a humidifier. For the barking cough, Randy’s sister’s medication (half-dose: ½ teaspoon) is recommended if symptoms escalate. Zarbee’s (for kids under 1 year) is suggested for the stuffy nose. Honey is avoided for babies under 1 year; agave is recommended instead. Cradle cap management involves using regular-strength shampoo (e.g., Head & Shoulders, Nizoral) twice weekly, avoiding eyes, and continuing with a soft brush. Follow-up is scheduled in one week. The parent is advised to monitor closely and call if symptoms worsen.",
+  "summ_sents": [
+    "A pediatric visit was conducted for Randy Gutierrez, born on 8/10/2000",
+    "Randy has been experiencing symptoms for approximately one day, starting around supper last night",
+    "Symptoms include a runny and stuffy nose with clear mucus, a mild cough (not barking), and ear pulling",
+    "Randy has a low-grade fever (100.3°F), maintains some appetite (7 oz from bottle last night, minimal this morning), and appears irritable with difficulty sleeping",
+    "His older sister and a playdate with a child who had a sinus infection suggest possible viral exposure",
+    "No antibiotics are prescribed initially, but fluids, rest, and monitoring for worsening symptoms (e.g., barking cough) are advised",
+    "Randy’s medication regimen includes saline mist, Tylenol, baby Vicks on feet, and a humidifier",
+    "For the barking cough, Randy’s sister’s medication (half-dose: ½ teaspoon) is recommended if symptoms escalate",
+    "Zarbee’s (for kids under 1 year) is suggested for the stuffy nose",
+    "Honey is avoided for babies under 1 year; agave is recommended instead",
+    "Cradle cap management involves using regular-strength shampoo (e.g., Head & Shoulders, Nizoral) twice weekly, avoiding eyes, and continuing with a soft brush",
+    "Follow-up is scheduled in one week",
+    "The parent is advised to monitor closely and call if symptoms worsen",
+    ""
+  ]
+}

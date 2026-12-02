@@ -1,0 +1,13 @@
+{
+  "summary": "User requests recommendations for colleges to visit in Cambridge, and the assistant suggests Christ’s College in the centre as the closest option. Provides Christ’s College phone number (01223334900). User then asks for a moderately priced European restaurant in the South. Assistant recommends Restaurant Alimentum at 152-154 Hills Road. User requests a table for 7 at 19:00 on Saturday. Assistant confirms booking and provides restaurant details (address: 152-154 Hills Road, phone: 01223413000). User thanks and ends conversation.",
+  "summ_sents": [
+    "User requests recommendations for colleges to visit in Cambridge, and the assistant suggests Christ’s College in the centre as the closest option",
+    "Provides Christ’s College phone number (01223334900)",
+    "User then asks for a moderately priced European restaurant in the South",
+    "Assistant recommends Restaurant Alimentum at 152-154 Hills Road",
+    "User requests a table for 7 at 19:00 on Saturday",
+    "Assistant confirms booking and provides restaurant details (address: 152-154 Hills Road, phone: 01223413000)",
+    "User thanks and ends conversation",
+    ""
+  ]
+}

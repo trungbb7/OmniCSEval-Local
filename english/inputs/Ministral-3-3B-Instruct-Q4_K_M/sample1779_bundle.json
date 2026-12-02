@@ -1,0 +1,15 @@
+{
+  "summary": "#Person1# initially suggests playing bridge. #Person2# proposes dancing instead. After #Person1# declines due to fatigue from a hard day, #Person2# suggests going to the movies. #Person1# insists on trying something different. #Person2# asks for suggestions. #Person1# suggests bridge again. #Person2# mentions they lack beer and other supplies. #Person1# decides to invite Janet and Tom to join, and plans to buy supplies. #Person1# calls Janet to invite her to play bridge at their place.",
+  "summ_sents": [
+    "#Person1# initially suggests playing bridge",
+    "#Person2# proposes dancing instead",
+    "After #Person1# declines due to fatigue from a hard day, #Person2# suggests going to the movies",
+    "#Person1# insists on trying something different",
+    "#Person2# asks for suggestions",
+    "#Person1# suggests bridge again",
+    "#Person2# mentions they lack beer and other supplies",
+    "#Person1# decides to invite Janet and Tom to join, and plans to buy supplies",
+    "#Person1# calls Janet to invite her to play bridge at their place",
+    ""
+  ]
+}

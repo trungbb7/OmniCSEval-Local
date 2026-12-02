@@ -1,0 +1,17 @@
+{
+  "summary": "Jessica Smith, a 19-year-old biology student, presents with urinary symptoms that began a few days prior. She reports persistent stinging pain during urination and occasional lower abdominal cramping. Her urine initially contained blood, though it was otherwise normal in color and smell. She experienced no fever, nausea, vomiting, back pain, or changes in bowel habits. Jessica is sexually active with a boyfriend for about a couple of months, using condoms. She has no history of recent STDs, no allergies to antibiotics (except Clindamycin), and no significant medical history beyond past IBS. Her home situation involves living with friends in a flat near college. The doctor diagnoses a likely urinary tract infection (UTI). She is prescribed a three-day course of antibiotics (Nitrofurantoin or Trimethoprim). She should drink plenty of fluids, including cranberry juice, and avoid sexual activity until symptoms resolve. Follow-up is advised if symptoms persist beyond a week or worsen with fever, back pain, or general unwellness.",
+  "summ_sents": [
+    "Jessica Smith, a 19-year-old biology student, presents with urinary symptoms that began a few days prior",
+    "She reports persistent stinging pain during urination and occasional lower abdominal cramping",
+    "Her urine initially contained blood, though it was otherwise normal in color and smell",
+    "She experienced no fever, nausea, vomiting, back pain, or changes in bowel habits",
+    "Jessica is sexually active with a boyfriend for about a couple of months, using condoms",
+    "She has no history of recent STDs, no allergies to antibiotics (except Clindamycin), and no significant medical history beyond past IBS",
+    "Her home situation involves living with friends in a flat near college",
+    "The doctor diagnoses a likely urinary tract infection (UTI)",
+    "She is prescribed a three-day course of antibiotics (Nitrofurantoin or Trimethoprim)",
+    "She should drink plenty of fluids, including cranberry juice, and avoid sexual activity until symptoms resolve",
+    "Follow-up is advised if symptoms persist beyond a week or worsen with fever, back pain, or general unwellness",
+    ""
+  ]
+}

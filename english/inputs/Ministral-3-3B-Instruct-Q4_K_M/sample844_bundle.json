@@ -1,0 +1,11 @@
+{
+  "summary": "During the examination, the patient reported no symptoms such as fever, chills, sweating, abnormal weight changes, chest pain, shortness of breath, pedal edema, palpitations, numbness, tingling, fainting, double or blurred vision, hearing difficulties, allergies, sneezing, runny nose, indigestion, heartburn, blood in stool, diarrhea, vomiting, frequent thirst., or abnormal urine findings (pus or blood).. The urine stream and frequency were described as normal, with no pain or blood during urination.. No cough, cold symptoms, sputum, wheezing, mood swings, depression, anxiety, joint pain, heat/cold intolerance, difficulty swallowing, or abnormal skin lesions were reported.. Notably, the patient mentioned bleeding easily and bleeding stopping normally, but denied easy bruising..",
+  "summ_sents": [
+    "During the examination, the patient reported no symptoms such as fever, chills, sweating, abnormal weight changes, chest pain, shortness of breath, pedal edema, palpitations, numbness, tingling, fainting, double or blurred vision, hearing difficulties, allergies, sneezing, runny nose, indigestion, heartburn, blood in stool, diarrhea, vomiting, frequent thirst",
+    ", or abnormal urine findings (pus or blood)",
+    ". The urine stream and frequency were described as normal, with no pain or blood during urination",
+    ". No cough, cold symptoms, sputum, wheezing, mood swings, depression, anxiety, joint pain, heat/cold intolerance, difficulty swallowing, or abnormal skin lesions were reported",
+    ". Notably, the patient mentioned bleeding easily and bleeding stopping normally, but denied easy bruising",
+    "."
+  ]
+}

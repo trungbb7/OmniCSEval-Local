@@ -1,0 +1,10 @@
+{
+  "summary": "A customer reports frequent WiFi issues with their Verizon service, experiencing crashes at least 20 times a day. The agent asks for clarification and confirms the customer sees a red internet light on the router during these crashes. The customer describes seeing a white 'world light' and 'WiFi light' currently, but the connection typically crashes within minutes. The agent inquires whether the router lights change when the connection drops.",
+  "summ_sents": [
+    "A customer reports frequent WiFi issues with their Verizon service, experiencing crashes at least 20 times a day",
+    "The agent asks for clarification and confirms the customer sees a red internet light on the router during these crashes",
+    "The customer describes seeing a white 'world light' and 'WiFi light' currently, but the connection typically crashes within minutes",
+    "The agent inquires whether the router lights change when the connection drops",
+    ""
+  ]
+}

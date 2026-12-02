@@ -1,0 +1,11 @@
+{
+  "summary": "User initially asks for Indonesian food recommendations but finds none available. Assistant suggests modern European cuisine instead and recommends **Riverside Brasserie** at **Doubletree by Hilton Cambridge**, with address **Mill Lane, Cambridge CB2 1RT** and phone **01223 259988**. User then requests a **4-star hotel with free parking**, and after confirming no area preference, assistant provides **Huntingdon Marriott Hotel** in the **west of Cambridge**. User declines booking but asks for price range (**expensive**) and phone number (**01480 446000**). Conversation concludes with user expressing satisfaction and assistant wishing them a pleasant stay.",
+  "summ_sents": [
+    "User initially asks for Indonesian food recommendations but finds none available",
+    "Assistant suggests modern European cuisine instead and recommends **Riverside Brasserie** at **Doubletree by Hilton Cambridge**, with address **Mill Lane, Cambridge CB2 1RT** and phone **01223 259988**",
+    "User then requests a **4-star hotel with free parking**, and after confirming no area preference, assistant provides **Huntingdon Marriott Hotel** in the **west of Cambridge**",
+    "User declines booking but asks for price range (**expensive**) and phone number (**01480 446000**)",
+    "Conversation concludes with user expressing satisfaction and assistant wishing them a pleasant stay",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "User inquired about a theater location without preference. Recommended ADC Theatre on Park Street, Cambridge, with address: Park Street, CB58AS. Provided phone number: 01223300085. User requested a train ticket from Cambridge to Peterborough. Requested departure time: Monday morning (5:06 AM). Specified arrival time: 19:00 (7 PM). Confirmed train details: Departure at 5:06 AM, arrival at 5:56 AM, cost: £16.50 per ticket. User booked 7 tickets with reference number: U0JGF786. Total cost: £115.50.",
+  "summ_sents": [
+    "User inquired about a theater location without preference",
+    "Recommended ADC Theatre on Park Street, Cambridge, with address: Park Street, CB58AS",
+    "Provided phone number: 01223300085",
+    "User requested a train ticket from Cambridge to Peterborough",
+    "Requested departure time: Monday morning (5:06 AM)",
+    "Specified arrival time: 19:00 (7 PM)",
+    "Confirmed train details: Departure at 5:06 AM, arrival at 5:56 AM, cost: £16.50 per ticket",
+    "User booked 7 tickets with reference number: U0JGF786",
+    "Total cost: £115.50",
+    ""
+  ]
+}

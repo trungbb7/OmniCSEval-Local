@@ -1,0 +1,15 @@
+{
+  "summary": "The meeting covers several key topics related to the **Meeting Recorder** project, including transcription status, participant approval, disk space issues, and recognition system updates. The transcription status is discussed, with IBM’s delayed response causing delays, but Jane is making progress on ICSI transcriptions. Grad A plans to send participant approval forms with links to transcripts and audio for edits. Disk space is a critical issue, with only 30% of the second disk backed up and 95-98% of scratch disks full. A temporary solution involves using an 18GB drive from Grad E, and plans to utilize new SUN-Blade servers for additional storage. The team discusses the possibility of alternating meeting topics between data collection and recognition system updates. Recognition system updates include successful testing of PLP and Mel Cepstra front-ends, showing a 1.5% improvement when combined. The team also discusses the potential for embedded training and the size of the neural network for the tandem system, with Professor B suggesting a net with 2,000-4,000 hidden units. The meeting concludes with plans to discuss progress and future steps in the next meeting, including a list of accomplishments for the annual report.",
+  "summ_sents": [
+    "The meeting covers several key topics related to the **Meeting Recorder** project, including transcription status, participant approval, disk space issues, and recognition system updates",
+    "The transcription status is discussed, with IBM’s delayed response causing delays, but Jane is making progress on ICSI transcriptions",
+    "Grad A plans to send participant approval forms with links to transcripts and audio for edits",
+    "Disk space is a critical issue, with only 30% of the second disk backed up and 95-98% of scratch disks full",
+    "A temporary solution involves using an 18GB drive from Grad E, and plans to utilize new SUN-Blade servers for additional storage",
+    "The team discusses the possibility of alternating meeting topics between data collection and recognition system updates",
+    "Recognition system updates include successful testing of PLP and Mel Cepstra front-ends, showing a 1.5% improvement when combined",
+    "The team also discusses the potential for embedded training and the size of the neural network for the tandem system, with Professor B suggesting a net with 2,000-4,000 hidden units",
+    "The meeting concludes with plans to discuss progress and future steps in the next meeting, including a list of accomplishments for the annual report",
+    ""
+  ]
+}

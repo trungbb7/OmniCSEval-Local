@@ -1,0 +1,13 @@
+{
+  "summary": "A customer reported experiencing the CE-33992-6 error when logging into their PlayStation account after a recent account theft and recovery. The issue persisted despite power cycling network devices. The customer reset their console to Safe Mode and restored default settings, allowing them to log in successfully. However, upon attempting to activate the PS4 as the primary console, they encountered the NP-34953-4 error. This error prevented access to downloaded content, despite the console working fine on Monday. The agent confirmed the account wasn't already activated as primary. The customer was directed to remotely deactivate the console if necessary.",
+  "summ_sents": [
+    "A customer reported experiencing the CE-33992-6 error when logging into their PlayStation account after a recent account theft and recovery",
+    "The issue persisted despite power cycling network devices",
+    "The customer reset their console to Safe Mode and restored default settings, allowing them to log in successfully",
+    "However, upon attempting to activate the PS4 as the primary console, they encountered the NP-34953-4 error",
+    "This error prevented access to downloaded content, despite the console working fine on Monday",
+    "The agent confirmed the account wasn't already activated as primary",
+    "The customer was directed to remotely deactivate the console if necessary",
+    ""
+  ]
+}

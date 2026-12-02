@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation is a detailed design meeting for a snowman-shaped remote control with several key decisions and discussions. Initially, the team discussed the design features such as a snowman shape, no LCD display, kinetic power, rubber buttons, backlighting, a jog-dial, and incorporating a slogan. However, the design evolved to include a small LCD screen, a jog-dial for navigation, and a number pad. The team decided to remove the advanced chip and LCD display to stay within budget, opting for a simpler design with basic functionality shown on the TV screen. The remote control will be battery-powered, made of plastic, and have a size roughly similar to a pen (about 10 cm in height and 3 cm in width). The design includes a red prominent button for power and confirmation, and a number pad. The team discussed the use of a single color for the case and special colors for buttons, but decided to stick with standard colors to save costs. The final design dimensions are approximately 9 cm in length, 3 cm in width, and 2.5 cm in height. The meeting also covered project evaluation, discussing room for creativity, leadership, teamwork, and the use of meeting tools like whiteboards and digital pens. The team found the digital pens clunky and suggested using more collaborative tools. They also noted that the process could benefit from more continuous interaction and less reliance on individual work. The final design was named 'Ninja Homer' and the team agreed to celebrate their completion. The meeting concluded with a discussion on the usefulness of Play-Doh for conceptualizing and making the design more tangible.",
+  "summ_sents": [
+    "The conversation is a detailed design meeting for a snowman-shaped remote control with several key decisions and discussions. Initially, the team discussed the design features such as a snowman shape, no LCD display, kinetic power, rubber buttons, backlighting, a jog-dial, and incorporating a slogan. However, the design evolved to include a small LCD screen, a jog-dial for navigation, and a number pad",
+    "The team decided to remove the advanced chip and LCD display to stay within budget, opting for a simpler design with basic functionality shown on the TV screen",
+    "The remote control will be battery-powered, made of plastic, and have a size roughly similar to a pen (about 10 cm in height and 3 cm in width)",
+    "The design includes a red prominent button for power and confirmation, and a number pad",
+    "The team discussed the use of a single color for the case and special colors for buttons, but decided to stick with standard colors to save costs",
+    "The final design dimensions are approximately 9 cm in length, 3 cm in width, and 2.5 cm in height",
+    "The meeting also covered project evaluation, discussing room for creativity, leadership, teamwork, and the use of meeting tools like whiteboards and digital pens",
+    "The team found the digital pens clunky and suggested using more collaborative tools",
+    "They also noted that the process could benefit from more continuous interaction and less reliance on individual work",
+    "The final design was named 'Ninja Homer' and the team agreed to celebrate their completion",
+    "The meeting concluded with a discussion on the usefulness of Play-Doh for conceptualizing and making the design more tangible",
+    ""
+  ]
+}

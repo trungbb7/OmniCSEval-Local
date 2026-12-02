@@ -1,0 +1,15 @@
+{
+  "summary": "During the follow-up visit, the patient discusses her recent hospital stay due to kidney stones and a subsequent urinary tract infection. The patient initially experienced severe back pain, reduced urine output, and a burning sensation while urinating. She was diagnosed with kidney stones and later developed a fever, leading to hospitalization for infection treatment. The patient had a ureteral stent placed to facilitate urine flow around the kidney stones. She reports feeling better now, with reduced pain and no burning sensation. The doctor notes that the patient lost the discharge instructions and prescription sheet, but managed to retrieve the prescription and fill her medications, including Levaquin. The doctor emphasizes the need for follow-up appointments with Doctor F and Doctor X Y Z, who performed the surgery. The patient’s husband confirms his presence and the doctor explains the purpose of the ureteral stent. The patient agrees to schedule the follow-up appointments.",
+  "summ_sents": [
+    "During the follow-up visit, the patient discusses her recent hospital stay due to kidney stones and a subsequent urinary tract infection",
+    "The patient initially experienced severe back pain, reduced urine output, and a burning sensation while urinating",
+    "She was diagnosed with kidney stones and later developed a fever, leading to hospitalization for infection treatment",
+    "The patient had a ureteral stent placed to facilitate urine flow around the kidney stones",
+    "She reports feeling better now, with reduced pain and no burning sensation",
+    "The doctor notes that the patient lost the discharge instructions and prescription sheet, but managed to retrieve the prescription and fill her medications, including Levaquin",
+    "The doctor emphasizes the need for follow-up appointments with Doctor F and Doctor X Y Z, who performed the surgery",
+    "The patient’s husband confirms his presence and the doctor explains the purpose of the ureteral stent",
+    "The patient agrees to schedule the follow-up appointments",
+    ""
+  ]
+}

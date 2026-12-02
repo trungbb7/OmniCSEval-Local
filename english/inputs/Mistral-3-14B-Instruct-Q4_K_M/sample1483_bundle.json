@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor greets Beverly and introduces himself to Dax, confirming her background as a 24-year-old female with a history of type 2 diabetes and high blood pressure. Beverly mentions she started working in a bakery this summer, which she enjoys but has led to increased snacking and dessert consumption, causing her blood sugar levels to fluctuate. Doctor notes her blood sugars have been unstable due to diet changes, despite consistent medication adherence. Beverly reports her blood pressure remains well-controlled and stable. Doctor conducts a physical exam, finding no significant abnormalities except for an unchanged grade 2 systolic ejection murmur. Lab results show elevated hemoglobin A1c, indicating poor diabetes control. Doctor advises Beverly to reduce snacking and sweets, check morning blood sugars, and report them in two weeks. A follow-up visit in two months is scheduled to reassess her condition. If blood sugars remain high, medication adjustments will be discussed. Doctor confirms her current hypertension medication (lisinopril 10 mg) is effective and advises no changes. Beverly expresses no further concerns, and the visit concludes with the doctor finalizing notes.",
+  "summ_sents": [
+    "Doctor greets Beverly and introduces himself to Dax, confirming her background as a 24-year-old female with a history of type 2 diabetes and high blood pressure",
+    "Beverly mentions she started working in a bakery this summer, which she enjoys but has led to increased snacking and dessert consumption, causing her blood sugar levels to fluctuate",
+    "Doctor notes her blood sugars have been unstable due to diet changes, despite consistent medication adherence",
+    "Beverly reports her blood pressure remains well-controlled and stable",
+    "Doctor conducts a physical exam, finding no significant abnormalities except for an unchanged grade 2 systolic ejection murmur",
+    "Lab results show elevated hemoglobin A1c, indicating poor diabetes control",
+    "Doctor advises Beverly to reduce snacking and sweets, check morning blood sugars, and report them in two weeks",
+    "A follow-up visit in two months is scheduled to reassess her condition",
+    "If blood sugars remain high, medication adjustments will be discussed",
+    "Doctor confirms her current hypertension medication (lisinopril 10 mg) is effective and advises no changes",
+    "Beverly expresses no further concerns, and the visit concludes with the doctor finalizing notes",
+    ""
+  ]
+}

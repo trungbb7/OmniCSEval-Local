@@ -1,0 +1,13 @@
+{
+  "summary": "A customer asks why trains between Reading and Waterloo are delayed. The agent initially asks for specifics but confirms most trains ran on time. The customer explains they are on the 18:50 train from Waterloo to Reading, which arrived late and is skipping Clapham Common and Richmond to recover time. The agent attributes the delay to earlier late-running trains. The customer presses for details, and the agent reveals a passenger mistakenly pulled the emergency alarm on an earlier service. The agent provides a link for further explanation. The customer expresses surprise at the extent of disruption caused by the incident.",
+  "summ_sents": [
+    "A customer asks why trains between Reading and Waterloo are delayed",
+    "The agent initially asks for specifics but confirms most trains ran on time",
+    "The customer explains they are on the 18:50 train from Waterloo to Reading, which arrived late and is skipping Clapham Common and Richmond to recover time",
+    "The agent attributes the delay to earlier late-running trains",
+    "The customer presses for details, and the agent reveals a passenger mistakenly pulled the emergency alarm on an earlier service",
+    "The agent provides a link for further explanation",
+    "The customer expresses surprise at the extent of disruption caused by the incident",
+    ""
+  ]
+}

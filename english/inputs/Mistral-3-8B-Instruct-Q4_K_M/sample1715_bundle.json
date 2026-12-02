@@ -1,0 +1,10 @@
+{
+  "summary": "The user inquires about train information from Peterborough to Cambridge, booking a group of six seats for a train arriving by 13:00. The successful booking is for the **TR5060** departing at **11:48** and arriving at **12:38**, costing **99 GBP** (payable at the station) with reference **FDPK5M0M**. The user then requests details for an upscale restaurant on Cambridge’s west side, specifically **Graffiti**, providing its **phone number (01223277977)** and **postcode (CB30 1X)**. The conversation concludes with the user expressing gratitude and ending the interaction.",
+  "summ_sents": [
+    "The user inquires about train information from Peterborough to Cambridge, booking a group of six seats for a train arriving by 13:00",
+    "The successful booking is for the **TR5060** departing at **11:48** and arriving at **12:38**, costing **99 GBP** (payable at the station) with reference **FDPK5M0M**",
+    "The user then requests details for an upscale restaurant on Cambridge’s west side, specifically **Graffiti**, providing its **phone number (01223277977)** and **postcode (CB30 1X)**",
+    "The conversation concludes with the user expressing gratitude and ending the interaction",
+    ""
+  ]
+}

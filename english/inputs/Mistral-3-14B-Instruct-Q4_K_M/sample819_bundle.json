@@ -1,0 +1,13 @@
+{
+  "summary": "Person1 requests a taxi from Person2 while outside the city limits. Person2 confirms availability but mentions an extra charge for distances over 20 kilometers. Person1 specifies the destination as The Roxy Club downtown and asks if a larger vehicle is available for 6 people to avoid taking two taxis. Person2 confirms availability of a bigger car on weekends but notes a $3 additional fee. Person1 agrees to the bigger car and confirms the distance will be under 20 kilometers. Person2 confirms the distance and offers to send the car immediately. Person1 accepts the offer.",
+  "summ_sents": [
+    "Person1 requests a taxi from Person2 while outside the city limits",
+    "Person2 confirms availability but mentions an extra charge for distances over 20 kilometers",
+    "Person1 specifies the destination as The Roxy Club downtown and asks if a larger vehicle is available for 6 people to avoid taking two taxis",
+    "Person2 confirms availability of a bigger car on weekends but notes a $3 additional fee",
+    "Person1 agrees to the bigger car and confirms the distance will be under 20 kilometers",
+    "Person2 confirms the distance and offers to send the car immediately",
+    "Person1 accepts the offer",
+    ""
+  ]
+}

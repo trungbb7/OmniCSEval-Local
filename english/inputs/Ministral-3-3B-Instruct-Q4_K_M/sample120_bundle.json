@@ -1,0 +1,15 @@
+{
+  "summary": "Two individuals engage in a conversation at the Friends of the Environment office. Ben, a student doing an environmental project, greets the office and introduces himself. Person2# confirms it is the correct office. Ben mentions his project is still in progress. Person2# asks about Ben's specific focus. Ben briefly discusses the greenhouse effect and water pollution, noting they are well-covered topics. Person2# suggests water pollution as a potential area for research. Ben thanks Person2# for the information and the office's resources. The conversation concludes with Person2# offering books on water pollution as a resource for Ben's project.",
+  "summ_sents": [
+    "Two individuals engage in a conversation at the Friends of the Environment office",
+    "Ben, a student doing an environmental project, greets the office and introduces himself",
+    "Person2# confirms it is the correct office",
+    "Ben mentions his project is still in progress",
+    "Person2# asks about Ben's specific focus",
+    "Ben briefly discusses the greenhouse effect and water pollution, noting they are well-covered topics",
+    "Person2# suggests water pollution as a potential area for research",
+    "Ben thanks Person2# for the information and the office's resources",
+    "The conversation concludes with Person2# offering books on water pollution as a resource for Ben's project",
+    ""
+  ]
+}

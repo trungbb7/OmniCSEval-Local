@@ -1,0 +1,13 @@
+{
+  "summary": "The user initially inquires about moderately priced 4-star accommodations with free parking in the west of Cambridge, but finds no guesthouses matching the criteria. The assistant suggests hotels, but none meet the specified requirements either. The user declines to adjust preferences. Later, the user asks for a train from Cambridge to London Kings Cross arriving by 8:30 AM on Tuesday. The assistant provides train TR3343 departing at 07:51 with a ticket price of £23.60. The user declines a ticket but confirms the information. The conversation concludes with polite farewells.",
+  "summ_sents": [
+    "The user initially inquires about moderately priced 4-star accommodations with free parking in the west of Cambridge, but finds no guesthouses matching the criteria",
+    "The assistant suggests hotels, but none meet the specified requirements either",
+    "The user declines to adjust preferences",
+    "Later, the user asks for a train from Cambridge to London Kings Cross arriving by 8:30 AM on Tuesday",
+    "The assistant provides train TR3343 departing at 07:51 with a ticket price of £23.60",
+    "The user declines a ticket but confirms the information",
+    "The conversation concludes with polite farewells",
+    ""
+  ]
+}

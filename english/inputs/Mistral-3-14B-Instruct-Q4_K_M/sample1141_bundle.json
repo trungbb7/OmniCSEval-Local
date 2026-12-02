@@ -1,0 +1,11 @@
+{
+  "summary": "User seeks assistance finding a train from Cambridge to Bishops Stortford for Monday, requesting arrival by 18:45. Assistant suggests train TR4283, leaving Cambridge at 05:29 and arriving at 06:07, with a cost of £10.10 and a 38-minute duration. User confirms reservation for the train. Assistant then helps find a budget-friendly Chinese restaurant in Bishops Stortford’s centre, recommending Charlie Chan. User books a table for Monday at 10:30 for 8 people, with a 15-minute reservation window and reference number IFJMBKLI.",
+  "summ_sents": [
+    "User seeks assistance finding a train from Cambridge to Bishops Stortford for Monday, requesting arrival by 18:45",
+    "Assistant suggests train TR4283, leaving Cambridge at 05:29 and arriving at 06:07, with a cost of £10.10 and a 38-minute duration",
+    "User confirms reservation for the train",
+    "Assistant then helps find a budget-friendly Chinese restaurant in Bishops Stortford’s centre, recommending Charlie Chan",
+    "User books a table for Monday at 10:30 for 8 people, with a 15-minute reservation window and reference number IFJMBKLI",
+    ""
+  ]
+}

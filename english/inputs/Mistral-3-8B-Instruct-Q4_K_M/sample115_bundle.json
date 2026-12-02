@@ -1,0 +1,12 @@
+{
+  "summary": "User requests a train from Cambridge to Peterborough on Sunday, preferring a morning departure. Assistant suggests Train TR3211 leaving at 09:06 and arriving at 09:56, which the user confirms. Assistant proceeds to book four tickets for £13.2 GBP each (total £52.8 GBP), payable at the station, with reference number L3RH9ZWP. User then inquires about a hotel named Hobsons House, which is a 3-star guesthouse located at 96 Barton Rd. Assistant provides details about the hotel and offers to book it. Conversation ends without further action on the hotel booking.",
+  "summ_sents": [
+    "User requests a train from Cambridge to Peterborough on Sunday, preferring a morning departure",
+    "Assistant suggests Train TR3211 leaving at 09:06 and arriving at 09:56, which the user confirms",
+    "Assistant proceeds to book four tickets for £13.2 GBP each (total £52.8 GBP), payable at the station, with reference number L3RH9ZWP",
+    "User then inquires about a hotel named Hobsons House, which is a 3-star guesthouse located at 96 Barton Rd",
+    "Assistant provides details about the hotel and offers to book it",
+    "Conversation ends without further action on the hotel booking",
+    ""
+  ]
+}

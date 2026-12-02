@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reaches out to @AzureSupport for help connecting their domain (hosted by 1&amp;1) to their Azure-hosted app. The agent initially assumes the issue involves a Virtual Machine (VM) and asks if a Public IP is assigned in the VM overview section. The customer clarifies they have a **Basic App Service Plan** instead of a VM and cannot locate an IP address. The agent provides documentation links for VMs and App Services, but the customer confirms they lack a VM and reiterates the need to link their domain to the Azure app. The agent suggests another resource, but the core issue remains unresolved: the customer cannot find the IP address of their Azure app to connect their domain.",
+  "summ_sents": [
+    "A customer reaches out to @AzureSupport for help connecting their domain (hosted by 1&amp;1) to their Azure-hosted app",
+    "The agent initially assumes the issue involves a Virtual Machine (VM) and asks if a Public IP is assigned in the VM overview section",
+    "The customer clarifies they have a **Basic App Service Plan** instead of a VM and cannot locate an IP address",
+    "The agent provides documentation links for VMs and App Services, but the customer confirms they lack a VM and reiterates the need to link their domain to the Azure app",
+    "The agent suggests another resource, but the core issue remains unresolved: the customer cannot find the IP address of their Azure app to connect their domain",
+    ""
+  ]
+}

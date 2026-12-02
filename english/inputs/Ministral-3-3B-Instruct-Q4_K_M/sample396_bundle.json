@@ -1,0 +1,18 @@
+{
+  "summary": "Patient Sandra Bullock reports experiencing symptoms including a persistent dry cough (every 20–30 minutes), constant nasal discharge (green), mild feverishness (hot/cold spells), and occasional diarrhea at symptom onset. She denies chest pain, blood in phlegm/nose, or shortness of breath. Her medical history includes diabetes (last blood test 3 weeks prior, normal) and hypertension (on metformin and lisinopril 200mg). No recent blood pressure checks or weight fluctuations. She lives with a partner and dog, works as an office manager, and occasionally drinks alcohol. Self-treatment involves lemon sips (soothing throat at night). Doctor diagnoses likely viral chest infection. Recommends monitoring temperature (above 37.5°C/38°C warrants follow-up). Avoids additional paracetamol with lemsip. Cough syrup advised only for nighttime relief. Emphasizes regular diabetes/hypertension checkups. Follow-up needed if symptoms worsen (persistent cough, phlegm, blood, shortness of breath, or fever spikes).",
+  "summ_sents": [
+    "Patient Sandra Bullock reports experiencing symptoms including a persistent dry cough (every 20–30 minutes), constant nasal discharge (green), mild feverishness (hot/cold spells), and occasional diarrhea at symptom onset",
+    "She denies chest pain, blood in phlegm/nose, or shortness of breath",
+    "Her medical history includes diabetes (last blood test 3 weeks prior, normal) and hypertension (on metformin and lisinopril 200mg)",
+    "No recent blood pressure checks or weight fluctuations",
+    "She lives with a partner and dog, works as an office manager, and occasionally drinks alcohol",
+    "Self-treatment involves lemon sips (soothing throat at night)",
+    "Doctor diagnoses likely viral chest infection",
+    "Recommends monitoring temperature (above 37.5°C/38°C warrants follow-up)",
+    "Avoids additional paracetamol with lemsip",
+    "Cough syrup advised only for nighttime relief",
+    "Emphasizes regular diabetes/hypertension checkups",
+    "Follow-up needed if symptoms worsen (persistent cough, phlegm, blood, shortness of breath, or fever spikes)",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A doctor meets with a five-year-old patient and his parents to discuss a fracture from a fall on December 5th, 2007. The patient suffered complete fractures in both bones of his right arm with shortening and bayonet apposition. The parents initially prefer a non-surgical approach, as children typically heal well from fractures. However, after learning about surgery, they opt for it due to concerns about ensuring a complete fix. The doctor explains the low risk of infection (less than 1%) and other minor risks like bleeding, sensation changes, hardware failure, and cast tightness. The parents confirm their decision for surgery, reassured by the doctor’s positive outcomes and the fact that the child will be under anesthesia.",
+  "summ_sents": [
+    "A doctor meets with a five-year-old patient and his parents to discuss a fracture from a fall on December 5th, 2007",
+    "The patient suffered complete fractures in both bones of his right arm with shortening and bayonet apposition",
+    "The parents initially prefer a non-surgical approach, as children typically heal well from fractures",
+    "However, after learning about surgery, they opt for it due to concerns about ensuring a complete fix",
+    "The doctor explains the low risk of infection (less than 1%) and other minor risks like bleeding, sensation changes, hardware failure, and cast tightness",
+    "The parents confirm their decision for surgery, reassured by the doctor’s positive outcomes and the fact that the child will be under anesthesia",
+    ""
+  ]
+}

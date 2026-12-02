@@ -1,0 +1,12 @@
+{
+  "summary": "The patient visits for a follow-up appointment, noting they have been feeling better since their transplant four and a half years ago. They previously experienced rectal bleeding but were referred to a gastroenterologist, who performed an endoscopy revealing no ulcers or abnormalities. Polyps were found and removed, later confirmed benign. The patient reports persistent fatigue and reduced stamina, struggling with minor tasks like lifting boxes. The doctor notes a mild iron deficiency and plans to address this. The patient’s chronic GVHD remains mild and not currently requiring further therapy.",
+  "summ_sents": [
+    "The patient visits for a follow-up appointment, noting they have been feeling better since their transplant four and a half years ago",
+    "They previously experienced rectal bleeding but were referred to a gastroenterologist, who performed an endoscopy revealing no ulcers or abnormalities",
+    "Polyps were found and removed, later confirmed benign",
+    "The patient reports persistent fatigue and reduced stamina, struggling with minor tasks like lifting boxes",
+    "The doctor notes a mild iron deficiency and plans to address this",
+    "The patient’s chronic GVHD remains mild and not currently requiring further therapy",
+    ""
+  ]
+}

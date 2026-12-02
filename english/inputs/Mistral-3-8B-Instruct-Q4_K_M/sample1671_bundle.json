@@ -1,0 +1,20 @@
+{
+  "summary": "The meeting discusses several administrative and technical aspects of recording, transcription, and data management for a corpus of meeting transcripts. The key points include scheduling the next meeting for February 15th and updating session codes from R-9 to MR-11. Grad C introduces a system for participants to edit and bleep out parts of transcripts they don’t want included, using a web-based interface with passwords for privacy. Professor E expresses concern about making the bleeping process too convenient, fearing it could lead to excessive editing. Postdoc F and others discuss the importance of allowing participants to review transcripts and recordings for accuracy and privacy. The group agrees to refine the communication about the bleeping process to emphasize the preference for including all data while still allowing participants to exclude specific parts. They also discuss the status of microphones and channels, deciding to replace wired microphones with wireless ones to improve reliability. Grad C mentions the need to evaluate new headsets and potentially purchase additional wireless setups. The meeting touches on transcription progress, with about 11 hours transcribed and 35 hours recorded in total. Postdoc F discusses the cleaning and channelizing of transcriptions, including handling numbers, acronyms, and non-verbal sounds. PhD A talks about progress on speech recognition and segmentation using multi-channel formats. The group also discusses the need for a more structured agenda system to inform participants about meeting topics. Grad C agrees to send out a reminder for agenda items. The meeting concludes with a brief mention of Dave’s work on digit forms and the overall progress of the project.",
+  "summ_sents": [
+    "The meeting discusses several administrative and technical aspects of recording, transcription, and data management for a corpus of meeting transcripts",
+    "The key points include scheduling the next meeting for February 15th and updating session codes from R-9 to MR-11",
+    "Grad C introduces a system for participants to edit and bleep out parts of transcripts they don’t want included, using a web-based interface with passwords for privacy",
+    "Professor E expresses concern about making the bleeping process too convenient, fearing it could lead to excessive editing",
+    "Postdoc F and others discuss the importance of allowing participants to review transcripts and recordings for accuracy and privacy",
+    "The group agrees to refine the communication about the bleeping process to emphasize the preference for including all data while still allowing participants to exclude specific parts",
+    "They also discuss the status of microphones and channels, deciding to replace wired microphones with wireless ones to improve reliability",
+    "Grad C mentions the need to evaluate new headsets and potentially purchase additional wireless setups",
+    "The meeting touches on transcription progress, with about 11 hours transcribed and 35 hours recorded in total",
+    "Postdoc F discusses the cleaning and channelizing of transcriptions, including handling numbers, acronyms, and non-verbal sounds",
+    "PhD A talks about progress on speech recognition and segmentation using multi-channel formats",
+    "The group also discusses the need for a more structured agenda system to inform participants about meeting topics",
+    "Grad C agrees to send out a reminder for agenda items",
+    "The meeting concludes with a brief mention of Dave’s work on digit forms and the overall progress of the project",
+    ""
+  ]
+}

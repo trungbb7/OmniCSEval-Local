@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor reviews Anna’s medical history and current symptoms with her. Anna, a 26-year-old female with epilepsy, depression, and peptic ulcer disease, reports persistent left elbow pain and stiffness, particularly after prolonged typing at work. She describes swelling, pain on movement, and tenderness at the olecranon, but no fever, chills, numbness, or tingling. No recent seizures, and she remains compliant with Keppra. Therapy has helped her depression, though she still feels mildly down and stressed. Her peptic ulcer disease is stable post-endoscopy and treatment with protonix. Physical exam confirms erythema, edema, warmth, and pain on palpation of the left elbow, with limited flexion/extension. X-ray shows no fracture. Doctor diagnoses olecranon bursitis due to repetitive strain. Prescribes meloxicam 15 mg daily, icing, and a pillow for support. Continues Keppra 500 mg twice daily with a refill. Introduces Lexapro 10 mg daily for depression. Maintains protonix 40 mg daily for ulcer management. Anna has no questions and agrees to follow-up in two weeks.",
+  "summ_sents": [
+    "Doctor reviews Anna’s medical history and current symptoms with her",
+    "Anna, a 26-year-old female with epilepsy, depression, and peptic ulcer disease, reports persistent left elbow pain and stiffness, particularly after prolonged typing at work",
+    "She describes swelling, pain on movement, and tenderness at the olecranon, but no fever, chills, numbness, or tingling",
+    "No recent seizures, and she remains compliant with Keppra",
+    "Therapy has helped her depression, though she still feels mildly down and stressed",
+    "Her peptic ulcer disease is stable post-endoscopy and treatment with protonix",
+    "Physical exam confirms erythema, edema, warmth, and pain on palpation of the left elbow, with limited flexion/extension",
+    "X-ray shows no fracture",
+    "Doctor diagnoses olecranon bursitis due to repetitive strain",
+    "Prescribes meloxicam 15 mg daily, icing, and a pillow for support",
+    "Continues Keppra 500 mg twice daily with a refill",
+    "Introduces Lexapro 10 mg daily for depression",
+    "Maintains protonix 40 mg daily for ulcer management",
+    "Anna has no questions and agrees to follow-up in two weeks",
+    ""
+  ]
+}

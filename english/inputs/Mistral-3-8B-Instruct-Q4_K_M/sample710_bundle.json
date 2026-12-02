@@ -1,0 +1,15 @@
+{
+  "summary": "The meeting revolves around the redesign of a remote control for a television and DVD player, focusing on functional design, user experience, and industrial design aspects. The Project Manager starts by reviewing previous meeting notes and new project requirements, which include excluding teletext and targeting a younger audience. Marketing presents findings on user dislikes and preferences, emphasizing the need for a visually appealing, easy-to-use remote with prominent buttons for common tasks like zapping, power, and volume. The Industrial Designer explains the basic functionality of a remote control, highlighting the importance of minimizing R_S_I_ (Repetitive Strain Injury) risks by placing frequently used buttons within easy reach. User Interface Designer discusses the importance of a user-centred design, reviewing existing remote controls and suggesting a minimalistic approach with fewer buttons. Key decisions include placing the L_C_D_ screen at the bottom (after some debate) to maintain familiarity and usability. The group decides on essential functions: power button, channel up/down, volume control, mute, number buttons, and a menu button. Additional features like screen settings and brightness/contrast adjustments are discussed but deferred for further consideration. The meeting concludes with a lunch break, leaving some decisions pending for further discussion.",
+  "summ_sents": [
+    "The meeting revolves around the redesign of a remote control for a television and DVD player, focusing on functional design, user experience, and industrial design aspects",
+    "The Project Manager starts by reviewing previous meeting notes and new project requirements, which include excluding teletext and targeting a younger audience",
+    "Marketing presents findings on user dislikes and preferences, emphasizing the need for a visually appealing, easy-to-use remote with prominent buttons for common tasks like zapping, power, and volume",
+    "The Industrial Designer explains the basic functionality of a remote control, highlighting the importance of minimizing R_S_I_ (Repetitive Strain Injury) risks by placing frequently used buttons within easy reach",
+    "User Interface Designer discusses the importance of a user-centred design, reviewing existing remote controls and suggesting a minimalistic approach with fewer buttons",
+    "Key decisions include placing the L_C_D_ screen at the bottom (after some debate) to maintain familiarity and usability",
+    "The group decides on essential functions: power button, channel up/down, volume control, mute, number buttons, and a menu button",
+    "Additional features like screen settings and brightness/contrast adjustments are discussed but deferred for further consideration",
+    "The meeting concludes with a lunch break, leaving some decisions pending for further discussion",
+    ""
+  ]
+}

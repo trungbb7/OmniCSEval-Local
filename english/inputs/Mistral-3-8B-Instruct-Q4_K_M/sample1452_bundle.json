@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Donna Torres (DOB: 08/01/1980) discusses her recent health updates with her physician. The doctor notes she started Buspar for anxiety, which has improved significantly, though she previously experienced severe anxiety in late 2020, possibly linked to Singulair or hormonal fluctuations. Donna mentions her anxiety was worse pre-period and during the COVID-19 pandemic, particularly due to stress at work and guilt over not being on the frontlines. She stopped using Camila birth control, which led to increased hunger and weight loss. Her physical exam reveals persistent breast lumps, though smaller than before, and she expresses concern due to her mother’s breast cancer history. The doctor reassures her that the lumps are likely benign but suggests consulting a breast specialist for further evaluation, including potential ultrasound and earlier biopsy if needed. Donna agrees to the referral and expresses gratitude for the doctor’s reassurance. The doctor also recommends repeating her Pap smear due to recent stress and potential immune system changes. Donna mentions her family’s vaccine hesitancy but confirms she and her son have been vaccinated. The conversation concludes with Donna feeling more at ease about her breast lumps and scheduling a follow-up with a specialist.",
+  "summ_sents": [
+    "Doctor Donna Torres (DOB: 08/01/1980) discusses her recent health updates with her physician",
+    "The doctor notes she started Buspar for anxiety, which has improved significantly, though she previously experienced severe anxiety in late 2020, possibly linked to Singulair or hormonal fluctuations",
+    "Donna mentions her anxiety was worse pre-period and during the COVID-19 pandemic, particularly due to stress at work and guilt over not being on the frontlines",
+    "She stopped using Camila birth control, which led to increased hunger and weight loss",
+    "Her physical exam reveals persistent breast lumps, though smaller than before, and she expresses concern due to her mother’s breast cancer history",
+    "The doctor reassures her that the lumps are likely benign but suggests consulting a breast specialist for further evaluation, including potential ultrasound and earlier biopsy if needed",
+    "Donna agrees to the referral and expresses gratitude for the doctor’s reassurance",
+    "The doctor also recommends repeating her Pap smear due to recent stress and potential immune system changes",
+    "Donna mentions her family’s vaccine hesitancy but confirms she and her son have been vaccinated",
+    "The conversation concludes with Donna feeling more at ease about her breast lumps and scheduling a follow-up with a specialist",
+    ""
+  ]
+}

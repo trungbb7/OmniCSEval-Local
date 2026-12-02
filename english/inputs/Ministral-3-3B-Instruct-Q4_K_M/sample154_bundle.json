@@ -1,0 +1,19 @@
+{
+  "summary": "Patient John Doe reports experiencing a severe headache and fever for the past four days. He mentions taking Paracetamol and Ibuprofen but notes they haven’t helped. The headache started first, followed by the fever. He describes light sensitivity and general body aches, but no neck pain, nausea, cough, earaches, or pins/needles. No history of medical conditions or surgeries. Recently traveled to Thailand and had mosquito bites. Reports a widespread red, itchy rash that blanchers (disappears when pressed). Feels cold rather than shivering. No allergies or regular medications. Doctor suspects viral illness (e.g., dengue) or another mosquito-borne condition. Recommends urgent examination at a Babylon hub due to potential meningitis risk. Advises immediate GP visit if available, otherwise hospitalization for blood tests and further evaluation. Doctor emphasizes the need for prompt medical attention.",
+  "summ_sents": [
+    "Patient John Doe reports experiencing a severe headache and fever for the past four days",
+    "He mentions taking Paracetamol and Ibuprofen but notes they haven’t helped",
+    "The headache started first, followed by the fever",
+    "He describes light sensitivity and general body aches, but no neck pain, nausea, cough, earaches, or pins/needles",
+    "No history of medical conditions or surgeries",
+    "Recently traveled to Thailand and had mosquito bites",
+    "Reports a widespread red, itchy rash that blanchers (disappears when pressed)",
+    "Feels cold rather than shivering",
+    "No allergies or regular medications",
+    "Doctor suspects viral illness (e.g., dengue) or another mosquito-borne condition",
+    "Recommends urgent examination at a Babylon hub due to potential meningitis risk",
+    "Advises immediate GP visit if available, otherwise hospitalization for blood tests and further evaluation",
+    "Doctor emphasizes the need for prompt medical attention",
+    ""
+  ]
+}

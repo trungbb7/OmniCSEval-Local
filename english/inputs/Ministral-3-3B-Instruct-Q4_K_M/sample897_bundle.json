@@ -1,0 +1,12 @@
+{
+  "summary": "A new credit card user inquires about maximizing benefits of their Lincoln Bank credit card. The bank explains various advantages, including the convenience of using the card over cash. The user mentions paying off the balance monthly, but the bank clarifies that paying only the minimum is acceptable. If the minimum payment is made, the available credit limit will be reduced proportionally. For instance, with a limit of 5,000 RMB and an owed amount of 1,000 RMB, the remaining credit becomes 4,000 RMB. The user appreciates the flexibility and thanks the bank for the information.",
+  "summ_sents": [
+    "A new credit card user inquires about maximizing benefits of their Lincoln Bank credit card",
+    "The bank explains various advantages, including the convenience of using the card over cash",
+    "The user mentions paying off the balance monthly, but the bank clarifies that paying only the minimum is acceptable",
+    "If the minimum payment is made, the available credit limit will be reduced proportionally",
+    "For instance, with a limit of 5,000 RMB and an owed amount of 1,000 RMB, the remaining credit becomes 4,000 RMB",
+    "The user appreciates the flexibility and thanks the bank for the information",
+    ""
+  ]
+}

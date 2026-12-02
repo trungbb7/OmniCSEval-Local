@@ -1,0 +1,13 @@
+{
+  "summary": "User requests moderately priced Chinese restaurant options, and the assistant suggests **The Golden Wok** in the north (postcode CB43HL). User confirms and books a table for 4 at 12:15 PM on Saturday. Assistant confirms booking with reference **YI8BKDR2**. User asks for nearby parks, and the assistant provides **Milton County Park** with phone number **01223420060**. User requests a taxi from the park to the restaurant by the booked time, and the assistant arranges a grey Lexus with contact number **07607417770**. User confirms no further needs. Conversation ends.",
+  "summ_sents": [
+    "User requests moderately priced Chinese restaurant options, and the assistant suggests **The Golden Wok** in the north (postcode CB43HL)",
+    "User confirms and books a table for 4 at 12:15 PM on Saturday",
+    "Assistant confirms booking with reference **YI8BKDR2**",
+    "User asks for nearby parks, and the assistant provides **Milton County Park** with phone number **01223420060**",
+    "User requests a taxi from the park to the restaurant by the booked time, and the assistant arranges a grey Lexus with contact number **07607417770**",
+    "User confirms no further needs",
+    "Conversation ends",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "Anna visits the doctor due to right ankle pain after slipping on ice while taking out the trash the previous night. She heard a pop at the time of the fall and now experiences constant throbbing pain rated at a six on a scale of one to ten. Initially, she couldn’t walk on it but now can put slight weight on it while limping. The pain is constant and worsens when touched, with the ankle feeling warm. She iced and elevated the ankle and took ibuprofen, which provided little relief. Anna has no history of injuring this specific ankle but played soccer in high school and knew to seek medical attention. She has no numbness or tingling in her foot. The doctor examines her ankle, noting bruising (ecchymosis) and swelling around the lateral malleolus, tenderness in the soft tissue, but no fractures or bony abnormalities on the X-ray. The doctor diagnoses a medium-grade right ankle sprain. Treatment includes keeping the leg elevated, icing five times a day for twenty minutes, using an air cast for stabilization, and staying off the leg for one to two days before gradually walking as tolerated. Anna is expected to heal within two to three weeks, with lingering soreness. The doctor advises returning if pain persists and mentions no need for a doctor’s note since her job doesn’t require physical activity.",
+  "summ_sents": [
+    "Anna visits the doctor due to right ankle pain after slipping on ice while taking out the trash the previous night",
+    "She heard a pop at the time of the fall and now experiences constant throbbing pain rated at a six on a scale of one to ten",
+    "Initially, she couldn’t walk on it but now can put slight weight on it while limping",
+    "The pain is constant and worsens when touched, with the ankle feeling warm",
+    "She iced and elevated the ankle and took ibuprofen, which provided little relief",
+    "Anna has no history of injuring this specific ankle but played soccer in high school and knew to seek medical attention",
+    "She has no numbness or tingling in her foot",
+    "The doctor examines her ankle, noting bruising (ecchymosis) and swelling around the lateral malleolus, tenderness in the soft tissue, but no fractures or bony abnormalities on the X-ray",
+    "The doctor diagnoses a medium-grade right ankle sprain",
+    "Treatment includes keeping the leg elevated, icing five times a day for twenty minutes, using an air cast for stabilization, and staying off the leg for one to two days before gradually walking as tolerated",
+    "Anna is expected to heal within two to three weeks, with lingering soreness",
+    "The doctor advises returning if pain persists and mentions no need for a doctor’s note since her job doesn’t require physical activity",
+    ""
+  ]
+}

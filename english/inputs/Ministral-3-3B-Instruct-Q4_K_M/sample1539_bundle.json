@@ -1,0 +1,14 @@
+{
+  "summary": "The patient, Sharon, reports experiencing persistent right shoulder pain that began three weeks ago during a fall while painting on a ladder. She initially treated it with icing and ibuprofen, which provided temporary relief (pain rating dropped from a 6 to a 4). The pain is intermittent but ongoing, with noticeable discomfort when lifting her arm overhead. The doctor notes limited active and passive range of motion, tenderness at the greater tuberosity of the humerus, and no numbness or tingling currently. The physical exam and x-ray reveal no fractures or bony abnormalities. The doctor diagnoses rotator cuff tendinopathy and orders an MRI to rule out further issues. Sharon is referred to physical therapy for six to eight weeks, with a follow-up in two weeks to assess progress and consider additional treatments like a steroid injection if needed. The doctor recommends continuing NSAIDs for pain management. Sharon expresses relief and eagerness for treatment. The patient also mentions a recent home remodel and plans to explore flooring options at Lowe’s.",
+  "summ_sents": [
+    "The patient, Sharon, reports experiencing persistent right shoulder pain that began three weeks ago during a fall while painting on a ladder. She initially treated it with icing and ibuprofen, which provided temporary relief (pain rating dropped from a 6 to a 4). The pain is intermittent but ongoing, with noticeable discomfort when lifting her arm overhead",
+    "The doctor notes limited active and passive range of motion, tenderness at the greater tuberosity of the humerus, and no numbness or tingling currently",
+    "The physical exam and x-ray reveal no fractures or bony abnormalities",
+    "The doctor diagnoses rotator cuff tendinopathy and orders an MRI to rule out further issues",
+    "Sharon is referred to physical therapy for six to eight weeks, with a follow-up in two weeks to assess progress and consider additional treatments like a steroid injection if needed",
+    "The doctor recommends continuing NSAIDs for pain management",
+    "Sharon expresses relief and eagerness for treatment",
+    "The patient also mentions a recent home remodel and plans to explore flooring options at Lowe’s",
+    ""
+  ]
+}

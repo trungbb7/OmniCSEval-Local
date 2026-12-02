@@ -1,0 +1,13 @@
+{
+  "summary": "A customer named Matt asks Tesco about the age range for children using the parent-child bays. The initial agent response avoids giving a direct answer and humorously suggests the bays aren’t for 30-year-olds. Matt clarifies he’s asking about a 15-year-old and points out that other Tesco stores have signs stating the bays are for children 12 and under. The agent acknowledges the lack of a clear sign and logs Matt’s feedback for review. The agent then requests Matt’s personal details (name, address, postcode) via DM to complete the feedback log. Matt sends the details, and the agent confirms the feedback has been logged. The conversation concludes with the agent thanking Matt and offering further assistance if needed.",
+  "summ_sents": [
+    "A customer named Matt asks Tesco about the age range for children using the parent-child bays",
+    "The initial agent response avoids giving a direct answer and humorously suggests the bays aren’t for 30-year-olds",
+    "Matt clarifies he’s asking about a 15-year-old and points out that other Tesco stores have signs stating the bays are for children 12 and under",
+    "The agent acknowledges the lack of a clear sign and logs Matt’s feedback for review",
+    "The agent then requests Matt’s personal details (name, address, postcode) via DM to complete the feedback log",
+    "Matt sends the details, and the agent confirms the feedback has been logged",
+    "The conversation concludes with the agent thanking Matt and offering further assistance if needed",
+    ""
+  ]
+}

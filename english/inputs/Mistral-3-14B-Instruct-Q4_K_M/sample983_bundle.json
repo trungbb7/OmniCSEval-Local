@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 greets Person2 and asks if they need help finding books for their mother. Person2 explains their mother enjoys detective stories. Person1 inquires if she has read any, and Person2 confirms but mentions she forgets easily. Person1 asks her age, and Person2 reveals she is eighty-seven. Person1 suggests an exciting detective book, and Person2 thanks them and asks for another recommendation.",
+  "summ_sents": [
+    "Person1 greets Person2 and asks if they need help finding books for their mother",
+    "Person2 explains their mother enjoys detective stories",
+    "Person1 inquires if she has read any, and Person2 confirms but mentions she forgets easily",
+    "Person1 asks her age, and Person2 reveals she is eighty-seven",
+    "Person1 suggests an exciting detective book, and Person2 thanks them and asks for another recommendation",
+    ""
+  ]
+}

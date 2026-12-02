@@ -1,0 +1,15 @@
+{
+  "summary": "The project team meets to discuss the conceptual design of a new remote control, focusing on user preferences, technological integration, and cost considerations. The Marketing Expert presents findings indicating users prioritize a fancy look and feel over functionality, with a trend towards fruit and vegetable-inspired designs, particularly in fashion and lifestyle. The team debates the shape of the remote, leaning towards a stylized banana or pepper (capsicum) for its ergonomic and trendy appeal. The User Interface expert introduces an in-house speech recognition technology for basic interactions but rules out using it for channel selection due to complexity. The Industrial Designer proposes a banana-shaped remote with scroll wheels for channel and volume control, a turbo button for quick channel skipping, and a basis station for recharging and locating the remote. The team decides against an LCD screen due to cost and complexity. The project manager outlines the next steps: building a prototype with a banana-shaped remote, scroll wheels, a turbo button, and a basis station for locating and recharging. The Marketing Expert suggests adding voice commands for volume control, but it is deferred for future prototypes. The meeting concludes with a plan to evaluate the prototype and explore further innovations in subsequent meetings.",
+  "summ_sents": [
+    "The project team meets to discuss the conceptual design of a new remote control, focusing on user preferences, technological integration, and cost considerations",
+    "The Marketing Expert presents findings indicating users prioritize a fancy look and feel over functionality, with a trend towards fruit and vegetable-inspired designs, particularly in fashion and lifestyle",
+    "The team debates the shape of the remote, leaning towards a stylized banana or pepper (capsicum) for its ergonomic and trendy appeal",
+    "The User Interface expert introduces an in-house speech recognition technology for basic interactions but rules out using it for channel selection due to complexity",
+    "The Industrial Designer proposes a banana-shaped remote with scroll wheels for channel and volume control, a turbo button for quick channel skipping, and a basis station for recharging and locating the remote",
+    "The team decides against an LCD screen due to cost and complexity",
+    "The project manager outlines the next steps: building a prototype with a banana-shaped remote, scroll wheels, a turbo button, and a basis station for locating and recharging",
+    "The Marketing Expert suggests adding voice commands for volume control, but it is deferred for future prototypes",
+    "The meeting concludes with a plan to evaluate the prototype and explore further innovations in subsequent meetings",
+    ""
+  ]
+}

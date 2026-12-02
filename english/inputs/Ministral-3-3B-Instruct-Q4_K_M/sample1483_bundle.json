@@ -1,0 +1,18 @@
+{
+  "summary": "During the visit, the doctor reviews Beverly’s medical history, which includes type 2 diabetes and hypertension. Beverly reports she has been working in a bakery since summer, enjoying her job but struggling with increased snacking and dessert consumption due to temptation. Her blood sugar levels have been fluctuating despite adhering to her prescribed metformin regimen. Her blood pressure remains stable, and she reports good sleep and no other concerns. The physical exam is largely normal, with a persistent grade 2 systolic ejection murmur. Lab results reveal elevated hemoglobin A1c, indicating poorly controlled blood sugar. The doctor confirms Beverly’s diabetes is out of control and emphasizes dietary changes as the primary focus. She is advised to reduce snacking and sweets, check morning blood sugars, and return in two weeks for fasting glucose results. If blood sugars remain uncontrolled after two months, additional medication may be considered. Beverly’s hypertension is stable on her current medication (lisinopril 10 mg daily). No other changes are recommended. Beverly agrees to the plan and thanks the doctor.",
+  "summ_sents": [
+    "During the visit, the doctor reviews Beverly’s medical history, which includes type 2 diabetes and hypertension",
+    "Beverly reports she has been working in a bakery since summer, enjoying her job but struggling with increased snacking and dessert consumption due to temptation",
+    "Her blood sugar levels have been fluctuating despite adhering to her prescribed metformin regimen",
+    "Her blood pressure remains stable, and she reports good sleep and no other concerns",
+    "The physical exam is largely normal, with a persistent grade 2 systolic ejection murmur",
+    "Lab results reveal elevated hemoglobin A1c, indicating poorly controlled blood sugar",
+    "The doctor confirms Beverly’s diabetes is out of control and emphasizes dietary changes as the primary focus",
+    "She is advised to reduce snacking and sweets, check morning blood sugars, and return in two weeks for fasting glucose results",
+    "If blood sugars remain uncontrolled after two months, additional medication may be considered",
+    "Beverly’s hypertension is stable on her current medication (lisinopril 10 mg daily)",
+    "No other changes are recommended",
+    "Beverly agrees to the plan and thanks the doctor",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A 43-year-old female patient, Ms. Thompson, reports right knee pain that began after she fell while trying to change a light bulb on a ladder, twisting her knee. The pain is localized to the medial (inner) portion of the knee. She tried ice and ibuprofen but found minimal relief. Her past medical history includes atrial fibrillation (AFib) on digoxin and a prior nose job. During the exam, Dr. Moore notes tenderness over the medial meniscus area and increased pain with knee flexion and valgus stress. X-rays show no fractures or dislocations but reveal some fluid. The doctor diagnoses an acute medial meniscus sprain. Recommendations include a knee brace, temporary use of crutches for a few days, follow-up in one week, and an MRI if needed. Medication prescribed: 800 mg motrin every six hours with food for two weeks.",
+  "summ_sents": [
+    "A 43-year-old female patient, Ms. Thompson, reports right knee pain that began after she fell while trying to change a light bulb on a ladder, twisting her knee",
+    "The pain is localized to the medial (inner) portion of the knee",
+    "She tried ice and ibuprofen but found minimal relief",
+    "Her past medical history includes atrial fibrillation (AFib) on digoxin and a prior nose job",
+    "During the exam, Dr. Moore notes tenderness over the medial meniscus area and increased pain with knee flexion and valgus stress",
+    "X-rays show no fractures or dislocations but reveal some fluid",
+    "The doctor diagnoses an acute medial meniscus sprain",
+    "Recommendations include a knee brace, temporary use of crutches for a few days, follow-up in one week, and an MRI if needed",
+    "Medication prescribed: 800 mg motrin every six hours with food for two weeks",
+    ""
+  ]
+}

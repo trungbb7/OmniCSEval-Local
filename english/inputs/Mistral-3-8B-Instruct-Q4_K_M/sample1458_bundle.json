@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor initiates a follow-up appointment for a 42-year-old female patient identifying as white, focusing on her worsening asthma and allergies over the past three months. The patient attributes her worsening allergies to increased exposure to corn dust due to her husband’s work during busy season. She reports using an inhaler daily for asthma and Allegra intermittently for allergies, though inconsistently. The patient previously used Flonase and Advair but stopped Advair due to irritation. During the physical, she mentions increased irritability and mood changes pre-menstrually, including heightened impatience, which she believes improves after her period starts. She notes reduced menstrual bleeding but occasional spotting. The doctor notes a past UTI with blood in urine and orders additional urine and lab tests. The patient shares recent lab results from a life insurance application and offers to send them to the doctor.",
+  "summ_sents": [
+    "The doctor initiates a follow-up appointment for a 42-year-old female patient identifying as white, focusing on her worsening asthma and allergies over the past three months",
+    "The patient attributes her worsening allergies to increased exposure to corn dust due to her husband’s work during busy season",
+    "She reports using an inhaler daily for asthma and Allegra intermittently for allergies, though inconsistently",
+    "The patient previously used Flonase and Advair but stopped Advair due to irritation",
+    "During the physical, she mentions increased irritability and mood changes pre-menstrually, including heightened impatience, which she believes improves after her period starts",
+    "She notes reduced menstrual bleeding but occasional spotting",
+    "The doctor notes a past UTI with blood in urine and orders additional urine and lab tests",
+    "The patient shares recent lab results from a life insurance application and offers to send them to the doctor",
+    ""
+  ]
+}

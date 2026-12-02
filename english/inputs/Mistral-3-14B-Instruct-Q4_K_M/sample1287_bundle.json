@@ -1,0 +1,11 @@
+{
+  "summary": "A 25-year-old patient reports symptoms starting on October 23rd, 1992, including a persistent itchy rash and discomfort over their right arm (their dominant hand), which they’ve been scratching constantly. The patient also experienced tingling in both legs and toes, which resolved the next day but returned as a numb, ‘asleep’ sensation two days later (October 25th). Symptoms later spread to the chest (loss of sensation) and included pain in the right shoulder blade. Mobility is affected, with difficulty standing or walking independently. No cold/flu symptoms, fatigue, or weight loss were reported.",
+  "summ_sents": [
+    "A 25-year-old patient reports symptoms starting on October 23rd, 1992, including a persistent itchy rash and discomfort over their right arm (their dominant hand), which they’ve been scratching constantly",
+    "The patient also experienced tingling in both legs and toes, which resolved the next day but returned as a numb, ‘asleep’ sensation two days later (October 25th)",
+    "Symptoms later spread to the chest (loss of sensation) and included pain in the right shoulder blade",
+    "Mobility is affected, with difficulty standing or walking independently",
+    "No cold/flu symptoms, fatigue, or weight loss were reported",
+    ""
+  ]
+}

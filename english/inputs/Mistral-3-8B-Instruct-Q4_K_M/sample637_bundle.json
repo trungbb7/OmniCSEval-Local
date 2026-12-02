@@ -1,0 +1,16 @@
+{
+  "summary": "Dr. Stephanie Morales conducts a six-week follow-up exam for a 44-year-old female (medical record #113322) who underwent a right medial unicompartmental arthroplasty six weeks ago. The patient reports no pain but mentions persistent numbness around the knee. Dr. Morales examines the knee, noting a healed incision, mild swelling, and tenderness at the incision site. Range of motion is 0 to 120 degrees, and radiographs show stable implants with no signs of loosening or complications. The patient expresses satisfaction with the surgery and lack of pain. Dr. Morales advises continued physical therapy for strength, range of motion, and endurance, expecting gradual improvement over the next few months. The patient discusses her work situation with UPS, requesting a note to excuse her from work for another six weeks due to limitations on lifting (>5-10 lbs) and prolonged sitting/standing. Dr. Morales provides a note for another six weeks off and emphasizes that a full return to labor-intensive work may take up to three months. Dr. Morales also mentions that driving is generally safe at six weeks, depending on the patient’s comfort and reflexes. The next follow-up is scheduled via telemedicine in six weeks to reassess progress.",
+  "summ_sents": [
+    "Dr. Stephanie Morales conducts a six-week follow-up exam for a 44-year-old female (medical record #113322) who underwent a right medial unicompartmental arthroplasty six weeks ago",
+    "The patient reports no pain but mentions persistent numbness around the knee",
+    "Dr. Morales examines the knee, noting a healed incision, mild swelling, and tenderness at the incision site",
+    "Range of motion is 0 to 120 degrees, and radiographs show stable implants with no signs of loosening or complications",
+    "The patient expresses satisfaction with the surgery and lack of pain",
+    "Dr. Morales advises continued physical therapy for strength, range of motion, and endurance, expecting gradual improvement over the next few months",
+    "The patient discusses her work situation with UPS, requesting a note to excuse her from work for another six weeks due to limitations on lifting (>5-10 lbs) and prolonged sitting/standing",
+    "Dr. Morales provides a note for another six weeks off and emphasizes that a full return to labor-intensive work may take up to three months",
+    "Dr. Morales also mentions that driving is generally safe at six weeks, depending on the patient’s comfort and reflexes",
+    "The next follow-up is scheduled via telemedicine in six weeks to reassess progress",
+    ""
+  ]
+}

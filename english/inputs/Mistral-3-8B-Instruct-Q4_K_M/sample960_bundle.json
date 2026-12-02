@@ -1,0 +1,9 @@
+{
+  "summary": "A user plans a trip from **Cambridge to Norwich** and books a train ticket for **Monday**, departing at **18:36** and arriving at **19:55** (79-minute journey). They request assistance finding a cinema in the **south part of Cambridge**, specifically **Cineworld**, located at **Cambridge Leisure Park, Clifton Way** with postcode **CB17 9DY**. The assistant confirms the booking and provides the cinema’s address and postcode.",
+  "summ_sents": [
+    "A user plans a trip from **Cambridge to Norwich** and books a train ticket for **Monday**, departing at **18:36** and arriving at **19:55** (79-minute journey)",
+    "They request assistance finding a cinema in the **south part of Cambridge**, specifically **Cineworld**, located at **Cambridge Leisure Park, Clifton Way** with postcode **CB17 9DY**",
+    "The assistant confirms the booking and provides the cinema’s address and postcode",
+    ""
+  ]
+}

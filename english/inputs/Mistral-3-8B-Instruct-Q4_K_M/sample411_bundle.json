@@ -1,0 +1,11 @@
+{
+  "summary": "During a follow-up appointment for a suspected atrial fibrillation diagnosis, the patient reports misplacing their Cardizem medication, which has led to a slightly elevated heart rate. The patient describes symptoms of dizziness, vertigo, and lightheadedness. The doctor confirms the patient is on Coumadin (blood thinners) but the patient expresses frustration with frequent blood draws and requests an alternative to Coumadin. The patient denies experiencing chest pain, shortness of breath, or severe symptoms, noting slight improvement in mobility and reduction in arm and back pain. The doctor agrees to investigate alternatives and continues to monitor the patient’s condition.",
+  "summ_sents": [
+    "During a follow-up appointment for a suspected atrial fibrillation diagnosis, the patient reports misplacing their Cardizem medication, which has led to a slightly elevated heart rate",
+    "The patient describes symptoms of dizziness, vertigo, and lightheadedness",
+    "The doctor confirms the patient is on Coumadin (blood thinners) but the patient expresses frustration with frequent blood draws and requests an alternative to Coumadin",
+    "The patient denies experiencing chest pain, shortness of breath, or severe symptoms, noting slight improvement in mobility and reduction in arm and back pain",
+    "The doctor agrees to investigate alternatives and continues to monitor the patient’s condition",
+    ""
+  ]
+}

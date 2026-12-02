@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor greets the patient and asks about her age. Patient responds she is sixty-two years old. Doctor confirms she had a previous rotator cuff repair. Patient reports persistent shoulder pain. Doctor inquires about recent imaging. Patient mentions an MRI was done recently. Doctor notes a recurrent rotator cuff tear on the MRI. Patient expresses concern about needing another surgery. Doctor confirms another repair is necessary. Patient asks about the infection risk. Doctor states it is less than one percent and mentions antibiotic use. Patient inquires if she will be asleep during surgery. Doctor confirms general anesthesia will be used. Patient agrees to proceed with surgery to resume tennis play.",
+  "summ_sents": [
+    "Doctor greets the patient and asks about her age",
+    "Patient responds she is sixty-two years old",
+    "Doctor confirms she had a previous rotator cuff repair",
+    "Patient reports persistent shoulder pain",
+    "Doctor inquires about recent imaging",
+    "Patient mentions an MRI was done recently",
+    "Doctor notes a recurrent rotator cuff tear on the MRI",
+    "Patient expresses concern about needing another surgery",
+    "Doctor confirms another repair is necessary",
+    "Patient asks about the infection risk",
+    "Doctor states it is less than one percent and mentions antibiotic use",
+    "Patient inquires if she will be asleep during surgery",
+    "Doctor confirms general anesthesia will be used",
+    "Patient agrees to proceed with surgery to resume tennis play",
+    ""
+  ]
+}

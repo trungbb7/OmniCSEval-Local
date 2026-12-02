@@ -1,0 +1,12 @@
+{
+  "summary": "User seeks train from Leicester to Cambridge after 10:30. Assistant finds a train leaving at 11:09 on Friday for 6 people and provides reference number **7QAMUGHQ**. User requests a guesthouse-style hotel in the north with free parking and WiFi. Assistant suggests **Acorn Guest House** on Chesteron Road, a 4-star moderate-priced option. User books a **5-night stay** for 6 people starting Friday, with reference number **YN5MH1ZN**. Booking confirmed, and user thanks assistant.",
+  "summ_sents": [
+    "User seeks train from Leicester to Cambridge after 10:30",
+    "Assistant finds a train leaving at 11:09 on Friday for 6 people and provides reference number **7QAMUGHQ**",
+    "User requests a guesthouse-style hotel in the north with free parking and WiFi",
+    "Assistant suggests **Acorn Guest House** on Chesteron Road, a 4-star moderate-priced option",
+    "User books a **5-night stay** for 6 people starting Friday, with reference number **YN5MH1ZN**",
+    "Booking confirmed, and user thanks assistant",
+    ""
+  ]
+}

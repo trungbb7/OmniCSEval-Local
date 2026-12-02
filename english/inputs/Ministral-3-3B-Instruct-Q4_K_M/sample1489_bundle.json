@@ -1,0 +1,13 @@
+{
+  "summary": "A customer reported their brand new 13-inch MacBook Pro (M1B) experiencing significant battery drain overnight, dropping from 100% to 46% without any usage. The issue began shortly after purchase and persisted despite no recent activity. The customer was running macOS High Sierra 10.13.1. They confirmed using the original charging cable and had not enabled Time Machine or Power Nap. The Mac was set up fresh, FileVault was enabled during setup, and a restart was performed after noticing the problem. Despite no updates or backups being enabled, the battery drain occurred during sleep. The agent directed them to Apple Support DM for further troubleshooting.",
+  "summ_sents": [
+    "A customer reported their brand new 13-inch MacBook Pro (M1B) experiencing significant battery drain overnight, dropping from 100% to 46% without any usage",
+    "The issue began shortly after purchase and persisted despite no recent activity",
+    "The customer was running macOS High Sierra 10.13.1",
+    "They confirmed using the original charging cable and had not enabled Time Machine or Power Nap",
+    "The Mac was set up fresh, FileVault was enabled during setup, and a restart was performed after noticing the problem",
+    "Despite no updates or backups being enabled, the battery drain occurred during sleep",
+    "The agent directed them to Apple Support DM for further troubleshooting",
+    ""
+  ]
+}

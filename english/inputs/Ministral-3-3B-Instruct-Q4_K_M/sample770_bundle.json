@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reports experiencing shortness of breath, occasional wheezing, and watery eyes that occur in multiple environments (indoors, outdoors, and around their cat). The doctor notes these symptoms align with possible allergic asthma. The patient has been using an albuterol inhaler for symptom relief, which the doctor confirms is appropriate. The doctor prescribes Singulair (montelukast) for daily use to reduce asthma flare-ups. Allergy testing via skin testing is recommended to identify triggers. The patient is advised to avoid their cat during testing. The doctor schedules skin testing for the following week. The patient’s vitals are normal, with no signs of distress or other acute conditions like rashes or swelling.",
+  "summ_sents": [
+    "The patient reports experiencing shortness of breath, occasional wheezing, and watery eyes that occur in multiple environments (indoors, outdoors, and around their cat)",
+    "The doctor notes these symptoms align with possible allergic asthma",
+    "The patient has been using an albuterol inhaler for symptom relief, which the doctor confirms is appropriate",
+    "The doctor prescribes Singulair (montelukast) for daily use to reduce asthma flare-ups",
+    "Allergy testing via skin testing is recommended to identify triggers",
+    "The patient is advised to avoid their cat during testing",
+    "The doctor schedules skin testing for the following week",
+    "The patient’s vitals are normal, with no signs of distress or other acute conditions like rashes or swelling",
+    ""
+  ]
+}

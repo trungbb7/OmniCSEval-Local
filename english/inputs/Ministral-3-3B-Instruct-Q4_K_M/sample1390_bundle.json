@@ -1,0 +1,19 @@
+{
+  "summary": "A patient, Anna, reported right ankle pain following a fall on ice while taking out the trash last night. The fall resulted in a noticeable 'pop' and persistent discomfort. Initially unable to walk, she now limps slightly but can bear some weight. Pain rated at a 6/10, constant and throbbing, with warmth upon touch. Applied ice and ibuprofen but found minimal relief. No prior history of this specific ankle injury, though she played soccer in high school. Doctor noted bruising (ecchymosis) over the lateral malleolus, tenderness, and intact neurovascular function. X-ray revealed no fractures. Diagnosed with a **Grade II ankle sprain**. Prescribed: Elevation, 5x daily ice (20 mins), Air Cast, crutches, and **1–2 days of complete rest**. Expected recovery: ~2–3 weeks with residual soreness. No doctor’s note provided; instructed to return if pain persists beyond a week. Doctor advised to contact the office for further evaluation if needed.",
+  "summ_sents": [
+    "A patient, Anna, reported right ankle pain following a fall on ice while taking out the trash last night",
+    "The fall resulted in a noticeable 'pop' and persistent discomfort",
+    "Initially unable to walk, she now limps slightly but can bear some weight",
+    "Pain rated at a 6/10, constant and throbbing, with warmth upon touch",
+    "Applied ice and ibuprofen but found minimal relief",
+    "No prior history of this specific ankle injury, though she played soccer in high school",
+    "Doctor noted bruising (ecchymosis) over the lateral malleolus, tenderness, and intact neurovascular function",
+    "X-ray revealed no fractures",
+    "Diagnosed with a **Grade II ankle sprain**",
+    "Prescribed: Elevation, 5x daily ice (20 mins), Air Cast, crutches, and **1–2 days of complete rest**",
+    "Expected recovery: ~2–3 weeks with residual soreness",
+    "No doctor’s note provided; instructed to return if pain persists beyond a week",
+    "Doctor advised to contact the office for further evaluation if needed",
+    ""
+  ]
+}

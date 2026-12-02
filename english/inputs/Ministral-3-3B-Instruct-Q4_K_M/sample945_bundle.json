@@ -1,0 +1,14 @@
+{
+  "summary": "During the visit, the doctor inquires about the guest family’s daughter, who is fourteen, right-handed, and recently started high school. She underwent two surgeries for a lipomyomeningocele repair at three days old and three and a half years old. The last surgery was in March 1995. The family’s daughter did well post-surgery. The patient, a teenager, reports experiencing persistent leg pain on the left side for several months. The pain is most severe at night, requiring medication (Advil, Motrin, and Tylenol PM). The doctor notes patchy sensory loss in the L4–S1 region. The patient reports no issues with bowel/bladder function but mentions reduced sensation in the big toe and calf.",
+  "summ_sents": [
+    "During the visit, the doctor inquires about the guest family’s daughter, who is fourteen, right-handed, and recently started high school",
+    "She underwent two surgeries for a lipomyomeningocele repair at three days old and three and a half years old",
+    "The last surgery was in March 1995",
+    "The family’s daughter did well post-surgery",
+    "The patient, a teenager, reports experiencing persistent leg pain on the left side for several months",
+    "The pain is most severe at night, requiring medication (Advil, Motrin, and Tylenol PM)",
+    "The doctor notes patchy sensory loss in the L4–S1 region",
+    "The patient reports no issues with bowel/bladder function but mentions reduced sensation in the big toe and calf",
+    ""
+  ]
+}

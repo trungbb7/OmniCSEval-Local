@@ -1,0 +1,15 @@
+{
+  "summary": "Bryan visits the doctor complaining of sudden back pain and pins-and-needles sensation in his right foot after raking leaves, symptoms that started two hours later. The pain is localized around the L5 area, worsens when bending over, and improves slightly with a hot shower or sitting. Bryan, who is typically inactive, reports no prior back pain but had a similar episode three years ago that resolved in a day. His partner, who accompanies him, notes that Bryan’s pain intensifies when standing up, despite his high pain tolerance. The doctor examines Bryan, finding normal dorsiflexion and equal pulses but confirming tingling in the right leg. An X-ray showed no abnormalities, leading the doctor to diagnose a likely low-back sprain. The doctor prescribes meloxicam (a nonsteroidal anti-inflammatory drug) and physical therapy to improve strength and flexibility. Bryan’s partner insists on an MRI immediately, fearing surgery, but the doctor advises waiting two weeks before reconsidering an MRI if symptoms persist. Bryan agrees to the plan.",
+  "summ_sents": [
+    "Bryan visits the doctor complaining of sudden back pain and pins-and-needles sensation in his right foot after raking leaves, symptoms that started two hours later",
+    "The pain is localized around the L5 area, worsens when bending over, and improves slightly with a hot shower or sitting",
+    "Bryan, who is typically inactive, reports no prior back pain but had a similar episode three years ago that resolved in a day",
+    "His partner, who accompanies him, notes that Bryan’s pain intensifies when standing up, despite his high pain tolerance",
+    "The doctor examines Bryan, finding normal dorsiflexion and equal pulses but confirming tingling in the right leg",
+    "An X-ray showed no abnormalities, leading the doctor to diagnose a likely low-back sprain",
+    "The doctor prescribes meloxicam (a nonsteroidal anti-inflammatory drug) and physical therapy to improve strength and flexibility",
+    "Bryan’s partner insists on an MRI immediately, fearing surgery, but the doctor advises waiting two weeks before reconsidering an MRI if symptoms persist",
+    "Bryan agrees to the plan",
+    ""
+  ]
+}

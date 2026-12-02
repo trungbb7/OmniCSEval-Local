@@ -1,0 +1,11 @@
+{
+  "summary": "A user seeks a reservation at Galleria located at 33 Bridge Street in the town centre. They initially request Sunday at 16:45 for three people, which is unavailable. They successfully book Sunday at 15:45 for three people with reference number DUY4H6WY. Upon inquiring about train travel, they ask for options from Peterborough to Cambridge. The latest available train leaves at 08:48, arrives at 09:38, with a travel time of 50 minutes and a cost of 13.20 pounds.",
+  "summ_sents": [
+    "A user seeks a reservation at Galleria located at 33 Bridge Street in the town centre",
+    "They initially request Sunday at 16:45 for three people, which is unavailable",
+    "They successfully book Sunday at 15:45 for three people with reference number DUY4H6WY",
+    "Upon inquiring about train travel, they ask for options from Peterborough to Cambridge",
+    "The latest available train leaves at 08:48, arrives at 09:38, with a travel time of 50 minutes and a cost of 13.20 pounds",
+    ""
+  ]
+}

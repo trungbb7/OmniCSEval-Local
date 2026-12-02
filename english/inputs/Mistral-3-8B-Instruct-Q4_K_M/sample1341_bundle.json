@@ -1,0 +1,10 @@
+{
+  "summary": "Person1# praises Person2#’s shop, inquiring about its services and reach, to which Person2# explains that a significant portion of their fax services are sent abroad due to its speed. Person2# mentions that sending a fax to the United States costs £5 per page, which is cheaper than using Royal Mail’s special delivery (£12 per page). Person1# asks about the shop’s operating hours, and Person2# responds that the shop is open from 8 AM to 6 PM six days a week, with flexible Sunday mornings, and they spend most of those hours in the shop. Person1# asks if Person2# enjoys running the shop, to which Person2# replies they enjoy it overall, acknowledging that running a business alone is hard work but they mostly enjoy their customers (95%), are indifferent to a small percentage (2%), and dislike a tiny fraction (3%) due to their rudeness and unnecessary demands.",
+  "summ_sents": [
+    "Person1# praises Person2#’s shop, inquiring about its services and reach, to which Person2# explains that a significant portion of their fax services are sent abroad due to its speed",
+    "Person2# mentions that sending a fax to the United States costs £5 per page, which is cheaper than using Royal Mail’s special delivery (£12 per page)",
+    "Person1# asks about the shop’s operating hours, and Person2# responds that the shop is open from 8 AM to 6 PM six days a week, with flexible Sunday mornings, and they spend most of those hours in the shop",
+    "Person1# asks if Person2# enjoys running the shop, to which Person2# replies they enjoy it overall, acknowledging that running a business alone is hard work but they mostly enjoy their customers (95%), are indifferent to a small percentage (2%), and dislike a tiny fraction (3%) due to their rudeness and unnecessary demands",
+    ""
+  ]
+}

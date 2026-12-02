@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 asks if Person2 is ready to go to the supermarket. Person2 confirms and Person1 mentions they have their money and keys. Person2 warns about the freezing cold and rain, suggesting Person1 wear a coat. Person1 initially dismisses the cold but agrees to grab umbrellas after seeing the rain. Person2 points out hail and suggests waiting for the storm to pass. They decide to move the car to avoid hail damage and Person2 agrees to turn up the heat while Person1 moves it. Person2 suggests checking the news for updates on the storm, but Person1 reassures them it’s not severe. Person2 proposes making tea to warm up, and Person1 asks Person2 to wait for them if they’re gone for more than ten minutes.",
+  "summ_sents": [
+    "Person1 asks if Person2 is ready to go to the supermarket",
+    "Person2 confirms and Person1 mentions they have their money and keys",
+    "Person2 warns about the freezing cold and rain, suggesting Person1 wear a coat",
+    "Person1 initially dismisses the cold but agrees to grab umbrellas after seeing the rain",
+    "Person2 points out hail and suggests waiting for the storm to pass",
+    "They decide to move the car to avoid hail damage and Person2 agrees to turn up the heat while Person1 moves it",
+    "Person2 suggests checking the news for updates on the storm, but Person1 reassures them it’s not severe",
+    "Person2 proposes making tea to warm up, and Person1 asks Person2 to wait for them if they’re gone for more than ten minutes",
+    ""
+  ]
+}

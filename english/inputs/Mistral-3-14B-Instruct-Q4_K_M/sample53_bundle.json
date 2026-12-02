@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports frequent crashes in Safari 11 on their El Capitan MacBook Pro (Late 2011), occurring twice daily without a specific website trigger. The customer mentions no crash-report pop-ups appear. Apple Support asks if the issue occurs on multiple accounts, but the customer confirms they use only one account. The agent suggests testing in Safe Mode, which resolves the crashes completely. The customer confirms no further crashes after following the advice. Support closes the conversation with gratitude and offers future assistance.",
+  "summ_sents": [
+    "A customer reports frequent crashes in Safari 11 on their El Capitan MacBook Pro (Late 2011), occurring twice daily without a specific website trigger",
+    "The customer mentions no crash-report pop-ups appear",
+    "Apple Support asks if the issue occurs on multiple accounts, but the customer confirms they use only one account",
+    "The agent suggests testing in Safe Mode, which resolves the crashes completely",
+    "The customer confirms no further crashes after following the advice",
+    "Support closes the conversation with gratitude and offers future assistance",
+    ""
+  ]
+}

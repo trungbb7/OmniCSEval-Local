@@ -1,0 +1,18 @@
+{
+  "summary": "The conversation involves a group meeting discussing several topics, including forced alignment of speech, digit recognition results, and preparations for a Saturday meeting. Key points include the following. Grad E introduces the agenda, covering digits and forced alignment, with Jane mentioning Liz and Andreas had relevant information. Professor B notes the need to discuss the Saturday meeting. The group discusses the challenges of aligning schedules for the meeting, with PhD F humorously suggesting using a head-mounted cell phone for a conference call. Grad E presents results from digit recognition, highlighting the lapel microphone's effectiveness. The group debates the differences between HTK and SRI systems, with PhD F suggesting testing the SRI system on the TI-digits dataset. They discuss the potential improvements from adaptation and the use of different front-end features. Postdoc C and others discuss the use of forced alignment for improving transcriptions, with PhD A and PhD F detailing their progress and challenges. The group decides to create a paper for Eurospeech, despite the tight deadline. They also discuss the representation of speech data, including the use of 'spurts' for continuous speech segments. Jose, a PhD student, shares his gratitude and leaves, bringing chocolates for the group. The meeting concludes with a simultaneous digit-reading exercise to test microphone performance.",
+  "summ_sents": [
+    "The conversation involves a group meeting discussing several topics, including forced alignment of speech, digit recognition results, and preparations for a Saturday meeting. Key points include the following",
+    "Grad E introduces the agenda, covering digits and forced alignment, with Jane mentioning Liz and Andreas had relevant information",
+    "Professor B notes the need to discuss the Saturday meeting",
+    "The group discusses the challenges of aligning schedules for the meeting, with PhD F humorously suggesting using a head-mounted cell phone for a conference call",
+    "Grad E presents results from digit recognition, highlighting the lapel microphone's effectiveness",
+    "The group debates the differences between HTK and SRI systems, with PhD F suggesting testing the SRI system on the TI-digits dataset",
+    "They discuss the potential improvements from adaptation and the use of different front-end features",
+    "Postdoc C and others discuss the use of forced alignment for improving transcriptions, with PhD A and PhD F detailing their progress and challenges",
+    "The group decides to create a paper for Eurospeech, despite the tight deadline",
+    "They also discuss the representation of speech data, including the use of 'spurts' for continuous speech segments",
+    "Jose, a PhD student, shares his gratitude and leaves, bringing chocolates for the group",
+    "The meeting concludes with a simultaneous digit-reading exercise to test microphone performance",
+    ""
+  ]
+}

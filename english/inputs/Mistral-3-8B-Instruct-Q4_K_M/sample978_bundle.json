@@ -1,0 +1,11 @@
+{
+  "summary": "Customer **Robert** contacts Delta (@Delta) regarding a 15-minute delay on flight **DL 5733** to LAX, which would prevent him from catching his shuttle to his family’s house. The agent (@285507) initially confirms all flights are on-time but later verifies the delay via DM after Robert confirms the gate announcement. Robert expresses frustration with generic apologies, stating he has received the same response for three years. The agent acknowledges his feedback and apologizes again, noting the flight has landed safely at LAX. The agent offers further assistance if needed.",
+  "summ_sents": [
+    "Customer **Robert** contacts Delta (@Delta) regarding a 15-minute delay on flight **DL 5733** to LAX, which would prevent him from catching his shuttle to his family’s house",
+    "The agent (@285507) initially confirms all flights are on-time but later verifies the delay via DM after Robert confirms the gate announcement",
+    "Robert expresses frustration with generic apologies, stating he has received the same response for three years",
+    "The agent acknowledges his feedback and apologizes again, noting the flight has landed safely at LAX",
+    "The agent offers further assistance if needed",
+    ""
+  ]
+}

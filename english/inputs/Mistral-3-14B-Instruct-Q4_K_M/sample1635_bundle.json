@@ -1,0 +1,15 @@
+{
+  "summary": "A doctor visits a patient in a nursing home and begins by asking how she is doing. The patient mentions she is managing but expresses a wish not to be there. She recalls the doctor from a previous visit and notes the staff’s kindness. The doctor inquires about her fall, which the patient vaguely remembers but the guest clinician clarifies occurred about a month ago. The patient describes sudden leg weakness upon waking one morning, which has not worsened but has caused difficulty walking. She denies frequent accidents but admits to an incident of soiling herself in the sink, which the guest clinician confirms is unusual for her. The patient reports eating about half of her meals, with the guest clinician noting a slight weight loss. She denies diarrhea but mentions low energy and lack of participation in activities. The patient expresses interest in trying Ensure drinks for energy.",
+  "summ_sents": [
+    "A doctor visits a patient in a nursing home and begins by asking how she is doing",
+    "The patient mentions she is managing but expresses a wish not to be there",
+    "She recalls the doctor from a previous visit and notes the staff’s kindness",
+    "The doctor inquires about her fall, which the patient vaguely remembers but the guest clinician clarifies occurred about a month ago",
+    "The patient describes sudden leg weakness upon waking one morning, which has not worsened but has caused difficulty walking",
+    "She denies frequent accidents but admits to an incident of soiling herself in the sink, which the guest clinician confirms is unusual for her",
+    "The patient reports eating about half of her meals, with the guest clinician noting a slight weight loss",
+    "She denies diarrhea but mentions low energy and lack of participation in activities",
+    "The patient expresses interest in trying Ensure drinks for energy",
+    ""
+  ]
+}

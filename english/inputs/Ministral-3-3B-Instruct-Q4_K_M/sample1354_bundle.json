@@ -1,0 +1,20 @@
+{
+  "summary": "User initially sought a **3-star hotel with free Wi-Fi** in Cambridge, preferring the **moderate price range in the centre**. but no options were found.. They then explored the **west** of town. where they found **Hobsons House** as a potential guesthouse with **free parking**. (phone: 01223304906).. The user requested nearby **architecture-related attractions**., but none were available.. They then asked about **museums in the west**. and were directed to **7 museums**, with **Cafe Jello Gallery** highlighted as a free attraction. (address: 13 Magdalene Street, CB3 0AF.; phone: 01223 312112).. For transportation, they booked a **blue BMW taxi** (contact: 07359941913). to leave by 4 PM. from Cafe Jello to Hobsons House..",
+  "summ_sents": [
+    "User initially sought a **3-star hotel with free Wi-Fi** in Cambridge, preferring the **moderate price range in the centre**",
+    "but no options were found",
+    ". They then explored the **west** of town",
+    "where they found **Hobsons House** as a potential guesthouse with **free parking**",
+    "(phone: 01223304906)",
+    ". The user requested nearby **architecture-related attractions**",
+    ", but none were available",
+    ". They then asked about **museums in the west**",
+    "and were directed to **7 museums**, with **Cafe Jello Gallery** highlighted as a free attraction",
+    "(address: 13 Magdalene Street, CB3 0AF",
+    "; phone: 01223 312112)",
+    ". For transportation, they booked a **blue BMW taxi** (contact: 07359941913)",
+    "to leave by 4 PM",
+    "from Cafe Jello to Hobsons House",
+    "."
+  ]
+}

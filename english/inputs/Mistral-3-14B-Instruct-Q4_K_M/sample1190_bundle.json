@@ -1,0 +1,10 @@
+{
+  "summary": "Doctor confirms patient’s details—67-year-old White female—before discussing her medical history. Patient confirms she’s completed six cycles of carboplatin and Taxol for uterine papillary serous carcinoma, with her last chemo session on January 18th, 2008. Patient reports localized numbness in her right upper arm, which hasn’t worsened recently or spread to her toes. No tingling or burning sensations are present.",
+  "summ_sents": [
+    "Doctor confirms patient’s details—67-year-old White female—before discussing her medical history",
+    "Patient confirms she’s completed six cycles of carboplatin and Taxol for uterine papillary serous carcinoma, with her last chemo session on January 18th, 2008",
+    "Patient reports localized numbness in her right upper arm, which hasn’t worsened recently or spread to her toes",
+    "No tingling or burning sensations are present",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A customer named Paul (@British_Airways) contacts British Airways (BA) regarding his partner’s return flight issue: she booked a return ticket but missed the outward leg due to an emergency and had to fly out earlier with another carrier. BA’s agent (@315643) explains that BA’s terms and conditions require flights to be used sequentially (outward first, then return). If not used in order, the remaining leg is automatically canceled. Paul disputes this, arguing that his partner paid for the flights and should be able to use them as needed. He accuses BA of unfair rules that are only revealed after problems arise. The agent reiterates BA’s policy, stating that return tickets must be used as returns and not as one-way tickets. Paul insists that paying for a ticket should grant flexibility in usage. The agent apologizes for the inconvenience but stands by BA’s rules. The conversation ends without resolution.",
+  "summ_sents": [
+    "A customer named Paul (@British_Airways) contacts British Airways (BA) regarding his partner’s return flight issue: she booked a return ticket but missed the outward leg due to an emergency and had to fly out earlier with another carrier",
+    "BA’s agent (@315643) explains that BA’s terms and conditions require flights to be used sequentially (outward first, then return)",
+    "If not used in order, the remaining leg is automatically canceled",
+    "Paul disputes this, arguing that his partner paid for the flights and should be able to use them as needed",
+    "He accuses BA of unfair rules that are only revealed after problems arise",
+    "The agent reiterates BA’s policy, stating that return tickets must be used as returns and not as one-way tickets",
+    "Paul insists that paying for a ticket should grant flexibility in usage",
+    "The agent apologizes for the inconvenience but stands by BA’s rules",
+    "The conversation ends without resolution."
+  ]
+}

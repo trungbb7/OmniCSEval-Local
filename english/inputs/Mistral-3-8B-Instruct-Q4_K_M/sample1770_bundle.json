@@ -1,0 +1,10 @@
+{
+  "summary": "The user inquires about the address of The Ashley Hotel, which is 74 Chesterton Road, CB41ER, and confirms it is a hotel. The user then asks about Cambridge Artworks, receiving its address (5 Greens Road) and postcode (CB13EF), along with the contact number (01223902168). The user requests a taxi between the two locations with a departure time of 24:00, and the taxi is booked with a red Volvo and contact number (07468930777). The user declines additional restaurant information and ends the conversation.",
+  "summ_sents": [
+    "The user inquires about the address of The Ashley Hotel, which is 74 Chesterton Road, CB41ER, and confirms it is a hotel",
+    "The user then asks about Cambridge Artworks, receiving its address (5 Greens Road) and postcode (CB13EF), along with the contact number (01223902168)",
+    "The user requests a taxi between the two locations with a departure time of 24:00, and the taxi is booked with a red Volvo and contact number (07468930777)",
+    "The user declines additional restaurant information and ends the conversation",
+    ""
+  ]
+}

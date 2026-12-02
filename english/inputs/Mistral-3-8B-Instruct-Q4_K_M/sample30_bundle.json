@@ -1,0 +1,10 @@
+{
+  "summary": "User inquires about **Kings Hedges Learner Pool** in the north, and the assistant provides its postcode (CB42XH). User then asks about **The Good Luck Chinese Food Takeaway**, a restaurant in the south, and requests a reservation for two at 18:00 on Friday. The assistant confirms the booking with a 15-minute reservation window and provides a reference number (JBWY3KBQ). User thanks and concludes the conversation.",
+  "summ_sents": [
+    "User inquires about **Kings Hedges Learner Pool** in the north, and the assistant provides its postcode (CB42XH)",
+    "User then asks about **The Good Luck Chinese Food Takeaway**, a restaurant in the south, and requests a reservation for two at 18:00 on Friday",
+    "The assistant confirms the booking with a 15-minute reservation window and provides a reference number (JBWY3KBQ)",
+    "User thanks and concludes the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "A group of PhD students and a professor discuss technical details and results of speech recognition experiments using neural networks and Hidden Markov Models (HMMs). They address issues like microphone crashes, channel assignments, and error rates in noisy environments. PhD D presents results from testing different feature sets (PLP, PLP with JRASTA, MSG, MFCC) and training data combinations (TI-digits, TIMIT, multilingual data). They observe that training on task-specific data yields the best results, while broader or multilingual data increases error rates. The group discusses the impact of cross-language and cross-task training, noting that broader data coverage without increasing neural network complexity leads to poorer performance. They explore potential solutions like increasing network outputs or using broader phonetic categories. Professor B emphasizes the need to make decisions on experiments to run before the next meeting, considering computational resources and time constraints. They discuss the use of voice activity detection (VAD) and Linear Discriminant Analysis (LDA) filters, noting that OGI has achieved promising results with VAD. The group also talks about the computational resources available, including a new Linux-based server and the potential for parallel processing. They plan to integrate findings from both their experiments and OGI’s work, focusing on combining features and multi-band approaches. The meeting concludes with a plan to review results offline and prepare for the next steps, including a talk by Herve the following day.",
+  "summ_sents": [
+    "A group of PhD students and a professor discuss technical details and results of speech recognition experiments using neural networks and Hidden Markov Models (HMMs)",
+    "They address issues like microphone crashes, channel assignments, and error rates in noisy environments",
+    "PhD D presents results from testing different feature sets (PLP, PLP with JRASTA, MSG, MFCC) and training data combinations (TI-digits, TIMIT, multilingual data)",
+    "They observe that training on task-specific data yields the best results, while broader or multilingual data increases error rates",
+    "The group discusses the impact of cross-language and cross-task training, noting that broader data coverage without increasing neural network complexity leads to poorer performance",
+    "They explore potential solutions like increasing network outputs or using broader phonetic categories",
+    "Professor B emphasizes the need to make decisions on experiments to run before the next meeting, considering computational resources and time constraints",
+    "They discuss the use of voice activity detection (VAD) and Linear Discriminant Analysis (LDA) filters, noting that OGI has achieved promising results with VAD",
+    "The group also talks about the computational resources available, including a new Linux-based server and the potential for parallel processing",
+    "They plan to integrate findings from both their experiments and OGI’s work, focusing on combining features and multi-band approaches",
+    "The meeting concludes with a plan to review results offline and prepare for the next steps, including a talk by Herve the following day",
+    ""
+  ]
+}

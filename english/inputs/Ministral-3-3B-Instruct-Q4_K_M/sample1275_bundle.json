@@ -1,0 +1,20 @@
+{
+  "summary": "A 45-year-old African American patient presents with a history of persistent left shoulder and neck pain for the past year and a half. The pain initially resolved spontaneously but was followed by pain in the right foot. The patient reports no known injuries. They began intense workouts in November 2005. In March of the current year, they experienced temporary loss of sensation in their right foot, prompting an immediate visit to their primary care physician (PCP). The PCP ordered a nerve conduction study, which revealed radiculopathy. Symptoms included tingling in the right middle toe, knees, left middle toe, and elbows. An MRI of the lower back was also performed, showing normal results. The patient experienced leg weakness and instability, particularly difficulty picking up the left leg. Symptoms progressed gradually. The patient had no issues with bowel/bladder function. Every bed position caused discomfort. The patient had previously undergone two neck MRIs and consulted another surgeon about a decompression procedure. They declined surgery due to reluctance.",
+  "summ_sents": [
+    "A 45-year-old African American patient presents with a history of persistent left shoulder and neck pain for the past year and a half",
+    "The pain initially resolved spontaneously but was followed by pain in the right foot",
+    "The patient reports no known injuries",
+    "They began intense workouts in November 2005",
+    "In March of the current year, they experienced temporary loss of sensation in their right foot, prompting an immediate visit to their primary care physician (PCP)",
+    "The PCP ordered a nerve conduction study, which revealed radiculopathy",
+    "Symptoms included tingling in the right middle toe, knees, left middle toe, and elbows",
+    "An MRI of the lower back was also performed, showing normal results",
+    "The patient experienced leg weakness and instability, particularly difficulty picking up the left leg",
+    "Symptoms progressed gradually",
+    "The patient had no issues with bowel/bladder function",
+    "Every bed position caused discomfort",
+    "The patient had previously undergone two neck MRIs and consulted another surgeon about a decompression procedure",
+    "They declined surgery due to reluctance",
+    ""
+  ]
+}

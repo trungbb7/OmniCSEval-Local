@@ -1,0 +1,20 @@
+{
+  "summary": "The team holds a conceptual design meeting for a new remote control product. The Project Manager starts by summarizing key points from the last meeting, including the decision to exclude voice recognition, adopt a flip design with a unique shape (like a shell), and incorporate rechargeable batteries, a port, and an alarm for lost items. Marketing presents trend-watching findings, emphasizing that users prefer a fancy look and feel, technological innovation, and ease of use, with the fancy look being the top priority. They also highlight trends in fashion, such as fruit and vegetable themes and spongy materials. The Industrial Designer discusses component design, focusing on the chip (T_A_1835), battery options, and the printed circuit board. They explore kinetic charging as the best option due to its practicality and efficiency, rejecting solar and dynamo charging. The team decides on a rubberized casing for a spongy feel, with plastic as the main material for the shell. The User Interface Designer presents competitor analysis, noting the lack of variety and consistency in current remote designs. They propose a Graphic User Interface (G_U_I_) on the flip-top screen and rubber buttons for frequently used functions. The team agrees on kinetic charging, L_C_D_ display on the top part of the flip-top, and rubberized buttons on the bottom. They decide on fruit and vegetable colors for the rubber cover and a plastic case. Voice recognition for locating lost remotes is considered but depends on cost feasibility, with a whistle as a backup option. The team also discusses the placement of frequently used buttons for ease of access. The Project Manager concludes by confirming the decisions and wrapping up the meeting.",
+  "summ_sents": [
+    "The team holds a conceptual design meeting for a new remote control product",
+    "The Project Manager starts by summarizing key points from the last meeting, including the decision to exclude voice recognition, adopt a flip design with a unique shape (like a shell), and incorporate rechargeable batteries, a port, and an alarm for lost items",
+    "Marketing presents trend-watching findings, emphasizing that users prefer a fancy look and feel, technological innovation, and ease of use, with the fancy look being the top priority",
+    "They also highlight trends in fashion, such as fruit and vegetable themes and spongy materials",
+    "The Industrial Designer discusses component design, focusing on the chip (T_A_1835), battery options, and the printed circuit board",
+    "They explore kinetic charging as the best option due to its practicality and efficiency, rejecting solar and dynamo charging",
+    "The team decides on a rubberized casing for a spongy feel, with plastic as the main material for the shell",
+    "The User Interface Designer presents competitor analysis, noting the lack of variety and consistency in current remote designs",
+    "They propose a Graphic User Interface (G_U_I_) on the flip-top screen and rubber buttons for frequently used functions",
+    "The team agrees on kinetic charging, L_C_D_ display on the top part of the flip-top, and rubberized buttons on the bottom",
+    "They decide on fruit and vegetable colors for the rubber cover and a plastic case",
+    "Voice recognition for locating lost remotes is considered but depends on cost feasibility, with a whistle as a backup option",
+    "The team also discusses the placement of frequently used buttons for ease of access",
+    "The Project Manager concludes by confirming the decisions and wrapping up the meeting",
+    ""
+  ]
+}

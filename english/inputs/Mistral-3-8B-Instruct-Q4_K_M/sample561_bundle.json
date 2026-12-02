@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about **Sitar Tandoori**, an expensive Indian restaurant in the East, and requests a reservation for 6 people at 18:00 on Monday. The booking fails, so they ask for an alternative time. The restaurant books a table for 17:00 instead, providing the reference number **PE2FBNEN**. User then asks about colleges to visit while in town. The assistant informs them there are no colleges in the East but suggests looking in the West. Four colleges are mentioned, with **Churchill College** (located at Storey’s Way) highlighted as having a free entrance fee.",
+  "summ_sents": [
+    "User inquires about **Sitar Tandoori**, an expensive Indian restaurant in the East, and requests a reservation for 6 people at 18:00 on Monday",
+    "The booking fails, so they ask for an alternative time",
+    "The restaurant books a table for 17:00 instead, providing the reference number **PE2FBNEN**",
+    "User then asks about colleges to visit while in town",
+    "The assistant informs them there are no colleges in the East but suggests looking in the West",
+    "Four colleges are mentioned, with **Churchill College** (located at Storey’s Way) highlighted as having a free entrance fee",
+    ""
+  ]
+}

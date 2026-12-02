@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor inquires about the patient’s living situation, revealing they live alone. The patient works as a plumber for five years, primarily in the city. They occasionally drink and smoke but have never used injection drugs. The patient recently traveled to Mexico for a relaxing trip. The doctor asks about sexual history, noting the patient is sexually active with women, mentioning past experiences with prostitutes in Japan without consistent protection. The patient confirms they’ve been tested for STDs and are currently negative. The patient denies past incarceration and never needing a blood transfusion.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s living situation, revealing they live alone",
+    "The patient works as a plumber for five years, primarily in the city",
+    "They occasionally drink and smoke but have never used injection drugs",
+    "The patient recently traveled to Mexico for a relaxing trip",
+    "The doctor asks about sexual history, noting the patient is sexually active with women, mentioning past experiences with prostitutes in Japan without consistent protection",
+    "The patient confirms they’ve been tested for STDs and are currently negative",
+    "The patient denies past incarceration and never needing a blood transfusion",
+    ""
+  ]
+}

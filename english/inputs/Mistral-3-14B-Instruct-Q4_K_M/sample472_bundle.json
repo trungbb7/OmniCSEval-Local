@@ -1,0 +1,20 @@
+{
+  "summary": "CNN Newsroom discusses key global and political stories. FBI Director James Comey publicly revealed newly discovered e-mails linked to Hillary Clinton’s aide Huma Abedin, despite objections from the U.S. Attorney General. The timing, just days before the U.S. presidential election, sparked controversy, with Donald Trump claiming vindication for his earlier predictions about the e-mails. Clinton criticized Comey’s move, calling it unusual and poorly timed. Polls show Trump closing the gap with Clinton, with a CNN poll of polls giving her a narrow five-point lead. Trump’s path to 270 electoral votes remains slim, requiring wins in key battleground states like New Hampshire, Maine’s 2nd district, and others. Meanwhile, ISIS executed 75 Iraqi officers in Mosul and continues to face pressure from advancing Iraqi forces. In Syria, intense fighting in Aleppo between government forces and rebels has resulted in at least 21 deaths. Spain’s political deadlock ended with Mariano Rajoy reelected as prime minister, though he faces challenges due to a minority government. Iceland’s parliamentary elections show gains for the anti-establishment Pirate Party, though an independent party leads early results. Protests in South Korea demand President Park Geun-hye’s resignation over corruption allegations. Severe flooding in Egypt killed 26 people and injured 72, with flash floods striking overnight. Meteorologist Derek Van Dam reports on ongoing severe weather in Europe, including damaging winds and hail in Greece and Italy. A zombie walk event in Berlin marked the eighth annual zombie-themed gathering ahead of Halloween.",
+  "summ_sents": [
+    "CNN Newsroom discusses key global and political stories",
+    "FBI Director James Comey publicly revealed newly discovered e-mails linked to Hillary Clinton’s aide Huma Abedin, despite objections from the U.S. Attorney General",
+    "The timing, just days before the U.S. presidential election, sparked controversy, with Donald Trump claiming vindication for his earlier predictions about the e-mails",
+    "Clinton criticized Comey’s move, calling it unusual and poorly timed",
+    "Polls show Trump closing the gap with Clinton, with a CNN poll of polls giving her a narrow five-point lead",
+    "Trump’s path to 270 electoral votes remains slim, requiring wins in key battleground states like New Hampshire, Maine’s 2nd district, and others",
+    "Meanwhile, ISIS executed 75 Iraqi officers in Mosul and continues to face pressure from advancing Iraqi forces",
+    "In Syria, intense fighting in Aleppo between government forces and rebels has resulted in at least 21 deaths",
+    "Spain’s political deadlock ended with Mariano Rajoy reelected as prime minister, though he faces challenges due to a minority government",
+    "Iceland’s parliamentary elections show gains for the anti-establishment Pirate Party, though an independent party leads early results",
+    "Protests in South Korea demand President Park Geun-hye’s resignation over corruption allegations",
+    "Severe flooding in Egypt killed 26 people and injured 72, with flash floods striking overnight",
+    "Meteorologist Derek Van Dam reports on ongoing severe weather in Europe, including damaging winds and hail in Greece and Italy",
+    "A zombie walk event in Berlin marked the eighth annual zombie-themed gathering ahead of Halloween",
+    ""
+  ]
+}

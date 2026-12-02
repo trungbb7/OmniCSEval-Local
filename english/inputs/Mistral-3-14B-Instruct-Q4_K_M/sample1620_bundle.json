@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 asks Person2 (Jack) what’s wrong. Person2 angrily responds that *he* is the problem. Person1 denies it and explains they jokingly told Martha that Jack was on a date with Sara, assuming Martha knew they were just friends. Person2 gets upset because Martha got suspicious and jealous, forcing him to later clarify with Sara that he can’t hang out due to the misunderstanding. Person1 apologizes and offers to fix it with Martha, but Person2 dismisses the idea.",
+  "summ_sents": [
+    "Person1 asks Person2 (Jack) what’s wrong",
+    "Person2 angrily responds that *he* is the problem",
+    "Person1 denies it and explains they jokingly told Martha that Jack was on a date with Sara, assuming Martha knew they were just friends",
+    "Person2 gets upset because Martha got suspicious and jealous, forcing him to later clarify with Sara that he can’t hang out due to the misunderstanding",
+    "Person1 apologizes and offers to fix it with Martha, but Person2 dismisses the idea",
+    ""
+  ]
+}

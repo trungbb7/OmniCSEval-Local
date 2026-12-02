@@ -1,0 +1,14 @@
+{
+  "summary": "A team holds a quick 25-minute kick-off meeting to design a new **original, trendy, and user-friendly remote control** for Real Reaction. The **Project Manager** outlines the agenda, including team introductions, tool training, planning, and discussions. The remote must be sold for **€25** with a **€50M profit goal**, requiring selling **~4M units** (at a **€12.5 production cost/unit**). The team tests a **whiteboard tool** by drawing animals (a **cat, rat, fish, and shark**) to familiarize themselves with it. They discuss **remote control pain points**, like cluttered buttons and lack of coordination across devices. Marketing suggests **Hello Kitty or Japanese animation themes**, while the UI designer prefers **simplified functions** and **menu-based controls**. The **Project Manager** assigns roles: **Kate (Industrial Designer)** handles functional design, **Steph (UI)** focuses on user-friendly technical functions, and **Marketing** drafts user requirements. The meeting ends with a reminder to **collaborate effectively** and **minimize distractions**.",
+  "summ_sents": [
+    "A team holds a quick 25-minute kick-off meeting to design a new **original, trendy, and user-friendly remote control** for Real Reaction",
+    "The **Project Manager** outlines the agenda, including team introductions, tool training, planning, and discussions",
+    "The remote must be sold for **€25** with a **€50M profit goal**, requiring selling **~4M units** (at a **€12.5 production cost/unit**)",
+    "The team tests a **whiteboard tool** by drawing animals (a **cat, rat, fish, and shark**) to familiarize themselves with it",
+    "They discuss **remote control pain points**, like cluttered buttons and lack of coordination across devices",
+    "Marketing suggests **Hello Kitty or Japanese animation themes**, while the UI designer prefers **simplified functions** and **menu-based controls**",
+    "The **Project Manager** assigns roles: **Kate (Industrial Designer)** handles functional design, **Steph (UI)** focuses on user-friendly technical functions, and **Marketing** drafts user requirements",
+    "The meeting ends with a reminder to **collaborate effectively** and **minimize distractions**",
+    ""
+  ]
+}

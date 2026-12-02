@@ -1,0 +1,13 @@
+{
+  "summary": "A fourteen-year-old patient visits the doctor with a month-long history of knee pain, initially caused by a basketball injury on December 22, 2007, where he felt his knee pop upon landing. The patient was initially treated with a splint at another clinic before being referred to Children’s Hospital. The doctor examines X-rays and diagnoses a tibial tubercle avulsion fracture with patella alta, confirming a broken leg. The grandmother asks about the procedure, and the doctor explains it’s an Open Reduction Internal Fixation (ORIF) surgery to realign and stabilize the bone with hardware. The grandmother inquires about risks, including infection (<1% chance, mitigated by antibiotics), anesthesia (general anesthesia will be used), and potential complications like bleeding, altered sensation, hardware failure, rehab needs, hardware removal, or failure to restore extensor mechanism tension. The grandmother calls the patient’s father, who agrees to the surgery. The family proceeds with the surgery plan after discussing and understanding the risks and procedure details.",
+  "summ_sents": [
+    "A fourteen-year-old patient visits the doctor with a month-long history of knee pain, initially caused by a basketball injury on December 22, 2007, where he felt his knee pop upon landing",
+    "The patient was initially treated with a splint at another clinic before being referred to Children’s Hospital",
+    "The doctor examines X-rays and diagnoses a tibial tubercle avulsion fracture with patella alta, confirming a broken leg",
+    "The grandmother asks about the procedure, and the doctor explains it’s an Open Reduction Internal Fixation (ORIF) surgery to realign and stabilize the bone with hardware",
+    "The grandmother inquires about risks, including infection (<1% chance, mitigated by antibiotics), anesthesia (general anesthesia will be used), and potential complications like bleeding, altered sensation, hardware failure, rehab needs, hardware removal, or failure to restore extensor mechanism tension",
+    "The grandmother calls the patient’s father, who agrees to the surgery",
+    "The family proceeds with the surgery plan after discussing and understanding the risks and procedure details",
+    ""
+  ]
+}

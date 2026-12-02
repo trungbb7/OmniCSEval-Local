@@ -1,0 +1,12 @@
+{
+  "summary": "A user books a **2-night stay** at the **A and B Guest House** for **2 people**, starting on **Saturday**. Reference number: GPU1Z9PM. They also inquire about a **train from Cambridge to Kings Lynn** on **Monday after 10:15**. The first available train departs at **11:11**, arrives at **11:58**, and requires **2 tickets**. Cost: 19.6 GBP (reference number: 7XTP6M2A). No further assistance needed.",
+  "summ_sents": [
+    "A user books a **2-night stay** at the **A and B Guest House** for **2 people**, starting on **Saturday**",
+    "Reference number: GPU1Z9PM",
+    "They also inquire about a **train from Cambridge to Kings Lynn** on **Monday after 10:15**",
+    "The first available train departs at **11:11**, arrives at **11:58**, and requires **2 tickets**",
+    "Cost: 19.6 GBP (reference number: 7XTP6M2A)",
+    "No further assistance needed",
+    ""
+  ]
+}

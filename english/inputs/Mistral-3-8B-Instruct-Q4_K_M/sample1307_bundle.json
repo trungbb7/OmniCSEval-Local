@@ -1,0 +1,11 @@
+{
+  "summary": "The user searches for a restaurant named Galleria located at 33 Bridge Street and initially requests a reservation for Sunday at 16:45 for three people, but that time slot is unavailable. The assistant books an alternative reservation for the same restaurant at 15:45 on Sunday, providing the reference number DUY4H6WY. The user then asks for assistance with a train ticket from Peterborough to Cambridge arriving by 09:45 on Sunday. The assistant provides train details: the latest train leaves at 08:48, arrives at 09:38, takes 50 minutes, and costs £13.20. The user confirms satisfaction with the help provided.",
+  "summ_sents": [
+    "The user searches for a restaurant named Galleria located at 33 Bridge Street and initially requests a reservation for Sunday at 16:45 for three people, but that time slot is unavailable",
+    "The assistant books an alternative reservation for the same restaurant at 15:45 on Sunday, providing the reference number DUY4H6WY",
+    "The user then asks for assistance with a train ticket from Peterborough to Cambridge arriving by 09:45 on Sunday",
+    "The assistant provides train details: the latest train leaves at 08:48, arrives at 09:38, takes 50 minutes, and costs £13.20",
+    "The user confirms satisfaction with the help provided",
+    ""
+  ]
+}

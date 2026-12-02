@@ -1,0 +1,24 @@
+{
+  "summary": "A group of graduate students, undergraduates, and PhD students discuss a research project involving natural language processing, action schemas, and data collection. They begin with introductions and updates, including Fey joining the team officially six days ago as the 'wizard' for data collection. The group discusses a new experimental setup for collecting data on how people phrase intentions and interact with a system, involving high-level tasks like shopping or sightseeing. They plan to use a tourist map with symbols to help subjects remember locations and tasks. A trial run with a notable subject, Ron Kay, is scheduled for the next day. Grad C mentions confusion with a previous data collection effort involving Catherine Snow and the need to clarify consent forms. They discuss recruiting participants from various departments and classes. Grad G suggests advertising in classes to reach more students. The group talks about the SmartKom parser and natural language generation modules, with updates indicating the English generation module is nearly complete. They discuss the modeling of actions using Source-Path-Goal (SPG) schemas and the need to refine action descriptions with rich action descriptions (RAD). The conversation explores the structure of action schemas, including Enter, View, and Approach, and how they relate to SPG schemas. Grad G and others debate the organization of schemas and roles, with Grad C and Johno explaining their current approach. They discuss the potential redundancy and complexity of the system and how to handle multiple schemas and intentions. Grad E requests examples to better understand the data structure, and Grad C promises to provide XML examples in the next meeting. The group discusses rescheduling their meeting time to Friday at 3:00 PM. They also discuss the importance of binding roles to actions and the potential for redundancy in the system. Fey mentions the lack of transcribed data but agrees to transcribe some examples. The meeting concludes with plans to continue discussions and refine their approach.",
+  "summ_sents": [
+    "A group of graduate students, undergraduates, and PhD students discuss a research project involving natural language processing, action schemas, and data collection",
+    "They begin with introductions and updates, including Fey joining the team officially six days ago as the 'wizard' for data collection",
+    "The group discusses a new experimental setup for collecting data on how people phrase intentions and interact with a system, involving high-level tasks like shopping or sightseeing",
+    "They plan to use a tourist map with symbols to help subjects remember locations and tasks",
+    "A trial run with a notable subject, Ron Kay, is scheduled for the next day",
+    "Grad C mentions confusion with a previous data collection effort involving Catherine Snow and the need to clarify consent forms",
+    "They discuss recruiting participants from various departments and classes",
+    "Grad G suggests advertising in classes to reach more students",
+    "The group talks about the SmartKom parser and natural language generation modules, with updates indicating the English generation module is nearly complete",
+    "They discuss the modeling of actions using Source-Path-Goal (SPG) schemas and the need to refine action descriptions with rich action descriptions (RAD)",
+    "The conversation explores the structure of action schemas, including Enter, View, and Approach, and how they relate to SPG schemas",
+    "Grad G and others debate the organization of schemas and roles, with Grad C and Johno explaining their current approach",
+    "They discuss the potential redundancy and complexity of the system and how to handle multiple schemas and intentions",
+    "Grad E requests examples to better understand the data structure, and Grad C promises to provide XML examples in the next meeting",
+    "The group discusses rescheduling their meeting time to Friday at 3:00 PM",
+    "They also discuss the importance of binding roles to actions and the potential for redundancy in the system",
+    "Fey mentions the lack of transcribed data but agrees to transcribe some examples",
+    "The meeting concludes with plans to continue discussions and refine their approach",
+    ""
+  ]
+}

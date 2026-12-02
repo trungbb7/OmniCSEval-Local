@@ -1,0 +1,12 @@
+{
+  "summary": "John is urgently summoned to Person1’s office. Person2 informs him that they must let him go due to downsizing. John expresses frustration over his hard work and claims some colleagues are difficult to communicate with. Person2 clarifies that inefficiency and poor teamwork are the reasons. Person2 offers resignation instead of termination as a better option for his resume. John agrees to consider it. Person2 requests a decision by the end of the day",
+  "summ_sents": [
+    "John is urgently summoned to Person1’s office",
+    "Person2 informs him that they must let him go due to downsizing",
+    "John expresses frustration over his hard work and claims some colleagues are difficult to communicate with",
+    "Person2 clarifies that inefficiency and poor teamwork are the reasons",
+    "Person2 offers resignation instead of termination as a better option for his resume",
+    "John agrees to consider it",
+    "Person2 requests a decision by the end of the day"
+  ]
+}

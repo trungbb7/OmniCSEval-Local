@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor: Greets the patient and confirms their last visit was on August 2nd, 2002. Patient: Confirms their details accurately (white, married, 49 years old). Doctor: Asks about current employment. Patient: Confirms working at Alaska Airlines as a plane mechanic. Doctor: Asks about the reason for the visit. Patient: Reports persistent pain on the right side of the stomach and later extending to both sides and the left thigh. Doctor: Inquires about the onset and progression of the pain. Patient: Describes intermittent pain that began around one and a half months before the holidays, lasting for eight days, initially suspecting shingles but finding no rashes. Doctor: Diagnoses suspected hyperesthesia. Patient: Agrees to proceed with tests. Doctor: Schedules tests and directs the patient to the lab for further evaluation.",
+  "summ_sents": [
+    "Doctor: Greets the patient and confirms their last visit was on August 2nd, 2002",
+    "Patient: Confirms their details accurately (white, married, 49 years old)",
+    "Doctor: Asks about current employment",
+    "Patient: Confirms working at Alaska Airlines as a plane mechanic",
+    "Doctor: Asks about the reason for the visit",
+    "Patient: Reports persistent pain on the right side of the stomach and later extending to both sides and the left thigh",
+    "Doctor: Inquires about the onset and progression of the pain",
+    "Patient: Describes intermittent pain that began around one and a half months before the holidays, lasting for eight days, initially suspecting shingles but finding no rashes",
+    "Doctor: Diagnoses suspected hyperesthesia",
+    "Patient: Agrees to proceed with tests",
+    "Doctor: Schedules tests and directs the patient to the lab for further evaluation",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor introduces Ralph, a 62-year-old male with a history of depression, hypertension, and a prior lobectomy, for his annual exam. Ralph mentions a tough spring due to pollen allergies and the stress of moving his oldest daughter to college. He reports managing his depression well on Prozac but struggles occasionally with hypertension, especially on weekends. Ralph experiences mild shortness of breath and chest pounding during humid runs but otherwise feels fine. Doctor conducts a physical exam, noting a slight heart murmur but clear lungs and no edema. Sinus congestion is observed. EKG and chest X-ray results are normal, showing no issues from the lobectomy. Doctor assesses Ralph’s depression as stable and continues Prozac 20 mg daily, ordering a refill. For the lobectomy, no further follow-up with the surgeon is needed. For hypertension, despite occasional missed weekend doses, blood pressure is well-controlled. Doctor orders an echocardiogram to evaluate the murmur and routine blood work. Ralph will be contacted via patient portal for follow-up. Visit concludes positively with both parties expressing satisfaction.",
+  "summ_sents": [
+    "Doctor introduces Ralph, a 62-year-old male with a history of depression, hypertension, and a prior lobectomy, for his annual exam",
+    "Ralph mentions a tough spring due to pollen allergies and the stress of moving his oldest daughter to college",
+    "He reports managing his depression well on Prozac but struggles occasionally with hypertension, especially on weekends",
+    "Ralph experiences mild shortness of breath and chest pounding during humid runs but otherwise feels fine",
+    "Doctor conducts a physical exam, noting a slight heart murmur but clear lungs and no edema",
+    "Sinus congestion is observed",
+    "EKG and chest X-ray results are normal, showing no issues from the lobectomy",
+    "Doctor assesses Ralph’s depression as stable and continues Prozac 20 mg daily, ordering a refill",
+    "For the lobectomy, no further follow-up with the surgeon is needed",
+    "For hypertension, despite occasional missed weekend doses, blood pressure is well-controlled",
+    "Doctor orders an echocardiogram to evaluate the murmur and routine blood work",
+    "Ralph will be contacted via patient portal for follow-up",
+    "Visit concludes positively with both parties expressing satisfaction",
+    ""
+  ]
+}

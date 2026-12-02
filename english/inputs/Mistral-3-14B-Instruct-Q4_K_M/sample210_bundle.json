@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 questions Person2 about whether they know the bus route, who initially claims it goes to Altadena but later admits uncertainty. Person2 insists it’s the right bus despite never having taken it, while Person1 grows frustrated as they realize they’re not in Altadena. Person2 confirms they’ve been on the bus for a long time and reveals they’re in Temple City after checking street signs. Person1 angrily declares they’ll find the bus themselves next time, while Person2 sarcastically notes they now know which bus to take back.",
+  "summ_sents": [
+    "Person1 questions Person2 about whether they know the bus route, who initially claims it goes to Altadena but later admits uncertainty",
+    "Person2 insists it’s the right bus despite never having taken it, while Person1 grows frustrated as they realize they’re not in Altadena",
+    "Person2 confirms they’ve been on the bus for a long time and reveals they’re in Temple City after checking street signs",
+    "Person1 angrily declares they’ll find the bus themselves next time, while Person2 sarcastically notes they now know which bus to take back",
+    ""
+  ]
+}

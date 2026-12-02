@@ -1,0 +1,12 @@
+{
+  "summary": "A patient discusses their current health struggles with their doctor. The patient feels weak and dependent on nursing home staff for assistance due to partial weakness on one side of their body, which prevents them from standing or caring for themselves. They mention experiencing multiple seizures, recent surgeries on July sixth, and radiation treatment on August seventh. The patient also reveals having a C diff infection (an antibiotic-related intestinal infection) after being hospitalized. The doctor explains C diff is linked to prolonged antibiotic use from surgeries or the surgeries themselves. The patient expresses hope that their stay in the nursing home is temporary and seeks reassurance from the doctor about regaining independence.",
+  "summ_sents": [
+    "A patient discusses their current health struggles with their doctor",
+    "The patient feels weak and dependent on nursing home staff for assistance due to partial weakness on one side of their body, which prevents them from standing or caring for themselves",
+    "They mention experiencing multiple seizures, recent surgeries on July sixth, and radiation treatment on August seventh",
+    "The patient also reveals having a C diff infection (an antibiotic-related intestinal infection) after being hospitalized",
+    "The doctor explains C diff is linked to prolonged antibiotic use from surgeries or the surgeries themselves",
+    "The patient expresses hope that their stay in the nursing home is temporary and seeks reassurance from the doctor about regaining independence",
+    ""
+  ]
+}

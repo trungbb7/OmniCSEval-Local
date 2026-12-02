@@ -1,0 +1,13 @@
+{
+  "summary": "A fourteen-year-old patient visits the doctor with a severe left knee pain that has persisted since a fall in 2007. The family mentions a prior visit to an orthopedist in November 2007, where an MRI revealed left patellar chondromalacia. The patient was referred for physical therapy (PT), but the exercises worsened her pain. The family inquired about surgical options, and the doctor proposed a minimally invasive outpatient procedure called a lateral capsular release to realign the kneecap. The patient and family agreed to proceed with the surgery to alleviate the pain and enable her to return to playing soccer. The doctor explained the risks, including infection (<1%), bleeding, changes in sensation, potential failure of the procedure, need for postoperative rehab, and swelling. The patient will require follow-up PT after surgery.",
+  "summ_sents": [
+    "A fourteen-year-old patient visits the doctor with a severe left knee pain that has persisted since a fall in 2007",
+    "The family mentions a prior visit to an orthopedist in November 2007, where an MRI revealed left patellar chondromalacia",
+    "The patient was referred for physical therapy (PT), but the exercises worsened her pain",
+    "The family inquired about surgical options, and the doctor proposed a minimally invasive outpatient procedure called a lateral capsular release to realign the kneecap",
+    "The patient and family agreed to proceed with the surgery to alleviate the pain and enable her to return to playing soccer",
+    "The doctor explained the risks, including infection (<1%), bleeding, changes in sensation, potential failure of the procedure, need for postoperative rehab, and swelling",
+    "The patient will require follow-up PT after surgery",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "A 45-year-old patient named Laura Parkinson visits her doctor due to severe dryness, cracking, itchiness, and pain in her palms, which have worsened over the past few months. The symptoms started around the time she switched jobs to work as a housekeeper at a hotel, where she often does not wear gloves while cleaning, particularly in bathrooms. Laura mentions general dryness in other areas like her legs but states her hands are the most affected. She has not experienced fever, nausea, vomiting, bowel issues, or urinary problems. Laura has type 2 diabetes and takes Metformin, with no known allergies. She has tried over-the-counter creams like E45 and antihistamines without success. The doctor diagnoses her with contact dermatitis likely caused by exposure to cleaning chemicals without proper protection. The recommended treatment includes wearing gloves consistently, using prescribed steroid creams, and applying stronger emollients multiple times daily for at least two weeks. Laura is advised to return if symptoms do not improve or worsen within that time. The doctor writes a prescription for Laura and sends it to her pharmacy.",
+  "summ_sents": [
+    "A 45-year-old patient named Laura Parkinson visits her doctor due to severe dryness, cracking, itchiness, and pain in her palms, which have worsened over the past few months",
+    "The symptoms started around the time she switched jobs to work as a housekeeper at a hotel, where she often does not wear gloves while cleaning, particularly in bathrooms",
+    "Laura mentions general dryness in other areas like her legs but states her hands are the most affected",
+    "She has not experienced fever, nausea, vomiting, bowel issues, or urinary problems",
+    "Laura has type 2 diabetes and takes Metformin, with no known allergies",
+    "She has tried over-the-counter creams like E45 and antihistamines without success",
+    "The doctor diagnoses her with contact dermatitis likely caused by exposure to cleaning chemicals without proper protection",
+    "The recommended treatment includes wearing gloves consistently, using prescribed steroid creams, and applying stronger emollients multiple times daily for at least two weeks",
+    "Laura is advised to return if symptoms do not improve or worsen within that time",
+    "The doctor writes a prescription for Laura and sends it to her pharmacy",
+    ""
+  ]
+}

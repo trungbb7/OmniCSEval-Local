@@ -1,0 +1,12 @@
+{
+  "summary": "A customer enters a store and expresses interest in purchasing a dress. The clerk offers to process the payment at the register. The customer prefers to use a credit card but initially inquires if Discover is accepted, to which the clerk responds negatively, only accepting MasterCard or Visa. The customer then proceeds with a Visa card, but it is initially rejected. The customer then tries a MasterCard, which works successfully. The clerk confirms the total amount of $199.00, the customer signs the receipt, and both parties exchange pleasantries before parting.",
+  "summ_sents": [
+    "A customer enters a store and expresses interest in purchasing a dress",
+    "The clerk offers to process the payment at the register",
+    "The customer prefers to use a credit card but initially inquires if Discover is accepted, to which the clerk responds negatively, only accepting MasterCard or Visa",
+    "The customer then proceeds with a Visa card, but it is initially rejected",
+    "The customer then tries a MasterCard, which works successfully",
+    "The clerk confirms the total amount of $199.00, the customer signs the receipt, and both parties exchange pleasantries before parting",
+    ""
+  ]
+}

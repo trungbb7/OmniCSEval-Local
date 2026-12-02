@@ -1,0 +1,19 @@
+{
+  "summary": "PhD students and Professor B discuss progress and plans related to speech recognition projects, particularly focusing on the Aurora project and other research initiatives. PhD D reports on a conference call where a latency target of 220 (80 ms less than the current 230) was set, primarily determined by the Voice Activity Detector (VAD). They discuss the current system’s performance, which achieves a 62% improvement but with a latency of 230, and how reducing the tandem network could lower this to 57%. The tandem network’s memory usage is a concern, but it might fit if stored in ROM. PhD D explains a hierarchical approach using silence probabilities from the VAD network to improve performance. Professor B suggests exploring pitch information as a potential key element for improving human-like performance, noting that current systems are 2-7% away from human performance. PhD A shares updates on the Wall Street Journal (WSJ) project, including downloading and testing Mississippi State’s LVCSR system, which shows 8.2% error on clean data and higher errors under noisy conditions. They discuss potential feature scaling and the need for adjustments if word insertion penalties cannot be changed. Professor B mentions a new approach involving histogram equalization for noise reduction, inspired by a recent Eurospeech paper. Grad C introduces Michael Kleinschmidt, a PhD student from Germany, who will work on auditory model-based speech recognition features using Gabor functions and a multi-scale approach. Professor B highlights the potential benefits of this approach and its relation to existing methods like RASTA and LDA. Grad E discusses his work on discovering intermediate categories for speech recognition using neural networks and graphical models. The conversation concludes with a mention of tea time and the need to finalize discussions.",
+  "summ_sents": [
+    "PhD students and Professor B discuss progress and plans related to speech recognition projects, particularly focusing on the Aurora project and other research initiatives",
+    "PhD D reports on a conference call where a latency target of 220 (80 ms less than the current 230) was set, primarily determined by the Voice Activity Detector (VAD)",
+    "They discuss the current system’s performance, which achieves a 62% improvement but with a latency of 230, and how reducing the tandem network could lower this to 57%",
+    "The tandem network’s memory usage is a concern, but it might fit if stored in ROM",
+    "PhD D explains a hierarchical approach using silence probabilities from the VAD network to improve performance",
+    "Professor B suggests exploring pitch information as a potential key element for improving human-like performance, noting that current systems are 2-7% away from human performance",
+    "PhD A shares updates on the Wall Street Journal (WSJ) project, including downloading and testing Mississippi State’s LVCSR system, which shows 8.2% error on clean data and higher errors under noisy conditions",
+    "They discuss potential feature scaling and the need for adjustments if word insertion penalties cannot be changed",
+    "Professor B mentions a new approach involving histogram equalization for noise reduction, inspired by a recent Eurospeech paper",
+    "Grad C introduces Michael Kleinschmidt, a PhD student from Germany, who will work on auditory model-based speech recognition features using Gabor functions and a multi-scale approach",
+    "Professor B highlights the potential benefits of this approach and its relation to existing methods like RASTA and LDA",
+    "Grad E discusses his work on discovering intermediate categories for speech recognition using neural networks and graphical models",
+    "The conversation concludes with a mention of tea time and the need to finalize discussions",
+    ""
+  ]
+}

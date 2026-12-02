@@ -1,0 +1,15 @@
+{
+  "summary": "A 38-year-old patient consults a doctor about managing gestational diabetes and dietary concerns. She expresses fear that any food she eats spikes her blood sugar levels. The patient works at Walmart on late-night shifts (10 PM to 7 AM) and avoids eating during work to prevent blood sugar spikes. She previously ate out frequently, particularly rice, which was a staple in her diet. Due to skipping meals, she experiences fatigue and exhaustion, especially after her shift. She has young children at home, adding to her physical and mental strain. Her sleep pattern is disrupted, with only 2 to 4 hours of sleep at a time. She tests for ketones first thing in the morning upon returning home. The doctor inquires about her age, fears, work, eating habits, symptoms, and sleep patterns to understand her situation better.",
+  "summ_sents": [
+    "A 38-year-old patient consults a doctor about managing gestational diabetes and dietary concerns",
+    "She expresses fear that any food she eats spikes her blood sugar levels",
+    "The patient works at Walmart on late-night shifts (10 PM to 7 AM) and avoids eating during work to prevent blood sugar spikes",
+    "She previously ate out frequently, particularly rice, which was a staple in her diet",
+    "Due to skipping meals, she experiences fatigue and exhaustion, especially after her shift",
+    "She has young children at home, adding to her physical and mental strain",
+    "Her sleep pattern is disrupted, with only 2 to 4 hours of sleep at a time",
+    "She tests for ketones first thing in the morning upon returning home",
+    "The doctor inquires about her age, fears, work, eating habits, symptoms, and sleep patterns to understand her situation better",
+    ""
+  ]
+}

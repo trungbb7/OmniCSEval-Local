@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor Deen Mirza initiates a telephone appointment with Jack Armani, confirming his full name and date of birth (Jack Armani, born 12 August 1958). Jack reports waking up an hour prior with sudden inability to move his left arm and experiencing tingling on the left side of his face, difficulty swallowing, and slurred speech. Doctor suspects symptoms of a stroke due to these signs. Jack mentions having type 2 diabetes and high blood pressure, taking Metformin, losartan, and Amlodipine, and having a penicillin allergy. Jack’s father has heart disease, and he used to smoke but does not currently. Doctor arranges for an ambulance to be sent to Jack’s home immediately, instructing him to sit by an unlocked front door. Doctor stays on the line until the ambulance arrives. Jack confirms symptoms persist, including the inability to move his arm and speech difficulties.",
+  "summ_sents": [
+    "Doctor Deen Mirza initiates a telephone appointment with Jack Armani, confirming his full name and date of birth (Jack Armani, born 12 August 1958)",
+    "Jack reports waking up an hour prior with sudden inability to move his left arm and experiencing tingling on the left side of his face, difficulty swallowing, and slurred speech",
+    "Doctor suspects symptoms of a stroke due to these signs",
+    "Jack mentions having type 2 diabetes and high blood pressure, taking Metformin, losartan, and Amlodipine, and having a penicillin allergy",
+    "Jack’s father has heart disease, and he used to smoke but does not currently",
+    "Doctor arranges for an ambulance to be sent to Jack’s home immediately, instructing him to sit by an unlocked front door",
+    "Doctor stays on the line until the ambulance arrives",
+    "Jack confirms symptoms persist, including the inability to move his arm and speech difficulties",
+    ""
+  ]
+}

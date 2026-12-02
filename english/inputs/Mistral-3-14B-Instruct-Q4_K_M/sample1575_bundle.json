@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor reviews Melissa Sanchez’s medical history, including status post mitral valve repair on 8/3/2020, history of mitral regurgitation, atrial fibrillation (AFib), diabetes, asthma, and recurrent chest discomfort with negative cardiac workup. Doctor notes Melissa’s ECG from 12/26/2020 shows AFib with controlled ventricular response and anterior T-wave inversion, with no significant changes from prior studies. Melissa reports feeling better post-surgery but still experiences occasional chest pain and shallow breathing during exertion, which resolves within minutes and recurs every few weeks. Doctor confirms Melissa is taking medications (Coumadin 4mg, Lasix 4mg, Atenolol 50mg) regularly, with minimal side effects. Physical exam reveals irregularly irregular heart rhythm consistent with AFib, clear lungs, no jugular venous distension (JVD), and trace peripheral edema. Doctor reassures Melissa her heart valves are functioning well and recovery is progressing nicely. Follow-up visit scheduled in 6–9 months due to stable cardiac status. Melissa expresses gratitude and confirms understanding of medication regimen and lifestyle adjustments.",
+  "summ_sents": [
+    "Doctor reviews Melissa Sanchez’s medical history, including status post mitral valve repair on 8/3/2020, history of mitral regurgitation, atrial fibrillation (AFib), diabetes, asthma, and recurrent chest discomfort with negative cardiac workup",
+    "Doctor notes Melissa’s ECG from 12/26/2020 shows AFib with controlled ventricular response and anterior T-wave inversion, with no significant changes from prior studies",
+    "Melissa reports feeling better post-surgery but still experiences occasional chest pain and shallow breathing during exertion, which resolves within minutes and recurs every few weeks",
+    "Doctor confirms Melissa is taking medications (Coumadin 4mg, Lasix 4mg, Atenolol 50mg) regularly, with minimal side effects",
+    "Physical exam reveals irregularly irregular heart rhythm consistent with AFib, clear lungs, no jugular venous distension (JVD), and trace peripheral edema",
+    "Doctor reassures Melissa her heart valves are functioning well and recovery is progressing nicely",
+    "Follow-up visit scheduled in 6–9 months due to stable cardiac status",
+    "Melissa expresses gratitude and confirms understanding of medication regimen and lifestyle adjustments",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# expresses concern about Person2's bike being damaged after it was hit by a car. Person2# admits the bike was placed at the back of a car and was run over, damaging both wheels. Despite not riding it at the time, Person2# was lucky not to get hurt. Person2# mentions missing their planned weekend bike ride with friends for sightseeing. #Person1# offers to let Person2# use their bike instead. Person2# gratefully accepts the offer.",
+  "summ_sents": [
+    "#Person1# expresses concern about Person2's bike being damaged after it was hit by a car",
+    "Person2# admits the bike was placed at the back of a car and was run over, damaging both wheels",
+    "Despite not riding it at the time, Person2# was lucky not to get hurt",
+    "Person2# mentions missing their planned weekend bike ride with friends for sightseeing",
+    "#Person1# offers to let Person2# use their bike instead",
+    "Person2# gratefully accepts the offer",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "The user requests train booking details from Cambridge to London Liverpool Street for a Friday trip after 13:45, finding a suitable train (TR4187) leaving at 13:59 for £16.60, arriving at 15:27. The assistant confirms the booking. The user then asks for a Jamaican restaurant, but none are found in the area or city centre. The assistant suggests British cuisine and recommends The Oak Bistro (6 Lensfield Road, postcode CB21 3EG). The user attempts to book a table for 4 at 10:45 but fails, so they try 9:45 instead, which succeeds with reference number 66TP23A1. The user confirms satisfaction and ends the conversation.",
+  "summ_sents": [
+    "The user requests train booking details from Cambridge to London Liverpool Street for a Friday trip after 13:45, finding a suitable train (TR4187) leaving at 13:59 for £16.60, arriving at 15:27",
+    "The assistant confirms the booking",
+    "The user then asks for a Jamaican restaurant, but none are found in the area or city centre",
+    "The assistant suggests British cuisine and recommends The Oak Bistro (6 Lensfield Road, postcode CB21 3EG)",
+    "The user attempts to book a table for 4 at 10:45 but fails, so they try 9:45 instead, which succeeds with reference number 66TP23A1",
+    "The user confirms satisfaction and ends the conversation",
+    ""
+  ]
+}

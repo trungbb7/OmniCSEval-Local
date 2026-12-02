@@ -1,0 +1,13 @@
+{
+  "summary": "Miss Jane visits the doctor to discuss her health concerns. She reports moderate sharp pain and numbness in her right toes, with tingling sensations and occasional feelings of her leg 'falling asleep'. The symptoms have worsened over the past year and are more pronounced while lying in bed. She also experiences similar but milder symptoms in her left toe. Additionally, she mentions bilateral shoulder pain and insomnia. Miss Jane has pre-existing conditions including high blood pressure, hypothyroidism, and thrombocythemia. She mentions no sinus allergies.",
+  "summ_sents": [
+    "Miss Jane visits the doctor to discuss her health concerns",
+    "She reports moderate sharp pain and numbness in her right toes, with tingling sensations and occasional feelings of her leg 'falling asleep'",
+    "The symptoms have worsened over the past year and are more pronounced while lying in bed",
+    "She also experiences similar but milder symptoms in her left toe",
+    "Additionally, she mentions bilateral shoulder pain and insomnia",
+    "Miss Jane has pre-existing conditions including high blood pressure, hypothyroidism, and thrombocythemia",
+    "She mentions no sinus allergies",
+    ""
+  ]
+}

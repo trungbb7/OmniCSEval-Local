@@ -1,0 +1,18 @@
+{
+  "summary": "The doctor begins by gathering background information from a 30-year-old male patient whose dominant hand is his right. The patient describes a timeline of symptoms starting in July 1993, initially experiencing weakness in his right arm and neck pain. He initially sought treatment from a chiropractor but later developed muscle atrophy and contractures in his right hand, leading to further medical evaluation. In September 1992, a CT scan revealed intramedullary and extramedullary lesions in his cervical spine, diagnosed as tumors. The patient underwent a C6-T1 laminectomy for decompression, which initially improved his condition for about three months before symptoms worsened. He developed burning sensations on his left side, progressive weakness in both arms (worse on the right), balance issues, nausea, rapid heartbeat, and high blood pressure. In August 1993, an MRI showed additional tumors in the cervical and thoracic spine, along with multiple enhancing nodules in the posterior fossa. He subsequently had brain surgery (suboccipital craniotomy) on September 1, 1993, where a hemangioblastoma (a benign tumor) was identified and excised. Post-surgery, he stabilized but underwent radiation therapy from September 1993 to January 1994. By October 1995, his symptoms worsened again, with severe weakness in both arms and legs, difficulty feeding himself, and trouble raising his arms or putting on clothes. He could climb stairs but struggled with descending them. Bowel function remained unaffected. The patient was referred to a NeuroOncology clinic in October 1995, where chemotherapy was being considered due to his deteriorating condition.",
+  "summ_sents": [
+    "The doctor begins by gathering background information from a 30-year-old male patient whose dominant hand is his right. The patient describes a timeline of symptoms starting in July 1993, initially experiencing weakness in his right arm and neck pain",
+    "He initially sought treatment from a chiropractor but later developed muscle atrophy and contractures in his right hand, leading to further medical evaluation",
+    "In September 1992, a CT scan revealed intramedullary and extramedullary lesions in his cervical spine, diagnosed as tumors",
+    "The patient underwent a C6-T1 laminectomy for decompression, which initially improved his condition for about three months before symptoms worsened",
+    "He developed burning sensations on his left side, progressive weakness in both arms (worse on the right), balance issues, nausea, rapid heartbeat, and high blood pressure",
+    "In August 1993, an MRI showed additional tumors in the cervical and thoracic spine, along with multiple enhancing nodules in the posterior fossa",
+    "He subsequently had brain surgery (suboccipital craniotomy) on September 1, 1993, where a hemangioblastoma (a benign tumor) was identified and excised",
+    "Post-surgery, he stabilized but underwent radiation therapy from September 1993 to January 1994",
+    "By October 1995, his symptoms worsened again, with severe weakness in both arms and legs, difficulty feeding himself, and trouble raising his arms or putting on clothes",
+    "He could climb stairs but struggled with descending them",
+    "Bowel function remained unaffected",
+    "The patient was referred to a NeuroOncology clinic in October 1995, where chemotherapy was being considered due to his deteriorating condition",
+    ""
+  ]
+}

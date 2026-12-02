@@ -1,0 +1,13 @@
+{
+  "summary": "A customer reports issues with their PS3, where downloaded games require a licensing update but the PS Store shows as undergoing maintenance. The agent first suggests power cycling network devices and checking the store again. When the customer confirms the issue persists, the agent advises deactivating and reactivating the PS3 system. After the customer follows these steps and still faces problems, the agent directs them to reinstall the PS Store from the main menu. The customer confirms this resolves the issue. Later, the customer mentions they can access the PS Store but cannot play *Legacy of Kain: Soul Reaver* due to a licensing update requirement. The agent instructs the customer to follow them on social media for further assistance via Direct Message.",
+  "summ_sents": [
+    "A customer reports issues with their PS3, where downloaded games require a licensing update but the PS Store shows as undergoing maintenance",
+    "The agent first suggests power cycling network devices and checking the store again",
+    "When the customer confirms the issue persists, the agent advises deactivating and reactivating the PS3 system",
+    "After the customer follows these steps and still faces problems, the agent directs them to reinstall the PS Store from the main menu",
+    "The customer confirms this resolves the issue",
+    "Later, the customer mentions they can access the PS Store but cannot play *Legacy of Kain: Soul Reaver* due to a licensing update requirement",
+    "The agent instructs the customer to follow them on social media for further assistance via Direct Message",
+    ""
+  ]
+}

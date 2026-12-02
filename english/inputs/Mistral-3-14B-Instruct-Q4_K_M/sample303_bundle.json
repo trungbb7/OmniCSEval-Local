@@ -1,0 +1,24 @@
+{
+  "summary": "Grad D reports progress on digit data collection, noting they have about two hours of transcribed digits with speaker forms and parsable key files. They plan to correct errors and re-read problematic forms, with an hour of digit data already extracted. The group discusses eliciting different prosodics for digits, deciding to instruct speakers to read digits individually rather than as connected numbers. They explore the idea of overlapping digits for research purposes, like cross-talk cancellation, but decide it’s not a priority. Postdoc E suggests embedding digits in real words for comparison, but it’s deemed not immediately useful. Grad D and Postdoc E discuss transcription quality checks, including spell-checks, punctuation, speaker identification, and handling of spoken forms like 'cuz' and 'wanna'. They agree on conventions for glossing and acronyms, with Postdoc E explaining the use of curly brackets for comments and special tags. The group discusses the handling of numbers and digits in transcripts, with Postdoc E introducing 'NUMS' tags for readability and processing. They agree to use channelized data as the master copy, with scripts generating different formats for recognition and linguistic analysis. Postdoc E mentions that transcribers are working on fine-grained time bin adjustments for overlapping speech segments. Grad C asks about disk space and storage formats, with Grad D and PhD G recommending using scratch space for non-backed-up data and downsampling waveforms. Grad D and Postdoc E discuss naming conventions for digit files and the need for consistency. The group agrees to finalize naming conventions and storage formats offline. Postdoc E summarizes transcription checks, including spell-checks, punctuation, and handling of spoken forms and acronyms. They discuss the use of 'NUMS' tags for numbers in spontaneous speech and the importance of readability. Grad C and PhD B discuss the need for channelized data and the process of adjusting time markings. Postdoc E confirms that all transcribed data except for 30 missing minutes has been channelized. The group agrees to use channelized data as the master copy and update scripts accordingly.",
+  "summ_sents": [
+    "Grad D reports progress on digit data collection, noting they have about two hours of transcribed digits with speaker forms and parsable key files",
+    "They plan to correct errors and re-read problematic forms, with an hour of digit data already extracted",
+    "The group discusses eliciting different prosodics for digits, deciding to instruct speakers to read digits individually rather than as connected numbers",
+    "They explore the idea of overlapping digits for research purposes, like cross-talk cancellation, but decide it’s not a priority",
+    "Postdoc E suggests embedding digits in real words for comparison, but it’s deemed not immediately useful",
+    "Grad D and Postdoc E discuss transcription quality checks, including spell-checks, punctuation, speaker identification, and handling of spoken forms like 'cuz' and 'wanna'",
+    "They agree on conventions for glossing and acronyms, with Postdoc E explaining the use of curly brackets for comments and special tags",
+    "The group discusses the handling of numbers and digits in transcripts, with Postdoc E introducing 'NUMS' tags for readability and processing",
+    "They agree to use channelized data as the master copy, with scripts generating different formats for recognition and linguistic analysis",
+    "Postdoc E mentions that transcribers are working on fine-grained time bin adjustments for overlapping speech segments",
+    "Grad C asks about disk space and storage formats, with Grad D and PhD G recommending using scratch space for non-backed-up data and downsampling waveforms",
+    "Grad D and Postdoc E discuss naming conventions for digit files and the need for consistency",
+    "The group agrees to finalize naming conventions and storage formats offline",
+    "Postdoc E summarizes transcription checks, including spell-checks, punctuation, and handling of spoken forms and acronyms",
+    "They discuss the use of 'NUMS' tags for numbers in spontaneous speech and the importance of readability",
+    "Grad C and PhD B discuss the need for channelized data and the process of adjusting time markings",
+    "Postdoc E confirms that all transcribed data except for 30 missing minutes has been channelized",
+    "The group agrees to use channelized data as the master copy and update scripts accordingly",
+    ""
+  ]
+}

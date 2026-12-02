@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor and nurse discuss the medical history of an eleven-month-old patient with stage two neuroblastoma initially diagnosed at six weeks old, which was completely resected and showed non-N Myc amplification with favorable Shimada histology. The patient later developed a second primary neuroblastoma in the right adrenal gland, confirmed via biopsy with similar favorable histology. The patient is currently undergoing chemotherapy per protocol P96-41 (carboplatin, cyclophosphamide, and doxorubicin) with G-CSF administered due to neutropenia. During the family consultation, the mother reports her son had a recent stuffy nose that is improving, with no fever, nausea, vomiting, or diarrhea. His appetite has returned to normal, and he is eating and drinking well. The doctor observes symptoms of oral thrush and prescribes fluconazole to treat the fungal infection. The mother expresses gratitude for the ongoing care and notes her son is slowly recovering.",
+  "summ_sents": [
+    "The doctor and nurse discuss the medical history of an eleven-month-old patient with stage two neuroblastoma initially diagnosed at six weeks old, which was completely resected and showed non-N Myc amplification with favorable Shimada histology",
+    "The patient later developed a second primary neuroblastoma in the right adrenal gland, confirmed via biopsy with similar favorable histology",
+    "The patient is currently undergoing chemotherapy per protocol P96-41 (carboplatin, cyclophosphamide, and doxorubicin) with G-CSF administered due to neutropenia",
+    "During the family consultation, the mother reports her son had a recent stuffy nose that is improving, with no fever, nausea, vomiting, or diarrhea",
+    "His appetite has returned to normal, and he is eating and drinking well",
+    "The doctor observes symptoms of oral thrush and prescribes fluconazole to treat the fungal infection",
+    "The mother expresses gratitude for the ongoing care and notes her son is slowly recovering",
+    ""
+  ]
+}

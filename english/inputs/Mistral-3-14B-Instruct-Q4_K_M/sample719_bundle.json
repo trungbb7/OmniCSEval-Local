@@ -1,0 +1,14 @@
+{
+  "summary": "User asks for help finding a 4-star guesthouse in Cambridge with free WiFi and moderate pricing. Assistant provides 11 options and asks for preferred area. User specifies no area preference but requests free WiFi and parking. Assistant suggests Acorn Guest House (4-star, free WiFi, free parking, moderate pricing) at 154 Chesterton Road. User asks for train info from Leicester to Cambridge on Sunday after 12:00. Assistant lists trains starting at 12:09 (30.24 pounds) and every hour afterward. User confirms train booking (12:09, reference R9Q27A3Z) and asks for Acorn Guest House address. Assistant provides address and confirms no further requests.",
+  "summ_sents": [
+    "User asks for help finding a 4-star guesthouse in Cambridge with free WiFi and moderate pricing",
+    "Assistant provides 11 options and asks for preferred area",
+    "User specifies no area preference but requests free WiFi and parking",
+    "Assistant suggests Acorn Guest House (4-star, free WiFi, free parking, moderate pricing) at 154 Chesterton Road",
+    "User asks for train info from Leicester to Cambridge on Sunday after 12:00",
+    "Assistant lists trains starting at 12:09 (30.24 pounds) and every hour afterward",
+    "User confirms train booking (12:09, reference R9Q27A3Z) and asks for Acorn Guest House address",
+    "Assistant provides address and confirms no further requests",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "The CNN broadcast covered the ongoing coronavirus pandemic in the U.S., highlighting key developments including a death toll exceeding 180,000 and over 5.8 million cases. The economic impact, with over 1 million new unemployment filings. Growing public and political outrage over the CDC’s revised testing guidelines, which reportedly reduced asymptomatic testing due to alleged White House pressure. Despite the CDC’s claim of no current backlog in testing, public health officials and experts emphasized the importance of asymptomatic testing, especially as schools reopen. Many governors and medical associations criticized the guidelines, noting that asymptomatic individuals (accounting for 40% of infections and 50% of spread) remain a critical transmission risk. The White House denied pressure, citing ongoing testing challenges. A new FDA-approved rapid antigen test (15-minute results, $5 per test) with high sensitivity (97%) was announced, with plans to produce 50 million tests by October and 100 million by November. This test could significantly improve testing capacity. Meanwhile, record new cases were reported in states like Hawaii, Indiana, Iowa, Kansas, and North Dakota, with North Dakota’s cases linked to the Sturgis motorcycle rally. USC reported a surge in cases among students, warning of super-spreader events in social gatherings. President Trump’s administration continues to downplay the severity of the pandemic, despite worsening metrics.",
+  "summ_sents": [
+    "The CNN broadcast covered the ongoing coronavirus pandemic in the U.S., highlighting key developments including a death toll exceeding 180,000 and over 5.8 million cases",
+    "The economic impact, with over 1 million new unemployment filings",
+    "Growing public and political outrage over the CDC’s revised testing guidelines, which reportedly reduced asymptomatic testing due to alleged White House pressure",
+    "Despite the CDC’s claim of no current backlog in testing, public health officials and experts emphasized the importance of asymptomatic testing, especially as schools reopen",
+    "Many governors and medical associations criticized the guidelines, noting that asymptomatic individuals (accounting for 40% of infections and 50% of spread) remain a critical transmission risk",
+    "The White House denied pressure, citing ongoing testing challenges",
+    "A new FDA-approved rapid antigen test (15-minute results, $5 per test) with high sensitivity (97%) was announced, with plans to produce 50 million tests by October and 100 million by November",
+    "This test could significantly improve testing capacity",
+    "Meanwhile, record new cases were reported in states like Hawaii, Indiana, Iowa, Kansas, and North Dakota, with North Dakota’s cases linked to the Sturgis motorcycle rally",
+    "USC reported a surge in cases among students, warning of super-spreader events in social gatherings",
+    "President Trump’s administration continues to downplay the severity of the pandemic, despite worsening metrics",
+    ""
+  ]
+}

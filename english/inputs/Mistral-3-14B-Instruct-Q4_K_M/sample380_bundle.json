@@ -1,0 +1,12 @@
+{
+  "summary": "Person2 shares their cross-country train trip from Los Angeles to New York. They first took a 45-hour train ride from Southern California to Seattle, Washington. Then transferred to another train that took 20 hours to reach Chicago, Illinois. Finally, they traveled from Chicago to New York, also by train, enjoying a scenic window seat. The entire journey took over 3 days. Person2 recommends the trip for sightseeing but not for saving time.",
+  "summ_sents": [
+    "Person2 shares their cross-country train trip from Los Angeles to New York",
+    "They first took a 45-hour train ride from Southern California to Seattle, Washington",
+    "Then transferred to another train that took 20 hours to reach Chicago, Illinois",
+    "Finally, they traveled from Chicago to New York, also by train, enjoying a scenic window seat",
+    "The entire journey took over 3 days",
+    "Person2 recommends the trip for sightseeing but not for saving time",
+    ""
+  ]
+}

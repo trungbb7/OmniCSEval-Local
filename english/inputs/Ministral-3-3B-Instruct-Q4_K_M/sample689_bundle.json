@@ -1,0 +1,18 @@
+{
+  "summary": "Patient is forty-nine years old. The patient underwent a lumbar disc replacement surgery in January 2005. Despite this surgery, the patient reports persistent lower back pain, rating it as a six out of ten today. They have tried various interventions, including acupuncture, TENS unit therapy, chiropractic care, and piriformis injections. Medications previously taken include Elavil, Topamax, Cymbalta, Neurontin, and Lexapro, with mixed results. A Botox procedure in March 2006 provided minimal relief. Pain is primarily localized to the butt and leg (75%) and lower back (25%). Activities that worsen pain include lifting, prolonged standing, and squatting. Pain relief is temporarily provided by sitting, ice, and pain medication. The pain is generally constant but fluctuates in intensity. Sleep is significantly impacted, affecting the patient’s mood. Overall, the patient is dissatisfied with their current pain management.",
+  "summ_sents": [
+    "Patient is forty-nine years old",
+    "The patient underwent a lumbar disc replacement surgery in January 2005",
+    "Despite this surgery, the patient reports persistent lower back pain, rating it as a six out of ten today",
+    "They have tried various interventions, including acupuncture, TENS unit therapy, chiropractic care, and piriformis injections",
+    "Medications previously taken include Elavil, Topamax, Cymbalta, Neurontin, and Lexapro, with mixed results",
+    "A Botox procedure in March 2006 provided minimal relief",
+    "Pain is primarily localized to the butt and leg (75%) and lower back (25%)",
+    "Activities that worsen pain include lifting, prolonged standing, and squatting",
+    "Pain relief is temporarily provided by sitting, ice, and pain medication",
+    "The pain is generally constant but fluctuates in intensity",
+    "Sleep is significantly impacted, affecting the patient’s mood",
+    "Overall, the patient is dissatisfied with their current pain management",
+    ""
+  ]
+}

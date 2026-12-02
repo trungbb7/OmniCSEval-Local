@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# invites #Person2# to attend a baseball party at their place on Sunday afternoon to watch an important game. #Person2# initially declines due to needing to pick up their brother from Mexico City at the airport. #Person1# suggests #Person2# come over later after the airport pickup. #Person2# agrees and asks if they can bring anything. #Person1# says #Person2# can bring drinks of their choice, as they’ll order pizza for dinner.",
+  "summ_sents": [
+    "#Person1# invites #Person2# to attend a baseball party at their place on Sunday afternoon to watch an important game",
+    "#Person2# initially declines due to needing to pick up their brother from Mexico City at the airport",
+    "#Person1# suggests #Person2# come over later after the airport pickup",
+    "#Person2# agrees and asks if they can bring anything",
+    "#Person1# says #Person2# can bring drinks of their choice, as they’ll order pizza for dinner",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor initiates conversation with patient Wayne, who reports persistent left shoulder pain lasting approximately three weeks. Wayne recalls no specific injury but mentions recent basement renovation work, which involved physical labor. He describes the pain as constant, worsening with movement or pressure, and unbearable when lying on the affected shoulder. Wayne has been taking extra-strength Tylenol for pain relief, which provides partial relief. Doctor performs a physical exam, noting limited range of motion, tenderness at the greater tuberosity of the humerus, and no tenderness at other joints. Neurovascular exam shows intact sensation and capillary refill. X-ray results show no fractures. Doctor diagnoses Wayne with rotator cuff tendinopathy and plans to order an MRI for further evaluation. Physical therapy is recommended for six to eight weeks, with Tylenol for continued pain management. If symptoms persist, a steroid injection may be considered. Wayne asks if the pain will ever go away, to which the doctor responds that physical therapy aims to strengthen muscles to reduce reliance on the joint. Follow-up visit and educational materials on physical therapy are scheduled. Conversation concludes with Wayne having no further questions.",
+  "summ_sents": [
+    "Doctor initiates conversation with patient Wayne, who reports persistent left shoulder pain lasting approximately three weeks",
+    "Wayne recalls no specific injury but mentions recent basement renovation work, which involved physical labor",
+    "He describes the pain as constant, worsening with movement or pressure, and unbearable when lying on the affected shoulder",
+    "Wayne has been taking extra-strength Tylenol for pain relief, which provides partial relief",
+    "Doctor performs a physical exam, noting limited range of motion, tenderness at the greater tuberosity of the humerus, and no tenderness at other joints",
+    "Neurovascular exam shows intact sensation and capillary refill",
+    "X-ray results show no fractures",
+    "Doctor diagnoses Wayne with rotator cuff tendinopathy and plans to order an MRI for further evaluation",
+    "Physical therapy is recommended for six to eight weeks, with Tylenol for continued pain management",
+    "If symptoms persist, a steroid injection may be considered",
+    "Wayne asks if the pain will ever go away, to which the doctor responds that physical therapy aims to strengthen muscles to reduce reliance on the joint",
+    "Follow-up visit and educational materials on physical therapy are scheduled",
+    "Conversation concludes with Wayne having no further questions",
+    ""
+  ]
+}

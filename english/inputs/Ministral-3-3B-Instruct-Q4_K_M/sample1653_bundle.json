@@ -1,0 +1,15 @@
+{
+  "summary": "The patient, aged 38, is dealing with gestational diabetes and seeks dietary consultation. She expresses significant anxiety about blood sugar spikes regardless of what she eats. Her primary fear is avoiding food entirely. She works at Walmart, particularly avoiding meals during the third shift (10 PM to 7 AM). Previously, she frequently ate out, especially rice, which is a staple in her diet. Due to her late shifts, she experiences fatigue and tiredness. She has young children at home, making her schedule busy after work. She typically sleeps between 2 to 4 hours at a time. She tests for ketones first upon returning home from her shift.",
+  "summ_sents": [
+    "The patient, aged 38, is dealing with gestational diabetes and seeks dietary consultation",
+    "She expresses significant anxiety about blood sugar spikes regardless of what she eats",
+    "Her primary fear is avoiding food entirely",
+    "She works at Walmart, particularly avoiding meals during the third shift (10 PM to 7 AM)",
+    "Previously, she frequently ate out, especially rice, which is a staple in her diet",
+    "Due to her late shifts, she experiences fatigue and tiredness",
+    "She has young children at home, making her schedule busy after work",
+    "She typically sleeps between 2 to 4 hours at a time",
+    "She tests for ketones first upon returning home from her shift",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports an issue with their iPhone 6s running iOS 11.0.3, where they can no longer delete all notifications at once from the Notifications homepage. The 'x' option to clear all notifications is missing, forcing them to delete notifications individually. The customer confirms restarting the phone and updating iOS didn’t resolve the issue. They mention that long-pressing or swiping left to delete notifications still works, but the bulk delete feature is unavailable. The support agent suggests continuing the troubleshooting via direct message (DM) for further assistance. The customer agrees and expresses gratitude for the help.",
+  "summ_sents": [
+    "A customer reports an issue with their iPhone 6s running iOS 11.0.3, where they can no longer delete all notifications at once from the Notifications homepage",
+    "The 'x' option to clear all notifications is missing, forcing them to delete notifications individually",
+    "The customer confirms restarting the phone and updating iOS didn’t resolve the issue",
+    "They mention that long-pressing or swiping left to delete notifications still works, but the bulk delete feature is unavailable",
+    "The support agent suggests continuing the troubleshooting via direct message (DM) for further assistance",
+    "The customer agrees and expresses gratitude for the help",
+    ""
+  ]
+}

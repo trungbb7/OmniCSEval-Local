@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor greets the 88-year-old patient and notes their birthday. The patient is referred by their primary physician (Doctor X) and sees Doctor Y for chronic lymphocytic leukemia and Doctor Z for heart-related issues. The patient reports experiencing increased shortness of breath and difficulty breathing for the past week, particularly at night and upon waking this morning, along with wheezing. The doctor examines the patient and finds no signs of a cardiovascular accident or heart attack, but notes mild peripheral edema. The doctor decides to address the edema.",
+  "summ_sents": [
+    "The doctor greets the 88-year-old patient and notes their birthday",
+    "The patient is referred by their primary physician (Doctor X) and sees Doctor Y for chronic lymphocytic leukemia and Doctor Z for heart-related issues",
+    "The patient reports experiencing increased shortness of breath and difficulty breathing for the past week, particularly at night and upon waking this morning, along with wheezing",
+    "The doctor examines the patient and finds no signs of a cardiovascular accident or heart attack, but notes mild peripheral edema",
+    "The doctor decides to address the edema",
+    ""
+  ]
+}

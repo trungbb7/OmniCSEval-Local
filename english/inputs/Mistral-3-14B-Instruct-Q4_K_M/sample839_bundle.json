@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports missing app icons on their iPad Pro after updating to iOS 11. The customer confirms all apps are up-to-date and running iOS 11.0.3, and the issue does not occur on their iPhone with the same iOS version. The customer tries reinstalling the missing apps after a restart, but the icons disappear again after a brief appearance. Apple Support suggests checking if the apps exist on another device and directs the customer to continue the conversation via direct message.",
+  "summ_sents": [
+    "A customer reports missing app icons on their iPad Pro after updating to iOS 11",
+    "The customer confirms all apps are up-to-date and running iOS 11",
+    "0",
+    "3, and the issue does not occur on their iPhone with the same iOS version",
+    "The customer tries reinstalling the missing apps after a restart, but the icons disappear again after a brief appearance",
+    "Apple Support suggests checking if the apps exist on another device and directs the customer to continue the conversation via direct message",
+    ""
+  ]
+}

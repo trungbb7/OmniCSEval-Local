@@ -1,0 +1,18 @@
+{
+  "summary": "The patient, referred to as 'Alan,' visits the doctor for persistent left shoulder pain lasting three weeks. The pain started without a clear traumatic incident, though Alan suspects it may be related to recent basement work, including installing a ceiling. Alan describes constant pain, worsened by movement or pressure, and affecting sleep. He has tried Tylenol for relief and initially iced the shoulder. No numbness or tingling is reported. The doctor performs a physical exam, noting limited range of motion and tenderness at the greater tuberosity of the humerus. An X-ray was previously done and showed no fractures or bony abnormalities. The doctor diagnoses Alan with rotator cuff tendinopathy. The plan includes ordering an MRI for further evaluation, referring Alan to physical therapy for six to eight weeks, and continuing Tylenol for pain management. Alan expresses concern about long-term pain relief, to which the doctor reassures him that most patients improve with rehab and can return to active lifestyles. Alan has no prior experience with physical therapy. The doctor concludes by outlining the treatment plan and addressing Alan’s concerns.",
+  "summ_sents": [
+    "The patient, referred to as 'Alan,' visits the doctor for persistent left shoulder pain lasting three weeks",
+    "The pain started without a clear traumatic incident, though Alan suspects it may be related to recent basement work, including installing a ceiling",
+    "Alan describes constant pain, worsened by movement or pressure, and affecting sleep",
+    "He has tried Tylenol for relief and initially iced the shoulder",
+    "No numbness or tingling is reported",
+    "The doctor performs a physical exam, noting limited range of motion and tenderness at the greater tuberosity of the humerus",
+    "An X-ray was previously done and showed no fractures or bony abnormalities",
+    "The doctor diagnoses Alan with rotator cuff tendinopathy",
+    "The plan includes ordering an MRI for further evaluation, referring Alan to physical therapy for six to eight weeks, and continuing Tylenol for pain management",
+    "Alan expresses concern about long-term pain relief, to which the doctor reassures him that most patients improve with rehab and can return to active lifestyles",
+    "Alan has no prior experience with physical therapy",
+    "The doctor concludes by outlining the treatment plan and addressing Alan’s concerns",
+    ""
+  ]
+}

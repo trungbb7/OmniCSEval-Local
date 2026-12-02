@@ -1,0 +1,11 @@
+{
+  "summary": "Customer reports their Sony PS4 has no power indicator light when pressing the power button but makes a whistling sound when ejecting the power supply. Agent asks for more details and provides a troubleshooting link. Customer questions if this indicates a power supply issue. Agent advises checking the power connection and holding the power button for 30 seconds to attempt Safe Mode. Customer asks how to fix the motherboard, and Agent directs them to a service and repair article.",
+  "summ_sents": [
+    "Customer reports their Sony PS4 has no power indicator light when pressing the power button but makes a whistling sound when ejecting the power supply",
+    "Agent asks for more details and provides a troubleshooting link",
+    "Customer questions if this indicates a power supply issue",
+    "Agent advises checking the power connection and holding the power button for 30 seconds to attempt Safe Mode",
+    "Customer asks how to fix the motherboard, and Agent directs them to a service and repair article",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reported that a Windows update caused issues, locking out their desktop and affecting their Dell monitor. The customer initially suspected a malicious program introduced by another user (@115890). They resolved the issue with malware and thanked DellCare. DellCare advised seeking Microsoft support for the Windows problem and offered limited hardware monitor assessment. The agent archived the case temporarily. The customer was assured further assistance would be available if needed.",
+  "summ_sents": [
+    "A customer reported that a Windows update caused issues, locking out their desktop and affecting their Dell monitor",
+    "The customer initially suspected a malicious program introduced by another user (@115890)",
+    "They resolved the issue with malware and thanked DellCare",
+    "DellCare advised seeking Microsoft support for the Windows problem and offered limited hardware monitor assessment",
+    "The agent archived the case temporarily",
+    "The customer was assured further assistance would be available if needed",
+    ""
+  ]
+}

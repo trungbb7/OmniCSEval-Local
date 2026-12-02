@@ -1,0 +1,19 @@
+{
+  "summary": "The meeting begins with administrative checks and introductions. Professor B introduces the agenda items, starting with the need for better quality close-talking microphones for all speakers to improve audio quality and consistency. Discussions revolve around the current lapel mike issues and the preference for close-talking mikes to capture better signals, especially for dialogue and prosody analysis. It is decided to purchase more of the same type of close-talking mikes for uniformity. Postdoc G mentions an upcoming NIST visit by John Fiscus and George Doddington, focusing on room acoustics, multichannel recording, pre-segmentation, and transcription conventions. Professor B mentions a visit to John Canny regarding array microphones. PhD E suggests using signal energies to map seating positions. Discussions on microphone arrays and their potential use, including the possibility of sharing data with other institutions. Transcription progress is reviewed, with eight transcribers working on different meetings. IBM’s role in transcribing is discussed, with concerns about the quality and format of their transcriptions. PhD A discusses the need for more meeting data, including diverse topics and emotional content, and suggests reaching out to various groups. The group discusses potential improvements in speech recognition through pre-processing and post-processing of waveforms. The meeting concludes with a review of human subjects forms and a final check-in on meeting progress.",
+  "summ_sents": [
+    "The meeting begins with administrative checks and introductions",
+    "Professor B introduces the agenda items, starting with the need for better quality close-talking microphones for all speakers to improve audio quality and consistency",
+    "Discussions revolve around the current lapel mike issues and the preference for close-talking mikes to capture better signals, especially for dialogue and prosody analysis",
+    "It is decided to purchase more of the same type of close-talking mikes for uniformity",
+    "Postdoc G mentions an upcoming NIST visit by John Fiscus and George Doddington, focusing on room acoustics, multichannel recording, pre-segmentation, and transcription conventions",
+    "Professor B mentions a visit to John Canny regarding array microphones",
+    "PhD E suggests using signal energies to map seating positions",
+    "Discussions on microphone arrays and their potential use, including the possibility of sharing data with other institutions",
+    "Transcription progress is reviewed, with eight transcribers working on different meetings",
+    "IBM’s role in transcribing is discussed, with concerns about the quality and format of their transcriptions",
+    "PhD A discusses the need for more meeting data, including diverse topics and emotional content, and suggests reaching out to various groups",
+    "The group discusses potential improvements in speech recognition through pre-processing and post-processing of waveforms",
+    "The meeting concludes with a review of human subjects forms and a final check-in on meeting progress",
+    ""
+  ]
+}

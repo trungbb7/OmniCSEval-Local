@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@473768) is trying to upgrade their iPhone online but the device has a small crack. The agent confirms they don’t qualify for insurance (TEP) and must return the device to Sprint. The customer clarifies they purchased the iPhone 6s 2 years ago during contract renewal, not leased. The agent explains Sprint won’t accept the damaged device for trade-in due to their policy requiring devices to be in perfect condition. The customer expresses interest in trading in their iPhone 6s for an iPhone 8+ but is informed the damaged device won’t be accepted.",
+  "summ_sents": [
+    "A customer (@473768) is trying to upgrade their iPhone online but the device has a small crack",
+    "The agent confirms they don’t qualify for insurance (TEP) and must return the device to Sprint",
+    "The customer clarifies they purchased the iPhone 6s 2 years ago during contract renewal, not leased",
+    "The agent explains Sprint won’t accept the damaged device for trade-in due to their policy requiring devices to be in perfect condition",
+    "The customer expresses interest in trading in their iPhone 6s for an iPhone 8+ but is informed the damaged device won’t be accepted",
+    ""
+  ]
+}

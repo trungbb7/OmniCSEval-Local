@@ -1,0 +1,21 @@
+{
+  "summary": "A group of researchers and students discuss technical and organizational details of a speech recognition and transcription project. They start by troubleshooting microphone channels and gain settings. PhD G mentions they have a month left before the DARPA meeting in mid-July and need to finalize a mock-up for question answering and retrieval. They discuss whether to do digit recitations in unison or separately. PhD C reports improvements in vocal tract length normalization and PLP features, with a 1% improvement in error rate. They debate the need for participant approval of transcriptions before distribution, with concerns about legal issues and accuracy. Postdoc A discusses transcription progress, hiring new transcribers, and the need for pre-segmentation to improve transcription efficiency. PhD D reports on the reorganization of meeting data directories and the creation of a spreadsheet to track meeting statuses. PhD G and PhD D discuss the use of tandem systems and potential improvements in feature extraction and error rates. PhD C and PhD D discuss the possibility of retraining the tandem system and optimizing parameters. Professor F shares past experiences with DC offsets and low-frequency cut-offs in PLP features. They discuss the potential benefits of using a combination of neural net outputs and regular features. The group decides to do digit recitations together for practice. PhD C mentions needing to leave and PhD G notes the need to save data and take a call. The meeting concludes with a focus on preparing for the DARPA meeting and ensuring transcription and recognition systems are optimized.",
+  "summ_sents": [
+    "A group of researchers and students discuss technical and organizational details of a speech recognition and transcription project",
+    "They start by troubleshooting microphone channels and gain settings",
+    "PhD G mentions they have a month left before the DARPA meeting in mid-July and need to finalize a mock-up for question answering and retrieval",
+    "They discuss whether to do digit recitations in unison or separately",
+    "PhD C reports improvements in vocal tract length normalization and PLP features, with a 1% improvement in error rate",
+    "They debate the need for participant approval of transcriptions before distribution, with concerns about legal issues and accuracy",
+    "Postdoc A discusses transcription progress, hiring new transcribers, and the need for pre-segmentation to improve transcription efficiency",
+    "PhD D reports on the reorganization of meeting data directories and the creation of a spreadsheet to track meeting statuses",
+    "PhD G and PhD D discuss the use of tandem systems and potential improvements in feature extraction and error rates",
+    "PhD C and PhD D discuss the possibility of retraining the tandem system and optimizing parameters",
+    "Professor F shares past experiences with DC offsets and low-frequency cut-offs in PLP features",
+    "They discuss the potential benefits of using a combination of neural net outputs and regular features",
+    "The group decides to do digit recitations together for practice",
+    "PhD C mentions needing to leave and PhD G notes the need to save data and take a call",
+    "The meeting concludes with a focus on preparing for the DARPA meeting and ensuring transcription and recognition systems are optimized",
+    ""
+  ]
+}

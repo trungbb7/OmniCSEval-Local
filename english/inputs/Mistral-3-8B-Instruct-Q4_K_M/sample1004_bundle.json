@@ -1,0 +1,14 @@
+{
+  "summary": "Customer Stephen complains about British Airways (BA) flight BA0769 cancellation from Oslo to Heathrow due to adverse weather, highlighting severe service failures. The customer reports 200 passengers queuing for assistance with only one BA employee present. He describes a chaotic situation with no water provided, long wait times (over 4 hours), and inadequate information. The hotel accommodation offered was far from the airport and costly, with BA only covering a small portion of the expenses. Passengers faced difficulties finding food as vouchers were given but no nearby establishments were open. Many passengers had to sleep at the airport, including Stephen, who had to train back to Oslo and find a hostel. He expresses extreme dissatisfaction, stating it was one of the worst customer service experiences in his life and warns of multiple complaints and claims. BA agents acknowledge the issues and promise to pass the feedback to airport managers, but the customer remains highly frustrated.",
+  "summ_sents": [
+    "Customer Stephen complains about British Airways (BA) flight BA0769 cancellation from Oslo to Heathrow due to adverse weather, highlighting severe service failures",
+    "The customer reports 200 passengers queuing for assistance with only one BA employee present",
+    "He describes a chaotic situation with no water provided, long wait times (over 4 hours), and inadequate information",
+    "The hotel accommodation offered was far from the airport and costly, with BA only covering a small portion of the expenses",
+    "Passengers faced difficulties finding food as vouchers were given but no nearby establishments were open",
+    "Many passengers had to sleep at the airport, including Stephen, who had to train back to Oslo and find a hostel",
+    "He expresses extreme dissatisfaction, stating it was one of the worst customer service experiences in his life and warns of multiple complaints and claims",
+    "BA agents acknowledge the issues and promise to pass the feedback to airport managers, but the customer remains highly frustrated",
+    ""
+  ]
+}

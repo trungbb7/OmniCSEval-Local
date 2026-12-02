@@ -1,0 +1,13 @@
+{
+  "summary": "The conversation involves a group of researchers discussing various technical issues related to speech recognition, meeting transcription, and data processing. They cover topics such as troubleshooting a system crash related to temporary files, planning for a visit from UW researchers, and preparing for Eurospeech and AVIOS conferences. The group discusses the use of forced alignment for improving transcript accuracy, the challenges of handling overlapping speech, and the potential of using pre-segmented data. They also debate the merits of different machine-learning approaches and the importance of data quantity versus algorithmic sophistication. The conversation touches on the use of various microphones and recording setups, including lapel mics and arrays, and their respective advantages. Towards the end, they decide to read digits simultaneously as a fun exercise, reflecting on the efficiency of their collaborative approach. Key points include the need for better interfaces for transcribers, the importance of data consistency, and the potential for using more data to improve recognition systems.",
+  "summ_sents": [
+    "The conversation involves a group of researchers discussing various technical issues related to speech recognition, meeting transcription, and data processing",
+    "They cover topics such as troubleshooting a system crash related to temporary files, planning for a visit from UW researchers, and preparing for Eurospeech and AVIOS conferences",
+    "The group discusses the use of forced alignment for improving transcript accuracy, the challenges of handling overlapping speech, and the potential of using pre-segmented data",
+    "They also debate the merits of different machine-learning approaches and the importance of data quantity versus algorithmic sophistication",
+    "The conversation touches on the use of various microphones and recording setups, including lapel mics and arrays, and their respective advantages",
+    "Towards the end, they decide to read digits simultaneously as a fun exercise, reflecting on the efficiency of their collaborative approach",
+    "Key points include the need for better interfaces for transcribers, the importance of data consistency, and the potential for using more data to improve recognition systems",
+    ""
+  ]
+}

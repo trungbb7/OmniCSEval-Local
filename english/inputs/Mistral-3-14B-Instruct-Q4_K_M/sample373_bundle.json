@@ -1,0 +1,20 @@
+{
+  "summary": "A patient named Kim consults a doctor about experiencing a **gradual, worsening burning pain** in the **lower abdomen (below the belly button)** for the past two days. The pain is constant but manageable, and Kim has no other spreading symptoms. Alongside the pain, Kim feels **hot, sweaty, and mildly nauseous**, but has no vomiting or measured fever. Kim reports **pink-tinged urine** (possibly with blood) and **increased urination frequency**, though no burning or stinging during urination. Bowel movements are now normal, though Kim had **constipation last week**. No chest, breathing, vision, or heart-related issues are reported. Kim is sexually active with one partner, last active **four days ago**, and uses **Implanon contraception**. Kim’s last period was **two weeks ago**, raising a **theoretical possibility of pregnancy**. Kim has no prior medical history of similar symptoms or surgeries. The doctor summarizes the symptoms and suggests **empirical treatment for a possible urine infection** with **Trimethoprim (two tablets, twice daily for three days)**. A **pregnancy test** is recommended for further clarity. Kim is advised to **use Paracetamol for pain, drink fluids, try cranberry juice, and return if symptoms worsen**. The doctor emphasizes monitoring for **fever, vomiting, or severe pain** and encourages follow-up if symptoms persist. Kim agrees to the plan and collects the prescription from the pharmacy.",
+  "summ_sents": [
+    "A patient named Kim consults a doctor about experiencing a **gradual, worsening burning pain** in the **lower abdomen (below the belly button)** for the past two days",
+    "The pain is constant but manageable, and Kim has no other spreading symptoms",
+    "Alongside the pain, Kim feels **hot, sweaty, and mildly nauseous**, but has no vomiting or measured fever",
+    "Kim reports **pink-tinged urine** (possibly with blood) and **increased urination frequency**, though no burning or stinging during urination",
+    "Bowel movements are now normal, though Kim had **constipation last week**",
+    "No chest, breathing, vision, or heart-related issues are reported",
+    "Kim is sexually active with one partner, last active **four days ago**, and uses **Implanon contraception**",
+    "Kim’s last period was **two weeks ago**, raising a **theoretical possibility of pregnancy**",
+    "Kim has no prior medical history of similar symptoms or surgeries",
+    "The doctor summarizes the symptoms and suggests **empirical treatment for a possible urine infection** with **Trimethoprim (two tablets, twice daily for three days)**",
+    "A **pregnancy test** is recommended for further clarity",
+    "Kim is advised to **use Paracetamol for pain, drink fluids, try cranberry juice, and return if symptoms worsen**",
+    "The doctor emphasizes monitoring for **fever, vomiting, or severe pain** and encourages follow-up if symptoms persist",
+    "Kim agrees to the plan and collects the prescription from the pharmacy",
+    ""
+  ]
+}

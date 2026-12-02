@@ -1,0 +1,19 @@
+{
+  "summary": "PhD students and Professor B discuss technical details and progress on speech recognition projects, particularly focusing on noise reduction, feature extraction, and system improvements. They review results from ASRU submissions, noting that the system performs well with pure reverberation but struggles with real-world noise, especially in far-field recordings. The conversation covers filter settings, such as high-pass filters, and their impact on signal-to-noise ratio (SNR), with a focus on the Aurora and SRI systems. PhD A shares progress on integrating the Mississippi State recognizer, while PhD C discusses improvements in Voice Activity Detection (VAD) using noise-compensated MFCC features and a neural network, achieving a 53.66% improvement. Latency issues are addressed, with the current VAD system having a 220-millisecond delay. PhD D explores a parallel VAD approach using energy ratios and SNR, achieving a slight improvement with lower latency. The tandem neural network approach is discussed, showing mixed results with improvements in well-matched and medium-mismatched conditions but worse performance in highly mismatched conditions. The group debates the use of Linear Discriminant Analysis (LDA) and the potential benefits of combining discriminative and non-discriminative features. Professor B emphasizes the importance of improving training sets and suggests using Macrophone data for better generalization. PhD C plans to experiment with different configurations, including using HMM state targets instead of phonemes for the tandem network. The group discusses future plans, including upcoming evaluations and meetings, with Professor B leaving for Finland and others traveling for Eurospeech. They agree to meet again on September 13th, with Barry potentially joining. The conversation concludes with a wrap-up and a mention of working on digits.",
+  "summ_sents": [
+    "PhD students and Professor B discuss technical details and progress on speech recognition projects, particularly focusing on noise reduction, feature extraction, and system improvements",
+    "They review results from ASRU submissions, noting that the system performs well with pure reverberation but struggles with real-world noise, especially in far-field recordings",
+    "The conversation covers filter settings, such as high-pass filters, and their impact on signal-to-noise ratio (SNR), with a focus on the Aurora and SRI systems",
+    "PhD A shares progress on integrating the Mississippi State recognizer, while PhD C discusses improvements in Voice Activity Detection (VAD) using noise-compensated MFCC features and a neural network, achieving a 53.66% improvement",
+    "Latency issues are addressed, with the current VAD system having a 220-millisecond delay",
+    "PhD D explores a parallel VAD approach using energy ratios and SNR, achieving a slight improvement with lower latency",
+    "The tandem neural network approach is discussed, showing mixed results with improvements in well-matched and medium-mismatched conditions but worse performance in highly mismatched conditions",
+    "The group debates the use of Linear Discriminant Analysis (LDA) and the potential benefits of combining discriminative and non-discriminative features",
+    "Professor B emphasizes the importance of improving training sets and suggests using Macrophone data for better generalization",
+    "PhD C plans to experiment with different configurations, including using HMM state targets instead of phonemes for the tandem network",
+    "The group discusses future plans, including upcoming evaluations and meetings, with Professor B leaving for Finland and others traveling for Eurospeech",
+    "They agree to meet again on September 13th, with Barry potentially joining",
+    "The conversation concludes with a wrap-up and a mention of working on digits",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "Natalie, a 39-year-old female patient, presents for a check-up due to elevated blood sugar levels detected in recent routine blood work. Her history includes high blood pressure, diabetes (on metformin 1000 mg/day), and an ACL repair on her right knee. Despite maintaining a healthy diet (avoiding sugars, monitoring weight, and daily power walking), her hemoglobin A1c was 8.1. She reported no symptoms like chest pain, shortness of breath, nausea, vomiting, or urinary issues. Vital signs and physical exam were largely normal, with a noted systolic ejection murmur. Doctor’s plan included adding Jardiance (10 mg/day) to her diabetes regimen, ordering additional labs (CBC, CMP, lipid panel), and continuing lisinopril for blood pressure management. Exercise and physical therapy for her knee were also emphasized. No other concerns were reported.",
+  "summ_sents": [
+    "Natalie, a 39-year-old female patient, presents for a check-up due to elevated blood sugar levels detected in recent routine blood work",
+    "Her history includes high blood pressure, diabetes (on metformin 1000 mg/day), and an ACL repair on her right knee",
+    "Despite maintaining a healthy diet (avoiding sugars, monitoring weight, and daily power walking), her hemoglobin A1c was 8.1",
+    "She reported no symptoms like chest pain, shortness of breath, nausea, vomiting, or urinary issues",
+    "Vital signs and physical exam were largely normal, with a noted systolic ejection murmur",
+    "Doctor’s plan included adding Jardiance (10 mg/day) to her diabetes regimen, ordering additional labs (CBC, CMP, lipid panel), and continuing lisinopril for blood pressure management",
+    "Exercise and physical therapy for her knee were also emphasized",
+    "No other concerns were reported",
+    ""
+  ]
+}

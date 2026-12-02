@@ -1,0 +1,18 @@
+{
+  "summary": "Zachary visits the doctor complaining of left elbow pain that started the previous day, describing it as an achiness and heaviness extending from his elbow up to his neck and down his entire arm. The pain is persistent despite taking Motrin, and he denies any unusual activity or injury. The doctor clarifies Zachary is right-handed and notes the pain is widespread, not localized to the elbow. Zachary also mentions occasional chest pain that started the day before, radiating up his neck, which concerns the doctor. The doctor performs a quick exam, noting a slight heart murmur not previously detected. Given the symptoms—chest pain, arm pain radiating to the neck, and the murmur—the doctor suspects a possible mild heart attack and decides to order an EKG. The doctor also addresses Zachary’s hypertension and diabetes, noting his blood pressure is slightly elevated (150/90) but generally stable (average 125/72) on Norvasc. Zachary’s last A1c was 7.2, but he hasn’t been monitoring his blood sugar, so the doctor plans a glucose test to assess diabetes control. The doctor emphasizes the urgency of the EKG and potential need for hospitalization, despite Zachary’s mention of his brother (a heart doctor) suggesting another condition. The doctor prescribes aspirin and nitroglycerin to manage the chest pain while awaiting EKG results. The nurse will assist with the tests, and the doctor stresses the importance of following up. Zachary expresses gratitude and agrees to the plan.",
+  "summ_sents": [
+    "Zachary visits the doctor complaining of left elbow pain that started the previous day, describing it as an achiness and heaviness extending from his elbow up to his neck and down his entire arm",
+    "The pain is persistent despite taking Motrin, and he denies any unusual activity or injury",
+    "The doctor clarifies Zachary is right-handed and notes the pain is widespread, not localized to the elbow",
+    "Zachary also mentions occasional chest pain that started the day before, radiating up his neck, which concerns the doctor",
+    "The doctor performs a quick exam, noting a slight heart murmur not previously detected",
+    "Given the symptoms—chest pain, arm pain radiating to the neck, and the murmur—the doctor suspects a possible mild heart attack and decides to order an EKG",
+    "The doctor also addresses Zachary’s hypertension and diabetes, noting his blood pressure is slightly elevated (150/90) but generally stable (average 125/72) on Norvasc",
+    "Zachary’s last A1c was 7.2, but he hasn’t been monitoring his blood sugar, so the doctor plans a glucose test to assess diabetes control",
+    "The doctor emphasizes the urgency of the EKG and potential need for hospitalization, despite Zachary’s mention of his brother (a heart doctor) suggesting another condition",
+    "The doctor prescribes aspirin and nitroglycerin to manage the chest pain while awaiting EKG results",
+    "The nurse will assist with the tests, and the doctor stresses the importance of following up",
+    "Zachary expresses gratitude and agrees to the plan",
+    ""
+  ]
+}

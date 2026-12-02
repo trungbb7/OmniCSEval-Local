@@ -1,0 +1,15 @@
+{
+  "summary": "A 66-year-old patient arrives at the emergency department reporting severe palpitations, weakness, and a feeling that her heart might explode. The symptoms began in the afternoon. Upon examination, her blood pressure is recorded at 195/83 mmHg and her heart rate is elevated at 121 bpm. The doctor starts an IV Metoprolol drip to lower her heart rate. The patient’s family member reveals she has stopped taking her medications for several months, contributing to uncontrolled high blood pressure. Additionally, the patient admits to heavy alcohol consumption—around four to five glasses of wine daily—and smoking. She mentions these symptoms might be withdrawal-related. After treatment, her heart rate drops to 70 bpm and blood pressure stabilizes. The doctor advises reducing alcohol intake.",
+  "summ_sents": [
+    "A 66-year-old patient arrives at the emergency department reporting severe palpitations, weakness, and a feeling that her heart might explode",
+    "The symptoms began in the afternoon",
+    "Upon examination, her blood pressure is recorded at 195/83 mmHg and her heart rate is elevated at 121 bpm",
+    "The doctor starts an IV Metoprolol drip to lower her heart rate",
+    "The patient’s family member reveals she has stopped taking her medications for several months, contributing to uncontrolled high blood pressure",
+    "Additionally, the patient admits to heavy alcohol consumption—around four to five glasses of wine daily—and smoking",
+    "She mentions these symptoms might be withdrawal-related",
+    "After treatment, her heart rate drops to 70 bpm and blood pressure stabilizes",
+    "The doctor advises reducing alcohol intake",
+    ""
+  ]
+}

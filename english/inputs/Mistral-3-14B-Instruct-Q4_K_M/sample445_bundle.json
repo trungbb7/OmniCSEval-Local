@@ -1,0 +1,13 @@
+{
+  "summary": "A 61-year-old patient visits the doctor to discuss her medical history and current symptoms. She confirms her age and mentions having **polyarteritis nodosa mononeuritis multiplex** affecting her legs. The doctor notes she also has **sleep apnea**, diagnosed through an overnight **CPAP and oxygen sleep study** due to difficulties falling and staying asleep. She reports managing leg pain with **substantial opioid doses** and swelling with **Lasix**. Despite using a **CPAP machine**, she struggles with compliance, often removing the mask due to tossing and turning. She rates her **sleep quality as terrible**. The patient also shares recent hospital review results from two weeks prior.",
+  "summ_sents": [
+    "A 61-year-old patient visits the doctor to discuss her medical history and current symptoms",
+    "She confirms her age and mentions having **polyarteritis nodosa mononeuritis multiplex** affecting her legs",
+    "The doctor notes she also has **sleep apnea**, diagnosed through an overnight **CPAP and oxygen sleep study** due to difficulties falling and staying asleep",
+    "She reports managing leg pain with **substantial opioid doses** and swelling with **Lasix**",
+    "Despite using a **CPAP machine**, she struggles with compliance, often removing the mask due to tossing and turning",
+    "She rates her **sleep quality as terrible**",
+    "The patient also shares recent hospital review results from two weeks prior",
+    ""
+  ]
+}

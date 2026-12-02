@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor Smith from Babylon initiates a virtual consultation with a patient named Sandra Bullock (DOB: February 20, 1958), residing at 734 Court in St. (address incomplete). The patient reports experiencing a persistent cough and a runny nose with green discharge for approximately five days. She mentions being diabetic and hypertensive, taking metformin and lisinopril (200 mg). Sandra also describes intermittent feverishness, chills, and mild muscle aches. She has been using lemon-flavored paracetamol drinks (Lemsip) for symptom relief. The doctor advises monitoring temperature with a thermometer and emphasizes that viral infections are likely. Sandra should seek further medical attention if symptoms worsen, including persistent high temperature (above 37.5°C or 38°C), worsening cough with phlegm or blood, chest pain, or shortness of breath. The doctor reassures her that she can continue using Lemsip but warns against combining it with other paracetamol-containing products. She is advised to keep coughing during the day for natural clearance but can use cough syrup at night if needed. The doctor emphasizes the importance of regular diabetes and blood pressure check-ups. Sandra confirms she will follow up with her GP as scheduled. The consultation concludes with general advice to monitor symptoms and seek further help if necessary.",
+  "summ_sents": [
+    "Doctor Smith from Babylon initiates a virtual consultation with a patient named Sandra Bullock (DOB: February 20, 1958), residing at 734 Court in St. (address incomplete)",
+    "The patient reports experiencing a persistent cough and a runny nose with green discharge for approximately five days",
+    "She mentions being diabetic and hypertensive, taking metformin and lisinopril (200 mg)",
+    "Sandra also describes intermittent feverishness, chills, and mild muscle aches",
+    "She has been using lemon-flavored paracetamol drinks (Lemsip) for symptom relief",
+    "The doctor advises monitoring temperature with a thermometer and emphasizes that viral infections are likely",
+    "Sandra should seek further medical attention if symptoms worsen, including persistent high temperature (above 37.5°C or 38°C), worsening cough with phlegm or blood, chest pain, or shortness of breath",
+    "The doctor reassures her that she can continue using Lemsip but warns against combining it with other paracetamol-containing products",
+    "She is advised to keep coughing during the day for natural clearance but can use cough syrup at night if needed",
+    "The doctor emphasizes the importance of regular diabetes and blood pressure check-ups",
+    "Sandra confirms she will follow up with her GP as scheduled",
+    "The consultation concludes with general advice to monitor symptoms and seek further help if necessary",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# expresses confusion about the bus route, questioning #Person2#’s knowledge of where it goes. #Person2# initially claims it should take them to Altadena but admits uncertainty. #Person1# insists it’s not the right bus, pointing out they’re not in Altadena. #Person2# confirms they’ve been on the bus for a long time and notes the street signs, revealing Temple City. #Person1# becomes frustrated, decides to handle future bus searches independently. #Person2# learns the correct bus route to return home.",
+  "summ_sents": [
+    "#Person1# expresses confusion about the bus route, questioning #Person2#’s knowledge of where it goes",
+    "#Person2# initially claims it should take them to Altadena but admits uncertainty",
+    "#Person1# insists it’s not the right bus, pointing out they’re not in Altadena",
+    "#Person2# confirms they’ve been on the bus for a long time and notes the street signs, revealing Temple City",
+    "#Person1# becomes frustrated, decides to handle future bus searches independently",
+    "#Person2# learns the correct bus route to return home",
+    ""
+  ]
+}

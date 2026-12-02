@@ -1,0 +1,18 @@
+{
+  "summary": "Alan, a 61-year-old male, presents with shortness of breath after a recent three-hour bike ride, which was unusual compared to his usual morning rides. He experienced lightheadedness and mild chest discomfort that resolved within an hour. His symptoms included no fever, chest pain, cough, nausea, vomiting, or abdominal pain. He reported past migraines under control with Imitrex and managed reflux with Protonix. His recent cataract surgery was successful, and his vision has improved. Physical exam revealed mild bilateral expiratory wheezing, trace lower extremity edema, and normal oxygenation. Chest X-ray and pulmonary function tests (PFTs) were normal. Doctor’s impression suggested an asthma exacerbation possibly linked to exercise and allergies. Prescribed albuterol inhaler (2 puffs every four hours as needed for wheezing/shortness of breath). Ordered pulmonary referral. Continued Imitrex for migraines and monitored reflux. Scheduled follow-up in two weeks. Encouraged to call if symptoms recur.",
+  "summ_sents": [
+    "Alan, a 61-year-old male, presents with shortness of breath after a recent three-hour bike ride, which was unusual compared to his usual morning rides. He experienced lightheadedness and mild chest discomfort that resolved within an hour",
+    "His symptoms included no fever, chest pain, cough, nausea, vomiting, or abdominal pain",
+    "He reported past migraines under control with Imitrex and managed reflux with Protonix",
+    "His recent cataract surgery was successful, and his vision has improved",
+    "Physical exam revealed mild bilateral expiratory wheezing, trace lower extremity edema, and normal oxygenation",
+    "Chest X-ray and pulmonary function tests (PFTs) were normal",
+    "Doctor’s impression suggested an asthma exacerbation possibly linked to exercise and allergies",
+    "Prescribed albuterol inhaler (2 puffs every four hours as needed for wheezing/shortness of breath)",
+    "Ordered pulmonary referral",
+    "Continued Imitrex for migraines and monitored reflux",
+    "Scheduled follow-up in two weeks",
+    "Encouraged to call if symptoms recur",
+    ""
+  ]
+}

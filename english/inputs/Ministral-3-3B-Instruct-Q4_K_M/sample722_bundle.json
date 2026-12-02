@@ -1,0 +1,13 @@
+{
+  "summary": "Patient Matthew presents with persistent lower back pain and radiating discomfort in his left leg, including numbness and weakness, particularly affecting his hip, calf, and extending to the big toe. The pain is exacerbated by standing, walking, coughing, and sneezing, but relieved by lying down. His symptoms have worsened significantly over the past month, with a history of chronic issues dating back to a fall thirty years ago. An MRI reveals a disk herniation at the L4-L5 level with nerve root impingement. Doctor recommends an epidural steroid injection to reduce inflammation at the affected site. Follow-up includes physical therapy and a return visit in one month. Patient agrees to the treatment plan.",
+  "summ_sents": [
+    "Patient Matthew presents with persistent lower back pain and radiating discomfort in his left leg, including numbness and weakness, particularly affecting his hip, calf, and extending to the big toe",
+    "The pain is exacerbated by standing, walking, coughing, and sneezing, but relieved by lying down",
+    "His symptoms have worsened significantly over the past month, with a history of chronic issues dating back to a fall thirty years ago",
+    "An MRI reveals a disk herniation at the L4-L5 level with nerve root impingement",
+    "Doctor recommends an epidural steroid injection to reduce inflammation at the affected site",
+    "Follow-up includes physical therapy and a return visit in one month",
+    "Patient agrees to the treatment plan",
+    ""
+  ]
+}

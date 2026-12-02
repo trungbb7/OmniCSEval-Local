@@ -1,0 +1,16 @@
+{
+  "summary": "A patient with a power of attorney visits the doctor due to frequent urination and incontinence issues. The patient, aged fifty-five, has a history of a stroke. The patient reports experiencing urinary leakage and increased frequency recently. They have been taking VESIcare (which did not improve symptoms) and Enablex. No improvement has been noted with these medications. The nursing home has not conducted a voiding diary. No blood in urine, pain, fever, chills, or bowel issues were reported. The patient uses multiple Depends daily. The doctor reviews urodynamics results from April 2008, which indicate significant detrusor instability, involuntary urinary incontinence, and low bladder volumes. The cystoscopy was unremarkable.",
+  "summ_sents": [
+    "A patient with a power of attorney visits the doctor due to frequent urination and incontinence issues",
+    "The patient, aged fifty-five, has a history of a stroke",
+    "The patient reports experiencing urinary leakage and increased frequency recently",
+    "They have been taking VESIcare (which did not improve symptoms) and Enablex",
+    "No improvement has been noted with these medications",
+    "The nursing home has not conducted a voiding diary",
+    "No blood in urine, pain, fever, chills, or bowel issues were reported",
+    "The patient uses multiple Depends daily",
+    "The doctor reviews urodynamics results from April 2008, which indicate significant detrusor instability, involuntary urinary incontinence, and low bladder volumes",
+    "The cystoscopy was unremarkable",
+    ""
+  ]
+}

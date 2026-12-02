@@ -1,0 +1,13 @@
+{
+  "summary": "The patient attends a follow-up appointment with the doctor approximately four to eight weeks apart. The patient reports feeling better overall but mentions occasional fatigue and easy tiredness, such as struggling to lift two boxes. The doctor confirms the patient is off all immunosuppressant medications and notes mild chronic Graft-Versus-Host Disease (GVHD), which is not severe. The patient had a transplant around four and a half years ago and previously experienced rectal bleeding, which was investigated. An endoscopy revealed no ulcers or abnormalities, but benign polyps were removed. The doctor reassures the patient that the polyps were benign and addresses the fatigue issue by noting mild iron deficiency, which they will address. The patient expresses relief about the endoscopy results and confirms improvement in symptoms after the procedure.",
+  "summ_sents": [
+    "The patient attends a follow-up appointment with the doctor approximately four to eight weeks apart",
+    "The patient reports feeling better overall but mentions occasional fatigue and easy tiredness, such as struggling to lift two boxes",
+    "The doctor confirms the patient is off all immunosuppressant medications and notes mild chronic Graft-Versus-Host Disease (GVHD), which is not severe",
+    "The patient had a transplant around four and a half years ago and previously experienced rectal bleeding, which was investigated",
+    "An endoscopy revealed no ulcers or abnormalities, but benign polyps were removed",
+    "The doctor reassures the patient that the polyps were benign and addresses the fatigue issue by noting mild iron deficiency, which they will address",
+    "The patient expresses relief about the endoscopy results and confirms improvement in symptoms after the procedure",
+    ""
+  ]
+}

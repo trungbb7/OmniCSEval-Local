@@ -1,0 +1,13 @@
+{
+  "summary": "User requests train options arriving in Cambridge by 20:45 on Wednesday from Stansted Airport. Assistant finds a train departing Stansted Airport at an unspecified time, arriving in Cambridge at 17:52 (5:52 PM) for £10.10. User confirms the train and asks for accommodation. Assistant suggests two 3-star hotels (Gonville Hotel and The Lensfield Hotel). User requests availability for 7 people for 4 nights starting Wednesday. Assistant confirms Gonville Hotel is available with reference number 7JS42213. User confirms satisfaction with the arrangements.",
+  "summ_sents": [
+    "User requests train options arriving in Cambridge by 20:45 on Wednesday from Stansted Airport",
+    "Assistant finds a train departing Stansted Airport at an unspecified time, arriving in Cambridge at 17:52 (5:52 PM) for £10.10",
+    "User confirms the train and asks for accommodation",
+    "Assistant suggests two 3-star hotels (Gonville Hotel and The Lensfield Hotel)",
+    "User requests availability for 7 people for 4 nights starting Wednesday",
+    "Assistant confirms Gonville Hotel is available with reference number 7JS42213",
+    "User confirms satisfaction with the arrangements",
+    ""
+  ]
+}

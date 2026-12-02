@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about a Saturday train from Cambridge to Birmingham New Street with an arrival time by 20:45. The assistant suggests Train TR5867 departing at 18:01 and arriving at 20:44. User confirms the train. Assistant offers hotel options and narrows down to a 4-star guesthouse with free Wi-Fi and parking. User requests details for Rosa’s Bed and Breakfast at 53 Roseford Road, including free parking, but declines booking for now. Conversation concludes with gratitude and a farewell.",
+  "summ_sents": [
+    "User inquires about a Saturday train from Cambridge to Birmingham New Street with an arrival time by 20:45",
+    "The assistant suggests Train TR5867 departing at 18:01 and arriving at 20:44",
+    "User confirms the train",
+    "Assistant offers hotel options and narrows down to a 4-star guesthouse with free Wi-Fi and parking",
+    "User requests details for Rosa’s Bed and Breakfast at 53 Roseford Road, including free parking, but declines booking for now",
+    "Conversation concludes with gratitude and a farewell",
+    ""
+  ]
+}

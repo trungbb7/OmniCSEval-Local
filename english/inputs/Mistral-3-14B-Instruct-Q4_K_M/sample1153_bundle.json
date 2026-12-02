@@ -1,0 +1,14 @@
+{
+  "summary": "A customer migrated from prepaid to postpaid with Idea but faced an address verification error, preventing the postpaid service from activating. The customer tweeted @idea_cares for help. The agent initially asked the customer to visit the nearest Idea store for resolution. The customer expressed frustration, saying they couldn’t visit the store and demanded urgent action. The agent assured follow-up with higher authorities and promised an executive would visit for Aadhar verification. The customer remained dissatisfied, claiming repeated false assurances from 12 noon without any executive visit. The customer shared Idea’s customer care number, accusing the company of giving hollow promises. Eventually, the customer reported that their postpaid connection started working, thanking the Idea team.",
+  "summ_sents": [
+    "A customer migrated from prepaid to postpaid with Idea but faced an address verification error, preventing the postpaid service from activating",
+    "The customer tweeted @idea_cares for help",
+    "The agent initially asked the customer to visit the nearest Idea store for resolution",
+    "The customer expressed frustration, saying they couldn’t visit the store and demanded urgent action",
+    "The agent assured follow-up with higher authorities and promised an executive would visit for Aadhar verification",
+    "The customer remained dissatisfied, claiming repeated false assurances from 12 noon without any executive visit",
+    "The customer shared Idea’s customer care number, accusing the company of giving hollow promises",
+    "Eventually, the customer reported that their postpaid connection started working, thanking the Idea team",
+    ""
+  ]
+}

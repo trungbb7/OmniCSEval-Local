@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Stewart McPherson inquires about processing a null upgrade for booking reference P4XM94. The British Airways agent @293656 requests Stewart’s full name, booking reference, email, and postal address to check the upgrade availability. Stewart provides his details including his address at 2 Chapelton Mains, West Kilbride, Ayrshire, KA239LU. Stewart follows up asking for an update as they wish to check in. The agent apologizes and confirms the upgrade offer shown is invalid due to technical issues.",
+  "summ_sents": [
+    "Customer Stewart McPherson inquires about processing a null upgrade for booking reference P4XM94",
+    "The British Airways agent @293656 requests Stewart’s full name, booking reference, email, and postal address to check the upgrade availability",
+    "Stewart provides his details including his address at 2 Chapelton Mains, West Kilbride, Ayrshire, KA239LU",
+    "Stewart follows up asking for an update as they wish to check in",
+    "The agent apologizes and confirms the upgrade offer shown is invalid due to technical issues",
+    ""
+  ]
+}

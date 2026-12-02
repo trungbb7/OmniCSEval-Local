@@ -1,0 +1,17 @@
+{
+  "summary": "A team consisting of a Project Manager, Marketing, User Interface, and Industrial Designer discusses and redesigns a remote control to fit within a budget of 12.5 Euros. They start by identifying unnecessary features like kinetic energy, special button colors, speech recognition, and multiple buttons. The team decides to drop the kinetic energy and switch to a battery, remove the speech recognition feature, and reduce the number of buttons to a single integrated scroll-wheel push-button. They also decide to keep the LCD screen and special color for the plastic casing. The team evaluates the design based on user requirements and marketing trends, scoring it on a seven-point scale. They discuss the pros and cons of various design choices, including the shape, color, and functionality of the remote. The final design includes a single scroll-wheel push-button, an LCD screen, and a special-colored plastic casing. The team also discusses the use of a digital pen and SMARTboard for presentations and evaluations. They conclude that the digital pen is more intuitive and efficient for drawing and note-taking. The meeting ends with a brief evaluation of the project process, noting improvements in teamwork and communication over time. The team agrees to finalize the report and prepare for the next steps.",
+  "summ_sents": [
+    "A team consisting of a Project Manager, Marketing, User Interface, and Industrial Designer discusses and redesigns a remote control to fit within a budget of 12.5 Euros",
+    "They start by identifying unnecessary features like kinetic energy, special button colors, speech recognition, and multiple buttons",
+    "The team decides to drop the kinetic energy and switch to a battery, remove the speech recognition feature, and reduce the number of buttons to a single integrated scroll-wheel push-button",
+    "They also decide to keep the LCD screen and special color for the plastic casing",
+    "The team evaluates the design based on user requirements and marketing trends, scoring it on a seven-point scale",
+    "They discuss the pros and cons of various design choices, including the shape, color, and functionality of the remote",
+    "The final design includes a single scroll-wheel push-button, an LCD screen, and a special-colored plastic casing",
+    "The team also discusses the use of a digital pen and SMARTboard for presentations and evaluations",
+    "They conclude that the digital pen is more intuitive and efficient for drawing and note-taking",
+    "The meeting ends with a brief evaluation of the project process, noting improvements in teamwork and communication over time",
+    "The team agrees to finalize the report and prepare for the next steps",
+    ""
+  ]
+}

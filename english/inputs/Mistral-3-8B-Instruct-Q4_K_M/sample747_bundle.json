@@ -1,0 +1,11 @@
+{
+  "summary": "Customer inquires about the next train from Euston to Milton Keynes, and is informed that services have resumed after line re-opening. Customer asks if a replacement bus service from Luton Main to Milton Keynes is still running, but station staff at Luton Main are unaware of any bus service. Customer confirms they are taking a taxi and asks where to claim the taxi receipt for reimbursement. Agent directs them to claim via their train operator’s website. Customer mentions they will submit a taxi receipt for reimbursement to National Rail and London Midland.",
+  "summ_sents": [
+    "Customer inquires about the next train from Euston to Milton Keynes, and is informed that services have resumed after line re-opening",
+    "Customer asks if a replacement bus service from Luton Main to Milton Keynes is still running, but station staff at Luton Main are unaware of any bus service",
+    "Customer confirms they are taking a taxi and asks where to claim the taxi receipt for reimbursement",
+    "Agent directs them to claim via their train operator’s website",
+    "Customer mentions they will submit a taxi receipt for reimbursement to National Rail and London Midland",
+    ""
+  ]
+}

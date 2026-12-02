@@ -1,0 +1,33 @@
+{
+  "summary": "CNN's morning broadcast covered multiple high-profile breaking news stories. On March 11th, a Blackhawk helicopter crash occurred during a nighttime training exercise near Eglin Air Force Base in the Florida panhandle. Seven Marines and four soldiers from Special Operations units (Camp Lejeune, North Carolina) and a Louisiana National Guard unit were missing. Search and rescue efforts found debris, with weather and possible mechanical failure suspected as potential causes. The second helicopter in the mission was safe, and the investigation was ongoing. Military analyst Major General Spider Marks noted routine interoperability between Marines and Army units, emphasizing a deep investigation would follow. The UH-60 Blackhawk, a long-standing and reliable helicopter, was highlighted for its extensive service history. Meanwhile, political fallout emerged from the infamous letter to Iran. Seven Senate Republicans refused to sign the letter, citing concerns about constitutional government and potential legal implications under the Logan Act. Legal questions arose about whether senators violated U.S. law by communicating directly with Iran. The White House and DOJ stated this was a political issue, not a legal one. Hillary Clinton addressed her use of a private email server during her tenure as Secretary of State. She admitted it was a matter of convenience but insisted she did nothing wrong. Republicans criticized her stance, with calls for her to testify about the emails. Clinton has since deleted her private emails but refused to turn over the server for independent review. Additionally, the University of Oklahoma faced controversy over a racist fraternity chant video. Two students, Parker Rice and Levi Pettit, were expelled, and the Sigma Alpha Epsilon fraternity was shut down. Parker Rice apologized for his actions, while the family of Levi Pettit also apologized. The university implemented a zero-tolerance policy for racist behavior. A controversial 2013 video of a house mom, Beauton Gilbow, surfaced, further complicating the scandal. Other breaking stories included an ISIS video showing a child allegedly killing an Israeli hostage. Israel disputed the boy’s ties to intelligence, while his family sought to bring him home. A man was charged with killing a U.S. marshal in Baton Rouge. The suspect was linked to a recent double homicide. Ferguson, Missouri, city manager John Shaw resigned amid a DOJ report accusing the city of racial bias in policing and the court system. Finally, prosecutors introduced a blood-stained letter as evidence in the case against Boston Marathon bomber Dzhokhar Tsarnaev. The letter was presented as a potential confession.",
+  "summ_sents": [
+    "CNN's morning broadcast covered multiple high-profile breaking news stories",
+    "On March 11th, a Blackhawk helicopter crash occurred during a nighttime training exercise near Eglin Air Force Base in the Florida panhandle",
+    "Seven Marines and four soldiers from Special Operations units (Camp Lejeune, North Carolina) and a Louisiana National Guard unit were missing",
+    "Search and rescue efforts found debris, with weather and possible mechanical failure suspected as potential causes",
+    "The second helicopter in the mission was safe, and the investigation was ongoing",
+    "Military analyst Major General Spider Marks noted routine interoperability between Marines and Army units, emphasizing a deep investigation would follow",
+    "The UH-60 Blackhawk, a long-standing and reliable helicopter, was highlighted for its extensive service history",
+    "Meanwhile, political fallout emerged from the infamous letter to Iran",
+    "Seven Senate Republicans refused to sign the letter, citing concerns about constitutional government and potential legal implications under the Logan Act",
+    "Legal questions arose about whether senators violated U.S. law by communicating directly with Iran",
+    "The White House and DOJ stated this was a political issue, not a legal one",
+    "Hillary Clinton addressed her use of a private email server during her tenure as Secretary of State",
+    "She admitted it was a matter of convenience but insisted she did nothing wrong",
+    "Republicans criticized her stance, with calls for her to testify about the emails",
+    "Clinton has since deleted her private emails but refused to turn over the server for independent review",
+    "Additionally, the University of Oklahoma faced controversy over a racist fraternity chant video",
+    "Two students, Parker Rice and Levi Pettit, were expelled, and the Sigma Alpha Epsilon fraternity was shut down",
+    "Parker Rice apologized for his actions, while the family of Levi Pettit also apologized",
+    "The university implemented a zero-tolerance policy for racist behavior",
+    "A controversial 2013 video of a house mom, Beauton Gilbow, surfaced, further complicating the scandal",
+    "Other breaking stories included an ISIS video showing a child allegedly killing an Israeli hostage",
+    "Israel disputed the boy’s ties to intelligence, while his family sought to bring him home",
+    "A man was charged with killing a U.S. marshal in Baton Rouge",
+    "The suspect was linked to a recent double homicide",
+    "Ferguson, Missouri, city manager John Shaw resigned amid a DOJ report accusing the city of racial bias in policing and the court system",
+    "Finally, prosecutors introduced a blood-stained letter as evidence in the case against Boston Marathon bomber Dzhokhar Tsarnaev",
+    "The letter was presented as a potential confession",
+    ""
+  ]
+}

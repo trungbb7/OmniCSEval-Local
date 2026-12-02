@@ -1,0 +1,12 @@
+{
+  "summary": "A patient visits the doctor on her thirty-sixth birthday and reports persistent left knee pain despite having a nice day. The doctor confirms her racial identification as white for chart accuracy. The patient describes ongoing knee issues, including limited mobility and severe pain when bearing weight or bending. She received three Synvisc injections, with the last one five days prior, providing only 35–40% relief. The pain is rated as a ten out of ten, with pinching sensations and difficulty fully straightening the knee. She has tried alternating ice and heat, as well as prescribed Tylenol with codeine and over-the-counter ibuprofen, but finds minimal relief.",
+  "summ_sents": [
+    "A patient visits the doctor on her thirty-sixth birthday and reports persistent left knee pain despite having a nice day",
+    "The doctor confirms her racial identification as white for chart accuracy",
+    "The patient describes ongoing knee issues, including limited mobility and severe pain when bearing weight or bending",
+    "She received three Synvisc injections, with the last one five days prior, providing only 35–40% relief",
+    "The pain is rated as a ten out of ten, with pinching sensations and difficulty fully straightening the knee",
+    "She has tried alternating ice and heat, as well as prescribed Tylenol with codeine and over-the-counter ibuprofen, but finds minimal relief",
+    ""
+  ]
+}

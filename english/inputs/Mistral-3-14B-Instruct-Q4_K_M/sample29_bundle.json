@@ -1,0 +1,23 @@
+{
+  "summary": "The team holds a functional design meeting for a remote control project. The Project Manager sets the agenda and assigns each team member to present their findings from the last meeting. The User Interface designer starts but faces technical issues accessing their presentation files. They decide to describe their findings verbally. The User Interface designer outlines the need for a versatile remote control capable of handling various devices like hi-fi, TVs, robotic toys, and smart home systems. They propose a voice command feature alongside traditional buttons. The buttons are categorized into device selection, navigation, linear access (e.g., fast-forward/rewind), random access, and parameter changing. The Marketing team presents user requirements from a usability study. Key findings include users finding most remotes ugly, preferring fancy designs, and only using 10% of buttons. Users frequently lose remotes and struggle with complex controls. The Project Manager shares new requirements from management, focusing on a TV-specific remote control for quicker market entry. The team discusses the feasibility of voice recognition and decides it’s too time-consuming for the current project. They agree on a simple design with essential buttons: channel up/down, volume control, mute, on/off, and a previous channel button. The team considers a wheel for incremental channel changes and a backlit design for visibility in the dark. They decide against an LCD display and voice recognition due to cost and development time. The Project Manager assigns tasks for the next meeting and emphasizes sending presentations via email. The meeting concludes with a plan to summarize the discussion and share it in a folder.",
+  "summ_sents": [
+    "The team holds a functional design meeting for a remote control project",
+    "The Project Manager sets the agenda and assigns each team member to present their findings from the last meeting",
+    "The User Interface designer starts but faces technical issues accessing their presentation files",
+    "They decide to describe their findings verbally",
+    "The User Interface designer outlines the need for a versatile remote control capable of handling various devices like hi-fi, TVs, robotic toys, and smart home systems",
+    "They propose a voice command feature alongside traditional buttons",
+    "The buttons are categorized into device selection, navigation, linear access (e.g., fast-forward/rewind), random access, and parameter changing",
+    "The Marketing team presents user requirements from a usability study",
+    "Key findings include users finding most remotes ugly, preferring fancy designs, and only using 10% of buttons",
+    "Users frequently lose remotes and struggle with complex controls",
+    "The Project Manager shares new requirements from management, focusing on a TV-specific remote control for quicker market entry",
+    "The team discusses the feasibility of voice recognition and decides it’s too time-consuming for the current project",
+    "They agree on a simple design with essential buttons: channel up/down, volume control, mute, on/off, and a previous channel button",
+    "The team considers a wheel for incremental channel changes and a backlit design for visibility in the dark",
+    "They decide against an LCD display and voice recognition due to cost and development time",
+    "The Project Manager assigns tasks for the next meeting and emphasizes sending presentations via email",
+    "The meeting concludes with a plan to summarize the discussion and share it in a folder",
+    ""
+  ]
+}

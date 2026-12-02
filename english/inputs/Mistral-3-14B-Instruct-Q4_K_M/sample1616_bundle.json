@@ -1,0 +1,13 @@
+{
+  "summary": "NASA faced uncertainty over launching Space Shuttle Atlantis due to Tropical Storm Ernesto. Initially, NASA moved Atlantis back to a shelter because of strong winds, making the September 7th launch deadline unlikely and delaying the mission to late October. However, later in the day, NASA decided to return Atlantis to the launch pad after the storm weakened. This reversal was unprecedented, as officials couldn’t recall a similar decision. The mission is critical for completing the International Space Station, which has been stalled since the Columbia accident three years prior. NASA needs 15 more shuttle flights before retiring the program in 2010, with each mission dependent on the previous one. Even with the shuttle back at the pad, preparations will take time, though NASA personnel are now hopeful and relieved.",
+  "summ_sents": [
+    "NASA faced uncertainty over launching Space Shuttle Atlantis due to Tropical Storm Ernesto",
+    "Initially, NASA moved Atlantis back to a shelter because of strong winds, making the September 7th launch deadline unlikely and delaying the mission to late October",
+    "However, later in the day, NASA decided to return Atlantis to the launch pad after the storm weakened",
+    "This reversal was unprecedented, as officials couldn’t recall a similar decision",
+    "The mission is critical for completing the International Space Station, which has been stalled since the Columbia accident three years prior",
+    "NASA needs 15 more shuttle flights before retiring the program in 2010, with each mission dependent on the previous one",
+    "Even with the shuttle back at the pad, preparations will take time, though NASA personnel are now hopeful and relieved",
+    ""
+  ]
+}

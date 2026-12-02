@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a taxi to Cherry Hinton Water Play with a 10:00 arrival time. Assistant confirms booking a taxi from Golden House to Cherry Hinton Water Play at 10:00 in a grey Volkswagen. Provides taxi contact number (07227441895). User expresses gratitude and ends conversation. Assistant wishes user a nice day and goodbye.",
+  "summ_sents": [
+    "User requests a taxi to Cherry Hinton Water Play with a 10:00 arrival time",
+    "Assistant confirms booking a taxi from Golden House to Cherry Hinton Water Play at 10:00 in a grey Volkswagen",
+    "Provides taxi contact number (07227441895)",
+    "User expresses gratitude and ends conversation",
+    "Assistant wishes user a nice day and goodbye",
+    ""
+  ]
+}

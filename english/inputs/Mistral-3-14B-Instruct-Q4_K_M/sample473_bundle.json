@@ -1,0 +1,11 @@
+{
+  "summary": "Person2 inquires about a job vacancy from Person1, who explains it involves working as an assistant in a busy agency. The role includes answering phones and typing documents in a noisy environment. Person2 confirms prior experience in busy organizations and mentions a typing speed of 60 words per minute. Person1 offers an application form and notes the position will be temporary for the first three months. Person2 expresses eagerness to meet and pick up the application.",
+  "summ_sents": [
+    "Person2 inquires about a job vacancy from Person1, who explains it involves working as an assistant in a busy agency",
+    "The role includes answering phones and typing documents in a noisy environment",
+    "Person2 confirms prior experience in busy organizations and mentions a typing speed of 60 words per minute",
+    "Person1 offers an application form and notes the position will be temporary for the first three months",
+    "Person2 expresses eagerness to meet and pick up the application",
+    ""
+  ]
+}

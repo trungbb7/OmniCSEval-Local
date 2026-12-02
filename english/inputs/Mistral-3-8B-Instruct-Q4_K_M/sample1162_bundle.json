@@ -1,0 +1,10 @@
+{
+  "summary": "A customer (@VerizonSupport) reports repeated internet outages despite resetting the router twice, with the internet light initially turning red but later returning to white. The agent (@190664) checks the router’s light status and confirms the customer reset the battery backup box, which temporarily restored service for an hour. The customer (@VerizonSupport) expresses hope the service remains stable and thanks the agent for assistance. The agent (@190664) offers further help if needed.",
+  "summ_sents": [
+    "A customer (@VerizonSupport) reports repeated internet outages despite resetting the router twice, with the internet light initially turning red but later returning to white",
+    "The agent (@190664) checks the router’s light status and confirms the customer reset the battery backup box, which temporarily restored service for an hour",
+    "The customer (@VerizonSupport) expresses hope the service remains stable and thanks the agent for assistance",
+    "The agent (@190664) offers further help if needed",
+    ""
+  ]
+}

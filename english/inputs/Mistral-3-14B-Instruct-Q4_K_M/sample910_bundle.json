@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor examines 61-year-old male patient Alan, who reports sudden shortness of breath and lightheadedness after a long bike ride, unlike his usual experience. Doctor notes no fever, chest pain, or other symptoms except mild chest discomfort that resolved within an hour. Patient mentions no recent illnesses in family, occasional cough from a past cold, and no nausea or vomiting. Doctor confirms Alan’s migraines and reflux are well-managed with current medications (imitrex and protonix). Cataract surgery recovery is excellent. Physical exam reveals normal vitals, expiratory wheezing bilaterally, and trace lower extremity edema. Chest X-ray and pulmonary function tests are normal, and labs are unremarkable. Doctor suspects exercise-induced asthma exacerbation due to allergies and prescribes albuterol inhaler (2 puffs every 4 hours as needed). Pulmonary referral is ordered. Doctor reassures Alan about stable reflux and migraine management and advises follow-up in two weeks. Patient is instructed to call immediately if shortness of breath recurs. Visit concludes with finalized notes.",
+  "summ_sents": [
+    "Doctor examines 61-year-old male patient Alan, who reports sudden shortness of breath and lightheadedness after a long bike ride, unlike his usual experience",
+    "Doctor notes no fever, chest pain, or other symptoms except mild chest discomfort that resolved within an hour",
+    "Patient mentions no recent illnesses in family, occasional cough from a past cold, and no nausea or vomiting",
+    "Doctor confirms Alan’s migraines and reflux are well-managed with current medications (imitrex and protonix)",
+    "Cataract surgery recovery is excellent",
+    "Physical exam reveals normal vitals, expiratory wheezing bilaterally, and trace lower extremity edema",
+    "Chest X-ray and pulmonary function tests are normal, and labs are unremarkable",
+    "Doctor suspects exercise-induced asthma exacerbation due to allergies and prescribes albuterol inhaler (2 puffs every 4 hours as needed)",
+    "Pulmonary referral is ordered",
+    "Doctor reassures Alan about stable reflux and migraine management and advises follow-up in two weeks",
+    "Patient is instructed to call immediately if shortness of breath recurs",
+    "Visit concludes with finalized notes",
+    ""
+  ]
+}

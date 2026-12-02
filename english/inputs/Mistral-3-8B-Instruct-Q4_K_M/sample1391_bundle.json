@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor follows up with the patient on their severe osteoarthritis in both knees and associated flexion contracture limitations. The patient reports improved progress with physical therapy, noting increased pain in the right knee post-session, which feels achy and intermittent, but not continuous. The pain is primarily weight-bearing and activity-related, causing difficulty with daily tasks. The patient denies weakness, instability, burning sensations, swelling, redness, warmth, radiating pain, or pain elsewhere in the body, including hips or back. The pain has persisted for several months and does not worsen with cold weather. The doctor examines the knees and finds no visible swelling, redness, or warmth. The patient reports no trouble sleeping due to pain.",
+  "summ_sents": [
+    "The doctor follows up with the patient on their severe osteoarthritis in both knees and associated flexion contracture limitations",
+    "The patient reports improved progress with physical therapy, noting increased pain in the right knee post-session, which feels achy and intermittent, but not continuous",
+    "The pain is primarily weight-bearing and activity-related, causing difficulty with daily tasks",
+    "The patient denies weakness, instability, burning sensations, swelling, redness, warmth, radiating pain, or pain elsewhere in the body, including hips or back",
+    "The pain has persisted for several months and does not worsen with cold weather",
+    "The doctor examines the knees and finds no visible swelling, redness, or warmth",
+    "The patient reports no trouble sleeping due to pain",
+    ""
+  ]
+}

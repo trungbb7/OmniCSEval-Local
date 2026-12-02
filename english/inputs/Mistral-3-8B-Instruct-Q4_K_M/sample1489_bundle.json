@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports their new 13-inch MacBook Pro (M1) with High Sierra 10.13.1 is draining 50% battery overnight while supposed to be sleeping. The agent confirms the customer is using the original charging cable and asks if the Mac was recently updated. The customer clarifies they didn’t use Time Machine, disabled Power Nap, and got the Mac just 5 days ago. The agent asks if the Mac was set up as new without restoring data, and if FileVault was enabled during setup. The customer confirms a fresh setup with FileVault enabled and multiple restarts. The agent requests the customer send a direct message to continue troubleshooting.",
+  "summ_sents": [
+    "A customer reports their new 13-inch MacBook Pro (M1) with High Sierra 10.13.1 is draining 50% battery overnight while supposed to be sleeping",
+    "The agent confirms the customer is using the original charging cable and asks if the Mac was recently updated",
+    "The customer clarifies they didn’t use Time Machine, disabled Power Nap, and got the Mac just 5 days ago",
+    "The agent asks if the Mac was set up as new without restoring data, and if FileVault was enabled during setup",
+    "The customer confirms a fresh setup with FileVault enabled and multiple restarts",
+    "The agent requests the customer send a direct message to continue troubleshooting",
+    ""
+  ]
+}

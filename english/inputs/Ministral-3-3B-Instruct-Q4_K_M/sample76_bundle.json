@@ -1,0 +1,15 @@
+{
+  "summary": "User inquires about a train to Cambridge departing from London Kings Cross at 7:17 AM. The user then specifies a need to depart from Leicester after 12:15 PM. A train departing Leicester at 13:09, arriving in Cambridge at 14:54, is suggested. User confirms this train. The train ID TR4625 is provided. User requests a modern European restaurant in Cambridge. The River Bar Steakhouse and Grill is recommended, located in the city centre. Phone number 01223307030 and postcode CB58 AQ are given. User thanks for the help.",
+  "summ_sents": [
+    "User inquires about a train to Cambridge departing from London Kings Cross at 7:17 AM",
+    "The user then specifies a need to depart from Leicester after 12:15 PM",
+    "A train departing Leicester at 13:09, arriving in Cambridge at 14:54, is suggested",
+    "User confirms this train",
+    "The train ID TR4625 is provided",
+    "User requests a modern European restaurant in Cambridge",
+    "The River Bar Steakhouse and Grill is recommended, located in the city centre",
+    "Phone number 01223307030 and postcode CB58 AQ are given",
+    "User thanks for the help",
+    ""
+  ]
+}

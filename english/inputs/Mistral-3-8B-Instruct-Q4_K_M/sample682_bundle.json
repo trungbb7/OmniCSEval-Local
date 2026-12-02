@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about an expensive Indian restaurant named **Cocum** located in the west part of town, expressing interest in booking a table for three on **Saturday at 13:30**. The assistant confirms they can assist with the reservation. User then asks about trains from **Cambridge to Broxbourne on Sunday** before 09:15. The assistant provides two options: **TR8736 (departs 05:01, arrives 06:01)** and **TR1053 (departs 08:08, arrives 09:01)**. User prefers **TR1053**, asking for the total travel time (60 minutes). User declines booking the train and thanks the assistant. Conversation ends with a farewell.",
+  "summ_sents": [
+    "User inquires about an expensive Indian restaurant named **Cocum** located in the west part of town, expressing interest in booking a table for three on **Saturday at 13:30**",
+    "The assistant confirms they can assist with the reservation",
+    "User then asks about trains from **Cambridge to Broxbourne on Sunday** before 09:15",
+    "The assistant provides two options: **TR8736 (departs 05:01, arrives 06:01)** and **TR1053 (departs 08:08, arrives 09:01)**",
+    "User prefers **TR1053**, asking for the total travel time (60 minutes)",
+    "User declines booking the train and thanks the assistant",
+    "Conversation ends with a farewell",
+    ""
+  ]
+}

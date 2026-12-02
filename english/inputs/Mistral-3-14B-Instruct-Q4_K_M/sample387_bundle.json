@@ -1,0 +1,11 @@
+{
+  "summary": "Patient reports experiencing chest pain and mentions a prior hospitalization in October where a cardiac catheterization and a nuclear myocardial perfusion scan were performed. The scan results were normal, and the chest pain was attributed to coronary artery spasm. Doctor notes the patient has hyperlipidemia. Patient admits to actively smoking for the past three to four days due to stress. Patient denies recent exertion or strenuous activity as a trigger for the chest pain.",
+  "summ_sents": [
+    "Patient reports experiencing chest pain and mentions a prior hospitalization in October where a cardiac catheterization and a nuclear myocardial perfusion scan were performed",
+    "The scan results were normal, and the chest pain was attributed to coronary artery spasm",
+    "Doctor notes the patient has hyperlipidemia",
+    "Patient admits to actively smoking for the past three to four days due to stress",
+    "Patient denies recent exertion or strenuous activity as a trigger for the chest pain",
+    ""
+  ]
+}

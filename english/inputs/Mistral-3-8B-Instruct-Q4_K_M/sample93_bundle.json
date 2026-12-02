@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor greets Mrs. Anderson and inquires about her left shoulder pain, which has persisted for a week. She mentions starting the pain during a gymnastics class, possibly due to an awkward move. The doctor examines her and notes no visible fractures on the X-ray, suggesting a joint injury. Doctor prescribes 600 mg of ibuprofen three times daily for a week and advises rest for three to four weeks. Mrs. Anderson mentions a past surgery on her left arm but the doctor assures it’s unrelated. Doctor advises avoiding heavy lifting with the left arm and using ice or heat for pain relief. Mrs. Anderson asks about another X-ray if pain persists, and the doctor suggests revisiting in three weeks. Doctor recommends trying Aleve (Naproxen) as an alternative pain reliever and allows an earlier appointment if pain worsens. Conversation concludes with both agreeing to follow-up if needed.",
+  "summ_sents": [
+    "Doctor greets Mrs. Anderson and inquires about her left shoulder pain, which has persisted for a week",
+    "She mentions starting the pain during a gymnastics class, possibly due to an awkward move",
+    "The doctor examines her and notes no visible fractures on the X-ray, suggesting a joint injury",
+    "Doctor prescribes 600 mg of ibuprofen three times daily for a week and advises rest for three to four weeks",
+    "Mrs. Anderson mentions a past surgery on her left arm but the doctor assures it’s unrelated",
+    "Doctor advises avoiding heavy lifting with the left arm and using ice or heat for pain relief",
+    "Mrs. Anderson asks about another X-ray if pain persists, and the doctor suggests revisiting in three weeks",
+    "Doctor recommends trying Aleve (Naproxen) as an alternative pain reliever and allows an earlier appointment if pain worsens",
+    "Conversation concludes with both agreeing to follow-up if needed",
+    ""
+  ]
+}

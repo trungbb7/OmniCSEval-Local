@@ -1,0 +1,15 @@
+{
+  "summary": "A user wanted to book a reservation at Backstreet Bistro, located at 2 Sturton Street City Centre. The reservation was made for 7 people on Monday at 13:00. The establishment is in the more expensive price range. Reference number for the reservation was C1TJMPDH. The user also inquired about a train from Stansted Airport to Cambridge. The train TR9641 departed at 07:24 and arrived at 07:52. Seven tickets were booked for this train. Total cost was 70.7 GBP with reference number 3NM16RY8. No further assistance was needed.",
+  "summ_sents": [
+    "A user wanted to book a reservation at Backstreet Bistro, located at 2 Sturton Street City Centre",
+    "The reservation was made for 7 people on Monday at 13:00",
+    "The establishment is in the more expensive price range",
+    "Reference number for the reservation was C1TJMPDH",
+    "The user also inquired about a train from Stansted Airport to Cambridge",
+    "The train TR9641 departed at 07:24 and arrived at 07:52",
+    "Seven tickets were booked for this train",
+    "Total cost was 70.7 GBP with reference number 3NM16RY8",
+    "No further assistance was needed",
+    ""
+  ]
+}

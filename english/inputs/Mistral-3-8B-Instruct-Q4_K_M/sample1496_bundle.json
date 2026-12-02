@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor initiates a follow-up visit with Edward, a 59-year-old male with a history of depression, hypertension, and a prior rotator cuff repair. Edward reports feeling well and shares positive progress in managing his depression through weekly counseling and increased swimming. He acknowledges occasional dietary indiscretions (burgers and wine) affecting his blood pressure but remains compliant with Norvasc. His rotator cuff recovery is progressing well with home exercises. During the exam, his blood pressure is elevated (156/94) despite recent readings showing elevated trends. The doctor notes a slight heart murmur and mild ankle swelling (1-2+ pitting edema). Lab results and EKG are normal. The doctor’s assessment and plan include: increasing Norvasc to 10 mg daily, ordering an echocardiogram and lipid panel for better hypertension management, and continuing current strategies for depression and rotator cuff recovery. Edward has no questions.",
+  "summ_sents": [
+    "The doctor initiates a follow-up visit with Edward, a 59-year-old male with a history of depression, hypertension, and a prior rotator cuff repair",
+    "Edward reports feeling well and shares positive progress in managing his depression through weekly counseling and increased swimming",
+    "He acknowledges occasional dietary indiscretions (burgers and wine) affecting his blood pressure but remains compliant with Norvasc",
+    "His rotator cuff recovery is progressing well with home exercises",
+    "During the exam, his blood pressure is elevated (156/94) despite recent readings showing elevated trends",
+    "The doctor notes a slight heart murmur and mild ankle swelling (1-2+ pitting edema)",
+    "Lab results and EKG are normal",
+    "The doctor’s assessment and plan include: increasing Norvasc to 10 mg daily, ordering an echocardiogram and lipid panel for better hypertension management, and continuing current strategies for depression and rotator cuff recovery",
+    "Edward has no questions",
+    ""
+  ]
+}

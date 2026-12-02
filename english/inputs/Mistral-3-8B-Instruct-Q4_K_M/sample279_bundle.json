@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor Jacob initiates a consultation with a patient named Jonathan Irving (DOB: 12/06/1980), residing at 62 Lewin Road, Streatham SW16 6JT, confirming a secure and confidential setting. Jonathan reports experiencing breathing difficulties and a tingling sensation in his lips after being stung by a wasp about fifteen minutes prior while gardening. He also mentions shallow breathing, tightness in the chest, and a slight rash with blotching. Jonathan denies any prior allergic reactions or significant medical history except for eczema and a penicillin allergy. Doctor Jacob advises immediate medical attention due to potential anaphylactic reaction. Jonathan’s wife is instructed to call an ambulance while he takes any available antihistamines. The doctor emphasizes the urgency of seeking medical care at a hospital. Jonathan confirms his wife is calling an ambulance. The consultation concludes with Doctor Jacob advising Jonathan to take care and proceed to the hospital.",
+  "summ_sents": [
+    "Doctor Jacob initiates a consultation with a patient named Jonathan Irving (DOB: 12/06/1980), residing at 62 Lewin Road, Streatham SW16 6JT, confirming a secure and confidential setting",
+    "Jonathan reports experiencing breathing difficulties and a tingling sensation in his lips after being stung by a wasp about fifteen minutes prior while gardening",
+    "He also mentions shallow breathing, tightness in the chest, and a slight rash with blotching",
+    "Jonathan denies any prior allergic reactions or significant medical history except for eczema and a penicillin allergy",
+    "Doctor Jacob advises immediate medical attention due to potential anaphylactic reaction",
+    "Jonathan’s wife is instructed to call an ambulance while he takes any available antihistamines",
+    "The doctor emphasizes the urgency of seeking medical care at a hospital",
+    "Jonathan confirms his wife is calling an ambulance",
+    "The consultation concludes with Doctor Jacob advising Jonathan to take care and proceed to the hospital",
+    ""
+  ]
+}

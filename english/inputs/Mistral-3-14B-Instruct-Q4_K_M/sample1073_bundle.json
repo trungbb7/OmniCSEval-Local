@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor discusses a 10-year-old patient’s injuries from a quad-riding accident on October 10, 2007, including an ORIF surgery for a left elbow fracture dislocation and a right glenoid neck fracture. The patient, who is right-handed, has been attending physical therapy (PT) and using a Dynasplint due to stiffness. The doctor confirms the left elbow fracture has healed but recommends hardware removal surgery to reduce irritation during elbow extension. The patient shows no neurological issues in wrist/hand movement or reflexes. The family asks about risks, and the doctor explains infection risk is <1% due to prophylactic antibiotics, with other risks including bleeding, sensation/motion changes, hardware removal failure, pain persistence, and postoperative stiffness. The patient will be under anesthesia during surgery. The doctor cannot guarantee pain relief but emphasizes the importance of the procedure for the patient’s ability to play sports with friends. Both parents agree to proceed with the surgery.",
+  "summ_sents": [
+    "A doctor discusses a 10-year-old patient’s injuries from a quad-riding accident on October 10, 2007, including an ORIF surgery for a left elbow fracture dislocation and a right glenoid neck fracture",
+    "The patient, who is right-handed, has been attending physical therapy (PT) and using a Dynasplint due to stiffness",
+    "The doctor confirms the left elbow fracture has healed but recommends hardware removal surgery to reduce irritation during elbow extension",
+    "The patient shows no neurological issues in wrist/hand movement or reflexes",
+    "The family asks about risks, and the doctor explains infection risk is <1% due to prophylactic antibiotics, with other risks including bleeding, sensation/motion changes, hardware removal failure, pain persistence, and postoperative stiffness",
+    "The patient will be under anesthesia during surgery",
+    "The doctor cannot guarantee pain relief but emphasizes the importance of the procedure for the patient’s ability to play sports with friends",
+    "Both parents agree to proceed with the surgery",
+    ""
+  ]
+}

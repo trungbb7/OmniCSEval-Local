@@ -1,0 +1,14 @@
+{
+  "summary": "User inquired about a hotel named **City Centre North B&B** (spelled as **city centre north b and b**), which was not found. They clarified it was a **0-star guesthouse** at **328a Histon Road, CB4 3HT** with details including **free internet, parking, phone number 01223 312843. They requested a booking for **2 people** staying **Thursday to Sunday (4 nights)**. Upon booking confirmation, they received reference number **HOSVDEGA**. They also asked about train options from **London Kings Cross to Cambridge** for **Thursday**, specifying arrival by **14:15**. They were directed to the **TR2512 train**, which takes **51 minutes**. They declined booking but were informed it was the best available option. The conversation concluded with travel preparations for Cambridge stay.",
+  "summ_sents": [
+    "User inquired about a hotel named **City Centre North B&B** (spelled as **city centre north b and b**), which was not found",
+    "They clarified it was a **0-star guesthouse** at **328a Histon Road, CB4 3HT** with details including **free internet, parking, phone number 01223 312843",
+    "They requested a booking for **2 people** staying **Thursday to Sunday (4 nights)**",
+    "Upon booking confirmation, they received reference number **HOSVDEGA**",
+    "They also asked about train options from **London Kings Cross to Cambridge** for **Thursday**, specifying arrival by **14:15**",
+    "They were directed to the **TR2512 train**, which takes **51 minutes**",
+    "They declined booking but were informed it was the best available option",
+    "The conversation concluded with travel preparations for Cambridge stay",
+    ""
+  ]
+}

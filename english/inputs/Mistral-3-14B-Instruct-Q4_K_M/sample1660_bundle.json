@@ -1,0 +1,20 @@
+{
+  "summary": "The team meets to discuss the conceptual design phase of a new remote control. The project aims for a minimalist design with a small joystick, L_C_D_ display, and a few navigation buttons, including a power button. A key feature is the ability to locate the remote via a small transmitter. The team explores various materials for the case, including plastic, rubber, titanium, and wood, with a preference leaning towards rubber due to its ergonomic and spongy qualities. The design will likely use conventional batteries instead of kinetic or solar options due to power limitations. The shape will be double curved for better ergonomics and aesthetics, though titanium won't be feasible for this shape. The remote will include a joystick, two function buttons, and an L_C_D_ display, with the possibility of a numeric keypad being omitted in favor of a menu system. The design will be articulated to accommodate both left and right-handed users. Marketing research indicates that consumers prioritize the remote's appearance over functionality, with trends favoring spongy materials and unique designs. The team decides to avoid fruit and vegetable-inspired designs but embraces the spongy rubber concept. The remote will likely be bright yellow to align with the company logo and improve visibility. The team discusses the inclusion of a U_S_B_ port for programming the remote via a computer, though cost concerns remain. The next steps involve detailed design, prototyping with clay, and product evaluation. The team will focus on creating a flexible, ergonomic design that is easy to use and visually appealing.",
+  "summ_sents": [
+    "The team meets to discuss the conceptual design phase of a new remote control",
+    "The project aims for a minimalist design with a small joystick, L_C_D_ display, and a few navigation buttons, including a power button",
+    "A key feature is the ability to locate the remote via a small transmitter",
+    "The team explores various materials for the case, including plastic, rubber, titanium, and wood, with a preference leaning towards rubber due to its ergonomic and spongy qualities",
+    "The design will likely use conventional batteries instead of kinetic or solar options due to power limitations",
+    "The shape will be double curved for better ergonomics and aesthetics, though titanium won't be feasible for this shape",
+    "The remote will include a joystick, two function buttons, and an L_C_D_ display, with the possibility of a numeric keypad being omitted in favor of a menu system",
+    "The design will be articulated to accommodate both left and right-handed users",
+    "Marketing research indicates that consumers prioritize the remote's appearance over functionality, with trends favoring spongy materials and unique designs",
+    "The team decides to avoid fruit and vegetable-inspired designs but embraces the spongy rubber concept",
+    "The remote will likely be bright yellow to align with the company logo and improve visibility",
+    "The team discusses the inclusion of a U_S_B_ port for programming the remote via a computer, though cost concerns remain",
+    "The next steps involve detailed design, prototyping with clay, and product evaluation",
+    "The team will focus on creating a flexible, ergonomic design that is easy to use and visually appealing",
+    ""
+  ]
+}

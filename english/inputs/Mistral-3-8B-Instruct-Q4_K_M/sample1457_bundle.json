@@ -1,0 +1,11 @@
+{
+  "summary": "The user requests directions to **Royal Spice**, an Indian restaurant in Cambridge’s North area, with the provided phone number (0173355355) and partial address (Victoria Avenue, Chesterton). The assistant confirms the full address as **Victoria Avenue, Chesterton, CB4 1EH**. The user then inquires about train options from **Birmingham New Street to Cambridge**, specifying a Friday departure after **19:00**. The assistant suggests the earliest train (TR9704) at **19:40**, but the user declines booking for now. The assistant concludes by wishing the user a pleasant day.",
+  "summ_sents": [
+    "The user requests directions to **Royal Spice**, an Indian restaurant in Cambridge’s North area, with the provided phone number (0173355355) and partial address (Victoria Avenue, Chesterton)",
+    "The assistant confirms the full address as **Victoria Avenue, Chesterton, CB4 1EH**",
+    "The user then inquires about train options from **Birmingham New Street to Cambridge**, specifying a Friday departure after **19:00**",
+    "The assistant suggests the earliest train (TR9704) at **19:40**, but the user declines booking for now",
+    "The assistant concludes by wishing the user a pleasant day",
+    ""
+  ]
+}

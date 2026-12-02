@@ -1,0 +1,13 @@
+{
+  "summary": "A family member discusses their 12-year-old son’s medical history with a doctor. The child was born prematurely (at about a month and a half early) and was exposed to drugs in the womb, and he has autism. He previously had surgery on his right knee in February 2007 due to difficulty straightening his legs, with the right knee being worse. The surgery (distal medial hamstring release) was successful, improving his mobility and allowing him to play sports. Now, his left knee has similar issues, and the family requests the same procedure. The doctor confirms the need for surgery, explaining risks including infection (historically <1%), anesthesia use, potential bleeding, changes in sensation/motion, failure to restore normal anatomy, or the procedure not working. The family agrees to proceed and is given the doctor’s scheduler’s contact information.",
+  "summ_sents": [
+    "A family member discusses their 12-year-old son’s medical history with a doctor",
+    "The child was born prematurely (at about a month and a half early) and was exposed to drugs in the womb, and he has autism",
+    "He previously had surgery on his right knee in February 2007 due to difficulty straightening his legs, with the right knee being worse",
+    "The surgery (distal medial hamstring release) was successful, improving his mobility and allowing him to play sports",
+    "Now, his left knee has similar issues, and the family requests the same procedure",
+    "The doctor confirms the need for surgery, explaining risks including infection (historically <1%), anesthesia use, potential bleeding, changes in sensation/motion, failure to restore normal anatomy, or the procedure not working",
+    "The family agrees to proceed and is given the doctor’s scheduler’s contact information",
+    ""
+  ]
+}

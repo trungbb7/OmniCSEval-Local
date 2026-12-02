@@ -1,0 +1,18 @@
+{
+  "summary": "A patient named Oscar, diagnosed with heart failure five years ago (following a small heart attack), contacts his doctor due to worsening shortness of breath over the past couple of weeks. The breathlessness has become more pronounced in the last few days, even during minimal exertion like walking to the shops or around the house. Oscar also reports a dry cough, swollen ankles, and feeling slightly run-down. He mentions no chest pain, palpitations, fever, or changes in appetite or urination. His current medications include Furosemide (diuretic), Aspirin, and Bisoprolol. His father died of a heart attack in his early sixties, and his mother has osteoporosis. Oscar lives alone with two cats and works part-time as a lorry driver. He used to smoke a pack a day for 25 years but quit and does not drink alcohol. The doctor suspects a flare-up of his heart failure and proposes increasing his Furosemide dose to two tablets a day temporarily. The doctor also suggests arranging a blood test and an echocardiogram to assess heart function. Oscar agrees to follow up in a week and seeks clarification on the tests. The doctor advises Oscar to contact them sooner if symptoms worsen.",
+  "summ_sents": [
+    "A patient named Oscar, diagnosed with heart failure five years ago (following a small heart attack), contacts his doctor due to worsening shortness of breath over the past couple of weeks",
+    "The breathlessness has become more pronounced in the last few days, even during minimal exertion like walking to the shops or around the house",
+    "Oscar also reports a dry cough, swollen ankles, and feeling slightly run-down",
+    "He mentions no chest pain, palpitations, fever, or changes in appetite or urination",
+    "His current medications include Furosemide (diuretic), Aspirin, and Bisoprolol",
+    "His father died of a heart attack in his early sixties, and his mother has osteoporosis",
+    "Oscar lives alone with two cats and works part-time as a lorry driver",
+    "He used to smoke a pack a day for 25 years but quit and does not drink alcohol",
+    "The doctor suspects a flare-up of his heart failure and proposes increasing his Furosemide dose to two tablets a day temporarily",
+    "The doctor also suggests arranging a blood test and an echocardiogram to assess heart function",
+    "Oscar agrees to follow up in a week and seeks clarification on the tests",
+    "The doctor advises Oscar to contact them sooner if symptoms worsen",
+    ""
+  ]
+}

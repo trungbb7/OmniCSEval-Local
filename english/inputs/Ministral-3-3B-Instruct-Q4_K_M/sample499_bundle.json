@@ -1,0 +1,16 @@
+{
+  "summary": "User seeks accommodation options: initially requests a moderately priced, 4-star place with free parking in the west, but no guesthouses are found. later opens to 4-star hotels with free parking. no hotels match their criteria. suggests exploring a different area or price range. declines further assistance. User inquires about a train from Cambridge to London Kings Cross arriving by 8:30 AM. Proposes a train departing at 07:51 (code TR3343). Provides ticket price of £23.60. User confirms they don’t need a ticket immediately. Ends with gratitude and thanks for assistance.",
+  "summ_sents": [
+    "User seeks accommodation options: initially requests a moderately priced, 4-star place with free parking in the west, but no guesthouses are found",
+    "later opens to 4-star hotels with free parking",
+    "no hotels match their criteria",
+    "suggests exploring a different area or price range",
+    "declines further assistance",
+    "User inquires about a train from Cambridge to London Kings Cross arriving by 8:30 AM",
+    "Proposes a train departing at 07:51 (code TR3343)",
+    "Provides ticket price of £23.60",
+    "User confirms they don’t need a ticket immediately",
+    "Ends with gratitude and thanks for assistance",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor inquires about the guest family’s ten-year-old son, who uses a walker since he started walking at about one year old. The son complains of tightness in the back of his legs. During examination, the doctor measures the son’s limited popliteal angle (flexion to ~20°), which should normally reach ~90°. The son exhibits toe walking and a crouched gait. The doctor recommends surgery to address hamstring tightness, suggesting it may resolve his toe walking. The family expresses interest in correcting walking issues instead of addressing tightness directly. The doctor outlines low-risk surgery (infection <1%) with potential risks including anesthesia complications, infection, bleeding, altered sensation, altered gait, and possible residual toe walking. The family agrees to proceed under anesthesia, with their husband also supporting the decision.",
+  "summ_sents": [
+    "The doctor inquires about the guest family’s ten-year-old son, who uses a walker since he started walking at about one year old",
+    "The son complains of tightness in the back of his legs",
+    "During examination, the doctor measures the son’s limited popliteal angle (flexion to ~20°), which should normally reach ~90°",
+    "The son exhibits toe walking and a crouched gait",
+    "The doctor recommends surgery to address hamstring tightness, suggesting it may resolve his toe walking",
+    "The family expresses interest in correcting walking issues instead of addressing tightness directly",
+    "The doctor outlines low-risk surgery (infection <1%) with potential risks including anesthesia complications, infection, bleeding, altered sensation, altered gait, and possible residual toe walking",
+    "The family agrees to proceed under anesthesia, with their husband also supporting the decision",
+    ""
+  ]
+}

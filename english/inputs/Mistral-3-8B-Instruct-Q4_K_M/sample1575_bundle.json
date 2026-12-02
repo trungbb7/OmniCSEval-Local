@@ -1,0 +1,14 @@
+{
+  "summary": "Dr. Hughes sees Melissa Sanchez (DOB: 9/23/1962, MRN: 5484367) for a follow-up visit after her mitral valve repair on 8/3/2020. She reports feeling generally better since surgery but continues to experience occasional chest discomfort and shallow breathing, which she manages by pacing herself during exertion. Episodes last a few minutes and occur intermittently, roughly a couple times a month. Melissa mentions she is adhering to her medication regimen (Coumadin 4mg, Lasix 4mg, Atenolol 50mg daily) with minimal side effects, though she notes initial irritability from Atenolol that has since subsided. Physical exam reveals irregularly irregular rhythm consistent with atrial fibrillation (AFib), no significant edema, and clear lungs. ECG confirms controlled AFib with no significant changes from previous studies. Dr. Hughes decides to continue current medications and schedules a follow-up in six to nine months. Melissa expresses gratitude and asks about the follow-up timing, which Dr. Hughes confirms is appropriate given her stable cardiac status.",
+  "summ_sents": [
+    "Dr. Hughes sees Melissa Sanchez (DOB: 9/23/1962, MRN: 5484367) for a follow-up visit after her mitral valve repair on 8/3/2020",
+    "She reports feeling generally better since surgery but continues to experience occasional chest discomfort and shallow breathing, which she manages by pacing herself during exertion",
+    "Episodes last a few minutes and occur intermittently, roughly a couple times a month",
+    "Melissa mentions she is adhering to her medication regimen (Coumadin 4mg, Lasix 4mg, Atenolol 50mg daily) with minimal side effects, though she notes initial irritability from Atenolol that has since subsided",
+    "Physical exam reveals irregularly irregular rhythm consistent with atrial fibrillation (AFib), no significant edema, and clear lungs",
+    "ECG confirms controlled AFib with no significant changes from previous studies",
+    "Dr. Hughes decides to continue current medications and schedules a follow-up in six to nine months",
+    "Melissa expresses gratitude and asks about the follow-up timing, which Dr. Hughes confirms is appropriate given her stable cardiac status",
+    ""
+  ]
+}

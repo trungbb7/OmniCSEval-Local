@@ -1,0 +1,18 @@
+{
+  "summary": "Professor B starts a meeting with PhD students E, A, C, and D, noting that everything discussed can be held against them. They discuss the informal nature of the meetings, where people share updates on their work. Professor B reports on the Aurora project, highlighting tensions with French Telecom/Alcatel over voice activity detector technology, which both teams were secretly developing. The group debates the fairness of the evaluation criteria, with Nokia and QualComm opposing a reduction from a 50% improvement requirement to 25% for mismatched conditions. Professor B shares his team’s progress on noise separation and TRAP (Temporal Recognition of Auditory Patterns) recognition, which involves analyzing energy trajectories over time in critical frequency bands. They discuss the potential of modifying cepstral coefficients by applying powers to them, which could adjust their importance in recognition models. PhD student C shares findings that C-1 cepstral coefficients are not useful and can be removed without affecting performance. Professor B suggests experimenting with adjusting variances in Gaussian models to modify the importance of specific features. They discuss the Aurora-2 software developed by Lucash for Intel, which integrates various components into a single system. The meeting concludes with a plan to improve communication within the distributed Aurora project and to set up a mailing list for better coordination. Professor B mentions the possibility of setting up a webcam for more informal communication. The group decides to read digits for transcription practice, with Professor B starting the exercise.",
+  "summ_sents": [
+    "Professor B starts a meeting with PhD students E, A, C, and D, noting that everything discussed can be held against them",
+    "They discuss the informal nature of the meetings, where people share updates on their work",
+    "Professor B reports on the Aurora project, highlighting tensions with French Telecom/Alcatel over voice activity detector technology, which both teams were secretly developing",
+    "The group debates the fairness of the evaluation criteria, with Nokia and QualComm opposing a reduction from a 50% improvement requirement to 25% for mismatched conditions",
+    "Professor B shares his team’s progress on noise separation and TRAP (Temporal Recognition of Auditory Patterns) recognition, which involves analyzing energy trajectories over time in critical frequency bands",
+    "They discuss the potential of modifying cepstral coefficients by applying powers to them, which could adjust their importance in recognition models",
+    "PhD student C shares findings that C-1 cepstral coefficients are not useful and can be removed without affecting performance",
+    "Professor B suggests experimenting with adjusting variances in Gaussian models to modify the importance of specific features",
+    "They discuss the Aurora-2 software developed by Lucash for Intel, which integrates various components into a single system",
+    "The meeting concludes with a plan to improve communication within the distributed Aurora project and to set up a mailing list for better coordination",
+    "Professor B mentions the possibility of setting up a webcam for more informal communication",
+    "The group decides to read digits for transcription practice, with Professor B starting the exercise",
+    ""
+  ]
+}

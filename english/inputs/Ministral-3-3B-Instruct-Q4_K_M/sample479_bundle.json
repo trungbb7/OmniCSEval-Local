@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# acknowledges #Person2#'s frustration but insists there is no available space due to a forgotten reservation by the staff member, who is new. #Person2# expresses concern over losing an important business partner due to the cancellation of their dinner plans. #Person1# suggests calling the guests to resolve the issue and offers alternative dining options. #Person2# realizes they cannot contact the guests in time and asks if an additional table could be accommodated. #Person1# firmly declines unless #Person2# is willing to be seated in the hall. #Person2# reluctantly accepts the hall seating as a compromise.",
+  "summ_sents": [
+    "#Person1# acknowledges #Person2#'s frustration but insists there is no available space due to a forgotten reservation by the staff member, who is new",
+    "#Person2# expresses concern over losing an important business partner due to the cancellation of their dinner plans",
+    "#Person1# suggests calling the guests to resolve the issue and offers alternative dining options",
+    "#Person2# realizes they cannot contact the guests in time and asks if an additional table could be accommodated",
+    "#Person1# firmly declines unless #Person2# is willing to be seated in the hall",
+    "#Person2# reluctantly accepts the hall seating as a compromise",
+    ""
+  ]
+}

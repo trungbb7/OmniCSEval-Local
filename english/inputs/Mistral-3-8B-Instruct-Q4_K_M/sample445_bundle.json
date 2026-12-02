@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor greets the patient and confirms her age as sixty-one. The patient mentions she has polyarteritis nodosa with mononeuritis multiplex affecting her legs. The doctor notes her history of sleep apnea and inquires about the overnight sleep study, to which the patient explains it was done to investigate her sleep difficulties. The patient mentions prior hospital treatment and provides related results. The doctor asks about leg pain management, and the patient reveals she uses high-dose opioids. The patient also mentions taking Lasix for leg swelling. Regarding her CPAP treatment for sleep apnea, the patient admits she struggles with it, often removing the mask due to tossing and turning, and rates her sleep quality as terrible.",
+  "summ_sents": [
+    "The doctor greets the patient and confirms her age as sixty-one",
+    "The patient mentions she has polyarteritis nodosa with mononeuritis multiplex affecting her legs",
+    "The doctor notes her history of sleep apnea and inquires about the overnight sleep study, to which the patient explains it was done to investigate her sleep difficulties",
+    "The patient mentions prior hospital treatment and provides related results",
+    "The doctor asks about leg pain management, and the patient reveals she uses high-dose opioids",
+    "The patient also mentions taking Lasix for leg swelling",
+    "Regarding her CPAP treatment for sleep apnea, the patient admits she struggles with it, often removing the mask due to tossing and turning, and rates her sleep quality as terrible",
+    ""
+  ]
+}

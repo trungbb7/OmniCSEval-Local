@@ -1,0 +1,10 @@
+{
+  "summary": "#Person2# reports unauthorized charges on their debit card. #Person1# asks for the card statement and identifies the specific charges in question. #Person1# confirms they will investigate the charges and freeze payment on them. #Person2# expresses relief over the immediate action.",
+  "summ_sents": [
+    "#Person2# reports unauthorized charges on their debit card",
+    "#Person1# asks for the card statement and identifies the specific charges in question",
+    "#Person1# confirms they will investigate the charges and freeze payment on them",
+    "#Person2# expresses relief over the immediate action",
+    ""
+  ]
+}

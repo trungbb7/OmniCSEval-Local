@@ -1,0 +1,12 @@
+{
+  "summary": "A 48-year-old female patient, Ms. Hernandez, visits Dr. Fisher with a complaint of right elbow pain that began yesterday during heavy lifting while moving boxes. She reports initial relief with ice and ibuprofen, but persistent throbbing afterward. The examination reveals tenderness, swelling, and redness around the lateral epicondyle, along with pain during elbow flexion and extension. Dr. Fisher diagnoses her condition as **lateral epicondylitis** (tendon inflammation), likely caused by the recent strain. The doctor prescribes 800 mg of ibuprofen every six hours, recommends a sling for comfort, and advises follow-up if symptoms persist. Ms. Hernandez has a history of anaphylaxis (managed with an epipen) and a prior carotid neck surgery. No fractures are detected on the X-ray, but mild swelling is noted.",
+  "summ_sents": [
+    "A 48-year-old female patient, Ms. Hernandez, visits Dr. Fisher with a complaint of right elbow pain that began yesterday during heavy lifting while moving boxes. She reports initial relief with ice and ibuprofen, but persistent throbbing afterward",
+    "The examination reveals tenderness, swelling, and redness around the lateral epicondyle, along with pain during elbow flexion and extension",
+    "Dr. Fisher diagnoses her condition as **lateral epicondylitis** (tendon inflammation), likely caused by the recent strain",
+    "The doctor prescribes 800 mg of ibuprofen every six hours, recommends a sling for comfort, and advises follow-up if symptoms persist",
+    "Ms. Hernandez has a history of anaphylaxis (managed with an epipen) and a prior carotid neck surgery",
+    "No fractures are detected on the X-ray, but mild swelling is noted",
+    ""
+  ]
+}

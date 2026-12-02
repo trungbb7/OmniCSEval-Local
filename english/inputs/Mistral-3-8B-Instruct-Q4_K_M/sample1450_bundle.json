@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Stewart McPherson (@British_Airways) inquires about processing a null upgrade offer for booking reference **P4XM94** and provides his details: full name (**Stewart McPherson**), email address (**__email__**), and postal address (**2 Chapelton Mains, West Kilbride, Ayrshire KA239LU**). The agent (@293656) acknowledges the request and confirms they will check the upgrade availability via direct message (DM). Later, the agent apologizes for the inconvenience due to technical issues with the system, stating that the upgrade offer shown is **not valid**. Stewart follows up to confirm the status and mentions they wish to check in. The agent reiterates the disappointment and lack of availability. The conversation ends without resolution.",
+  "summ_sents": [
+    "Customer Stewart McPherson (@British_Airways) inquires about processing a null upgrade offer for booking reference **P4XM94** and provides his details: full name (**Stewart McPherson**), email address (**__email__**), and postal address (**2 Chapelton Mains, West Kilbride, Ayrshire KA239LU**)",
+    "The agent (@293656) acknowledges the request and confirms they will check the upgrade availability via direct message (DM)",
+    "Later, the agent apologizes for the inconvenience due to technical issues with the system, stating that the upgrade offer shown is **not valid**",
+    "Stewart follows up to confirm the status and mentions they wish to check in",
+    "The agent reiterates the disappointment and lack of availability",
+    "The conversation ends without resolution."
+  ]
+}

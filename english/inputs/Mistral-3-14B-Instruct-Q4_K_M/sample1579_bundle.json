@@ -1,0 +1,14 @@
+{
+  "summary": "A 75-year-old right-handed patient reports persistent lower back pain that began on December 3rd, 1995, and has worsened over the past ten days. The pain initially radiated into the right leg three days later, followed by the left leg three days after that. By December 11th, the patient experienced severe pain, leg weakness, and numbness, making walking nearly impossible. The patient visited their local physician on December 11th, who prescribed anti-inflammatory medication but found no clear cause. The patient drove themselves home but struggled with mobility, though they managed basic tasks like feeding their dogs and preparing dinner. They also saw an orthopedist the next day, who conducted a CT scan and X-rays of the lumbar spine (LS spine) but found no abnormalities. The orthopedist referred the patient to U I H C for further evaluation. The patient’s condition deteriorated further, leading to a fall while walking to their car due to leg weakness and back pain.",
+  "summ_sents": [
+    "A 75-year-old right-handed patient reports persistent lower back pain that began on December 3rd, 1995, and has worsened over the past ten days",
+    "The pain initially radiated into the right leg three days later, followed by the left leg three days after that",
+    "By December 11th, the patient experienced severe pain, leg weakness, and numbness, making walking nearly impossible",
+    "The patient visited their local physician on December 11th, who prescribed anti-inflammatory medication but found no clear cause",
+    "The patient drove themselves home but struggled with mobility, though they managed basic tasks like feeding their dogs and preparing dinner",
+    "They also saw an orthopedist the next day, who conducted a CT scan and X-rays of the lumbar spine (LS spine) but found no abnormalities",
+    "The orthopedist referred the patient to U I H C for further evaluation",
+    "The patient’s condition deteriorated further, leading to a fall while walking to their car due to leg weakness and back pain",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "Person1 apologizes for losing their baggage tags and receipt. Person2 asks for details about the baggage and confirms if they don’t remember the tag’s number or color. Person1 describes their lost item as a square suitcase with a leather cover and a green string around the handle. Person2 locates the suitcase and confirms it matches the description. Person1 verifies it is theirs. Person2 asks for their key card to finalize the process. Person1 provides the card, and Person2 allows them to take their suitcase away.",
+  "summ_sents": [
+    "Person1 apologizes for losing their baggage tags and receipt",
+    "Person2 asks for details about the baggage and confirms if they don’t remember the tag’s number or color",
+    "Person1 describes their lost item as a square suitcase with a leather cover and a green string around the handle",
+    "Person2 locates the suitcase and confirms it matches the description",
+    "Person1 verifies it is theirs",
+    "Person2 asks for their key card to finalize the process",
+    "Person1 provides the card, and Person2 allows them to take their suitcase away",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A patient consults a doctor about experiencing **loose, watery diarrhea for three days**, going to the toilet **six to seven times a day**, along with **cramp-like pain in the lower left abdomen**, **weakness**, and **shakiness**. Initially, they also had **vomiting** and a **fever** but no blood in stools or vomit. The patient mentions a **loss of appetite** but has managed to keep down **fluids and light foods like soups and smoothies**. Symptoms began after eating at a **Chinese restaurant four days prior**, though no one else in their family has similar symptoms. The patient, an **accountant with controlled asthma**, has been working despite the illness. The doctor suspects **gastroenteritis (a stomach bug)**, likely viral or bacterial. Treatment advice includes **hydration with fluids like Dioralyte**, **paracetamol for fever/weakness**, and **taking 2–3 days off work to rest**. If symptoms persist beyond **three to four days**, further tests (e.g., stool sample) may be needed. The patient confirms understanding and leaves with no further questions.",
+  "summ_sents": [
+    "A patient consults a doctor about experiencing **loose, watery diarrhea for three days**, going to the toilet **six to seven times a day**, along with **cramp-like pain in the lower left abdomen**, **weakness**, and **shakiness**",
+    "Initially, they also had **vomiting** and a **fever** but no blood in stools or vomit",
+    "The patient mentions a **loss of appetite** but has managed to keep down **fluids and light foods like soups and smoothies**",
+    "Symptoms began after eating at a **Chinese restaurant four days prior**, though no one else in their family has similar symptoms",
+    "The patient, an **accountant with controlled asthma**, has been working despite the illness",
+    "The doctor suspects **gastroenteritis (a stomach bug)**, likely viral or bacterial",
+    "Treatment advice includes **hydration with fluids like Dioralyte**, **paracetamol for fever/weakness**, and **taking 2–3 days off work to rest**",
+    "If symptoms persist beyond **three to four days**, further tests (e.g., stool sample) may be needed",
+    "The patient confirms understanding and leaves with no further questions",
+    ""
+  ]
+}

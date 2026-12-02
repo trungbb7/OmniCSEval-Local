@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 asks Person2 (Fred) about their post-graduation plans, and Fred mentions he has a job waiting in his hometown and plans to live with his parents initially. Fred shares that his parents allow him to live at home temporarily but expect him to find his own place after a year or so, as they want him to save money and become independent. Person1 reveals their parents won’t allow them to live at home, citing their older sister’s prolonged stay as a reason—they want Person1 to learn independence by finding their own place. Person1 explains their parents’ approach stems from handling their older sister poorly, leading them to enforce stricter independence for Person1. Fred acknowledges needing independence but admits he lacks funds currently, so living with his parents helps him save money for future independence.",
+  "summ_sents": [
+    "Person1 asks Person2 (Fred) about their post-graduation plans, and Fred mentions he has a job waiting in his hometown and plans to live with his parents initially",
+    "Fred shares that his parents allow him to live at home temporarily but expect him to find his own place after a year or so, as they want him to save money and become independent",
+    "Person1 reveals their parents won’t allow them to live at home, citing their older sister’s prolonged stay as a reason—they want Person1 to learn independence by finding their own place",
+    "Person1 explains their parents’ approach stems from handling their older sister poorly, leading them to enforce stricter independence for Person1",
+    "Fred acknowledges needing independence but admits he lacks funds currently, so living with his parents helps him save money for future independence",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 tries to persuade Person2 to buy various items, starting with a ring for someone special, which Person2 declines by saying there is no one special. Person1 then suggests a CD player, but Person2 rejects it due to a damaged handle and already owning one. Next, Person1 offers a brown leather jacket, which Person2 declines because they hate brown. Person1 then tries to sell scratched 1960s records, but Person2 finds them overpriced and negotiates the price down from $50 to $28. Person2 initially tries to offer $25 but is countered with a break-even price of $30. After learning of a better deal elsewhere, Person2 agrees to buy the records for $28.",
+  "summ_sents": [
+    "Person1 tries to persuade Person2 to buy various items, starting with a ring for someone special, which Person2 declines by saying there is no one special",
+    "Person1 then suggests a CD player, but Person2 rejects it due to a damaged handle and already owning one",
+    "Next, Person1 offers a brown leather jacket, which Person2 declines because they hate brown",
+    "Person1 then tries to sell scratched 1960s records, but Person2 finds them overpriced and negotiates the price down from $50 to $28",
+    "Person2 initially tries to offer $25 but is countered with a break-even price of $30",
+    "After learning of a better deal elsewhere, Person2 agrees to buy the records for $28",
+    ""
+  ]
+}

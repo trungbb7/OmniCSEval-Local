@@ -1,0 +1,11 @@
+{
+  "summary": "A user asks for train options from Cambridge on Friday. The assistant finds a suitable train, TR2420, leaving at 15:00 to Norwich and books a single ticket with reference number **2A3LMYL1**. The user then requests a moderately priced restaurant in the west, and after confirming no Greek options are available, they choose **Saint Johns Chop House** for British food. The assistant books a reservation for **6 people at 10:00 on Friday**, with reference number **5ALATF6D**. The user confirms no further assistance is needed and ends the conversation.",
+  "summ_sents": [
+    "A user asks for train options from Cambridge on Friday",
+    "The assistant finds a suitable train, TR2420, leaving at 15:00 to Norwich and books a single ticket with reference number **2A3LMYL1**",
+    "The user then requests a moderately priced restaurant in the west, and after confirming no Greek options are available, they choose **Saint Johns Chop House** for British food",
+    "The assistant books a reservation for **6 people at 10:00 on Friday**, with reference number **5ALATF6D**",
+    "The user confirms no further assistance is needed and ends the conversation",
+    ""
+  ]
+}

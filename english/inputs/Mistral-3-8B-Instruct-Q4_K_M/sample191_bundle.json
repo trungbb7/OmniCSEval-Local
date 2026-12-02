@@ -1,0 +1,14 @@
+{
+  "summary": "A 44-year-old male patient presents with chronic lower back pain that radiates into his right thigh. The pain has persisted since an incident in 1994, during which he underwent two laminectomies (one in 1990 and another in 1994) and a discectomy at the L4-L5 level. He currently works at Taco Bell and has a workers' compensation claim open, with the pain worsening at work. His last visit to the doctor was on April 12, 2005, where he rated his pain as an 8 out of 10, which improved to a 4-5 out of 10 after taking a Medrol Dosepak. The patient’s current pain is localized between L4 and the sacrum, with intermittent and minimal pain in the right leg. Imaging shows multi-level degenerative changes with facet involvement at L2-L3, L3-L4, and L5-S1, but no neural impingement. An MRI myelogram from October 18, 2004, suggested severe spinal stenosis at L3-L4, though the doctor suspects this may have been an artifact. The patient has significant arthritis in the lower back.",
+  "summ_sents": [
+    "A 44-year-old male patient presents with chronic lower back pain that radiates into his right thigh",
+    "The pain has persisted since an incident in 1994, during which he underwent two laminectomies (one in 1990 and another in 1994) and a discectomy at the L4-L5 level",
+    "He currently works at Taco Bell and has a workers' compensation claim open, with the pain worsening at work",
+    "His last visit to the doctor was on April 12, 2005, where he rated his pain as an 8 out of 10, which improved to a 4-5 out of 10 after taking a Medrol Dosepak",
+    "The patient’s current pain is localized between L4 and the sacrum, with intermittent and minimal pain in the right leg",
+    "Imaging shows multi-level degenerative changes with facet involvement at L2-L3, L3-L4, and L5-S1, but no neural impingement",
+    "An MRI myelogram from October 18, 2004, suggested severe spinal stenosis at L3-L4, though the doctor suspects this may have been an artifact",
+    "The patient has significant arthritis in the lower back",
+    ""
+  ]
+}

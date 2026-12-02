@@ -1,0 +1,16 @@
+{
+  "summary": "A 62-year-old male patient, Alexander, presents for follow-up regarding his chronic reflux symptoms. He has been managing his condition effectively with Protonix (PPI), reporting significant improvement in comfort and quality of life. Alexander switched from caffeine to green tea and reduced spicy foods and alcohol, though he still occasionally consumes energy drinks. His attitude and job performance have improved since managing reflux. During the physical exam, Alexander showed stable blood pressure and heart rate. A 2/6 systolic ejection murmur was noted, but no carotid bruits. Mild 1+ pitting edema in his lower extremities was observed, attributed to prolonged standing. Endoscopy results from last year showed mild gastritis, which has improved with Protonix. The doctor recommends continuing Protonix 40 mg daily and maintaining lifestyle modifications. No further questions were raised.",
+  "summ_sents": [
+    "A 62-year-old male patient, Alexander, presents for follow-up regarding his chronic reflux symptoms",
+    "He has been managing his condition effectively with Protonix (PPI), reporting significant improvement in comfort and quality of life",
+    "Alexander switched from caffeine to green tea and reduced spicy foods and alcohol, though he still occasionally consumes energy drinks",
+    "His attitude and job performance have improved since managing reflux",
+    "During the physical exam, Alexander showed stable blood pressure and heart rate",
+    "A 2/6 systolic ejection murmur was noted, but no carotid bruits",
+    "Mild 1+ pitting edema in his lower extremities was observed, attributed to prolonged standing",
+    "Endoscopy results from last year showed mild gastritis, which has improved with Protonix",
+    "The doctor recommends continuing Protonix 40 mg daily and maintaining lifestyle modifications",
+    "No further questions were raised",
+    ""
+  ]
+}

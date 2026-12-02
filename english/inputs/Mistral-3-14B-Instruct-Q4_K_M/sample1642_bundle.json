@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Sanchez examines Abigail for her persistent right knee pain, which worsens during and after running and towards the end of the day. Abigail mentions she has been using ice and ibuprofen for relief, with temporary improvement. She has no family history of arthritis or autoimmune diseases. Doctor Sanchez performs a physical exam, noting no redness, swelling, or fever, but finds a small effusion (fluid in the joint) and localized pain on the outside of the right knee. The left knee feels normal, and there are no signs of arthritis or fractures in the X-rays. Doctor Sanchez diagnoses Abigail with an overuse knee sprain and advises her to stop running for two weeks. He prescribes Tylenol and ibuprofen three times a day for pain and inflammation. Physical therapy is recommended to strengthen her lower extremities and guide her on safe exercises. Abigail asks if she can still lift weights and do squats, and Doctor Sanchez confirms she can, but emphasizes starting with physical therapy. A follow-up appointment in two weeks is scheduled to assess progress.",
+  "summ_sents": [
+    "Doctor Sanchez examines Abigail for her persistent right knee pain, which worsens during and after running and towards the end of the day",
+    "Abigail mentions she has been using ice and ibuprofen for relief, with temporary improvement",
+    "She has no family history of arthritis or autoimmune diseases",
+    "Doctor Sanchez performs a physical exam, noting no redness, swelling, or fever, but finds a small effusion (fluid in the joint) and localized pain on the outside of the right knee",
+    "The left knee feels normal, and there are no signs of arthritis or fractures in the X-rays",
+    "Doctor Sanchez diagnoses Abigail with an overuse knee sprain and advises her to stop running for two weeks",
+    "He prescribes Tylenol and ibuprofen three times a day for pain and inflammation",
+    "Physical therapy is recommended to strengthen her lower extremities and guide her on safe exercises",
+    "Abigail asks if she can still lift weights and do squats, and Doctor Sanchez confirms she can, but emphasizes starting with physical therapy",
+    "A follow-up appointment in two weeks is scheduled to assess progress",
+    ""
+  ]
+}

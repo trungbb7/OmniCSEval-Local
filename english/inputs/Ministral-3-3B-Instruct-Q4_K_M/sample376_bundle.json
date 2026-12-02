@@ -1,0 +1,19 @@
+{
+  "summary": "A 54-year-old male, Mr. Edwards, presents with a history of stabbing, shooting facial pain in the right cheekbone area for approximately two months. The pain is excruciating, hot, and episodic, lasting from a few minutes to up to an hour. It is localized to the right side of his face with no sensory loss, weakness, or other systemic symptoms. Certain triggers like cold temperatures or wind seem to exacerbate the pain. He has tried over-the-counter pain relievers (ibuprofen, Motrin) and topical treatments (Tiger Balm), which provided minimal relief. His family doctor referred him for evaluation, suspecting trigeminal neuralgia. Physical exam and MRI revealed compression of the trigeminal nerve by a nearby blood vessel. The doctor diagnoses trigeminal neuralgia. First-line treatment options include medications like gabapentin (Tegretol) to reduce nerve excitability. Side effects of Tegretol may include memory loss, tingling, imbalance, dermatologic reactions, and potential genetic testing for safety. The plan is to start with Tegretol and reassess in one month. If ineffective, surgical decompression of the nerve will be considered. Follow-up scheduled in one month to monitor response.",
+  "summ_sents": [
+    "A 54-year-old male, Mr. Edwards, presents with a history of stabbing, shooting facial pain in the right cheekbone area for approximately two months",
+    "The pain is excruciating, hot, and episodic, lasting from a few minutes to up to an hour",
+    "It is localized to the right side of his face with no sensory loss, weakness, or other systemic symptoms",
+    "Certain triggers like cold temperatures or wind seem to exacerbate the pain",
+    "He has tried over-the-counter pain relievers (ibuprofen, Motrin) and topical treatments (Tiger Balm), which provided minimal relief",
+    "His family doctor referred him for evaluation, suspecting trigeminal neuralgia",
+    "Physical exam and MRI revealed compression of the trigeminal nerve by a nearby blood vessel",
+    "The doctor diagnoses trigeminal neuralgia",
+    "First-line treatment options include medications like gabapentin (Tegretol) to reduce nerve excitability",
+    "Side effects of Tegretol may include memory loss, tingling, imbalance, dermatologic reactions, and potential genetic testing for safety",
+    "The plan is to start with Tegretol and reassess in one month",
+    "If ineffective, surgical decompression of the nerve will be considered",
+    "Follow-up scheduled in one month to monitor response",
+    ""
+  ]
+}

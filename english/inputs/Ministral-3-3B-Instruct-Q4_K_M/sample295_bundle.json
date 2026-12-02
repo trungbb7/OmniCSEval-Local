@@ -1,0 +1,18 @@
+{
+  "summary": "Larry presents with chronic back pain of two years' duration, initially triggered by moving furniture. His symptoms include sharp stabbing pain radiating down his right leg to the big toe, numbness/tingling in the right leg, discomfort while sitting, and difficulty finding a comfortable position. The pain does not extend to the genital or rectal area, nor does he report weakness, bladder/bowel control issues. He has tried physical therapy and strong pain medications but found temporary relief. Surgery was previously considered but he prefers non-surgical options. His daily routine involves limited activity due to pain, leading to weight gain, and he has recently taken up golf, which has been hindered by his condition. His physical exam reveals midline tenderness at L4-L5 and right-sided lumbar paravertebral tenderness. Supine straight leg test is positive, and decreased sensation at the right lateral thigh (L4 dermatome). Patellar and Achilles reflexes are symmetrical. MRI confirms L4-L5 disk herniation with nerve impingement. Doctor recommends a spinal injection with a corticosteroid to reduce inflammation. The procedure is quick, monitored, and typically limited to four times per year. Larry agrees to proceed with the injection.",
+  "summ_sents": [
+    "Larry presents with chronic back pain of two years' duration, initially triggered by moving furniture. His symptoms include sharp stabbing pain radiating down his right leg to the big toe, numbness/tingling in the right leg, discomfort while sitting, and difficulty finding a comfortable position",
+    "The pain does not extend to the genital or rectal area, nor does he report weakness, bladder/bowel control issues",
+    "He has tried physical therapy and strong pain medications but found temporary relief",
+    "Surgery was previously considered but he prefers non-surgical options",
+    "His daily routine involves limited activity due to pain, leading to weight gain, and he has recently taken up golf, which has been hindered by his condition",
+    "His physical exam reveals midline tenderness at L4-L5 and right-sided lumbar paravertebral tenderness",
+    "Supine straight leg test is positive, and decreased sensation at the right lateral thigh (L4 dermatome)",
+    "Patellar and Achilles reflexes are symmetrical",
+    "MRI confirms L4-L5 disk herniation with nerve impingement",
+    "Doctor recommends a spinal injection with a corticosteroid to reduce inflammation",
+    "The procedure is quick, monitored, and typically limited to four times per year",
+    "Larry agrees to proceed with the injection",
+    ""
+  ]
+}

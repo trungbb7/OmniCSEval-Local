@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation involves a group of graduate students (Grad B, Grad D, Grad E) and professors (Professor F, PhD A) discussing the progress and future plans of a project involving natural language processing, specifically focusing on a system for tourist information and navigation. Key points include. The group is working on integrating a recognizer and parser system, with plans to test it using sample inputs. They plan to meet on Thursday at 11 AM to discuss SmartKom plans and the system’s architecture. Grad B explains a wizard-of-Oz experiment conducted via telephone to collect data on user intentions and linguistic behavior. The system aims to enhance the understanding of user intentions by embedding additional information into M-3L structures. The group discusses the need for a well-defined interface between the dialogue manager and external services like route planning. They debate the terminology for the dialogue manager, suggesting it should be called a 'dialogue manager' instead of 'action planner'. Professors discuss the use of conceptual grammar and belief-nets to interpret user intentions and integrate them with situational and ontological information. The group plans to attend a practice talk at 5 PM to learn more about the conceptual grammar being used. The conversation also touches on the challenges of parsing German and English, considering the use of chunk parsers and finite-state transducers. The group agrees to continue discussions and planning for the system’s implementation and testing.",
+  "summ_sents": [
+    "The conversation involves a group of graduate students (Grad B, Grad D, Grad E) and professors (Professor F, PhD A) discussing the progress and future plans of a project involving natural language processing, specifically focusing on a system for tourist information and navigation. Key points include",
+    "The group is working on integrating a recognizer and parser system, with plans to test it using sample inputs",
+    "They plan to meet on Thursday at 11 AM to discuss SmartKom plans and the system’s architecture",
+    "Grad B explains a wizard-of-Oz experiment conducted via telephone to collect data on user intentions and linguistic behavior",
+    "The system aims to enhance the understanding of user intentions by embedding additional information into M-3L structures",
+    "The group discusses the need for a well-defined interface between the dialogue manager and external services like route planning",
+    "They debate the terminology for the dialogue manager, suggesting it should be called a 'dialogue manager' instead of 'action planner'",
+    "Professors discuss the use of conceptual grammar and belief-nets to interpret user intentions and integrate them with situational and ontological information",
+    "The group plans to attend a practice talk at 5 PM to learn more about the conceptual grammar being used",
+    "The conversation also touches on the challenges of parsing German and English, considering the use of chunk parsers and finite-state transducers",
+    "The group agrees to continue discussions and planning for the system’s implementation and testing",
+    ""
+  ]
+}

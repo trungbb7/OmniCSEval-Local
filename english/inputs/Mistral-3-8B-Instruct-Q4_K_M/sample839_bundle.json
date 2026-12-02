@@ -1,0 +1,11 @@
+{
+  "summary": "A customer contacted @AppleSupport regarding missing app icons on their iPad Pro after updating to iOS 11.0.3, despite all apps being up-to-date. The issue was not present on their iPhone running the same iOS version. The support agent suggested removing and reinstalling the apps, but the problem persisted—icons briefly appeared during installation but disappeared afterward. The agent then requested the customer to check if the apps were present on other devices and directed them to continue the conversation via direct message. The customer shared a specific app (Breitbandmessung von zafaco) as an example.",
+  "summ_sents": [
+    "A customer contacted @AppleSupport regarding missing app icons on their iPad Pro after updating to iOS 11.0.3, despite all apps being up-to-date",
+    "The issue was not present on their iPhone running the same iOS version",
+    "The support agent suggested removing and reinstalling the apps, but the problem persisted—icons briefly appeared during installation but disappeared afterward",
+    "The agent then requested the customer to check if the apps were present on other devices and directed them to continue the conversation via direct message",
+    "The customer shared a specific app (Breitbandmessung von zafaco) as an example",
+    ""
+  ]
+}

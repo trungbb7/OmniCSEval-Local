@@ -1,0 +1,13 @@
+{
+  "summary": "A patient aged eighty-six years old, identifying as female, reports persistent back and buttock pain due to a lower back fracture, with no improvement over several months despite conservative treatment (rest and anti-inflammatory use). The patient’s recent CT scan reveals incomplete healing of a L5 compression fracture with sclerosis. The doctor suggests a minimally invasive outpatient procedure called bilateral L5 kyphoplasty to address the unresolved fracture. The patient inquires about infection risks, which are historically less than one percent, managed with antibiotics. The procedure will involve general anesthesia. The patient expresses strong desire to undergo the procedure due to unbearable pain. The patient reports maintaining complete bladder and bowel control, does not wear a brace/corset regularly, and denies any noticeable weakness.",
+  "summ_sents": [
+    "A patient aged eighty-six years old, identifying as female, reports persistent back and buttock pain due to a lower back fracture, with no improvement over several months despite conservative treatment (rest and anti-inflammatory use)",
+    "The patient’s recent CT scan reveals incomplete healing of a L5 compression fracture with sclerosis",
+    "The doctor suggests a minimally invasive outpatient procedure called bilateral L5 kyphoplasty to address the unresolved fracture",
+    "The patient inquires about infection risks, which are historically less than one percent, managed with antibiotics",
+    "The procedure will involve general anesthesia",
+    "The patient expresses strong desire to undergo the procedure due to unbearable pain",
+    "The patient reports maintaining complete bladder and bowel control, does not wear a brace/corset regularly, and denies any noticeable weakness",
+    ""
+  ]
+}

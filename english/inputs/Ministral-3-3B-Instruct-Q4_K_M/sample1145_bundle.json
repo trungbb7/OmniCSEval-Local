@@ -1,0 +1,16 @@
+{
+  "summary": "Patient Oscar reports experiencing worsening shortness of breath over the past few weeks, particularly in the last couple of days. His symptoms include difficulty walking without resting, mild dry cough, and ankle swelling. He mentions past medical history of heart failure and a small heart attack five years ago. Oscar also has a history of smoking (pack-a-day for 25 years) and currently takes medications including Furosemide, Aspirin, and Bisoprolol. His father died of a heart attack in his early sixties. Doctor diagnoses Oscar’s symptoms as likely a flare-up of heart failure. Recommended plan includes increasing Furosemide dosage to twice daily. Additional tests (blood work and echocardiogram) are scheduled. Follow-up appointment is set for a week to monitor progress. Patient agrees and expresses gratitude.",
+  "summ_sents": [
+    "Patient Oscar reports experiencing worsening shortness of breath over the past few weeks, particularly in the last couple of days",
+    "His symptoms include difficulty walking without resting, mild dry cough, and ankle swelling",
+    "He mentions past medical history of heart failure and a small heart attack five years ago",
+    "Oscar also has a history of smoking (pack-a-day for 25 years) and currently takes medications including Furosemide, Aspirin, and Bisoprolol",
+    "His father died of a heart attack in his early sixties",
+    "Doctor diagnoses Oscar’s symptoms as likely a flare-up of heart failure",
+    "Recommended plan includes increasing Furosemide dosage to twice daily",
+    "Additional tests (blood work and echocardiogram) are scheduled",
+    "Follow-up appointment is set for a week to monitor progress",
+    "Patient agrees and expresses gratitude",
+    ""
+  ]
+}

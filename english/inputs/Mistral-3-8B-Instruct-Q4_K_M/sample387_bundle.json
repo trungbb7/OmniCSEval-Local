@@ -1,0 +1,11 @@
+{
+  "summary": "The patient reports experiencing chest pain. The doctor inquires about the patient’s medical history and finds that the patient was hospitalized in October for a heart catheterization and a normal nuclear myocardial perfusion scan, which ruled out significant heart artery lesions but suggested possible coronary spasm. The doctor notes the patient has hyperlipidemia. The patient confirms they are currently smoking actively for about three to four days due to stress. The doctor asks if the patient has recently engaged in physical exertion or strenuous activity, to which the patient responds negatively, stating no exertion was involved.",
+  "summ_sents": [
+    "The patient reports experiencing chest pain",
+    "The doctor inquires about the patient’s medical history and finds that the patient was hospitalized in October for a heart catheterization and a normal nuclear myocardial perfusion scan, which ruled out significant heart artery lesions but suggested possible coronary spasm",
+    "The doctor notes the patient has hyperlipidemia",
+    "The patient confirms they are currently smoking actively for about three to four days due to stress",
+    "The doctor asks if the patient has recently engaged in physical exertion or strenuous activity, to which the patient responds negatively, stating no exertion was involved",
+    ""
+  ]
+}

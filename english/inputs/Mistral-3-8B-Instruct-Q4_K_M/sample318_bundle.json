@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about booking a train from Cambridge to London King’s Cross for Friday, preferring to arrive by 10:15 AM. Two train options are suggested: TR8026 (arrives 7:51 AM) and TR2000 (arrives 9:51 AM). User declines booking and requests travel time and price for TR2000. Travel time is 51 minutes, and the ticket costs £23.60. User thanks and ends the conversation.",
+  "summ_sents": [
+    "User inquires about booking a train from Cambridge to London King’s Cross for Friday, preferring to arrive by 10:15 AM",
+    "Two train options are suggested: TR8026 (arrives 7:51 AM) and TR2000 (arrives 9:51 AM)",
+    "User declines booking and requests travel time and price for TR2000",
+    "Travel time is 51 minutes, and the ticket costs £23.60",
+    "User thanks and ends the conversation",
+    ""
+  ]
+}

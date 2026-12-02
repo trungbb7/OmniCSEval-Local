@@ -1,0 +1,16 @@
+{
+  "summary": "The City Council held a meeting to receive and file a presentation from Southern California Edison (SCE) regarding the causes of the power outages on July 15th and July 30th in Long Beach. Here are the key points covered in the conversation. Arturo Sanchez introduced SCE’s senior vice president, Dietrich, who presented findings from internal and independent investigations. The root causes identified were improper operation and insufficient management oversight of the Long Beach network system. SCE acknowledged responsibility and outlined corrective actions including establishing a network owner, improving operational protocols, enhancing equipment mapping, automation, and training. The Davey’s Consulting Report highlighted gaps in incident response and communication, which SCE is addressing. Councilmembers expressed concerns about communication failures, community trust, and specific issues like customer service and senior citizen support. Councilman Hooper emphasized the need for long-term solutions to prevent recurrence of similar issues, especially with new developments. Public comments included concerns about outdated infrastructure, lack of transparency, and the need for better community engagement. The Council voted to receive and file the presentation. The next steps include awaiting the Public Utilities Commission (PUC) report and further discussions on infrastructure improvements and community outreach.",
+  "summ_sents": [
+    "The City Council held a meeting to receive and file a presentation from Southern California Edison (SCE) regarding the causes of the power outages on July 15th and July 30th in Long Beach. Here are the key points covered in the conversation",
+    "Arturo Sanchez introduced SCE’s senior vice president, Dietrich, who presented findings from internal and independent investigations",
+    "The root causes identified were improper operation and insufficient management oversight of the Long Beach network system",
+    "SCE acknowledged responsibility and outlined corrective actions including establishing a network owner, improving operational protocols, enhancing equipment mapping, automation, and training",
+    "The Davey’s Consulting Report highlighted gaps in incident response and communication, which SCE is addressing",
+    "Councilmembers expressed concerns about communication failures, community trust, and specific issues like customer service and senior citizen support",
+    "Councilman Hooper emphasized the need for long-term solutions to prevent recurrence of similar issues, especially with new developments",
+    "Public comments included concerns about outdated infrastructure, lack of transparency, and the need for better community engagement",
+    "The Council voted to receive and file the presentation",
+    "The next steps include awaiting the Public Utilities Commission (PUC) report and further discussions on infrastructure improvements and community outreach",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reports experiencing headaches for about two months, initially gradually developing. The headaches are located between the eyes and feel like pressure. Their intensity is described as moderately severe. These headaches interfere with daily activities. The patient also reports sinus congestion and light sensitivity. Stress at work and poor sleep are contributing factors. Attempting to drink before bedtime does not alleviate sleep issues. No additional oral symptoms such as vomiting or jaw pain are present.",
+  "summ_sents": [
+    "The patient reports experiencing headaches for about two months, initially gradually developing",
+    "The headaches are located between the eyes and feel like pressure",
+    "Their intensity is described as moderately severe",
+    "These headaches interfere with daily activities",
+    "The patient also reports sinus congestion and light sensitivity",
+    "Stress at work and poor sleep are contributing factors",
+    "Attempting to drink before bedtime does not alleviate sleep issues",
+    "No additional oral symptoms such as vomiting or jaw pain are present",
+    ""
+  ]
+}

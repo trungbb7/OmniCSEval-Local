@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reports a nonsensical error message while trying to book a hotel in Tel Aviv using Chase rewards points, with no working alternatives. The agent suggests clearing cache/cookies, then trying a different browser or calling the Travel Team. The customer confirms the issue persists across browsers and prefers not to call due to international costs. The agent provides an international call option but the customer opts to book directly using cash/other points instead. The agent thanks the customer and closes the conversation.",
+  "summ_sents": [
+    "A customer reports a nonsensical error message while trying to book a hotel in Tel Aviv using Chase rewards points, with no working alternatives",
+    "The agent suggests clearing cache/cookies, then trying a different browser or calling the Travel Team",
+    "The customer confirms the issue persists across browsers and prefers not to call due to international costs",
+    "The agent provides an international call option but the customer opts to book directly using cash/other points instead",
+    "The agent thanks the customer and closes the conversation",
+    ""
+  ]
+}

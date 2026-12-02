@@ -1,0 +1,12 @@
+{
+  "summary": "Customer signed in as the subscription owner and encountered issues accessing their subscription or raising a support ticket. The agent advised filing a support case via Microsoft’s official portal at https://t.co/heO4tfFVts. Despite attempting to create a subscription management support request, the customer received a permission error ('You don’t have support permission to create a support request'). The agent instructed the customer to verify they were on the correct page and prompted them to click '+New support request' under 'Subscription management'. The customer confirmed they successfully submitted the request, resolving the issue. Resolution was confirmed as resolved with gratitude.",
+  "summ_sents": [
+    "Customer signed in as the subscription owner and encountered issues accessing their subscription or raising a support ticket",
+    "The agent advised filing a support case via Microsoft’s official portal at https://t.co/heO4tfFVts",
+    "Despite attempting to create a subscription management support request, the customer received a permission error ('You don’t have support permission to create a support request')",
+    "The agent instructed the customer to verify they were on the correct page and prompted them to click '+New support request' under 'Subscription management'",
+    "The customer confirmed they successfully submitted the request, resolving the issue",
+    "Resolution was confirmed as resolved with gratitude",
+    ""
+  ]
+}

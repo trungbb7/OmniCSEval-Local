@@ -1,0 +1,17 @@
+{
+  "summary": "Larry visits a doctor due to chronic back pain lasting several years, initially triggered by moving furniture. He describes sharp stabbing pain radiating from his lower back (L4-L5 region) down his right leg to his big toe, along with numbness and tingling in the same area. Sitting worsens his discomfort, and he struggles to find a comfortable position. Larry has tried physical therapy, strong pain medications, and was previously suggested for surgery but prefers to avoid it. He mentions a sedentary lifestyle and weight gain due to limited activity, which has impacted his golf hobby. The doctor performs a physical exam, noting tenderness at the L4-L5 disk space and a positive straight leg test. Neurological exam reveals decreased sensation in the right lateral thigh (L4 dermatome). An MRI confirms an L4-L5 herniated disk with nerve impingement, causing radiculopathy. The doctor recommends a corticosteroid spinal injection under fluoroscopy to reduce inflammation and alleviate pain. Larry agrees to the procedure, which is quick and non-recurring more than four times a year. The doctor schedules the injection for the same day.",
+  "summ_sents": [
+    "Larry visits a doctor due to chronic back pain lasting several years, initially triggered by moving furniture",
+    "He describes sharp stabbing pain radiating from his lower back (L4-L5 region) down his right leg to his big toe, along with numbness and tingling in the same area",
+    "Sitting worsens his discomfort, and he struggles to find a comfortable position",
+    "Larry has tried physical therapy, strong pain medications, and was previously suggested for surgery but prefers to avoid it",
+    "He mentions a sedentary lifestyle and weight gain due to limited activity, which has impacted his golf hobby",
+    "The doctor performs a physical exam, noting tenderness at the L4-L5 disk space and a positive straight leg test",
+    "Neurological exam reveals decreased sensation in the right lateral thigh (L4 dermatome)",
+    "An MRI confirms an L4-L5 herniated disk with nerve impingement, causing radiculopathy",
+    "The doctor recommends a corticosteroid spinal injection under fluoroscopy to reduce inflammation and alleviate pain",
+    "Larry agrees to the procedure, which is quick and non-recurring more than four times a year",
+    "The doctor schedules the injection for the same day",
+    ""
+  ]
+}

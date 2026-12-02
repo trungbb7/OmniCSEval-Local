@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor Smith from Babylon initiates a consultation with Susan, confirming her name, date of birth (40th October 1974), and address (Redbridge Street, SW2 2HZ). Susan reports experiencing pain while urinating, accompanied by an unpleasant smell and blood spots in her urine over the past six days. She also mentions intermittent lower abdominal pain (rated as a 7/10) but denies fever, lower back pain, or other symptoms like vaginal discharge. Susan has no prior history of urinary infections or kidney problems but has had IBS, currently managed with Mebeverine (200 mg, three times daily). She is allergic to Clindamycin. Doctor Smith prescribes a three-day course of antibiotics for a suspected urinary infection and advises Susan to drink plenty of water (2.5–3 liters/day), consume cranberry juice, and use urine acidity sachets from the pharmacy. Susan is instructed to monitor her temperature and seek immediate follow-up if symptoms worsen, if she develops fever or lower back pain, or if symptoms recur. The prescription will be sent to Knightsbridge Practice Pharmacy, and Susan plans to collect it within an hour. The doctor reassures Susan to contact them if she has further questions or concerns.",
+  "summ_sents": [
+    "Doctor Smith from Babylon initiates a consultation with Susan, confirming her name, date of birth (40th October 1974), and address (Redbridge Street, SW2 2HZ)",
+    "Susan reports experiencing pain while urinating, accompanied by an unpleasant smell and blood spots in her urine over the past six days",
+    "She also mentions intermittent lower abdominal pain (rated as a 7/10) but denies fever, lower back pain, or other symptoms like vaginal discharge",
+    "Susan has no prior history of urinary infections or kidney problems but has had IBS, currently managed with Mebeverine (200 mg, three times daily)",
+    "She is allergic to Clindamycin",
+    "Doctor Smith prescribes a three-day course of antibiotics for a suspected urinary infection and advises Susan to drink plenty of water (2.5–3 liters/day), consume cranberry juice, and use urine acidity sachets from the pharmacy",
+    "Susan is instructed to monitor her temperature and seek immediate follow-up if symptoms worsen, if she develops fever or lower back pain, or if symptoms recur",
+    "The prescription will be sent to Knightsbridge Practice Pharmacy, and Susan plans to collect it within an hour",
+    "The doctor reassures Susan to contact them if she has further questions or concerns",
+    ""
+  ]
+}

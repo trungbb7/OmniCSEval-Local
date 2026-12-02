@@ -1,0 +1,13 @@
+{
+  "summary": "Person1# requests a detailed budget breakdown for a week-long conference trip to Las Vegas. Person2# provides the following allocations: airline tickets at **$2,000** (for four people at **$500 each**). accommodations at **$800** (for five nights at **$80 per room**, with two sharing each). food expenses at **$800** (estimated **$25 per person per day**). incidentals like take fees and tips at **$400**. Person1# notes that the total so far is **$2,800** and questions where the remaining **$200** is. Person2# clarifies that the **$5,000 budget** includes a **$200 buffer** for unexpected costs.",
+  "summ_sents": [
+    "Person1# requests a detailed budget breakdown for a week-long conference trip to Las Vegas",
+    "Person2# provides the following allocations: airline tickets at **$2,000** (for four people at **$500 each**)",
+    "accommodations at **$800** (for five nights at **$80 per room**, with two sharing each)",
+    "food expenses at **$800** (estimated **$25 per person per day**)",
+    "incidentals like take fees and tips at **$400**",
+    "Person1# notes that the total so far is **$2,800** and questions where the remaining **$200** is",
+    "Person2# clarifies that the **$5,000 budget** includes a **$200 buffer** for unexpected costs",
+    ""
+  ]
+}

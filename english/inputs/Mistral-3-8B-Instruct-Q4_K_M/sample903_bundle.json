@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor inquires about the patient’s current health concerns, learning that the patient is a vegetarian with high cholesterol managed by medication. The patient reports making dietary changes after receiving a letter about elevated blood fat levels, eliminating foods like cappuccino, quiche, pastries, candy, and vending machine snacks. The patient brings lunch to work 3-4 times weekly instead of eating out frequently. The patient is highly active, exercising 6-7 days a week with a daily routine including swimming, biking, running, and weightlifting for about 1.5 to 2.5 hours. The patient is training for a triathlon and has lost weight. The doctor assumes the patient is losing weight due to these lifestyle changes.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s current health concerns, learning that the patient is a vegetarian with high cholesterol managed by medication",
+    "The patient reports making dietary changes after receiving a letter about elevated blood fat levels, eliminating foods like cappuccino, quiche, pastries, candy, and vending machine snacks",
+    "The patient brings lunch to work 3-4 times weekly instead of eating out frequently",
+    "The patient is highly active, exercising 6-7 days a week with a daily routine including swimming, biking, running, and weightlifting for about 1.5 to 2.5 hours",
+    "The patient is training for a triathlon and has lost weight",
+    "The doctor assumes the patient is losing weight due to these lifestyle changes",
+    ""
+  ]
+}

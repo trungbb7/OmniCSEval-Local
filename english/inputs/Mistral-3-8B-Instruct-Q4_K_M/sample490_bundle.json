@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor greets the patient on her 36th birthday, noting her knee pain. The patient confirms her knee pain persists despite three Synvisc injections, with the last one administered five days prior. She reports about a 35-40% improvement but still experiences severe pinching pain and difficulty bearing full weight on the knee. The patient cannot fully bend or straighten the knee, rating her pain as a ten out of ten. She uses ice/heat and medications (Tylenol with codeine and ibuprofen) for minimal relief. The doctor inquires about her treatment history and current symptoms.",
+  "summ_sents": [
+    "The doctor greets the patient on her 36th birthday, noting her knee pain",
+    "The patient confirms her knee pain persists despite three Synvisc injections, with the last one administered five days prior",
+    "She reports about a 35-40% improvement but still experiences severe pinching pain and difficulty bearing full weight on the knee",
+    "The patient cannot fully bend or straighten the knee, rating her pain as a ten out of ten",
+    "She uses ice/heat and medications (Tylenol with codeine and ibuprofen) for minimal relief",
+    "The doctor inquires about her treatment history and current symptoms",
+    ""
+  ]
+}

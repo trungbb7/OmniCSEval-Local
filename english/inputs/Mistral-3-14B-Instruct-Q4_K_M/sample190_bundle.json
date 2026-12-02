@@ -1,0 +1,12 @@
+{
+  "summary": "Doctor checks on patient’s recovery after laser surgery. Patient reports no recent fevers, chest pain, nausea, or vomiting. Doctor confirms frequent follow-ups due to patient’s diabetes. Patient mentions improvement expected post-treatment for prostatic hypertrophy. Doctor verifies patient’s ongoing care with endocrinologist for Graves disease. No significant issues reported by patient.",
+  "summ_sents": [
+    "Doctor checks on patient’s recovery after laser surgery",
+    "Patient reports no recent fevers, chest pain, nausea, or vomiting",
+    "Doctor confirms frequent follow-ups due to patient’s diabetes",
+    "Patient mentions improvement expected post-treatment for prostatic hypertrophy",
+    "Doctor verifies patient’s ongoing care with endocrinologist for Graves disease",
+    "No significant issues reported by patient",
+    ""
+  ]
+}

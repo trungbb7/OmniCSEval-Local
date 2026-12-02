@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor initiates the appointment by asking Emily how she is, noting her sudden visual distortions and blurring. Emily confirms these symptoms, mentioning difficulty adjusting to dim lights and perceiving crooked lines in her surroundings. Doctor proceeds with a scripted introduction about the technician’s observations regarding her vision issues. Emily clarifies her symptoms, including trouble reading and adjusting to dim lighting, particularly at restaurants like McDonald’s. Doctor shifts to discussing her smoking habit (a pack a day) and blood pressure management, noting irregularity in monitoring. Doctor performs an eye exam revealing posterior chamber intraocular lenses, drusen deposits, subretinal fluid, and choroidal neovascular membrane in the right eye. Fluorescein angiography confirms neovascular age-related macular degeneration (wet AMD). Doctor explains that wet AMD involves abnormal blood vessel growth beneath the retina, causing fluid leakage, blood, and potential severe vision loss. Treatment plan involves monthly injections of Lucentis to slow vision decline or halt further loss, though progression may still occur. Emily expresses no questions.",
+  "summ_sents": [
+    "Doctor initiates the appointment by asking Emily how she is, noting her sudden visual distortions and blurring",
+    "Emily confirms these symptoms, mentioning difficulty adjusting to dim lights and perceiving crooked lines in her surroundings",
+    "Doctor proceeds with a scripted introduction about the technician’s observations regarding her vision issues",
+    "Emily clarifies her symptoms, including trouble reading and adjusting to dim lighting, particularly at restaurants like McDonald’s",
+    "Doctor shifts to discussing her smoking habit (a pack a day) and blood pressure management, noting irregularity in monitoring",
+    "Doctor performs an eye exam revealing posterior chamber intraocular lenses, drusen deposits, subretinal fluid, and choroidal neovascular membrane in the right eye",
+    "Fluorescein angiography confirms neovascular age-related macular degeneration (wet AMD)",
+    "Doctor explains that wet AMD involves abnormal blood vessel growth beneath the retina, causing fluid leakage, blood, and potential severe vision loss",
+    "Treatment plan involves monthly injections of Lucentis to slow vision decline or halt further loss, though progression may still occur",
+    "Emily expresses no questions",
+    ""
+  ]
+}

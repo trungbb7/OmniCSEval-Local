@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 asks Person2 where the Book Building is. Person2 recalls the conductor’s instruction but fails to locate it. Upon realizing they missed the correct bus stop. Person2 apologizes and suggests taking a taxi. Person1 agrees to keep the secret and promises not to tell their mother. Person2 offers to let Person1 watch *Ultraman* in exchange.",
+  "summ_sents": [
+    "Person1 asks Person2 where the Book Building is",
+    "Person2 recalls the conductor’s instruction but fails to locate it",
+    "Upon realizing they missed the correct bus stop",
+    "Person2 apologizes and suggests taking a taxi",
+    "Person1 agrees to keep the secret and promises not to tell their mother",
+    "Person2 offers to let Person1 watch *Ultraman* in exchange",
+    ""
+  ]
+}

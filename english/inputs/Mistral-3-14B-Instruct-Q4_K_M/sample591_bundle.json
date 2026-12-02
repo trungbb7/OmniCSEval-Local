@@ -1,0 +1,12 @@
+{
+  "summary": "A patient reports recurring pain in their left wrist to the doctor. The patient explains they’ve injured it multiple times, with the most recent incident—lifting items from their car trunk—being the worst, causing severe pain. The pain is now concentrated near the pinky (ulnar side) rather than the thumb (radial side). The patient mentions prior chronic soreness, which worsened after the latest injury. The doctor reviews old notes revealing chronic **scapholunate ligament damage** and other wrist issues. The patient expresses confusion about the term but trusts the doctor to address the problem.",
+  "summ_sents": [
+    "A patient reports recurring pain in their left wrist to the doctor",
+    "The patient explains they’ve injured it multiple times, with the most recent incident—lifting items from their car trunk—being the worst, causing severe pain",
+    "The pain is now concentrated near the pinky (ulnar side) rather than the thumb (radial side)",
+    "The patient mentions prior chronic soreness, which worsened after the latest injury",
+    "The doctor reviews old notes revealing chronic **scapholunate ligament damage** and other wrist issues",
+    "The patient expresses confusion about the term but trusts the doctor to address the problem",
+    ""
+  ]
+}

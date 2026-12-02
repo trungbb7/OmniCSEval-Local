@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor and patient discuss the patient’s recent breathing difficulties. The patient mentions moving to the city two years ago and hunting deer, but also notes shortness of breath, wheezing, and watery eyes. The doctor confirms these symptoms and rules out immediate distress, noting faint expiratory wheezing in lung fields. The patient reports using an albuterol inhaler for symptoms and experiencing diarrhea after heavy drinking. The doctor diagnoses newly diagnosed allergic asthma and prescribes **Montelukast (Singulair)** 10 mg daily to reduce flare-ups. Allergy testing (skin testing) is scheduled for the following week, with the patient instructed to bring their cat. The doctor emphasizes continuing the albuterol inhaler proactively and plans further testing if triggers aren’t identified.",
+  "summ_sents": [
+    "The doctor and patient discuss the patient’s recent breathing difficulties",
+    "The patient mentions moving to the city two years ago and hunting deer, but also notes shortness of breath, wheezing, and watery eyes",
+    "The doctor confirms these symptoms and rules out immediate distress, noting faint expiratory wheezing in lung fields",
+    "The patient reports using an albuterol inhaler for symptoms and experiencing diarrhea after heavy drinking",
+    "The doctor diagnoses newly diagnosed allergic asthma and prescribes **Montelukast (Singulair)** 10 mg daily to reduce flare-ups",
+    "Allergy testing (skin testing) is scheduled for the following week, with the patient instructed to bring their cat",
+    "The doctor emphasizes continuing the albuterol inhaler proactively and plans further testing if triggers aren’t identified",
+    ""
+  ]
+}

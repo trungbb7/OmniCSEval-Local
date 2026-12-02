@@ -1,0 +1,15 @@
+{
+  "summary": "A 50-year-old patient seeks help due to persistent mood swings, alternating between extreme happiness and deep sadness or anger, often crying over unreal situations. The patient reports feeling unnoticed and unvalued, with unpredictable emotional shifts that leave them uncertain about their feelings even an hour later. Symptoms have worsened over months, affecting their work as a dental hygienist at Bright Dentals. The patient recently confronted their boss after being accused of drug use, leading to emotional outbursts and leaving work in tears. They previously took Wellbutrin for obsessive-compulsive disorder and overeating, which improved symptoms but caused weight gain and was not covered by insurance. The patient has never taken antidepressants and denies suicidal thoughts. Additional symptoms include difficulty concentrating, insomnia, and feeling like a 'zombie'. The patient had a hysterectomy with removal of the uterus, fallopian tubes, and ovaries in December 2003. The doctor notes the patient’s emotional instability, lack of suicidal ideation, and need for medical intervention.",
+  "summ_sents": [
+    "A 50-year-old patient seeks help due to persistent mood swings, alternating between extreme happiness and deep sadness or anger, often crying over unreal situations",
+    "The patient reports feeling unnoticed and unvalued, with unpredictable emotional shifts that leave them uncertain about their feelings even an hour later",
+    "Symptoms have worsened over months, affecting their work as a dental hygienist at Bright Dentals",
+    "The patient recently confronted their boss after being accused of drug use, leading to emotional outbursts and leaving work in tears",
+    "They previously took Wellbutrin for obsessive-compulsive disorder and overeating, which improved symptoms but caused weight gain and was not covered by insurance",
+    "The patient has never taken antidepressants and denies suicidal thoughts",
+    "Additional symptoms include difficulty concentrating, insomnia, and feeling like a 'zombie'",
+    "The patient had a hysterectomy with removal of the uterus, fallopian tubes, and ovaries in December 2003",
+    "The doctor notes the patient’s emotional instability, lack of suicidal ideation, and need for medical intervention",
+    ""
+  ]
+}

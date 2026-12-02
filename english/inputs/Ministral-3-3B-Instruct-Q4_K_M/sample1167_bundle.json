@@ -1,0 +1,21 @@
+{
+  "summary": "The patient, an 78-year-old man, attends a general wellness check. expressing a proactive approach to health. after recent surgeries (right knee replacement and back surgery). approximately eighteen months prior. reporting minimal pain and significant improvement in mobility. enjoying travel and a new active lifestyle. including a recent cruise. despite past challenges with stairs. Doctor notes shortness of breath on stairs as normal. Patient denies chest pain, heaviness, tightness, pressure, coughing fits, or irregular heartbeats. Patient mentions managing Crohn’s disease regularly under Doctor Ferguson. and being scheduled for a prostate check under Doctor Roszhart. Patient highlights no ankle swelling despite extensive walking. attributing this to quitting smoking ten years ago. and substituting it with travel and physical activity.",
+  "summ_sents": [
+    "The patient, an 78-year-old man, attends a general wellness check",
+    "expressing a proactive approach to health",
+    "after recent surgeries (right knee replacement and back surgery)",
+    "approximately eighteen months prior",
+    "reporting minimal pain and significant improvement in mobility",
+    "enjoying travel and a new active lifestyle",
+    "including a recent cruise",
+    "despite past challenges with stairs",
+    "Doctor notes shortness of breath on stairs as normal",
+    "Patient denies chest pain, heaviness, tightness, pressure, coughing fits, or irregular heartbeats",
+    "Patient mentions managing Crohn’s disease regularly under Doctor Ferguson",
+    "and being scheduled for a prostate check under Doctor Roszhart",
+    "Patient highlights no ankle swelling despite extensive walking",
+    "attributing this to quitting smoking ten years ago",
+    "and substituting it with travel and physical activity",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "Patient John Smith, aged 53, reports noticing a slight swelling, warmth, and mild discomfort on his left elbow for about a week, without pain or noticeable injury. He has a history of osteoarthritis diagnosed by a GP several years ago. Patient denies any family history of rheumatological diseases like rheumatoid arthritis or lupus. Doctor examines the elbow and confirms it is warm and tender near the swelling. Doctor diagnoses the condition as likely **bursitis** (inflammation of a fluid sac around the joint). Recommendations include:. - Over-the-counter **ibuprofen (400 mg twice daily, taken after meals)** for anti-inflammatory relief. - **Blood tests** to check for inflammatory markers, infections, rheumatological antibodies, and gout. - Follow-up appointment (can be virtual or in-person) within five to six days after blood tests. Doctor emphasizes monitoring for worsening symptoms (redness, pain, spreading inflammation) as an emergency. Patient agrees and will contact the clinic after completing tests. Doctor arranges for follow-up review of results. Patient expresses relief and thanks the doctor.",
+  "summ_sents": [
+    "Patient John Smith, aged 53, reports noticing a slight swelling, warmth, and mild discomfort on his left elbow for about a week, without pain or noticeable injury",
+    "He has a history of osteoarthritis diagnosed by a GP several years ago",
+    "Patient denies any family history of rheumatological diseases like rheumatoid arthritis or lupus",
+    "Doctor examines the elbow and confirms it is warm and tender near the swelling",
+    "Doctor diagnoses the condition as likely **bursitis** (inflammation of a fluid sac around the joint)",
+    "Recommendations include:",
+    "- Over-the-counter **ibuprofen (400 mg twice daily, taken after meals)** for anti-inflammatory relief",
+    "- **Blood tests** to check for inflammatory markers, infections, rheumatological antibodies, and gout",
+    "- Follow-up appointment (can be virtual or in-person) within five to six days after blood tests",
+    "Doctor emphasizes monitoring for worsening symptoms (redness, pain, spreading inflammation) as an emergency",
+    "Patient agrees and will contact the clinic after completing tests",
+    "Doctor arranges for follow-up review of results",
+    "Patient expresses relief and thanks the doctor",
+    ""
+  ]
+}

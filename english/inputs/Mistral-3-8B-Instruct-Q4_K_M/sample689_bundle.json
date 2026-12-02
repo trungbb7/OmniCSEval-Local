@@ -1,0 +1,13 @@
+{
+  "summary": "The patient, a 49-year-old male, discusses his persistent lower back pain since a lumbar disc replacement surgery in January 2005. He has tried multiple interventions, including acupuncture, TENS unit therapy, physical therapy (PT), chiropractic care, and various medications (Elavil, Topamax, Cymbalta, Neurontin, Lexapro), but none provided lasting relief. He has also undergone piriformis injections and a Botox procedure in March 2006, with only brief relief from the injections. His pain is currently rated a 6 out of 10, described as shooting, sharp, and aching, with 75% in his butt and leg and 25% in his lower back. Pain is exacerbated by lifting, standing for long periods, and squatting, while sitting, ice, and pain medication offer some temporary relief. The pain is constant with varying intensity and significantly impacts his sleep and mood. He is not satisfied with the current pain management and expresses frustration with the lack of effective solutions.",
+  "summ_sents": [
+    "The patient, a 49-year-old male, discusses his persistent lower back pain since a lumbar disc replacement surgery in January 2005",
+    "He has tried multiple interventions, including acupuncture, TENS unit therapy, physical therapy (PT), chiropractic care, and various medications (Elavil, Topamax, Cymbalta, Neurontin, Lexapro), but none provided lasting relief",
+    "He has also undergone piriformis injections and a Botox procedure in March 2006, with only brief relief from the injections",
+    "His pain is currently rated a 6 out of 10, described as shooting, sharp, and aching, with 75% in his butt and leg and 25% in his lower back",
+    "Pain is exacerbated by lifting, standing for long periods, and squatting, while sitting, ice, and pain medication offer some temporary relief",
+    "The pain is constant with varying intensity and significantly impacts his sleep and mood",
+    "He is not satisfied with the current pain management and expresses frustration with the lack of effective solutions",
+    ""
+  ]
+}

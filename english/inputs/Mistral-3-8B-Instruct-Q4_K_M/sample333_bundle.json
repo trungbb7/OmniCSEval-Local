@@ -1,0 +1,18 @@
+{
+  "summary": "The patient, a farmer, discusses frequent lower respiratory infections, including pneumonia, occurring roughly every month or two over the past six months. These infections are accompanied by symptoms such as coughing, mucus production, shortness of breath, and low-grade fever. The patient notes that symptoms worsen when unloading hay, which they do without wearing a mask. The patient has a history of frequent urgent care visits and one emergency room visit. The doctor mentions having ten siblings, but only they seem to be affected. The patient has no history of allergies or smoking. During the physical exam, the patient exhibits a slightly elevated respiratory rate (20) but normal oxygen saturation (99%). The doctor finds fine rales on lung exam and round glass opacities on chest X-ray. The patient is diagnosed with hypersensitivity pneumonitis (farmer’s lung) due to exposure to bacteria and mold in hay. The treatment plan includes a course of oral steroids to reduce lung inflammation, a CT scan, and a pulmonary function test. The patient is advised to either avoid hay exposure or use a respirator if unavoidable. The patient asks if this treatment will prevent future infections, to which the doctor explains it aims to address the underlying issue and prevent further damage.",
+  "summ_sents": [
+    "The patient, a farmer, discusses frequent lower respiratory infections, including pneumonia, occurring roughly every month or two over the past six months",
+    "These infections are accompanied by symptoms such as coughing, mucus production, shortness of breath, and low-grade fever",
+    "The patient notes that symptoms worsen when unloading hay, which they do without wearing a mask",
+    "The patient has a history of frequent urgent care visits and one emergency room visit",
+    "The doctor mentions having ten siblings, but only they seem to be affected",
+    "The patient has no history of allergies or smoking",
+    "During the physical exam, the patient exhibits a slightly elevated respiratory rate (20) but normal oxygen saturation (99%)",
+    "The doctor finds fine rales on lung exam and round glass opacities on chest X-ray",
+    "The patient is diagnosed with hypersensitivity pneumonitis (farmer’s lung) due to exposure to bacteria and mold in hay",
+    "The treatment plan includes a course of oral steroids to reduce lung inflammation, a CT scan, and a pulmonary function test",
+    "The patient is advised to either avoid hay exposure or use a respirator if unavoidable",
+    "The patient asks if this treatment will prevent future infections, to which the doctor explains it aims to address the underlying issue and prevent further damage",
+    ""
+  ]
+}

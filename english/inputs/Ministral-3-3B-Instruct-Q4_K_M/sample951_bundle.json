@@ -1,0 +1,10 @@
+{
+  "summary": "Customer Matthew repeatedly sought help over 13 days regarding persistent Windows update errors. Initially, Microsoft support agents directed him to manual updates, which he attempted. Despite resolving the issue temporarily with corrupted files, the problem recurred the next day. After switching updater settings to manual and disabling it, Matthew faced repeated update failures. Microsoft suggested using Windows Recovery Environment, but a failed restore attempt led to a 2-hour ",
+  "summ_sents": [
+    "Customer Matthew repeatedly sought help over 13 days regarding persistent Windows update errors",
+    "Initially, Microsoft support agents directed him to manual updates, which he attempted",
+    "Despite resolving the issue temporarily with corrupted files, the problem recurred the next day",
+    "After switching updater settings to manual and disabling it, Matthew faced repeated update failures",
+    "Microsoft suggested using Windows Recovery Environment, but a failed restore attempt led to a 2-hour"
+  ]
+}

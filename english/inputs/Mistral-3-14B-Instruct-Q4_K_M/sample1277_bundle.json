@@ -1,0 +1,17 @@
+{
+  "summary": "Maria, a patient, consults Doctor Kumar about a severe headache that started suddenly this morning, localized on the left side of her head. The headache is described as extremely painful (rated 6/10, with kidney stone pain being 10/10), accompanied by blurred vision, zigzag lines, dizziness, nausea, and two episodes of vomiting. She mentions difficulty moving without worsening symptoms and sensitivity to screens. Maria tried paracetamol three hours after the onset but experienced no relief. She has no significant past medical history except for kidney stones and a family history of migraines and hypothyroidism. Maria expresses concern about potential serious conditions like a brain tumor or stroke. Doctor Kumar rules out neurological symptoms like weakness or balance issues. He suspects a migraine due to the one-sided headache, visual disturbances, nausea, and vomiting. Doctor Kumar advises trying ibuprofen, anti-sickness medication, and sugary/carbonated drinks for immediate relief. He suggests a follow-up appointment for a full neurological exam if symptoms persist. Maria agrees to the plan and thanks the doctor for his help.",
+  "summ_sents": [
+    "Maria, a patient, consults Doctor Kumar about a severe headache that started suddenly this morning, localized on the left side of her head",
+    "The headache is described as extremely painful (rated 6/10, with kidney stone pain being 10/10), accompanied by blurred vision, zigzag lines, dizziness, nausea, and two episodes of vomiting",
+    "She mentions difficulty moving without worsening symptoms and sensitivity to screens",
+    "Maria tried paracetamol three hours after the onset but experienced no relief",
+    "She has no significant past medical history except for kidney stones and a family history of migraines and hypothyroidism",
+    "Maria expresses concern about potential serious conditions like a brain tumor or stroke",
+    "Doctor Kumar rules out neurological symptoms like weakness or balance issues",
+    "He suspects a migraine due to the one-sided headache, visual disturbances, nausea, and vomiting",
+    "Doctor Kumar advises trying ibuprofen, anti-sickness medication, and sugary/carbonated drinks for immediate relief",
+    "He suggests a follow-up appointment for a full neurological exam if symptoms persist",
+    "Maria agrees to the plan and thanks the doctor for his help",
+    ""
+  ]
+}

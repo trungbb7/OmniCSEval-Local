@@ -1,0 +1,21 @@
+{
+  "summary": "Hannah, a 52-year-old female, visits the doctor for follow-up after being treated in the emergency room for high blood sugar. She reports recent excessive sweet consumption during the holidays, leading to dizziness, light-headedness, and visual disturbances. The ER treated her with IV fluids and advised her to cut back on sweets. Hannah expresses concern about maintaining a healthy diet while staying with her family, who are avid bakers. The doctor confirms she feels better now and reviews her symptoms, noting no fever, chest pain, shortness of breath, abdominal pain, urinary burning, or unusual joint/muscle pain. She mentions her chronic conditions—osteoarthritis, atrial fibrillation (a-fib), and reflux—with no recent issues except occasional heart racing when anxious. Her reflux is well-controlled with Protonix 40 mg daily. During the physical exam, the doctor notes an irregular heart rate/rhythm consistent with a-fib, but no other distress. Lab results show elevated blood sugar and hemoglobin A1c, indicating likely diabetes (type I or II). The doctor orders further autoimmune labs and starts her on metformin 500 mg twice daily. If autoimmune markers confirm type I diabetes, insulin may be needed. The doctor emphasizes avoiding high-sugar foods and instructs the nurse to provide a glucometer and blood sugar testing guidance. For a-fib, she continues metoprolol 25 mg twice daily and needs a refill. Reflux treatment remains unchanged. Hannah has no questions and leaves with instructions to follow up with the nurse.",
+  "summ_sents": [
+    "Hannah, a 52-year-old female, visits the doctor for follow-up after being treated in the emergency room for high blood sugar",
+    "She reports recent excessive sweet consumption during the holidays, leading to dizziness, light-headedness, and visual disturbances",
+    "The ER treated her with IV fluids and advised her to cut back on sweets",
+    "Hannah expresses concern about maintaining a healthy diet while staying with her family, who are avid bakers",
+    "The doctor confirms she feels better now and reviews her symptoms, noting no fever, chest pain, shortness of breath, abdominal pain, urinary burning, or unusual joint/muscle pain",
+    "She mentions her chronic conditions—osteoarthritis, atrial fibrillation (a-fib), and reflux—with no recent issues except occasional heart racing when anxious",
+    "Her reflux is well-controlled with Protonix 40 mg daily",
+    "During the physical exam, the doctor notes an irregular heart rate/rhythm consistent with a-fib, but no other distress",
+    "Lab results show elevated blood sugar and hemoglobin A1c, indicating likely diabetes (type I or II)",
+    "The doctor orders further autoimmune labs and starts her on metformin 500 mg twice daily",
+    "If autoimmune markers confirm type I diabetes, insulin may be needed",
+    "The doctor emphasizes avoiding high-sugar foods and instructs the nurse to provide a glucometer and blood sugar testing guidance",
+    "For a-fib, she continues metoprolol 25 mg twice daily and needs a refill",
+    "Reflux treatment remains unchanged",
+    "Hannah has no questions and leaves with instructions to follow up with the nurse",
+    ""
+  ]
+}

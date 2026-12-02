@@ -1,0 +1,13 @@
+{
+  "summary": "A patient describes severe neck and lower back pain that began suddenly after an accident. The neck pain is localized and unbearable, with minimal relief from chiropractic treatment. The lower back pain radiates down both legs, worsens with activity, and causes stiffness. No pins and needles or prior history of back/neck issues. Sleep is severely disrupted due to discomfort. Pain improves slightly when lying flat or sitting but still restricts daily activities. Overall pain has remained consistent since the accident.",
+  "summ_sents": [
+    "A patient describes severe neck and lower back pain that began suddenly after an accident",
+    "The neck pain is localized and unbearable, with minimal relief from chiropractic treatment",
+    "The lower back pain radiates down both legs, worsens with activity, and causes stiffness",
+    "No pins and needles or prior history of back/neck issues",
+    "Sleep is severely disrupted due to discomfort",
+    "Pain improves slightly when lying flat or sitting but still restricts daily activities",
+    "Overall pain has remained consistent since the accident",
+    ""
+  ]
+}

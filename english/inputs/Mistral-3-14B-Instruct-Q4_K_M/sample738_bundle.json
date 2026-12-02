@@ -1,0 +1,27 @@
+{
+  "summary": "Project Manager initiates a meeting to review three presentations for a new remote control device. Marketing presents user requirements study findings. Users dislike the look and feel of current remotes, with 75% finding them ugly. Most users only utilize 10% of remote buttons, with channel buttons being the most used (168 times/hour). Volume and power buttons are highly relevant despite infrequent use. Users are frustrated by losing remotes, learning new interfaces, and repetitive strain injuries. Younger users prefer advanced features like LCD displays and speech recognition. Marketing suggests focusing on a younger demographic due to company motto of 'putting fashion in electronics'. Project Manager and Industrial Designer discuss technical feasibility and costs of advanced features. User Interface Manager explains remote control components and communication methods (infrared vs radio waves). Marketing raises concerns about radio wave interference, but User Interface Manager assures it can be managed with specific frequencies. Industrial Designer prefers infrared due to cost and simplicity. Management introduces new requirements: teletext is outdated, remote should focus solely on TV, and product should reflect company branding. Team agrees to prioritize core functions: channel changing, volume control, and power button. Discusses channel navigation methods, considering sliders and hierarchical structures. Decides to include LCD display for feedback and advanced features. Settings and less-used functions will be hidden or accessible via advanced modes. Power button is retained despite suggestions for sleep mode. Clock and timer features are deemed unnecessary. Speech recognition is considered but requires further discussion on battery life and feasibility. Meeting concludes with a lunch break and individual work assignments.",
+  "summ_sents": [
+    "Project Manager initiates a meeting to review three presentations for a new remote control device",
+    "Marketing presents user requirements study findings",
+    "Users dislike the look and feel of current remotes, with 75% finding them ugly",
+    "Most users only utilize 10% of remote buttons, with channel buttons being the most used (168 times/hour)",
+    "Volume and power buttons are highly relevant despite infrequent use",
+    "Users are frustrated by losing remotes, learning new interfaces, and repetitive strain injuries",
+    "Younger users prefer advanced features like LCD displays and speech recognition",
+    "Marketing suggests focusing on a younger demographic due to company motto of 'putting fashion in electronics'",
+    "Project Manager and Industrial Designer discuss technical feasibility and costs of advanced features",
+    "User Interface Manager explains remote control components and communication methods (infrared vs radio waves)",
+    "Marketing raises concerns about radio wave interference, but User Interface Manager assures it can be managed with specific frequencies",
+    "Industrial Designer prefers infrared due to cost and simplicity",
+    "Management introduces new requirements: teletext is outdated, remote should focus solely on TV, and product should reflect company branding",
+    "Team agrees to prioritize core functions: channel changing, volume control, and power button",
+    "Discusses channel navigation methods, considering sliders and hierarchical structures",
+    "Decides to include LCD display for feedback and advanced features",
+    "Settings and less-used functions will be hidden or accessible via advanced modes",
+    "Power button is retained despite suggestions for sleep mode",
+    "Clock and timer features are deemed unnecessary",
+    "Speech recognition is considered but requires further discussion on battery life and feasibility",
+    "Meeting concludes with a lunch break and individual work assignments",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "A doctor evaluates a 34-year-old patient for allergies. The patient confirms a past allergic reaction treated at ABC Medical Center, involving swelling around the eye on May 3, 2008, which led to a transfer to XYZ Medical Center. The reaction was linked to Keflex, an antibiotic used during dialysis for a dialysis shunt infection. The patient has a history of renal failure requiring dialysis. The doctor notes the patient’s allergies include grass, environmental, and inhalant allergies but denies life-threatening reactions or swelling from food or touch. The patient is on Atenolol for high blood pressure and received corticosteroid and antihistamine therapy during prior hospitalization. No additional complications were reported after discharge.",
+  "summ_sents": [
+    "A doctor evaluates a 34-year-old patient for allergies",
+    "The patient confirms a past allergic reaction treated at ABC Medical Center, involving swelling around the eye on May 3, 2008, which led to a transfer to XYZ Medical Center",
+    "The reaction was linked to Keflex, an antibiotic used during dialysis for a dialysis shunt infection",
+    "The patient has a history of renal failure requiring dialysis",
+    "The doctor notes the patient’s allergies include grass, environmental, and inhalant allergies but denies life-threatening reactions or swelling from food or touch",
+    "The patient is on Atenolol for high blood pressure and received corticosteroid and antihistamine therapy during prior hospitalization",
+    "No additional complications were reported after discharge",
+    ""
+  ]
+}

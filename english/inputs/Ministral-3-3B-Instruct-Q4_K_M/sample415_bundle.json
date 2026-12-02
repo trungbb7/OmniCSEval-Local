@@ -1,0 +1,15 @@
+{
+  "summary": "The patient reported experiencing persistent pain and stiffness in her right neck and shoulder for about four months. The pain has progressively worsened, particularly at night, disrupting her sleep. She also described occasional numbness and painful cramping in her right hand, specifically the first and second fingers. Additionally, she had transient numbness in both legs, initially triggered by tailbone pinching. No trauma was reported in the neck, head, or back. She occasionally felt electric shock-like sensations radiating down her spine when moving her neck in certain ways. The patient was right-handed. She mentioned no symptoms in her left arm, shoulder, visual changes, or bowel/bladder issues. She had been taking Naprosyn for pain relief, which provided only partial relief.",
+  "summ_sents": [
+    "The patient reported experiencing persistent pain and stiffness in her right neck and shoulder for about four months",
+    "The pain has progressively worsened, particularly at night, disrupting her sleep",
+    "She also described occasional numbness and painful cramping in her right hand, specifically the first and second fingers",
+    "Additionally, she had transient numbness in both legs, initially triggered by tailbone pinching",
+    "No trauma was reported in the neck, head, or back",
+    "She occasionally felt electric shock-like sensations radiating down her spine when moving her neck in certain ways",
+    "The patient was right-handed",
+    "She mentioned no symptoms in her left arm, shoulder, visual changes, or bowel/bladder issues",
+    "She had been taking Naprosyn for pain relief, which provided only partial relief",
+    ""
+  ]
+}

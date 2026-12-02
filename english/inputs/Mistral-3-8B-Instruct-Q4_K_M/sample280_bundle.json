@@ -1,0 +1,15 @@
+{
+  "summary": "A patient named Alex, an accountant living alone, visits a doctor to report feeling unwell for the past four days. The symptoms started with a sore throat and runny nose, which have since progressed to a dry cough, congestion, night sweats, general fatigue, and mild muscle aches. Initially, Alex had a fever, but it has since subsided with the help of Paracetamol and Ibuprofen. Alex also experiences headaches, feels slightly short of breath upon exertion, and has reduced appetite and increased thirst. No significant pain in the chest, ears, or vision problems were reported. Alex has no known allergies, no major medical history except for a family history of type 2 diabetes in a grandparent and eczema in a great-grandparent. Alex occasionally smokes cigars at work events and drinks alcohol socially. The doctor diagnoses a likely viral upper respiratory tract infection or early flu, advising rest, hydration, and taking a couple of days off work. Alex is instructed to return if symptoms worsen or persist beyond a week, particularly if there is high fever, labored breathing, or chest pain.",
+  "summ_sents": [
+    "A patient named Alex, an accountant living alone, visits a doctor to report feeling unwell for the past four days",
+    "The symptoms started with a sore throat and runny nose, which have since progressed to a dry cough, congestion, night sweats, general fatigue, and mild muscle aches",
+    "Initially, Alex had a fever, but it has since subsided with the help of Paracetamol and Ibuprofen",
+    "Alex also experiences headaches, feels slightly short of breath upon exertion, and has reduced appetite and increased thirst",
+    "No significant pain in the chest, ears, or vision problems were reported",
+    "Alex has no known allergies, no major medical history except for a family history of type 2 diabetes in a grandparent and eczema in a great-grandparent",
+    "Alex occasionally smokes cigars at work events and drinks alcohol socially",
+    "The doctor diagnoses a likely viral upper respiratory tract infection or early flu, advising rest, hydration, and taking a couple of days off work",
+    "Alex is instructed to return if symptoms worsen or persist beyond a week, particularly if there is high fever, labored breathing, or chest pain",
+    ""
+  ]
+}

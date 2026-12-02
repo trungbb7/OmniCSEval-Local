@@ -1,0 +1,16 @@
+{
+  "summary": "A patient aged fifty-six discusses her health concerns with the doctor. She reports being obese and mentions previous attempts at weight loss. Her primary issue is worsening left hip pain following a right hip replacement three years prior. The pain has become uncontrollable, leading her to rely on narcotics. She is unable to perform daily activities due to severe pain. The doctor recommends a left hip replacement. The patient inquires about infection risks (historically <1%) and anesthesia (general, painless). She agrees to the procedure. Key risks mentioned include infection (mitigated by antibiotics), scar formation, dislocation, further surgery needs, deep vein thrombosis, and implant failure. Despite past complications, the doctor reassures her that these risks are manageable given her prior successful hip replacement.",
+  "summ_sents": [
+    "A patient aged fifty-six discusses her health concerns with the doctor",
+    "She reports being obese and mentions previous attempts at weight loss",
+    "Her primary issue is worsening left hip pain following a right hip replacement three years prior",
+    "The pain has become uncontrollable, leading her to rely on narcotics",
+    "She is unable to perform daily activities due to severe pain",
+    "The doctor recommends a left hip replacement",
+    "The patient inquires about infection risks (historically <1%) and anesthesia (general, painless)",
+    "She agrees to the procedure",
+    "Key risks mentioned include infection (mitigated by antibiotics), scar formation, dislocation, further surgery needs, deep vein thrombosis, and implant failure",
+    "Despite past complications, the doctor reassures her that these risks are manageable given her prior successful hip replacement",
+    ""
+  ]
+}

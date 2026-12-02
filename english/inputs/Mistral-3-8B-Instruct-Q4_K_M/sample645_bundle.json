@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# asks #Person2# if they have a place to stay in London, to which #Person2# responds negatively and mentions needing accommodation themselves. #Person2# prefers shared housing but dislikes living with young children due to noise and difficulty studying. They suggest a home stay with a retired lady as an alternative. #Person1# confirms they can arrange it but notes that family housing in London is expensive. #Person2# assures they have savings and can work part-time to manage costs. #Person1# agrees to call #Person2# with details once available. #Person2# expresses gratitude and agrees to the plan.",
+  "summ_sents": [
+    "#Person1# asks #Person2# if they have a place to stay in London, to which #Person2# responds negatively and mentions needing accommodation themselves",
+    "#Person2# prefers shared housing but dislikes living with young children due to noise and difficulty studying",
+    "They suggest a home stay with a retired lady as an alternative",
+    "#Person1# confirms they can arrange it but notes that family housing in London is expensive",
+    "#Person2# assures they have savings and can work part-time to manage costs",
+    "#Person1# agrees to call #Person2# with details once available",
+    "#Person2# expresses gratitude and agrees to the plan",
+    ""
+  ]
+}

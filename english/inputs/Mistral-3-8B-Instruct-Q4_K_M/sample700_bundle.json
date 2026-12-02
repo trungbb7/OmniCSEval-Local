@@ -1,0 +1,11 @@
+{
+  "summary": "A mother of a four-year-old boy visits the doctor to follow up on her son’s recent ER visit after he fell from a swing at the park and injured his elbow. The ER report details a closed type three supracondylar fracture of his left distal humerus, confirmed by X-ray and physical exam, with noticeable skin puckering and ecchymosis anteriorly. The radial pulse was palpable. The doctor performs a neurological exam and confirms that the ulnar, median, and radial nerves are intact, though the full exam was limited due to pain. The family identifies as white, and the mother mentions her husband rushed from a cultural event to accompany her during the ER visit.",
+  "summ_sents": [
+    "A mother of a four-year-old boy visits the doctor to follow up on her son’s recent ER visit after he fell from a swing at the park and injured his elbow",
+    "The ER report details a closed type three supracondylar fracture of his left distal humerus, confirmed by X-ray and physical exam, with noticeable skin puckering and ecchymosis anteriorly",
+    "The radial pulse was palpable",
+    "The doctor performs a neurological exam and confirms that the ulnar, median, and radial nerves are intact, though the full exam was limited due to pain",
+    "The family identifies as white, and the mother mentions her husband rushed from a cultural event to accompany her during the ER visit",
+    ""
+  ]
+}

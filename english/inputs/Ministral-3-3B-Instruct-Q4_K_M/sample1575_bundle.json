@@ -1,0 +1,19 @@
+{
+  "summary": "Ms. Sanchez (MRN: 5484367, DOB: 9/23/1962) is seen for follow-up post mitral valve repair on 8/3/2020. Her previous follow-up on 9/17 noted good cardiac status, and medications were continued. Her history includes mitral regurgitation, atrial fibrillation (AFib), diabetes, asthma, and recurrent chest discomfort with negative CAD workup. Her recent ECG (12/26/2020) showed AFib with controlled ventricular response, T-wave inversion anteriorly, and no significant changes compared to prior studies. She reports feeling generally well but experiences occasional chest discomfort and shallow breathing that resolves after rest. Symptoms last a few minutes, recur intermittently (possibly ~couple times a month), and she manages with pacing activities. Current medications: Coumadin (4 mg), Lasix (4 mg), Atenolol (50 mg daily). No new symptoms reported. Physical exam reveals irregularly irregular rhythm consistent with AFib. No JVD, clear lungs, trace peripheral edema, and no pain on palpation. Doctor confirms well-controlled AFib with medications and advises a follow-up in 6–9 months. Medication adherence is noted, though she mentions occasional irritability from Atenolol. No urgent concerns identified.",
+  "summ_sents": [
+    "Ms. Sanchez (MRN: 5484367, DOB: 9/23/1962) is seen for follow-up post mitral valve repair on 8/3/2020",
+    "Her previous follow-up on 9/17 noted good cardiac status, and medications were continued",
+    "Her history includes mitral regurgitation, atrial fibrillation (AFib), diabetes, asthma, and recurrent chest discomfort with negative CAD workup",
+    "Her recent ECG (12/26/2020) showed AFib with controlled ventricular response, T-wave inversion anteriorly, and no significant changes compared to prior studies",
+    "She reports feeling generally well but experiences occasional chest discomfort and shallow breathing that resolves after rest",
+    "Symptoms last a few minutes, recur intermittently (possibly ~couple times a month), and she manages with pacing activities",
+    "Current medications: Coumadin (4 mg), Lasix (4 mg), Atenolol (50 mg daily)",
+    "No new symptoms reported",
+    "Physical exam reveals irregularly irregular rhythm consistent with AFib",
+    "No JVD, clear lungs, trace peripheral edema, and no pain on palpation",
+    "Doctor confirms well-controlled AFib with medications and advises a follow-up in 6–9 months",
+    "Medication adherence is noted, though she mentions occasional irritability from Atenolol",
+    "No urgent concerns identified",
+    ""
+  ]
+}

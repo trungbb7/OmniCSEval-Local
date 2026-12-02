@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation involves a group of PhD students and a professor discussing various projects and research updates, primarily centered around speech recognition and signal processing techniques. The key topics include the TORRENT chip project, which was almost completed two years ago but faced delays. Grad F discusses his progress on a proposal for intermediate feature classification using TIMIT and Switchboard datasets, aiming to refine his approach iteratively. Grad E presents results on mean subtraction for improving word error rates in noisy speech recognition, noting mixed outcomes between near and far-mike data. Professor B suggests exploring VAD-like techniques to address artifacts in re-synthesized audio. PhD C shares improvements in word error rates using the Aurora system with new LDA filters and DC offset compensation, and discusses potential gender-dependent models. PhD G talks about experiments with Wiener filtering and spectral subtraction, noting some initial successes and areas for improvement. PhD D mentions ongoing work with VTS (Vector Taylor Series) and potential modifications in the cepstral domain. The group also discusses the reverberation time in their room and the potential impact of DC offsets in audio recordings. They conclude by planning to read some digits for a test.",
+  "summ_sents": [
+    "The conversation involves a group of PhD students and a professor discussing various projects and research updates, primarily centered around speech recognition and signal processing techniques",
+    "The key topics include the TORRENT chip project, which was almost completed two years ago but faced delays",
+    "Grad F discusses his progress on a proposal for intermediate feature classification using TIMIT and Switchboard datasets, aiming to refine his approach iteratively",
+    "Grad E presents results on mean subtraction for improving word error rates in noisy speech recognition, noting mixed outcomes between near and far-mike data",
+    "Professor B suggests exploring VAD-like techniques to address artifacts in re-synthesized audio",
+    "PhD C shares improvements in word error rates using the Aurora system with new LDA filters and DC offset compensation, and discusses potential gender-dependent models",
+    "PhD G talks about experiments with Wiener filtering and spectral subtraction, noting some initial successes and areas for improvement",
+    "PhD D mentions ongoing work with VTS (Vector Taylor Series) and potential modifications in the cepstral domain",
+    "The group also discusses the reverberation time in their room and the potential impact of DC offsets in audio recordings",
+    "They conclude by planning to read some digits for a test",
+    ""
+  ]
+}

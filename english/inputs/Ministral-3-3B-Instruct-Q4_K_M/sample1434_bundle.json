@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reports experiencing intermittent fever and chills for a few days. They took Tylenol and Advil interchangeably. Their last recorded temperature was 101.4°F an hour prior. They have no other acute symptoms like shortness of breath, nausea, vomiting, or diarrhea. Increased urinary frequency is noted but not linked to symptoms. No history of cataracts, glaucoma, pneumonia, valley fever, blood in vomit/feces, or neurological issues (e.g., TIA/CVA or seizures). No signs of depression or anxiety. No known blood disorders.",
+  "summ_sents": [
+    "The patient reports experiencing intermittent fever and chills for a few days",
+    "They took Tylenol and Advil interchangeably",
+    "Their last recorded temperature was 101.4°F an hour prior",
+    "They have no other acute symptoms like shortness of breath, nausea, vomiting, or diarrhea",
+    "Increased urinary frequency is noted but not linked to symptoms",
+    "No history of cataracts, glaucoma, pneumonia, valley fever, blood in vomit/feces, or neurological issues (e.g., TIA/CVA or seizures)",
+    "No signs of depression or anxiety",
+    "No known blood disorders",
+    ""
+  ]
+}

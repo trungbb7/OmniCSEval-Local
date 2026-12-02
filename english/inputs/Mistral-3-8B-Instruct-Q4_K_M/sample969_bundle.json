@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor greets the family and inquires about their well-being. The family responds they are doing well. The doctor asks how they are related to the patient, to which the mother and sister clarify they are family members. The family expresses uncertainty but suspects the patient may have used drugs, specifically mentioning past weed use. The doctor acknowledges possible drug use, noting they cannot determine the specific substance but observes signs of drug consumption. The doctor reassures the family that they have explained the patient’s case thoroughly and invites them to ask any questions later.",
+  "summ_sents": [
+    "The doctor greets the family and inquires about their well-being",
+    "The family responds they are doing well",
+    "The doctor asks how they are related to the patient, to which the mother and sister clarify they are family members",
+    "The family expresses uncertainty but suspects the patient may have used drugs, specifically mentioning past weed use",
+    "The doctor acknowledges possible drug use, noting they cannot determine the specific substance but observes signs of drug consumption",
+    "The doctor reassures the family that they have explained the patient’s case thoroughly and invites them to ask any questions later",
+    ""
+  ]
+}

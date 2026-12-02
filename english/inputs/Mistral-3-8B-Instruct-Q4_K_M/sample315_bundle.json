@@ -1,0 +1,9 @@
+{
+  "summary": "Person1 tries to sell Person2 various items, including a ring, a CD player, a leather jacket, and vinyl records. Person2 declines each offer due to personal preferences or flaws in the items. Person2 eventually agrees to buy 10 scratched records after negotiating the price down from $50 to $28, citing a better offer from another vendor.",
+  "summ_sents": [
+    "Person1 tries to sell Person2 various items, including a ring, a CD player, a leather jacket, and vinyl records",
+    "Person2 declines each offer due to personal preferences or flaws in the items",
+    "Person2 eventually agrees to buy 10 scratched records after negotiating the price down from $50 to $28, citing a better offer from another vendor",
+    ""
+  ]
+}

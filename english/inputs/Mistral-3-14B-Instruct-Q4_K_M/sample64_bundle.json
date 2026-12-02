@@ -1,0 +1,19 @@
+{
+  "summary": "Grad F presents a revised semantic specification and construction formalism on a single sheet, discussing changes and clarifications. The group discusses the notation for constructions, including types, names, and constituents, with a focus on form-meaning pairs and constraints. They explore the use of 'designates' to indicate semantic heads and how it interacts with formal constraints. The conversation touches on the distinction between form and meaning types, and the potential for dual typing. Grad F explains the use of 'profile,' 'designate,' and 'focus' in different contexts, including FrameNet and information structure. The group debates the terminology for semantic constraints, considering 'semantic bindings' and 'semantic effects'. They discuss the role of mental spaces and discourse context, including how referents and scenarios are handled. Grad E and Grad A bring up examples from different languages and contexts to illustrate points, such as logophoric pronouns and pronoun references. The group discusses the importance of construal and how it might be handled using Bayesian networks and probabilistic models. Professor C suggests focusing on specific domains (tourist interactions and child language learning) and deferring more general issues. They plan to meet again on Thursday to discuss Grad A’s thesis proposal and finalize some details. Grad A mentions updates on JavaBayes and the possibility of using it for construal. The group agrees to defer complex issues like inheritance and sarcasm for later.",
+  "summ_sents": [
+    "Grad F presents a revised semantic specification and construction formalism on a single sheet, discussing changes and clarifications",
+    "The group discusses the notation for constructions, including types, names, and constituents, with a focus on form-meaning pairs and constraints",
+    "They explore the use of 'designates' to indicate semantic heads and how it interacts with formal constraints",
+    "The conversation touches on the distinction between form and meaning types, and the potential for dual typing",
+    "Grad F explains the use of 'profile,' 'designate,' and 'focus' in different contexts, including FrameNet and information structure",
+    "The group debates the terminology for semantic constraints, considering 'semantic bindings' and 'semantic effects'",
+    "They discuss the role of mental spaces and discourse context, including how referents and scenarios are handled",
+    "Grad E and Grad A bring up examples from different languages and contexts to illustrate points, such as logophoric pronouns and pronoun references",
+    "The group discusses the importance of construal and how it might be handled using Bayesian networks and probabilistic models",
+    "Professor C suggests focusing on specific domains (tourist interactions and child language learning) and deferring more general issues",
+    "They plan to meet again on Thursday to discuss Grad A’s thesis proposal and finalize some details",
+    "Grad A mentions updates on JavaBayes and the possibility of using it for construal",
+    "The group agrees to defer complex issues like inheritance and sarcasm for later",
+    ""
+  ]
+}

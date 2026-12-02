@@ -1,0 +1,17 @@
+{
+  "summary": "A patient calls a doctor reporting a severe, throbbing headache on the left side that started midday, accompanied by nausea, vomiting, sensitivity to light, blurred vision (in both eyes), and worsened movement. The patient is highly anxious, fearing brain cancer due to recent family history (mother’s death from a brain tumor) and previous similar symptoms. The doctor reassures the patient that symptoms align with migraine characteristics, such as unilateral pain, throbbing nature, photophobia, nausea, and vomiting. The patient mentions a history of a similar headache a few weeks ago, which resolved with painkillers and rest. The doctor confirms no signs of serious conditions like meningitis or brain cancer, noting no neurological deficits (e.g., speech issues, weakness, balance problems). The patient has no significant medical history except for migraines in her mother and an underactive thyroid. The doctor prescribes strong painkillers (e.g., Paracetamol, Co-codamol) and anti-inflammatories (e.g., Ibuprofen, Naproxen). The doctor advises keeping a headache diary to identify triggers and suggests prophylactic medication if migraines persist. The patient is instructed to return immediately if symptoms worsen or new symptoms (e.g., weakness, vision changes) develop. The patient expresses relief and gratitude, feeling reassured by the migraine diagnosis. The doctor emphasizes stress management and encourages the patient to address work-related stress. The conversation concludes with the doctor’s reassurance and instructions for follow-up",
+  "summ_sents": [
+    "A patient calls a doctor reporting a severe, throbbing headache on the left side that started midday, accompanied by nausea, vomiting, sensitivity to light, blurred vision (in both eyes), and worsened movement",
+    "The patient is highly anxious, fearing brain cancer due to recent family history (mother’s death from a brain tumor) and previous similar symptoms",
+    "The doctor reassures the patient that symptoms align with migraine characteristics, such as unilateral pain, throbbing nature, photophobia, nausea, and vomiting",
+    "The patient mentions a history of a similar headache a few weeks ago, which resolved with painkillers and rest",
+    "The doctor confirms no signs of serious conditions like meningitis or brain cancer, noting no neurological deficits (e.g., speech issues, weakness, balance problems)",
+    "The patient has no significant medical history except for migraines in her mother and an underactive thyroid",
+    "The doctor prescribes strong painkillers (e.g., Paracetamol, Co-codamol) and anti-inflammatories (e.g., Ibuprofen, Naproxen)",
+    "The doctor advises keeping a headache diary to identify triggers and suggests prophylactic medication if migraines persist",
+    "The patient is instructed to return immediately if symptoms worsen or new symptoms (e.g., weakness, vision changes) develop",
+    "The patient expresses relief and gratitude, feeling reassured by the migraine diagnosis",
+    "The doctor emphasizes stress management and encourages the patient to address work-related stress",
+    "The conversation concludes with the doctor’s reassurance and instructions for follow-up"
+  ]
+}

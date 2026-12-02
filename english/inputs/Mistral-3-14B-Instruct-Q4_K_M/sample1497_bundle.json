@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 shares their school track and field achievements, mentioning they were good at the long jump, 100 and 200 meter sprints, and javelin, while struggling with the discus and hurdles. Person2 reveals they excelled in hurdles and discus but never won a regional championship, only placing second and third. Person1 clarifies they were regional champion in the 100 and 200 meters and did well in the long jump, though they struggled in javelin and national sprint finals. Person2 asks about national championships, and Person1 admits making finals but finishing last in both events, expressing satisfaction at reaching the final.",
+  "summ_sents": [
+    "Person1 shares their school track and field achievements, mentioning they were good at the long jump, 100 and 200 meter sprints, and javelin, while struggling with the discus and hurdles",
+    "Person2 reveals they excelled in hurdles and discus but never won a regional championship, only placing second and third",
+    "Person1 clarifies they were regional champion in the 100 and 200 meters and did well in the long jump, though they struggled in javelin and national sprint finals",
+    "Person2 asks about national championships, and Person1 admits making finals but finishing last in both events, expressing satisfaction at reaching the final",
+    ""
+  ]
+}

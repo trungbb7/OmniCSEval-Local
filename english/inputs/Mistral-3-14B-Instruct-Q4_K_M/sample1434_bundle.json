@@ -1,0 +1,14 @@
+{
+  "summary": "A patient reports a fever that has been intermittent for a few days, accompanied by chills. They have been taking Tylenol and Advil alternately. Their last temperature reading was 101.4°F (an hour prior). The patient mentions no shortness of breath, nausea, vomiting, or diarrhea but notes an increased urge to urinate. The doctor notes pending urine test results and asks about a history of cataracts or glaucoma, to which the patient responds negatively. No signs of pneumonia, valley fever, blood in vomit or feces, or neurological symptoms like TIAs, CVAs, slurred speech, or seizures were reported. The doctor inquires about mental health during the pandemic, and the patient clarifies they are a homebody by nature with no signs of depression or anxiety. The patient also denies any history of blood disorders.",
+  "summ_sents": [
+    "A patient reports a fever that has been intermittent for a few days, accompanied by chills",
+    "They have been taking Tylenol and Advil alternately",
+    "Their last temperature reading was 101.4°F (an hour prior)",
+    "The patient mentions no shortness of breath, nausea, vomiting, or diarrhea but notes an increased urge to urinate",
+    "The doctor notes pending urine test results and asks about a history of cataracts or glaucoma, to which the patient responds negatively",
+    "No signs of pneumonia, valley fever, blood in vomit or feces, or neurological symptoms like TIAs, CVAs, slurred speech, or seizures were reported",
+    "The doctor inquires about mental health during the pandemic, and the patient clarifies they are a homebody by nature with no signs of depression or anxiety",
+    "The patient also denies any history of blood disorders",
+    ""
+  ]
+}

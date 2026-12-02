@@ -1,0 +1,15 @@
+{
+  "summary": "Gregory, a soccer enthusiast, visits the doctor after falling on an icy patch while taking out the trash, resulting in ankle pain, swelling, and an inability to walk initially. The doctor examines Gregory and notes bruising, swelling, and tenderness around the lateral malleolus but finds no fractures or significant laxity. Gregory reports using ibuprofen and icing the ankle, and he has no history of ankle injuries specifically. The doctor diagnoses Gregory with a right ankle sprain. The treatment plan includes elevating the leg, icing, using an Aircast brace for stabilization, and crutches for one to two days. Gregory is advised to gradually start walking as tolerated and follow up in two weeks. The doctor mentions that symptoms should improve significantly within two weeks and encourages him to continue using NSAIDs for pain. Gregory inquires about when he can return to playing soccer, to which the doctor responds that they will reassess at the follow-up visit. The doctor provides instructions to call the clinic if any new symptoms arise before the follow-up.",
+  "summ_sents": [
+    "Gregory, a soccer enthusiast, visits the doctor after falling on an icy patch while taking out the trash, resulting in ankle pain, swelling, and an inability to walk initially",
+    "The doctor examines Gregory and notes bruising, swelling, and tenderness around the lateral malleolus but finds no fractures or significant laxity",
+    "Gregory reports using ibuprofen and icing the ankle, and he has no history of ankle injuries specifically",
+    "The doctor diagnoses Gregory with a right ankle sprain",
+    "The treatment plan includes elevating the leg, icing, using an Aircast brace for stabilization, and crutches for one to two days",
+    "Gregory is advised to gradually start walking as tolerated and follow up in two weeks",
+    "The doctor mentions that symptoms should improve significantly within two weeks and encourages him to continue using NSAIDs for pain",
+    "Gregory inquires about when he can return to playing soccer, to which the doctor responds that they will reassess at the follow-up visit",
+    "The doctor provides instructions to call the clinic if any new symptoms arise before the follow-up",
+    ""
+  ]
+}

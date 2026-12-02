@@ -1,0 +1,12 @@
+{
+  "summary": "The patient reports generally good physical health, maintaining an active lifestyle with frequent walks and a clean diet. They experienced a significant mental health crisis in 1975 following the death of their husband, which resulted in a nervous breakdown and hospitalization for several weeks, during which they underwent electroconvulsive therapy (ECT). This event occurred while they were living in Korea, and they were supported by family and friends. The patient mentions a past medical issue of high blood pressure, which has since resolved. They have had no surgeries in the past. Additionally, they do not consume alcohol or tobacco.",
+  "summ_sents": [
+    "The patient reports generally good physical health, maintaining an active lifestyle with frequent walks and a clean diet",
+    "They experienced a significant mental health crisis in 1975 following the death of their husband, which resulted in a nervous breakdown and hospitalization for several weeks, during which they underwent electroconvulsive therapy (ECT)",
+    "This event occurred while they were living in Korea, and they were supported by family and friends",
+    "The patient mentions a past medical issue of high blood pressure, which has since resolved",
+    "They have had no surgeries in the past",
+    "Additionally, they do not consume alcohol or tobacco",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "The meeting discusses the design and functionality of a new remote control for a television, excluding teletext and lighting adaptive features based on outdated technology and market trends towards internet integration. The Industrial Designer presents a design proposal featuring a wireless remote control with embedded batteries, two programmable chips (one for functionalities and one for communication via infrared), and a suggestion to use an FPGA (Field-Programmable Gate Array) for software functionalities. The User Interface Designer proposes a simplified design with minimal buttons and navigation on the TV screen, leveraging internet connectivity and XML for program access, with potential speech recognition capabilities. Marketing highlights user feedback indicating a preference for speech interface, compact size, reasonable cost, and teletext in multiple languages. The group agrees to focus on a remote control that is compact, user-friendly, and potentially compatible with future internet-enabled TVs. The meeting concludes with a decision to revisit these points after a lunch break.",
+  "summ_sents": [
+    "The meeting discusses the design and functionality of a new remote control for a television, excluding teletext and lighting adaptive features based on outdated technology and market trends towards internet integration",
+    "The Industrial Designer presents a design proposal featuring a wireless remote control with embedded batteries, two programmable chips (one for functionalities and one for communication via infrared), and a suggestion to use an FPGA (Field-Programmable Gate Array) for software functionalities",
+    "The User Interface Designer proposes a simplified design with minimal buttons and navigation on the TV screen, leveraging internet connectivity and XML for program access, with potential speech recognition capabilities",
+    "Marketing highlights user feedback indicating a preference for speech interface, compact size, reasonable cost, and teletext in multiple languages",
+    "The group agrees to focus on a remote control that is compact, user-friendly, and potentially compatible with future internet-enabled TVs",
+    "The meeting concludes with a decision to revisit these points after a lunch break",
+    ""
+  ]
+}

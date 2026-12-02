@@ -1,0 +1,12 @@
+{
+  "summary": "The customer (@119696) asks who is in the office that morning and whether the timetable from London Waterloo to Weymouth has returned to normal. The agent (@203476) responds that DC, BK, CW, and themselves are present, and confirms that there are engineering works today with one direct train per hour between Weymouth and Waterloo, and one stopping service per hour between Poole and Basingstoke. The customer inquires about a delayed train (07:55 from Poole, arriving at Southampton Central at 08:55) shown on the app. The agent clarifies that the scheduled 07:50 train from Poole to Southampton (arriving at 08:55) is currently on time, despite the app showing a delay. The customer speculates the delay might have been made up later. The agent confirms the train ran into Poole on time and left on time, leaving the delay discrepancy unexplained.",
+  "summ_sents": [
+    "The customer (@119696) asks who is in the office that morning and whether the timetable from London Waterloo to Weymouth has returned to normal",
+    "The agent (@203476) responds that DC, BK, CW, and themselves are present, and confirms that there are engineering works today with one direct train per hour between Weymouth and Waterloo, and one stopping service per hour between Poole and Basingstoke",
+    "The customer inquires about a delayed train (07:55 from Poole, arriving at Southampton Central at 08:55) shown on the app",
+    "The agent clarifies that the scheduled 07:50 train from Poole to Southampton (arriving at 08:55) is currently on time, despite the app showing a delay",
+    "The customer speculates the delay might have been made up later",
+    "The agent confirms the train ran into Poole on time and left on time, leaving the delay discrepancy unexplained",
+    ""
+  ]
+}

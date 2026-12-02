@@ -1,0 +1,12 @@
+{
+  "summary": "#Person2# expresses interest in finding a place to stay in London and asks #Person1# to arrange it. #Person1# agrees but clarifies they are not in charge of arrangements. #Person2# specifies preferences: open to sharing with others but avoids housework, prefers a home stay with a retired lady (avoiding young children due to noise and study difficulties). #Person1# notes that London’s family living costs are high compared to smaller cities. #Person2# assures they can manage financially, mentioning part-time work at a supermarket. They agree to follow up once #Person1# secures accommodation details.",
+  "summ_sents": [
+    "#Person2# expresses interest in finding a place to stay in London and asks #Person1# to arrange it",
+    "#Person1# agrees but clarifies they are not in charge of arrangements",
+    "#Person2# specifies preferences: open to sharing with others but avoids housework, prefers a home stay with a retired lady (avoiding young children due to noise and study difficulties)",
+    "#Person1# notes that London’s family living costs are high compared to smaller cities",
+    "#Person2# assures they can manage financially, mentioning part-time work at a supermarket",
+    "They agree to follow up once #Person1# secures accommodation details",
+    ""
+  ]
+}

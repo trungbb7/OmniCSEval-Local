@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor inquires about a 14-year-old patient’s medical history, learning she is right-handed and started high school recently. The patient had a lipomyomeningocele repair surgery at three days old and again at three and a half years old, with the last surgery in March 1995. She recovered well after the second surgery. The patient reports experiencing leg pain for several months, worsening at night, requiring Advil, Motrin, and Tylenol PM for relief. The doctor observes patchy sensory loss in the L4 to S1 region and notes the patient has no bowel issues but reports numbness in the big toe and calf.",
+  "summ_sents": [
+    "The doctor inquires about a 14-year-old patient’s medical history, learning she is right-handed and started high school recently",
+    "The patient had a lipomyomeningocele repair surgery at three days old and again at three and a half years old, with the last surgery in March 1995",
+    "She recovered well after the second surgery",
+    "The patient reports experiencing leg pain for several months, worsening at night, requiring Advil, Motrin, and Tylenol PM for relief",
+    "The doctor observes patchy sensory loss in the L4 to S1 region and notes the patient has no bowel issues but reports numbness in the big toe and calf",
+    ""
+  ]
+}

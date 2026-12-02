@@ -1,0 +1,19 @@
+{
+  "summary": "Russell describes experiencing sharp pain on the right side of his abdomen below his ribs for several days, which radiates to his lower abdomen and groin. The pain is intermittent but severe when it occurs, and he struggles to find a comfortable position. He also reports a mild burning sensation during urination and dark urine, though no frank blood. Russell has taken Tylenol without relief and feels nauseated but hasn’t vomited. His father and he have had kidney stones before, but this one is taking longer to pass. During the physical exam, the doctor notes positive CVA tenderness on the right flank, indicating inflammation in the right kidney. A CT scan reveals a 0.5 cm kidney stone in the proximal right ureter, with no signs of hydronephrosis (kidney swelling). The doctor diagnoses acute nephrolithiasis (kidney stone) and recommends increasing fluid intake to help pass the stone. Oxycodone (5 mg every 6–8 hours) and alternating Tylenol are prescribed for pain management. A urine strainer is provided to catch the stone for testing if passed. The doctor orders a basic metabolic panel, urinalysis, and urine culture. Follow-up in 1–2 weeks is scheduled, with potential further treatment (e.g., lithotripsy or ureteroscopy) if symptoms persist. Russell is advised to contact the doctor if symptoms worsen.",
+  "summ_sents": [
+    "Russell describes experiencing sharp pain on the right side of his abdomen below his ribs for several days, which radiates to his lower abdomen and groin",
+    "The pain is intermittent but severe when it occurs, and he struggles to find a comfortable position",
+    "He also reports a mild burning sensation during urination and dark urine, though no frank blood",
+    "Russell has taken Tylenol without relief and feels nauseated but hasn’t vomited",
+    "His father and he have had kidney stones before, but this one is taking longer to pass",
+    "During the physical exam, the doctor notes positive CVA tenderness on the right flank, indicating inflammation in the right kidney",
+    "A CT scan reveals a 0.5 cm kidney stone in the proximal right ureter, with no signs of hydronephrosis (kidney swelling)",
+    "The doctor diagnoses acute nephrolithiasis (kidney stone) and recommends increasing fluid intake to help pass the stone",
+    "Oxycodone (5 mg every 6–8 hours) and alternating Tylenol are prescribed for pain management",
+    "A urine strainer is provided to catch the stone for testing if passed",
+    "The doctor orders a basic metabolic panel, urinalysis, and urine culture",
+    "Follow-up in 1–2 weeks is scheduled, with potential further treatment (e.g., lithotripsy or ureteroscopy) if symptoms persist",
+    "Russell is advised to contact the doctor if symptoms worsen",
+    ""
+  ]
+}

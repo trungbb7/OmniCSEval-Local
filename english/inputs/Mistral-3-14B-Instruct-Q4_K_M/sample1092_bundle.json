@@ -1,0 +1,13 @@
+{
+  "summary": "A 58-year-old patient visits the doctor due to progressive vision difficulties. Symptoms began a year ago with gradual loss of color vision. Over the past two months, the patient has noticed all-over blurry vision and a blind spot in their right eye. Symptoms have remained mostly stable with minor fluctuations, showing slight improvement on some days. No associated weakness, dizziness, vertigo, nausea, vomiting, double vision, headaches, or pain in/behind the eye. The patient reports no other health concerns. The doctor prepares to examine the patient’s eyes.",
+  "summ_sents": [
+    "A 58-year-old patient visits the doctor due to progressive vision difficulties",
+    "Symptoms began a year ago with gradual loss of color vision",
+    "Over the past two months, the patient has noticed all-over blurry vision and a blind spot in their right eye",
+    "Symptoms have remained mostly stable with minor fluctuations, showing slight improvement on some days",
+    "No associated weakness, dizziness, vertigo, nausea, vomiting, double vision, headaches, or pain in/behind the eye",
+    "The patient reports no other health concerns",
+    "The doctor prepares to examine the patient’s eyes",
+    ""
+  ]
+}

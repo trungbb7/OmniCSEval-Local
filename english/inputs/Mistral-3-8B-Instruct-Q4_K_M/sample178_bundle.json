@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor, Dax, greets Andrew and begins by introducing himself and discussing Andrew’s medical history, which includes a kidney transplant, hypothyroidism, and arthritis. Andrew reports experiencing severe joint pain in both knees after moving heavy boxes over the weekend, with the right knee being more tender and swollen. Andrew mentions using Tylenol and icing the knees for relief, but the pain persisted. The doctor confirms Andrew’s overall health is stable, with no fever, elevated white blood cell count, or kidney function issues. On physical examination, Dax notes mild edema and erythema on Andrew’s right knee, along with pain and reduced range of motion. An X-ray of the right knee shows no acute fractures. Dax diagnoses Andrew’s knee pain as an acute flare-up of his arthritis and prescribes Ultram 50mg every six hours as needed. The doctor orders an autoimmune panel and thyroid labs, advises Andrew to rest, and suggests physical therapy if symptoms persist. Andrew has no further questions.",
+  "summ_sents": [
+    "The doctor, Dax, greets Andrew and begins by introducing himself and discussing Andrew’s medical history, which includes a kidney transplant, hypothyroidism, and arthritis",
+    "Andrew reports experiencing severe joint pain in both knees after moving heavy boxes over the weekend, with the right knee being more tender and swollen",
+    "Andrew mentions using Tylenol and icing the knees for relief, but the pain persisted",
+    "The doctor confirms Andrew’s overall health is stable, with no fever, elevated white blood cell count, or kidney function issues",
+    "On physical examination, Dax notes mild edema and erythema on Andrew’s right knee, along with pain and reduced range of motion",
+    "An X-ray of the right knee shows no acute fractures",
+    "Dax diagnoses Andrew’s knee pain as an acute flare-up of his arthritis and prescribes Ultram 50mg every six hours as needed",
+    "The doctor orders an autoimmune panel and thyroid labs, advises Andrew to rest, and suggests physical therapy if symptoms persist",
+    "Andrew has no further questions",
+    ""
+  ]
+}

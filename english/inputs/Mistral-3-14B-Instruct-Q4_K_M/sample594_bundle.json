@@ -1,0 +1,30 @@
+{
+  "summary": "Graduate students and professors discuss progress and plans for the SmartKom project and related research. They review last week’s visit from DFKI researchers, noting advancements in the SmartKom system, particularly in speech synthesis and parsing, though it still uses a German synthesis module for English sentences. Grad E explains the concept-to-speech approach and the XML-based syntactic structure generation, highlighting that the system is currently brittle and requires manual adjustments. Grad D details the dialogue manager’s workflow, involving XML output and Prolog-based syntactic structure generation. Grad B expresses confusion about the system’s information flow and module interactions, which Professor C clarifies will be explained individually later. The group shifts focus from the demo to scientific research, with plans to explore constructions in English and German without immediate constraints. Professor C emphasizes the need to understand the demo system for potential future integration. Grad E suggests creating an internal demo to showcase the system’s functionality. The belief-net project is discussed, with Bhaskara’s work on its structure and semantics, and plans to finalize it in the next few weeks. Grad G asks about the latest version of the belief-net, and Grad E proposes a paper-based representation. Professor C mentions Hugin as a potential visualization tool for the belief-net. Grad B inquires about the process of deciding connections and weights in the belief-net, with Professor C explaining initial design followed by potential learning from data. Grad B requests transcripts of user interactions with the system, which Grad E agrees to provide. Grad B shares insights from a linguistics colloquium on fictive motion and spatial descriptions, relevant to the project’s goals. Grad E mentions the Deep Map project and spatial descriptions in German, English, and Japanese. PhD A raises questions about relative positioning and reference frames, with Grad E referencing a study on English and German differences. Professor C shares neuroscientific findings on proximal-distal distinctions in spatial perception. The group discusses plans to build a new system, with Johno leading the parser development. Professor C mentions the potential overlap between the construction analyzer for the applied project and Nancy’s child language modeling. The formalization task is discussed, with Johno’s pragmatic approach contrasting with Mark’s purist struggles. Professor C announces a new doctoral student, Eva, joining the project. Plans are made to finalize the belief-net and related concepts by next Monday. Grad E and Grad G agree to prepare a proposal and questions for the group. The conversation concludes with plans to catch up with Ellen on image schemas and organize a reading group on related topics over the summer.",
+  "summ_sents": [
+    "Graduate students and professors discuss progress and plans for the SmartKom project and related research",
+    "They review last week’s visit from DFKI researchers, noting advancements in the SmartKom system, particularly in speech synthesis and parsing, though it still uses a German synthesis module for English sentences",
+    "Grad E explains the concept-to-speech approach and the XML-based syntactic structure generation, highlighting that the system is currently brittle and requires manual adjustments",
+    "Grad D details the dialogue manager’s workflow, involving XML output and Prolog-based syntactic structure generation",
+    "Grad B expresses confusion about the system’s information flow and module interactions, which Professor C clarifies will be explained individually later",
+    "The group shifts focus from the demo to scientific research, with plans to explore constructions in English and German without immediate constraints",
+    "Professor C emphasizes the need to understand the demo system for potential future integration",
+    "Grad E suggests creating an internal demo to showcase the system’s functionality",
+    "The belief-net project is discussed, with Bhaskara’s work on its structure and semantics, and plans to finalize it in the next few weeks",
+    "Grad G asks about the latest version of the belief-net, and Grad E proposes a paper-based representation",
+    "Professor C mentions Hugin as a potential visualization tool for the belief-net",
+    "Grad B inquires about the process of deciding connections and weights in the belief-net, with Professor C explaining initial design followed by potential learning from data",
+    "Grad B requests transcripts of user interactions with the system, which Grad E agrees to provide",
+    "Grad B shares insights from a linguistics colloquium on fictive motion and spatial descriptions, relevant to the project’s goals",
+    "Grad E mentions the Deep Map project and spatial descriptions in German, English, and Japanese",
+    "PhD A raises questions about relative positioning and reference frames, with Grad E referencing a study on English and German differences",
+    "Professor C shares neuroscientific findings on proximal-distal distinctions in spatial perception",
+    "The group discusses plans to build a new system, with Johno leading the parser development",
+    "Professor C mentions the potential overlap between the construction analyzer for the applied project and Nancy’s child language modeling",
+    "The formalization task is discussed, with Johno’s pragmatic approach contrasting with Mark’s purist struggles",
+    "Professor C announces a new doctoral student, Eva, joining the project",
+    "Plans are made to finalize the belief-net and related concepts by next Monday",
+    "Grad E and Grad G agree to prepare a proposal and questions for the group",
+    "The conversation concludes with plans to catch up with Ellen on image schemas and organize a reading group on related topics over the summer",
+    ""
+  ]
+}

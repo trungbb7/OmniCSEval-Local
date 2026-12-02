@@ -1,0 +1,13 @@
+{
+  "summary": "Customer Lu asks who is in the office and if the London Waterloo to Weymouth timetable is back to normal. Agent confirms DC, BK, CW, and themselves are in office. Mentions one train per hour is running between Weymouth and Waterloo due to engineering works. Clarifies stopping services are also one per hour between Poole and Basingstoke. Customer questions why the app showed a delayed 0755 train from Poole (0855 arrival in Southampton Central). Agent clarifies the 0750 train from Poole to Southampton Central was actually on time. Customer concludes the delay must have been made up later.",
+  "summ_sents": [
+    "Customer Lu asks who is in the office and if the London Waterloo to Weymouth timetable is back to normal",
+    "Agent confirms DC, BK, CW, and themselves are in office",
+    "Mentions one train per hour is running between Weymouth and Waterloo due to engineering works",
+    "Clarifies stopping services are also one per hour between Poole and Basingstoke",
+    "Customer questions why the app showed a delayed 0755 train from Poole (0855 arrival in Southampton Central)",
+    "Agent clarifies the 0750 train from Poole to Southampton Central was actually on time",
+    "Customer concludes the delay must have been made up later",
+    ""
+  ]
+}

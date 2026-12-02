@@ -1,0 +1,15 @@
+{
+  "summary": "Dr. Evelyn, a kidney specialist, meets with a patient and their guest to discuss the case of Katherine, a 22-month-old twin with Smith-Magenis Syndrome (SMS). The patient shares that Katherine was born at 34 weeks, weighing 4 lbs 8 oz, and had issues like difficulty eating, temperature regulation, and poor reflexes. She also has autism, like her older brother, and is currently undergoing feeding therapy, occupational therapy, physical therapy, and will soon start speech therapy. Katherine’s twin sister is healthy and developing normally. The patient mentions concerns raised by a geneticist about potential kidney issues, including fused kidneys or urinary tract problems, and orthopedic issues. Dr. Evelyn conducts a brief physical exam, noting mild hypotonia in Katherine’s lower extremities and arms, small-appearing eyes, and normal genitalia. The doctor orders a kidney ultrasound to screen for congenital kidney or urinary tract anomalies. If the ultrasound is abnormal, follow-up will be arranged in Kennesaw, but if normal, no further visits are needed. The patient is instructed to complete paperwork and prepare for the ultrasound.",
+  "summ_sents": [
+    "Dr. Evelyn, a kidney specialist, meets with a patient and their guest to discuss the case of Katherine, a 22-month-old twin with Smith-Magenis Syndrome (SMS)",
+    "The patient shares that Katherine was born at 34 weeks, weighing 4 lbs 8 oz, and had issues like difficulty eating, temperature regulation, and poor reflexes",
+    "She also has autism, like her older brother, and is currently undergoing feeding therapy, occupational therapy, physical therapy, and will soon start speech therapy",
+    "Katherine’s twin sister is healthy and developing normally",
+    "The patient mentions concerns raised by a geneticist about potential kidney issues, including fused kidneys or urinary tract problems, and orthopedic issues",
+    "Dr. Evelyn conducts a brief physical exam, noting mild hypotonia in Katherine’s lower extremities and arms, small-appearing eyes, and normal genitalia",
+    "The doctor orders a kidney ultrasound to screen for congenital kidney or urinary tract anomalies",
+    "If the ultrasound is abnormal, follow-up will be arranged in Kennesaw, but if normal, no further visits are needed",
+    "The patient is instructed to complete paperwork and prepare for the ultrasound",
+    ""
+  ]
+}

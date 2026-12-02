@@ -1,0 +1,11 @@
+{
+  "summary": "A doctor evaluates a patient’s COPD and emphysema during a visit, noting it has been 20 years since their last appointment in 2004. The patient shares they’ve been hospitalized for psychiatric issues and now reside in a nursing facility, expressing frustration about losing independence and preferring to return to their apartment despite acknowledging their inability to self-care. The patient reports feeling stable with respiratory symptoms, still experiencing shortness of breath during activities but accepting it as part of their condition. The only new symptom is a mild cough with mucus production, with no fever, chills, or chest pain. The doctor confirms the pulmonary disease has remained stable since the last visit.",
+  "summ_sents": [
+    "A doctor evaluates a patient’s COPD and emphysema during a visit, noting it has been 20 years since their last appointment in 2004",
+    "The patient shares they’ve been hospitalized for psychiatric issues and now reside in a nursing facility, expressing frustration about losing independence and preferring to return to their apartment despite acknowledging their inability to self-care",
+    "The patient reports feeling stable with respiratory symptoms, still experiencing shortness of breath during activities but accepting it as part of their condition",
+    "The only new symptom is a mild cough with mucus production, with no fever, chills, or chest pain",
+    "The doctor confirms the pulmonary disease has remained stable since the last visit",
+    ""
+  ]
+}

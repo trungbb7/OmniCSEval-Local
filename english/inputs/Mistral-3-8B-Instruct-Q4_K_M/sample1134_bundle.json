@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@AzureSupport) reached out to Azure support (@185706) for help connecting their domain (hosted by 1&amp;1) to their Azure-hosted application. Initially, they thought they were dealing with a Virtual Machine (VM) but later clarified they have an **App Service Plan** instead. The customer couldn’t find the IP address of their Azure server, which was needed to link the domain. The Azure agent provided documentation links for VMs and App Service configurations, but the customer confirmed they were using an **App Service**. The conversation ended without resolving the issue, as the customer needed guidance on how to find the correct endpoint (e.g., hostname or custom domain settings) for their Azure App Service.",
+  "summ_sents": [
+    "A customer (@AzureSupport) reached out to Azure support (@185706) for help connecting their domain (hosted by 1&amp;1) to their Azure-hosted application",
+    "Initially, they thought they were dealing with a Virtual Machine (VM) but later clarified they have an **App Service Plan** instead",
+    "The customer couldn’t find the IP address of their Azure server, which was needed to link the domain",
+    "The Azure agent provided documentation links for VMs and App Service configurations, but the customer confirmed they were using an **App Service**",
+    "The conversation ended without resolving the issue, as the customer needed guidance on how to find the correct endpoint (e.g., hostname or custom domain settings) for their Azure App Service",
+    ""
+  ]
+}

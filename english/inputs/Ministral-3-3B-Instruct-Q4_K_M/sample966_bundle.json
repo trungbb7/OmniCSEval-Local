@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor Frank begins by asking about the patient's background. The patient is retired and previously worked as an engine mechanic in a small shop for many years, where they were the oldest employee. The shop's ventilation was described as poor, with doors often left open to improve air flow. The patient is married with thirteen children. This is a notable number for modern families, as most people today have two or three children. The patient has no history of alcohol, recreational drug, or tobacco use. Family medical history includes a deceased older brother who had a brain aneurysm. The patient's father had a stroke resulting in tremors, which were considered fortunate to be limited to tremors rather than severe complications. No family history of Huntington's disease, depression, or suicide is reported.",
+  "summ_sents": [
+    "Doctor Frank begins by asking about the patient's background",
+    "The patient is retired and previously worked as an engine mechanic in a small shop for many years, where they were the oldest employee",
+    "The shop's ventilation was described as poor, with doors often left open to improve air flow",
+    "The patient is married with thirteen children",
+    "This is a notable number for modern families, as most people today have two or three children",
+    "The patient has no history of alcohol, recreational drug, or tobacco use",
+    "Family medical history includes a deceased older brother who had a brain aneurysm",
+    "The patient's father had a stroke resulting in tremors, which were considered fortunate to be limited to tremors rather than severe complications",
+    "No family history of Huntington's disease, depression, or suicide is reported",
+    ""
+  ]
+}

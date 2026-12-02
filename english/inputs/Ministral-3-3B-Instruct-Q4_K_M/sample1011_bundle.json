@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# expresses delight at the beautiful weather. #Person2# mentions unpredictable weather with heavy rain earlier, but clear skies now. #Person1# worries about canceling their climbing plans. #Person2# suggests taking the cable car due to fatigue. They both agree on the long queue for the cable car, with #Person2# prioritizing patience over climbing with discomfort. #Person1# admires the scenic mountains and fresh air. #Person2# initially considers staying but then shifts focus to watching American Idol.",
+  "summ_sents": [
+    "#Person1# expresses delight at the beautiful weather",
+    "#Person2# mentions unpredictable weather with heavy rain earlier, but clear skies now",
+    "#Person1# worries about canceling their climbing plans",
+    "#Person2# suggests taking the cable car due to fatigue",
+    "They both agree on the long queue for the cable car, with #Person2# prioritizing patience over climbing with discomfort",
+    "#Person1# admires the scenic mountains and fresh air",
+    "#Person2# initially considers staying but then shifts focus to watching American Idol",
+    ""
+  ]
+}

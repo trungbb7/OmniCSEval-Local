@@ -1,0 +1,12 @@
+{
+  "summary": "User seeks a place to sleep on the east side of Cambridge, preferring a guesthouse for its personal touch. Assistant recommends **Autumn House** as a budget guesthouse in the east, providing its postcode (**CB5 8RS**) and phone number (**01223575122**). User declines booking but later asks about Russian restaurants, to which the assistant confirms none exist in the area. User then inquires about expensive British restaurants, and the assistant suggests **The Grafton Hotel Restaurant**. After initial unavailability on Monday at 12:00 PM for 4 people, the assistant successfully books the table for that time, confirming the reservation with a reference number (**CAMFOFY8**). User expresses gratitude and ends the conversation.",
+  "summ_sents": [
+    "User seeks a place to sleep on the east side of Cambridge, preferring a guesthouse for its personal touch",
+    "Assistant recommends **Autumn House** as a budget guesthouse in the east, providing its postcode (**CB5 8RS**) and phone number (**01223575122**)",
+    "User declines booking but later asks about Russian restaurants, to which the assistant confirms none exist in the area",
+    "User then inquires about expensive British restaurants, and the assistant suggests **The Grafton Hotel Restaurant**",
+    "After initial unavailability on Monday at 12:00 PM for 4 people, the assistant successfully books the table for that time, confirming the reservation with a reference number (**CAMFOFY8**)",
+    "User expresses gratitude and ends the conversation",
+    ""
+  ]
+}

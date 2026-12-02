@@ -1,0 +1,13 @@
+{
+  "summary": "A user requests a train from Kings Lynn to Cambridge for departure on Tuesday. The suggested train (ID TR8699) leaves at 12:11 and arrives in Cambridge at 12:58. Travel duration is 47 minutes. Cost is £9.80. The user also inquires about Scudamore Punting Co at Quayside Punting Station, Magdalene St, Cambridge (CB5 8AB). No price listed for the punting entry. User confirms they are done and thanks for assistance.",
+  "summ_sents": [
+    "A user requests a train from Kings Lynn to Cambridge for departure on Tuesday",
+    "The suggested train (ID TR8699) leaves at 12:11 and arrives in Cambridge at 12:58",
+    "Travel duration is 47 minutes",
+    "Cost is £9.80",
+    "The user also inquires about Scudamore Punting Co at Quayside Punting Station, Magdalene St, Cambridge (CB5 8AB)",
+    "No price listed for the punting entry",
+    "User confirms they are done and thanks for assistance",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "The patient is a 59-year-old woman with a history of breast cancer diagnosed in June 1994. Her past treatments included Zometa, Faslodex, and Aromasin. She reported rising tumor markers and metastatic cancer after a PET-CT scan. She participated in the CTSCU 40502 trial, randomized to the ixabepilone plus Avastin group. During the trial, she experienced dose-limiting toxicity in the fourth cycle, skipping Ixempra on the first and eighth days. The dose was subsequently reduced, and she tolerated it with mild neuropathy. She had no other major concerns besides a prior (non-confirmed) nasal issue. She is currently on her eighth day of Ixempra.",
+  "summ_sents": [
+    "The patient is a 59-year-old woman with a history of breast cancer diagnosed in June 1994",
+    "Her past treatments included Zometa, Faslodex, and Aromasin",
+    "She reported rising tumor markers and metastatic cancer after a PET-CT scan",
+    "She participated in the CTSCU 40502 trial, randomized to the ixabepilone plus Avastin group",
+    "During the trial, she experienced dose-limiting toxicity in the fourth cycle, skipping Ixempra on the first and eighth days",
+    "The dose was subsequently reduced, and she tolerated it with mild neuropathy",
+    "She had no other major concerns besides a prior (non-confirmed) nasal issue",
+    "She is currently on her eighth day of Ixempra",
+    ""
+  ]
+}

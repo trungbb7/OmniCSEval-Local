@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor greets Evelyn and starts her annual exam. Evelyn reports her herniated disc and carpal tunnel release are doing well, with no pain or limitations. Doctor confirms herniated disc improvement post-steroid injection and notes no recurrent carpal tunnel symptoms. Evelyn mentions occasional chest pain (burning sensation) occurring 3 times a week while walking but subsiding with rest. No other cardiac symptoms like shortness of breath, nausea, or edema. Doctor performs physical exam, noting a mild heart murmur and clear lungs. Echocardiogram shows improved heart function (45% ejection fraction) and mild mitral regurgitation, with no new ECG changes. Doctor assesses carpal tunnel and herniated disc as stable, requiring no further intervention. For coronary artery disease, doctor plans to continue aspirin and Toprol, order a stress test for blockages, and start Crestor 20 mg daily. Doctor schedules follow-up tests and finalizes notes.",
+  "summ_sents": [
+    "Doctor greets Evelyn and starts her annual exam",
+    "Evelyn reports her herniated disc and carpal tunnel release are doing well, with no pain or limitations",
+    "Doctor confirms herniated disc improvement post-steroid injection and notes no recurrent carpal tunnel symptoms",
+    "Evelyn mentions occasional chest pain (burning sensation) occurring 3 times a week while walking but subsiding with rest",
+    "No other cardiac symptoms like shortness of breath, nausea, or edema",
+    "Doctor performs physical exam, noting a mild heart murmur and clear lungs",
+    "Echocardiogram shows improved heart function (45% ejection fraction) and mild mitral regurgitation, with no new ECG changes",
+    "Doctor assesses carpal tunnel and herniated disc as stable, requiring no further intervention",
+    "For coronary artery disease, doctor plans to continue aspirin and Toprol, order a stress test for blockages, and start Crestor 20 mg daily",
+    "Doctor schedules follow-up tests and finalizes notes",
+    ""
+  ]
+}

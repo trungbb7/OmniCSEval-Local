@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# compliments #Person2# on his new ice hockey skates, and #Person2# confirms they are new, having just joined a community league as a defender. He mentions that defense doesn’t require as fast skating as other positions. #Person1# reveals he plays goalie for the Rockets team. #Person2# mentions they might play against the Rockets next week. Both wrap up the conversation, agreeing to see each other later.",
+  "summ_sents": [
+    "#Person1# compliments #Person2# on his new ice hockey skates, and #Person2# confirms they are new, having just joined a community league as a defender",
+    "He mentions that defense doesn’t require as fast skating as other positions",
+    "#Person1# reveals he plays goalie for the Rockets team",
+    "#Person2# mentions they might play against the Rockets next week",
+    "Both wrap up the conversation, agreeing to see each other later",
+    ""
+  ]
+}

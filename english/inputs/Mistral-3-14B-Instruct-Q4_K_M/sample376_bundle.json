@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor Cruz evaluates a 54-year-old male patient, Mr. Edwards, presenting with a **stabbing, shooting pain** in the **right cheekbone area** of his face for about **two to three months**. The pain is **excruciating (10/10)**, triggered by **cold temperatures, wind, or sensory stimuli**, and lasts **minutes to an hour**. Mr. Edwards reports **no numbness, tingling, weakness, or vision changes**, and the pain is **localized to the right side**. He has tried **ibuprofen, Motrin, and Tiger Balm** without relief. His family doctor referred him for a **neurological evaluation**. During the exam, Doctor Cruz notes **mild sensory changes** (dullness to touch on the right side) and confirms **no motor weakness or asymmetry**. An **MRI reveals a small blood vessel compressing the trigeminal nerve**, suggesting **trigeminal neuralgia**. Doctor Cruz recommends starting with **Tegretol (carbamazepine)** as first-line treatment, explaining potential side effects like **memory loss, imbalance, skin reactions, or genetic risks**. Genetic testing is suggested before prescribing. If medication fails, **surgical decompression of the nerve** may be considered. A **one-month follow-up** is scheduled to assess progress.",
+  "summ_sents": [
+    "Doctor Cruz evaluates a 54-year-old male patient, Mr. Edwards, presenting with a **stabbing, shooting pain** in the **right cheekbone area** of his face for about **two to three months**",
+    "The pain is **excruciating (10/10)**, triggered by **cold temperatures, wind, or sensory stimuli**, and lasts **minutes to an hour**",
+    "Mr. Edwards reports **no numbness, tingling, weakness, or vision changes**, and the pain is **localized to the right side**",
+    "He has tried **ibuprofen, Motrin, and Tiger Balm** without relief",
+    "His family doctor referred him for a **neurological evaluation**",
+    "During the exam, Doctor Cruz notes **mild sensory changes** (dullness to touch on the right side) and confirms **no motor weakness or asymmetry**",
+    "An **MRI reveals a small blood vessel compressing the trigeminal nerve**, suggesting **trigeminal neuralgia**",
+    "Doctor Cruz recommends starting with **Tegretol (carbamazepine)** as first-line treatment, explaining potential side effects like **memory loss, imbalance, skin reactions, or genetic risks**",
+    "Genetic testing is suggested before prescribing",
+    "If medication fails, **surgical decompression of the nerve** may be considered",
+    "A **one-month follow-up** is scheduled to assess progress",
+    ""
+  ]
+}

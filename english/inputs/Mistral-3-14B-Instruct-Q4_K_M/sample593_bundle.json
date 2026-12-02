@@ -1,0 +1,11 @@
+{
+  "summary": "User plans a trip to Cambridge and requests help finding a 4-star hotel in the West that is affordable. Assistant suggests **The Cambridge Belfry**, which meets all criteria and offers free parking and Wi-Fi. User books 5 nights (Monday–Friday) for 7 people, receiving confirmation with reference **C505YX1I**. User then asks for a train from **Cambridge to Birmingham New Street** arriving by **14:15 on Tuesday**. Assistant finds an earlier train, confirms booking, and promises to send details.",
+  "summ_sents": [
+    "User plans a trip to Cambridge and requests help finding a 4-star hotel in the West that is affordable",
+    "Assistant suggests **The Cambridge Belfry**, which meets all criteria and offers free parking and Wi-Fi",
+    "User books 5 nights (Monday–Friday) for 7 people, receiving confirmation with reference **C505YX1I**",
+    "User then asks for a train from **Cambridge to Birmingham New Street** arriving by **14:15 on Tuesday**",
+    "Assistant finds an earlier train, confirms booking, and promises to send details",
+    ""
+  ]
+}

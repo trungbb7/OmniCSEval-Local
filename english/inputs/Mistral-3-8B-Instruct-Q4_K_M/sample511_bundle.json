@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor Gutierrez meets Miss Russell, a 39-year-old female, who presents with severe pain (rated 9/10) in her right upper arm. The pain started after she fell during a volleyball game, landing on her shoulder approximately 18 hours prior. Miss Russell has been taking ibuprofen but finds it ineffective. Her medical history includes gallstones (managed with Pepcid) and a lumbar fusion surgery six years ago. Upon examination, Doctor Gutierrez identifies a proximal humerus fracture, characterized by swelling, erythema, and tenderness over the right shoulder. Miss Russell has no numbness or tingling in her arm. The doctor plans to immobilize her arm in a long arm cast and sling to aid healing. If the fracture does not realign properly in two weeks, surgery may be considered. Doctor Gutierrez prescribes Lortab 500-5 mg (one to two tablets every six hours as needed) for pain management. Miss Russell has no known drug allergies. The doctor finalizes the report and arranges for the cast application and further follow-up.",
+  "summ_sents": [
+    "Doctor Gutierrez meets Miss Russell, a 39-year-old female, who presents with severe pain (rated 9/10) in her right upper arm",
+    "The pain started after she fell during a volleyball game, landing on her shoulder approximately 18 hours prior",
+    "Miss Russell has been taking ibuprofen but finds it ineffective",
+    "Her medical history includes gallstones (managed with Pepcid) and a lumbar fusion surgery six years ago",
+    "Upon examination, Doctor Gutierrez identifies a proximal humerus fracture, characterized by swelling, erythema, and tenderness over the right shoulder",
+    "Miss Russell has no numbness or tingling in her arm",
+    "The doctor plans to immobilize her arm in a long arm cast and sling to aid healing",
+    "If the fracture does not realign properly in two weeks, surgery may be considered",
+    "Doctor Gutierrez prescribes Lortab 500-5 mg (one to two tablets every six hours as needed) for pain management",
+    "Miss Russell has no known drug allergies",
+    "The doctor finalizes the report and arranges for the cast application and further follow-up",
+    ""
+  ]
+}

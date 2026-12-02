@@ -1,0 +1,14 @@
+{
+  "summary": "A patient reports severe knee pain, with the left knee worse than the right. The pain limits walking to about half a mile daily and requires taking stairs one at a time. The doctor confirms degenerative joint disease (arthritis) in both knees. The patient had arthroscopic surgeries on both knees in the early 1990s. Pain management has included anti-inflammatories, injections, and narcotics. The doctor suggests a left knee replacement first, as the right is less painful. The patient also has spinal stenosis and has undergone spinal decompression surgery and epidural steroid injections. Narcotics were prescribed by Doctor X.",
+  "summ_sents": [
+    "A patient reports severe knee pain, with the left knee worse than the right",
+    "The pain limits walking to about half a mile daily and requires taking stairs one at a time",
+    "The doctor confirms degenerative joint disease (arthritis) in both knees",
+    "The patient had arthroscopic surgeries on both knees in the early 1990s",
+    "Pain management has included anti-inflammatories, injections, and narcotics",
+    "The doctor suggests a left knee replacement first, as the right is less painful",
+    "The patient also has spinal stenosis and has undergone spinal decompression surgery and epidural steroid injections",
+    "Narcotics were prescribed by Doctor X",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation is a meeting among a group of researchers, including a professor (Professor C) and several PhD students (PhD A, PhD D, PhD F, Grad G, and Grad E), discussing various topics related to speech recognition and enhancement technologies. The meeting starts with technical issues regarding wireless microphones and their usage in the session. PhD F explains the new compute infrastructure, including the addition of twelve new SUN Blade 100 machines to be used as a compute farm, and introduces a command called 'run command' for distributing jobs across available machines. PhD A asks about parallelization of tasks using 'run command' and is advised to limit the number of jobs to avoid network saturation. The group discusses the Aurora speech enhancement project, with PhD A and PhD D sharing their progress on using spectral subtraction and other techniques, noting improvements in performance with endpoint information. They discuss the challenges and potential improvements in speech enhancement techniques, including Wiener filtering and signal subspace approaches. Professor C suggests exploring combinations of these techniques and using neural networks to identify useful information. Grad G introduces his PhD project idea on using acoustic events for speech recognition, inspired by multi-band techniques. Grad E shares his work on tracking formant changes using LPC roots for psycho-acoustic spectrum analysis. The meeting concludes with a brief mention of Sunil’s temporary relocation and a daily digits exercise.",
+  "summ_sents": [
+    "The conversation is a meeting among a group of researchers, including a professor (Professor C) and several PhD students (PhD A, PhD D, PhD F, Grad G, and Grad E), discussing various topics related to speech recognition and enhancement technologies",
+    "The meeting starts with technical issues regarding wireless microphones and their usage in the session",
+    "PhD F explains the new compute infrastructure, including the addition of twelve new SUN Blade 100 machines to be used as a compute farm, and introduces a command called 'run command' for distributing jobs across available machines",
+    "PhD A asks about parallelization of tasks using 'run command' and is advised to limit the number of jobs to avoid network saturation",
+    "The group discusses the Aurora speech enhancement project, with PhD A and PhD D sharing their progress on using spectral subtraction and other techniques, noting improvements in performance with endpoint information",
+    "They discuss the challenges and potential improvements in speech enhancement techniques, including Wiener filtering and signal subspace approaches",
+    "Professor C suggests exploring combinations of these techniques and using neural networks to identify useful information",
+    "Grad G introduces his PhD project idea on using acoustic events for speech recognition, inspired by multi-band techniques",
+    "Grad E shares his work on tracking formant changes using LPC roots for psycho-acoustic spectrum analysis",
+    "The meeting concludes with a brief mention of Sunil’s temporary relocation and a daily digits exercise",
+    ""
+  ]
+}

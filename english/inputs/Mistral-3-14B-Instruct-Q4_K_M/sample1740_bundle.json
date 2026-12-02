@@ -1,0 +1,16 @@
+{
+  "summary": "A team consisting of Marketing, Project Manager, Industrial Designer, and User Interface discusses the development of a new remote control prototype. The meeting starts with a presentation of the prototype, which features a gunmetal gray plastic base, a replaceable red latex cover, light-up buttons in pale blue and yellow, and a bright yellow logo. The buttons are designed to be indented and ergonomic, with a single curvature for better grip. The team evaluates the prototype using criteria like ease of use, fashionability, physical comfort, technological innovation, and trendiness. They rate it moderately across most criteria, with a notable discussion on its technological features like voice recognition. The Project Manager confirms the prototype is under budget at €11.20, well below the €12.50 limit. The team then reflects on the project process, noting restrictions on creativity due to the T_V_ remote constraint and lack of resources like whiteboards and internet. Despite this, they praise the teamwork and the use of laptops, wireless networks, and digital pens. Marketing suggests a bold marketing strategy, including a commercial comparing the remote to a fig-leaf, to create consumer desire. The meeting concludes with the team agreeing to proceed to production, followed by a celebratory party with margaritas.",
+  "summ_sents": [
+    "A team consisting of Marketing, Project Manager, Industrial Designer, and User Interface discusses the development of a new remote control prototype",
+    "The meeting starts with a presentation of the prototype, which features a gunmetal gray plastic base, a replaceable red latex cover, light-up buttons in pale blue and yellow, and a bright yellow logo",
+    "The buttons are designed to be indented and ergonomic, with a single curvature for better grip",
+    "The team evaluates the prototype using criteria like ease of use, fashionability, physical comfort, technological innovation, and trendiness",
+    "They rate it moderately across most criteria, with a notable discussion on its technological features like voice recognition",
+    "The Project Manager confirms the prototype is under budget at €11.20, well below the €12.50 limit",
+    "The team then reflects on the project process, noting restrictions on creativity due to the T_V_ remote constraint and lack of resources like whiteboards and internet",
+    "Despite this, they praise the teamwork and the use of laptops, wireless networks, and digital pens",
+    "Marketing suggests a bold marketing strategy, including a commercial comparing the remote to a fig-leaf, to create consumer desire",
+    "The meeting concludes with the team agreeing to proceed to production, followed by a celebratory party with margaritas",
+    ""
+  ]
+}

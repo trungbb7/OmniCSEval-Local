@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 offers assistance and Person2 seeks help finding an outfit for a formal party. Person1 asks for Person2’s dress size, and Person2 responds with a medium size (women’s 10 or 12). Person1 suggests a silk Parisian-style dress and matching blouse, which Person2 approves of. Person1 encourages Person2 to try it on, and after a positive fit, Person2 confirms the purchase. Both express gratitude, concluding the interaction.",
+  "summ_sents": [
+    "Person1 offers assistance and Person2 seeks help finding an outfit for a formal party",
+    "Person1 asks for Person2’s dress size, and Person2 responds with a medium size (women’s 10 or 12)",
+    "Person1 suggests a silk Parisian-style dress and matching blouse, which Person2 approves of",
+    "Person1 encourages Person2 to try it on, and after a positive fit, Person2 confirms the purchase",
+    "Both express gratitude, concluding the interaction",
+    ""
+  ]
+}

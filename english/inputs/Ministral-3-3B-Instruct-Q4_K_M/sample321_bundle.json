@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor greets Miss Lee and learns she experiences persistent pain in her arms and hands, particularly in the medial part of her left arm and palm. The pain is accompanied by a tingling sensation resembling numbness in her left hand, exacerbated at night after repetitive work. Doctor asks about handedness, neck pain, age (52), past symptoms, and current medications (Lyrica), which provides partial relief. Neurological exam reveals a positive Phalen’s test for Carpal Tunnel Syndrome (CTS). Doctor explains CTS causes numbness and tingling due to median nerve compression. Symptoms worsen with repetitive hand movements or anatomical wrist factors. No additional neurological abnormalities are detected. Patient expresses relief and reassurance from the diagnosis.",
+  "summ_sents": [
+    "Doctor greets Miss Lee and learns she experiences persistent pain in her arms and hands, particularly in the medial part of her left arm and palm",
+    "The pain is accompanied by a tingling sensation resembling numbness in her left hand, exacerbated at night after repetitive work",
+    "Doctor asks about handedness, neck pain, age (52), past symptoms, and current medications (Lyrica), which provides partial relief",
+    "Neurological exam reveals a positive Phalen’s test for Carpal Tunnel Syndrome (CTS)",
+    "Doctor explains CTS causes numbness and tingling due to median nerve compression",
+    "Symptoms worsen with repetitive hand movements or anatomical wrist factors",
+    "No additional neurological abnormalities are detected",
+    "Patient expresses relief and reassurance from the diagnosis",
+    ""
+  ]
+}

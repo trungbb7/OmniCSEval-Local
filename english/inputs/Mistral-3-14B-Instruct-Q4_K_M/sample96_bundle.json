@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor Diane’s follow-up visit discusses her **28-year-old patient’s** **uncontrolled hypertension** and **depression management**. The patient, Diane, reports a recent episode of **lightheadedness, falling, and a severe headache (BP ~200/–)** during a walk, which led to an ER visit. She attributes her **sporadic high BP spikes** to **poor monitoring while traveling for work**, though she **confirms she owns a BP cuff** and **takes lisinopril**. Diane also shares that **therapy and a strong support system (boyfriend, mom, brother)** have helped manage her **depression**, so no medication adjustment is needed. Physical exam reveals **trace lower-extremity edema** and a **stable 2/6 systolic ejection murmur** (leaky heart valve) with **no new cardiac concerns**. The doctor **increases lisinopril to 40mg/day**, instructs Diane to **monitor BP regularly via patient portal**, and may add a second agent if needed. Diane has **no other symptoms** beyond seasonal allergies. The visit concludes with Diane’s agreement to the plan and no further questions.",
+  "summ_sents": [
+    "Doctor Diane’s follow-up visit discusses her **28-year-old patient’s** **uncontrolled hypertension** and **depression management**",
+    "The patient, Diane, reports a recent episode of **lightheadedness, falling, and a severe headache (BP ~200/–)** during a walk, which led to an ER visit",
+    "She attributes her **sporadic high BP spikes** to **poor monitoring while traveling for work**, though she **confirms she owns a BP cuff** and **takes lisinopril**",
+    "Diane also shares that **therapy and a strong support system (boyfriend, mom, brother)** have helped manage her **depression**, so no medication adjustment is needed",
+    "Physical exam reveals **trace lower-extremity edema** and a **stable 2/6 systolic ejection murmur** (leaky heart valve) with **no new cardiac concerns**",
+    "The doctor **increases lisinopril to 40mg/day**, instructs Diane to **monitor BP regularly via patient portal**, and may add a second agent if needed",
+    "Diane has **no other symptoms** beyond seasonal allergies",
+    "The visit concludes with Diane’s agreement to the plan and no further questions",
+    ""
+  ]
+}

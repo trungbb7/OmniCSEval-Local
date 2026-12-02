@@ -1,0 +1,11 @@
+{
+  "summary": "Doctor confirms the patient's age as sixty-seven, ethnicity as White, and reviews past chemotherapy cycles (six cycles of carboplatin and Taxol). Patient recalls their last treatment on January 18, 2008. Doctor confirms the diagnosis as uterine papillary serous carcinoma. Patient reports experiencing numbness in the right upper arm without recent worsening. Patient denies numbness in toes, tingling, or burning.",
+  "summ_sents": [
+    "Doctor confirms the patient's age as sixty-seven, ethnicity as White, and reviews past chemotherapy cycles (six cycles of carboplatin and Taxol)",
+    "Patient recalls their last treatment on January 18, 2008",
+    "Doctor confirms the diagnosis as uterine papillary serous carcinoma",
+    "Patient reports experiencing numbness in the right upper arm without recent worsening",
+    "Patient denies numbness in toes, tingling, or burning",
+    ""
+  ]
+}

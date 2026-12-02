@@ -1,0 +1,13 @@
+{
+  "summary": "Customer reports issues with Prime Video, where some videos fail to play and others show an 'Unable to play video right now' error. Customer mentions uninstalling and reinstalling the app didn’t resolve the problem. Customer also notes that previously accessible seasons (e.g., *Shin Chan Season 1*) are now unavailable due to regional restrictions. Agent acknowledges the issue, requests the specific titles (*Shin Chan Season 1*), and escalates it internally. Customer follows up later, confirming the problem persists. Agent reassures the customer that the issue has been flagged internally and they’re working on it. Customer thanks the agent, and the conversation concludes.",
+  "summ_sents": [
+    "Customer reports issues with Prime Video, where some videos fail to play and others show an 'Unable to play video right now' error",
+    "Customer mentions uninstalling and reinstalling the app didn’t resolve the problem",
+    "Customer also notes that previously accessible seasons (e.g., *Shin Chan Season 1*) are now unavailable due to regional restrictions",
+    "Agent acknowledges the issue, requests the specific titles (*Shin Chan Season 1*), and escalates it internally",
+    "Customer follows up later, confirming the problem persists",
+    "Agent reassures the customer that the issue has been flagged internally and they’re working on it",
+    "Customer thanks the agent, and the conversation concludes",
+    ""
+  ]
+}

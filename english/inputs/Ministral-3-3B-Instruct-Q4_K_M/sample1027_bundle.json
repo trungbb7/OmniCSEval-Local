@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# greets #Person2# and learns that they have a mild cold but are not seeking medical attention. #Person2# mentions planning an end-of-term party with a focus on live music. #Person1# shares that their brother practices guitar daily but is not listening to a CD. #Person2# asks if the brother is free on Saturday to play at the party, suggesting he could be a suitable musician. #Person1# humorously responds that their brother is only 10 years old, making him unsuitable for the role.",
+  "summ_sents": [
+    "#Person1# greets #Person2# and learns that they have a mild cold but are not seeking medical attention",
+    "#Person2# mentions planning an end-of-term party with a focus on live music",
+    "#Person1# shares that their brother practices guitar daily but is not listening to a CD",
+    "#Person2# asks if the brother is free on Saturday to play at the party, suggesting he could be a suitable musician",
+    "#Person1# humorously responds that their brother is only 10 years old, making him unsuitable for the role",
+    ""
+  ]
+}

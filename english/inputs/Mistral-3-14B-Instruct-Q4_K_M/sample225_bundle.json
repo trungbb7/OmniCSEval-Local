@@ -1,0 +1,15 @@
+{
+  "summary": "Matthew visits the doctor due to vision changes, particularly struggling with dim lighting and noticing straight lines appearing wavy, especially in his right eye. These symptoms have worsened over the last three to four months. The doctor reviews Matthew’s history, noting he smokes about a pack a day and has neglected his blood pressure medication. During the eye exam, the doctor finds signs of **neovascular (wet) age-related macular degeneration (AMD)** in Matthew’s right eye, including drusen deposits, retinal thickening, subretinal fluid, exudate, and a hemorrhage. The left eye shows retinal pigment epithelium (RPE) changes but no hemorrhage or fluid. Diagnostic tests like OCT and fluorescein angiography confirm abnormal blood vessel growth leaking fluid and blood, causing central vision loss. The doctor explains that monthly injections of **Lucentis** (ranibizumab) into the vitreous humor of the eye can slow vision decline, though some loss may still occur. Matthew expresses concern about the injection but agrees to proceed. The doctor schedules the first injection immediately after discussing the procedure’s painlessness due to numbing.",
+  "summ_sents": [
+    "Matthew visits the doctor due to vision changes, particularly struggling with dim lighting and noticing straight lines appearing wavy, especially in his right eye",
+    "These symptoms have worsened over the last three to four months",
+    "The doctor reviews Matthew’s history, noting he smokes about a pack a day and has neglected his blood pressure medication",
+    "During the eye exam, the doctor finds signs of **neovascular (wet) age-related macular degeneration (AMD)** in Matthew’s right eye, including drusen deposits, retinal thickening, subretinal fluid, exudate, and a hemorrhage",
+    "The left eye shows retinal pigment epithelium (RPE) changes but no hemorrhage or fluid",
+    "Diagnostic tests like OCT and fluorescein angiography confirm abnormal blood vessel growth leaking fluid and blood, causing central vision loss",
+    "The doctor explains that monthly injections of **Lucentis** (ranibizumab) into the vitreous humor of the eye can slow vision decline, though some loss may still occur",
+    "Matthew expresses concern about the injection but agrees to proceed",
+    "The doctor schedules the first injection immediately after discussing the procedure’s painlessness due to numbing",
+    ""
+  ]
+}

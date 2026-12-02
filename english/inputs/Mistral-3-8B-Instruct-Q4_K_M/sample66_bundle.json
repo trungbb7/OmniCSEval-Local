@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports an issue with Spotify on their iPhone X running iOS 11.2 and Spotify version 8.4.25.906, where music fails to resume properly after accepting and ending a call. The music shows as playing but doesn’t actually play, and pausing isn’t possible without force-closing and reopening the app. The agent suggests restarting the iPhone and a reinstall of Spotify, but the customer finds no improvement. The customer confirms the issue doesn’t occur on their girlfriend’s iPhone 5s. The agent asks for the customer’s account details via DM to investigate further. The customer also inquires if Spotify has tested this specific scenario on the iPhone X.",
+  "summ_sents": [
+    "A customer reports an issue with Spotify on their iPhone X running iOS 11.2 and Spotify version 8.4.25.906, where music fails to resume properly after accepting and ending a call",
+    "The music shows as playing but doesn’t actually play, and pausing isn’t possible without force-closing and reopening the app",
+    "The agent suggests restarting the iPhone and a reinstall of Spotify, but the customer finds no improvement",
+    "The customer confirms the issue doesn’t occur on their girlfriend’s iPhone 5s",
+    "The agent asks for the customer’s account details via DM to investigate further",
+    "The customer also inquires if Spotify has tested this specific scenario on the iPhone X",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A 62-year-old male, Roger, presents for an emergency room follow-up after experiencing chest pain and shortness of breath during yard work in hot weather. The symptoms lasted about an hour and resolved without recurrence. Roger reports no prior chest pain episodes. His family history includes heart disease on his cousin’s side. He underwent recent knee surgery with no complications during physical therapy. His blood pressure was initially high (180/95) during the ER visit but normalized afterward. Physical exam revealed a carotid bruit, a systolic ejection murmur (3/6), and a mildly enlarged thyroid. No lower extremity edema was noted. Laboratory and imaging results showed normal EKG but an echocardiogram indicated mild reduced left ventricular ejection fraction. Doctor’s plan includes adding carvedilol (25 mg twice daily) for both hypertension and heart function. Lisinopril (10 mg daily) will continue. A cardiac catheterization is scheduled to investigate potential coronary artery blockages.",
+  "summ_sents": [
+    "A 62-year-old male, Roger, presents for an emergency room follow-up after experiencing chest pain and shortness of breath during yard work in hot weather",
+    "The symptoms lasted about an hour and resolved without recurrence",
+    "Roger reports no prior chest pain episodes",
+    "His family history includes heart disease on his cousin’s side",
+    "He underwent recent knee surgery with no complications during physical therapy",
+    "His blood pressure was initially high (180/95) during the ER visit but normalized afterward",
+    "Physical exam revealed a carotid bruit, a systolic ejection murmur (3/6), and a mildly enlarged thyroid",
+    "No lower extremity edema was noted",
+    "Laboratory and imaging results showed normal EKG but an echocardiogram indicated mild reduced left ventricular ejection fraction",
+    "Doctor’s plan includes adding carvedilol (25 mg twice daily) for both hypertension and heart function",
+    "Lisinopril (10 mg daily) will continue",
+    "A cardiac catheterization is scheduled to investigate potential coronary artery blockages",
+    ""
+  ]
+}

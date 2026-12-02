@@ -1,0 +1,14 @@
+{
+  "summary": "A customer (@115888) reaches out to @SpotifyCares regarding an issue where the description of a song on Spotify appears incorrectly. The customer shares a link (https://t.co/MxGauYdSFu) and mentions another link (https://t.co/1FvN4YKrSe) for further context. The Spotify support agent (@559512) asks for details about the problem and the user’s device/OS and Spotify version. The customer responds with iOS 10.2 and Spotify version 8.4.22.515. The agent suggests logging out, restarting the device, and logging back in to resolve the issue. The customer declines due to fear of forgetting their password and losing access to their premium subscription. The agent then suggests reinstalling Spotify, acknowledging that it would remove downloaded content. The agent provides a link (https://t.co/EqisDMwZAT) with reinstallation steps. The conversation ends without further resolution",
+  "summ_sents": [
+    "A customer (@115888) reaches out to @SpotifyCares regarding an issue where the description of a song on Spotify appears incorrectly",
+    "The customer shares a link (https://t.co/MxGauYdSFu) and mentions another link (https://t.co/1FvN4YKrSe) for further context",
+    "The Spotify support agent (@559512) asks for details about the problem and the user’s device/OS and Spotify version",
+    "The customer responds with iOS 10.2 and Spotify version 8.4.22.515",
+    "The agent suggests logging out, restarting the device, and logging back in to resolve the issue",
+    "The customer declines due to fear of forgetting their password and losing access to their premium subscription",
+    "The agent then suggests reinstalling Spotify, acknowledging that it would remove downloaded content",
+    "The agent provides a link (https://t.co/EqisDMwZAT) with reinstallation steps",
+    "The conversation ends without further resolution"
+  ]
+}

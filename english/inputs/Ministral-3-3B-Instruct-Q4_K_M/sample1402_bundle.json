@@ -1,0 +1,12 @@
+{
+  "summary": "User plans to travel from Bishops Stortford to Cambridge on Saturday evening. The train option TR7734 leaves Bishops Stortford at 19:29 and arrives in Cambridge at 20:07. The price for this ticket is £8.08. User is interested in visiting St. Catherine’s College in Cambridge. Entry to St. Catherine’s College is free. It functions as a historical college, not just an architectural site.",
+  "summ_sents": [
+    "User plans to travel from Bishops Stortford to Cambridge on Saturday evening",
+    "The train option TR7734 leaves Bishops Stortford at 19:29 and arrives in Cambridge at 20:07",
+    "The price for this ticket is £8.08",
+    "User is interested in visiting St. Catherine’s College in Cambridge",
+    "Entry to St. Catherine’s College is free",
+    "It functions as a historical college, not just an architectural site",
+    ""
+  ]
+}

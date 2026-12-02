@@ -1,0 +1,10 @@
+{
+  "summary": "The user inquires about attractions in the south of town and specifies an interest in cinemas, leading to the recommendation of Cineworld Cinema at Cambridge Leisure Park, Clifton Way (postcode: CB17 3DY) with the phone number 00872208000. The user requests train details from London Liverpool Street to Cambridge, and after confirming the first train after 21:15 on Monday (21:39), the reference number TR5906 is provided. The user books three train tickets for £49.80 each, with a reference number ETOI91ON for payment at the station. The user confirms no further assistance is needed and thanks the assistant.",
+  "summ_sents": [
+    "The user inquires about attractions in the south of town and specifies an interest in cinemas, leading to the recommendation of Cineworld Cinema at Cambridge Leisure Park, Clifton Way (postcode: CB17 3DY) with the phone number 00872208000",
+    "The user requests train details from London Liverpool Street to Cambridge, and after confirming the first train after 21:15 on Monday (21:39), the reference number TR5906 is provided",
+    "The user books three train tickets for £49.80 each, with a reference number ETOI91ON for payment at the station",
+    "The user confirms no further assistance is needed and thanks the assistant",
+    ""
+  ]
+}

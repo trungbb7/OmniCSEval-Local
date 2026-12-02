@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor, Dax, begins the conversation with Stephanie, a 49-year-old female with a medical history of congestive heart failure, kidney stones, and a prior colonoscopy. He informs her about an abnormal lab finding: low hemoglobin (8.2). Stephanie reports feeling increasingly tired and dizzy over the past couple of months, even with routine activities. She denies recent blood in stools, heavy menstrual bleeding, passing out, weight loss, or fever. Stephanie mentions some swelling in her legs, likely due to increased salt intake during recent travel. The doctor notes a mild systolic ejection murmur and trace to one-plus pitting edema in her ankles. Stephanie’s echocardiogram shows a 45% heart pumping function and moderate mitral regurgitation. The doctor’s plan includes ordering additional anemia labs, referring Stephanie to gastroenterology for further evaluation (endoscopy and colonoscopy), and starting a diuretic (Lasix 40mg daily) for her congestive heart failure. Stephanie is advised to continue her current heart medications (Toprol and Lisinopril), monitor her weight daily, and reduce salt intake. The doctor reassures her that her kidney stones seem stable for now and advises staying hydrated. Stephanie has no further questions.",
+  "summ_sents": [
+    "The doctor, Dax, begins the conversation with Stephanie, a 49-year-old female with a medical history of congestive heart failure, kidney stones, and a prior colonoscopy",
+    "He informs her about an abnormal lab finding: low hemoglobin (8.2)",
+    "Stephanie reports feeling increasingly tired and dizzy over the past couple of months, even with routine activities",
+    "She denies recent blood in stools, heavy menstrual bleeding, passing out, weight loss, or fever",
+    "Stephanie mentions some swelling in her legs, likely due to increased salt intake during recent travel",
+    "The doctor notes a mild systolic ejection murmur and trace to one-plus pitting edema in her ankles",
+    "Stephanie’s echocardiogram shows a 45% heart pumping function and moderate mitral regurgitation",
+    "The doctor’s plan includes ordering additional anemia labs, referring Stephanie to gastroenterology for further evaluation (endoscopy and colonoscopy), and starting a diuretic (Lasix 40mg daily) for her congestive heart failure",
+    "Stephanie is advised to continue her current heart medications (Toprol and Lisinopril), monitor her weight daily, and reduce salt intake",
+    "The doctor reassures her that her kidney stones seem stable for now and advises staying hydrated",
+    "Stephanie has no further questions",
+    ""
+  ]
+}

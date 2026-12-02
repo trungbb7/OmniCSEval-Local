@@ -1,0 +1,18 @@
+{
+  "summary": "The conversation is a project kick-off meeting for developing a new **trendy, user-friendly, and original remote control** for televisions and potentially other devices. The meeting includes four participants: a **Project Manager**, a **Marketing Expert (Ruud)**, a **User Interface Designer (Roo)**, and an **Industrial Designer (Sebastian)**. The project aims to create a **universal remote control** with a selling price of **25 Euros**, targeting an international market, and aiming for a profit of **50 million Euros**. The production cost should not exceed **12.50 Euros**. The meeting covers three design stages: **functional design, conceptual design, and detailed design**. Key points discussed include the following. The remote should be **user-friendly, trendy, and interoperable** with multiple devices like TVs, DVD players, cell phones, and audio equipment. Communication methods like **Bluetooth and infrared** are considered, with a preference for Bluetooth for its modern appeal. The remote should be **easy to use**, with **visible and tactile buttons** that work well in the dark. The remote should be **rechargeable or low-power** to avoid frequent battery changes. The team agrees to use **SMARTboard tools** for collaboration during meetings. The meeting ends with a reminder that individual tasks will be assigned and discussed in the next meeting in thirty minutes.",
+  "summ_sents": [
+    "The conversation is a project kick-off meeting for developing a new **trendy, user-friendly, and original remote control** for televisions and potentially other devices",
+    "The meeting includes four participants: a **Project Manager**, a **Marketing Expert (Ruud)**, a **User Interface Designer (Roo)**, and an **Industrial Designer (Sebastian)**",
+    "The project aims to create a **universal remote control** with a selling price of **25 Euros**, targeting an international market, and aiming for a profit of **50 million Euros**",
+    "The production cost should not exceed **12.50 Euros**",
+    "The meeting covers three design stages: **functional design, conceptual design, and detailed design**",
+    "Key points discussed include the following",
+    "The remote should be **user-friendly, trendy, and interoperable** with multiple devices like TVs, DVD players, cell phones, and audio equipment",
+    "Communication methods like **Bluetooth and infrared** are considered, with a preference for Bluetooth for its modern appeal",
+    "The remote should be **easy to use**, with **visible and tactile buttons** that work well in the dark",
+    "The remote should be **rechargeable or low-power** to avoid frequent battery changes",
+    "The team agrees to use **SMARTboard tools** for collaboration during meetings",
+    "The meeting ends with a reminder that individual tasks will be assigned and discussed in the next meeting in thirty minutes",
+    ""
+  ]
+}

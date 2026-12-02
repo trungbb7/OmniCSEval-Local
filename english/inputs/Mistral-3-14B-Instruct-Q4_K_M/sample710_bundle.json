@@ -1,0 +1,18 @@
+{
+  "summary": "The team holds a functional design meeting for a new remote control. The Project Manager starts by reviewing the agenda and notes from the previous meeting, emphasizing merging strong competitor points and ensuring compatibility with new DVD and technical releases. Key design principles include a recognizable central button, ergonomic fit, and familiar yet original design. New project requirements are discussed, including dropping teletext and DVD compatibility due to time constraints. The team targets a younger audience, focusing on features like LCD screens and speech recognition, though cost and feasibility are concerns. Marketing presents findings on user dislikes, such as ugly designs and lost remotes, and highlights the importance of intuitive design and thumb-friendly buttons. The Industrial Designer explains the basic functionality of a remote control and suggests prioritizing essential buttons like power, channel, and volume. The User Interface Designer proposes a removable front for customization while maintaining brand recognition. The team debates the placement of an LCD screen, with a consensus leaning towards the bottom for familiarity. They decide on essential functions like power, channel up/down, volume, mute, and a menu button. Additional features like screen settings and brightness/contrast adjustments are discussed but deferred to the menu. The meeting concludes with plans to finalize designs during the lunch break.",
+  "summ_sents": [
+    "The team holds a functional design meeting for a new remote control",
+    "The Project Manager starts by reviewing the agenda and notes from the previous meeting, emphasizing merging strong competitor points and ensuring compatibility with new DVD and technical releases",
+    "Key design principles include a recognizable central button, ergonomic fit, and familiar yet original design",
+    "New project requirements are discussed, including dropping teletext and DVD compatibility due to time constraints",
+    "The team targets a younger audience, focusing on features like LCD screens and speech recognition, though cost and feasibility are concerns",
+    "Marketing presents findings on user dislikes, such as ugly designs and lost remotes, and highlights the importance of intuitive design and thumb-friendly buttons",
+    "The Industrial Designer explains the basic functionality of a remote control and suggests prioritizing essential buttons like power, channel, and volume",
+    "The User Interface Designer proposes a removable front for customization while maintaining brand recognition",
+    "The team debates the placement of an LCD screen, with a consensus leaning towards the bottom for familiarity",
+    "They decide on essential functions like power, channel up/down, volume, mute, and a menu button",
+    "Additional features like screen settings and brightness/contrast adjustments are discussed but deferred to the menu",
+    "The meeting concludes with plans to finalize designs during the lunch break",
+    ""
+  ]
+}

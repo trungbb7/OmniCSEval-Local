@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about train information from Peterborough and confirms a booking for 6 people on Tuesday. The assistant provides a train (TR5060) departing at 11:48, arriving by 12:38, with a fee of 99 GBP payable at the station. The user also asks for an expensive restaurant on Cambridge’s west side, and the assistant suggests **Graffiti**. The assistant provides Graffiti’s contact details: phone number **01223277977** and postcode **CB3 0LX**. The user confirms no further assistance is needed.",
+  "summ_sents": [
+    "User inquires about train information from Peterborough and confirms a booking for 6 people on Tuesday",
+    "The assistant provides a train (TR5060) departing at 11:48, arriving by 12:38, with a fee of 99 GBP payable at the station",
+    "The user also asks for an expensive restaurant on Cambridge’s west side, and the assistant suggests **Graffiti**",
+    "The assistant provides Graffiti’s contact details: phone number **01223277977** and postcode **CB3 0LX**",
+    "The user confirms no further assistance is needed",
+    ""
+  ]
+}

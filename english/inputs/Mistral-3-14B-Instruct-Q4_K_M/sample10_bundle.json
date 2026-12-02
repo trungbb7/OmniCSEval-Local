@@ -1,0 +1,18 @@
+{
+  "summary": "The team holds a conceptual design meeting for a new remote control. The Project Manager outlines the meeting’s purpose: deciding on component concepts (energy source, chip, case material), user interface concepts, and supplementary features. Rama (Industrial Designer) proposes using batteries instead of solar cells due to energy efficiency concerns. Titanium is preferred over rubber or plastic for the case due to cost and manufacturing constraints, though double-curved shapes are not feasible. Push buttons are favored over LCD displays to reduce costs and accommodate speech recognition technology. The team agrees to include a small LCD display for information output only. Marketing emphasizes that the remote control must be fancy, technologically innovative, and easy to use, with fancy and innovation being more important than functionality. Trends indicate a preference for fruit/vegetable-inspired shapes and spongy textures. The team decides to explore two options: a titanium case with fruit-like shapes or a spongy rubber case. Speech recognition and location features are considered important selling points. The team will work on a prototype using modeling clay, with Rama focusing on look and feel, Sammy on user interface design, and Marketing on product evaluation. The next meeting is scheduled in thirty minutes.",
+  "summ_sents": [
+    "The team holds a conceptual design meeting for a new remote control",
+    "The Project Manager outlines the meeting’s purpose: deciding on component concepts (energy source, chip, case material), user interface concepts, and supplementary features",
+    "Rama (Industrial Designer) proposes using batteries instead of solar cells due to energy efficiency concerns",
+    "Titanium is preferred over rubber or plastic for the case due to cost and manufacturing constraints, though double-curved shapes are not feasible",
+    "Push buttons are favored over LCD displays to reduce costs and accommodate speech recognition technology",
+    "The team agrees to include a small LCD display for information output only",
+    "Marketing emphasizes that the remote control must be fancy, technologically innovative, and easy to use, with fancy and innovation being more important than functionality",
+    "Trends indicate a preference for fruit/vegetable-inspired shapes and spongy textures",
+    "The team decides to explore two options: a titanium case with fruit-like shapes or a spongy rubber case",
+    "Speech recognition and location features are considered important selling points",
+    "The team will work on a prototype using modeling clay, with Rama focusing on look and feel, Sammy on user interface design, and Marketing on product evaluation",
+    "The next meeting is scheduled in thirty minutes",
+    ""
+  ]
+}

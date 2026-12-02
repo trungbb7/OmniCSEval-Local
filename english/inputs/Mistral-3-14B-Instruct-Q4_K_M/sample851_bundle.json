@@ -1,0 +1,22 @@
+{
+  "summary": "A group of researchers and students discuss technical and logistical aspects of a speech recognition project. They begin by addressing microphone placement and wireless setup, with Grad E suggesting optimal positioning for wireless mics near the mouth and adjusting the boom. Grad F and others test their microphone channels, with some issues noted on channel five. Professor B and others discuss the importance of recording and ensuring proper setup. PhD C presents initial recognition results using a basic recognizer trained on Switchboard data, achieving surprisingly good results despite no adaptation or cross-word models. The group discusses a glitch in the recording that caused recognition errors, which is attributed to a synchronization issue. They explore potential solutions like downsampling and different filters, with Grad F and PhD C agreeing to test undownsampled audio files. Postdoc G raises concerns about legal and ethical issues regarding data usage and transcription approval. Grad E and others discuss the need for a system to approve and review transcripts. PhD C mentions plans to involve transcribers in a meeting to discuss their observations and challenges. The group discusses adding more microphones and wireless units, with Grad E proposing to test a different headset for comfort. They also consider a handheld microphone for additional participants. Postdoc G provides an update on transcription progress and suggests a meeting for transcribers to discuss their experiences. Postdoc G outlines a visit by John Fiscus the next day, covering topics like room acoustics, transcription processes, and standards. Grad J introduces himself as a new participant working on echo cancellation for overlapping speech. Finally, the group decides to proceed with digit readings and adjourns.",
+  "summ_sents": [
+    "A group of researchers and students discuss technical and logistical aspects of a speech recognition project",
+    "They begin by addressing microphone placement and wireless setup, with Grad E suggesting optimal positioning for wireless mics near the mouth and adjusting the boom",
+    "Grad F and others test their microphone channels, with some issues noted on channel five",
+    "Professor B and others discuss the importance of recording and ensuring proper setup",
+    "PhD C presents initial recognition results using a basic recognizer trained on Switchboard data, achieving surprisingly good results despite no adaptation or cross-word models",
+    "The group discusses a glitch in the recording that caused recognition errors, which is attributed to a synchronization issue",
+    "They explore potential solutions like downsampling and different filters, with Grad F and PhD C agreeing to test undownsampled audio files",
+    "Postdoc G raises concerns about legal and ethical issues regarding data usage and transcription approval",
+    "Grad E and others discuss the need for a system to approve and review transcripts",
+    "PhD C mentions plans to involve transcribers in a meeting to discuss their observations and challenges",
+    "The group discusses adding more microphones and wireless units, with Grad E proposing to test a different headset for comfort",
+    "They also consider a handheld microphone for additional participants",
+    "Postdoc G provides an update on transcription progress and suggests a meeting for transcribers to discuss their experiences",
+    "Postdoc G outlines a visit by John Fiscus the next day, covering topics like room acoustics, transcription processes, and standards",
+    "Grad J introduces himself as a new participant working on echo cancellation for overlapping speech",
+    "Finally, the group decides to proceed with digit readings and adjourns",
+    ""
+  ]
+}

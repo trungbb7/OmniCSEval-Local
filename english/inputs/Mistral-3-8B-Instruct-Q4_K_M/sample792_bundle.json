@@ -1,0 +1,17 @@
+{
+  "summary": "The **Functional Design Meeting** for a new remote control project begins with the **Project Manager (PM)** setting the agenda and handing over to team members for their individual presentations. The **Industrial Designer (ID)** starts by presenting the functional design of the remote control, identifying key components like the energy source, chip, user interface, and infrared terminal. The ID mentions the need to simplify the design, focusing on television functionality only, and removing outdated features like teletext. The PM and team discuss the last-minute changes, including the need for a unique design incorporating company colors and slogans. The **User Interface (UI) Designer** follows, presenting findings on essential remote control functions such as power on/off, channel selection, and volume control. The UI Designer emphasizes simplicity and minimalism, suggesting only essential buttons and a menu for additional functions. The **Marketing** representative presents survey results highlighting user preferences, including a desire for stylish, sleek designs, and the popularity of voice recognition among younger users (15-35 years old). Key points include the need for a minimalist design, ergonomic considerations, and the potential for voice recognition as an additional feature. The team discusses the target audience, settling on a focus on the 15-35 age group, aiming for a balance between functionality and style. The PM outlines next steps: completing a questionnaire and summary, sharing presentations in a shared folder, and further individual work after lunch. The meeting concludes with a plan to revisit the project after lunch for further conceptual work.",
+  "summ_sents": [
+    "The **Functional Design Meeting** for a new remote control project begins with the **Project Manager (PM)** setting the agenda and handing over to team members for their individual presentations",
+    "The **Industrial Designer (ID)** starts by presenting the functional design of the remote control, identifying key components like the energy source, chip, user interface, and infrared terminal",
+    "The ID mentions the need to simplify the design, focusing on television functionality only, and removing outdated features like teletext",
+    "The PM and team discuss the last-minute changes, including the need for a unique design incorporating company colors and slogans",
+    "The **User Interface (UI) Designer** follows, presenting findings on essential remote control functions such as power on/off, channel selection, and volume control",
+    "The UI Designer emphasizes simplicity and minimalism, suggesting only essential buttons and a menu for additional functions",
+    "The **Marketing** representative presents survey results highlighting user preferences, including a desire for stylish, sleek designs, and the popularity of voice recognition among younger users (15-35 years old)",
+    "Key points include the need for a minimalist design, ergonomic considerations, and the potential for voice recognition as an additional feature",
+    "The team discusses the target audience, settling on a focus on the 15-35 age group, aiming for a balance between functionality and style",
+    "The PM outlines next steps: completing a questionnaire and summary, sharing presentations in a shared folder, and further individual work after lunch",
+    "The meeting concludes with a plan to revisit the project after lunch for further conceptual work",
+    ""
+  ]
+}

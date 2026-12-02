@@ -1,0 +1,15 @@
+{
+  "summary": "The patient reports high lipid levels, high blood pressure, and a possible metabolic syndrome. Doctor notes these findings and discusses the patient’s diet. Patient admits struggling with the initial meal plan, feeling weight gain instead of loss. Patient mentions trying to follow it best but feels unsure about its effectiveness. Patient shares regular physical activity: walking 1.5–2 miles most days and gardening/yard work. Doctor acknowledges the benefits of gardening. Patient returns seeking help, citing the South Beach Diet’s temporary success but recognizing it’s not sustainable or healthy. Patient expresses a desire for a structured plan to lose weight while enforcing a low-fat diet. Doctor agrees to create a new plan for the patient.",
+  "summ_sents": [
+    "The patient reports high lipid levels, high blood pressure, and a possible metabolic syndrome",
+    "Doctor notes these findings and discusses the patient’s diet",
+    "Patient admits struggling with the initial meal plan, feeling weight gain instead of loss",
+    "Patient mentions trying to follow it best but feels unsure about its effectiveness",
+    "Patient shares regular physical activity: walking 1.5–2 miles most days and gardening/yard work",
+    "Doctor acknowledges the benefits of gardening",
+    "Patient returns seeking help, citing the South Beach Diet’s temporary success but recognizing it’s not sustainable or healthy",
+    "Patient expresses a desire for a structured plan to lose weight while enforcing a low-fat diet",
+    "Doctor agrees to create a new plan for the patient",
+    ""
+  ]
+}

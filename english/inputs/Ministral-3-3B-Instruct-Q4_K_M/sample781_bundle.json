@@ -1,0 +1,17 @@
+{
+  "summary": "Patient X Y Z, aged seventy-six, is a resident of A S D F and was referred by Doctor A B C. Doctor X and Doctor_2 reviewed her medical history and current diagnoses, confirming she has hyperlipidemia, hypertension, and atherosclerotic cerebrovascular disease. She underwent decompression surgery at L3 and L4 by Dr. Stanley Gertzbein, with additional lower leg surgeries. Post-surgery, she experienced pain in the right L4 distribution. Diagnostic reports revealed spondylolisthesis, L4/L5 stenosis with surgical fusion changes, and a lumbar CT myelogram. MRI findings included grade two L4 anterior spondylolisthesis, facet joint disease, foraminal disc protrusion on the right, and severe degeneration at L3/L4. Patient reports constant, burning, shooting, aching pain (rated as a daily nine on a scale of zero to ten) primarily in the front of her lower leg and right hip. Pain worsens with walking and standing but improves with rest, sitting, sleeping, or massage. She walks a block before experiencing weakness. Patient denies bowel/bladder dysfunction, saddle area hypoesthesia, numbness, tingling, weakness, or Valsalva-related exacerbation. She has been taking Tylenol.",
+  "summ_sents": [
+    "Patient X Y Z, aged seventy-six, is a resident of A S D F and was referred by Doctor A B C",
+    "Doctor X and Doctor_2 reviewed her medical history and current diagnoses, confirming she has hyperlipidemia, hypertension, and atherosclerotic cerebrovascular disease",
+    "She underwent decompression surgery at L3 and L4 by Dr. Stanley Gertzbein, with additional lower leg surgeries",
+    "Post-surgery, she experienced pain in the right L4 distribution",
+    "Diagnostic reports revealed spondylolisthesis, L4/L5 stenosis with surgical fusion changes, and a lumbar CT myelogram",
+    "MRI findings included grade two L4 anterior spondylolisthesis, facet joint disease, foraminal disc protrusion on the right, and severe degeneration at L3/L4",
+    "Patient reports constant, burning, shooting, aching pain (rated as a daily nine on a scale of zero to ten) primarily in the front of her lower leg and right hip",
+    "Pain worsens with walking and standing but improves with rest, sitting, sleeping, or massage",
+    "She walks a block before experiencing weakness",
+    "Patient denies bowel/bladder dysfunction, saddle area hypoesthesia, numbness, tingling, weakness, or Valsalva-related exacerbation",
+    "She has been taking Tylenol",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer (@Delta) repeatedly attempted to contact Delta to change their flight reservation but faced delays and no confirmation. Delta’s agent (@769085) responded via Twitter, asking for the confirmation number via **Direct Message (DM)**. The customer sent the details, and the agent resolved the issue just before the fee window closed. The customer expressed gratitude. Later, the customer noticed they hadn’t received confirmation of the cancellation or the return of miles/money. The agent acknowledged the redeposit request and informed the customer that the miles would take **3-5 business days** to reflect back in their account.",
+  "summ_sents": [
+    "A customer (@Delta) repeatedly attempted to contact Delta to change their flight reservation but faced delays and no confirmation",
+    "Delta’s agent (@769085) responded via Twitter, asking for the confirmation number via **Direct Message (DM)**",
+    "The customer sent the details, and the agent resolved the issue just before the fee window closed",
+    "The customer expressed gratitude",
+    "Later, the customer noticed they hadn’t received confirmation of the cancellation or the return of miles/money",
+    "The agent acknowledged the redeposit request and informed the customer that the miles would take **3-5 business days** to reflect back in their account",
+    ""
+  ]
+}

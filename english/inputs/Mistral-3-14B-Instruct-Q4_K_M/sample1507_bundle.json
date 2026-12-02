@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor reviews Bruce’s chronic conditions—depression, type 2 diabetes, and hypertension—during a follow-up visit. Bruce mentions increased anxiety and stress due to holiday preparations but reports a positive Thanksgiving despite the workload. He plans a warm-weather vacation for the new year. For depression, Bruce prefers non-medication strategies and shares his past success with morning walks and yard work, though seasonal changes disrupted this routine. Doctor suggests talk therapy via psychiatry referral. Regarding diabetes, Bruce admits to holiday dietary lapses but is now monitoring intake more closely. Doctor notes elevated hemoglobin A1c (8%) and plans to increase metformin to 1000 mg twice daily while ordering a follow-up A1c test and lipid panel. For hypertension, Bruce follows up with blood pressure logs and continues lisinopril. Doctor orders an echocardiogram to recheck a previously noted heart murmur. Physical exam reveals mild leg swelling (likely diet-related) and a non-concerning heart murmur. No concerning symptoms (chest pain, shortness of breath, etc.) reported. EKG and labs appear normal. Doctor confirms no immediate concerns and prepares discharge instructions.",
+  "summ_sents": [
+    "Doctor reviews Bruce’s chronic conditions—depression, type 2 diabetes, and hypertension—during a follow-up visit",
+    "Bruce mentions increased anxiety and stress due to holiday preparations but reports a positive Thanksgiving despite the workload",
+    "He plans a warm-weather vacation for the new year",
+    "For depression, Bruce prefers non-medication strategies and shares his past success with morning walks and yard work, though seasonal changes disrupted this routine",
+    "Doctor suggests talk therapy via psychiatry referral",
+    "Regarding diabetes, Bruce admits to holiday dietary lapses but is now monitoring intake more closely",
+    "Doctor notes elevated hemoglobin A1c (8%) and plans to increase metformin to 1000 mg twice daily while ordering a follow-up A1c test and lipid panel",
+    "For hypertension, Bruce follows up with blood pressure logs and continues lisinopril",
+    "Doctor orders an echocardiogram to recheck a previously noted heart murmur",
+    "Physical exam reveals mild leg swelling (likely diet-related) and a non-concerning heart murmur",
+    "No concerning symptoms (chest pain, shortness of breath, etc.) reported",
+    "EKG and labs appear normal",
+    "Doctor confirms no immediate concerns and prepares discharge instructions",
+    ""
+  ]
+}

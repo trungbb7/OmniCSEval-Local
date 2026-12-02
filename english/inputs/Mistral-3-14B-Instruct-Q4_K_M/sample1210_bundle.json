@@ -1,0 +1,15 @@
+{
+  "summary": "A patient consults Doctor Smith from Babylon about experiencing lower abdominal pain for the last two days, accompanied by feeling hot and sweaty. The patient confirms no prior similar pain but describes the pain as centered in the lower abdomen with mild nausea but no vomiting. Recent constipation has resolved, but there was slight pinkish blood in the urine, though no pain or increased frequency while urinating. The patient has not traveled abroad recently and has no significant medical history except for a family history of breast cancer in their mother. The patient lives with their parents, drinks beer four times a week, and has no allergies except to amoxycillin. The patient has regular periods with no unusual bleeding. Doctor Smith suspects a possible urinary infection and prescribes a three-day course of antibiotics. The patient is advised to start the medication immediately and to seek further consultation if symptoms worsen, new symptoms develop, or if there is a recurrence. The doctor confirms the pharmacy allocation and concludes the consultation.",
+  "summ_sents": [
+    "A patient consults Doctor Smith from Babylon about experiencing lower abdominal pain for the last two days, accompanied by feeling hot and sweaty",
+    "The patient confirms no prior similar pain but describes the pain as centered in the lower abdomen with mild nausea but no vomiting",
+    "Recent constipation has resolved, but there was slight pinkish blood in the urine, though no pain or increased frequency while urinating",
+    "The patient has not traveled abroad recently and has no significant medical history except for a family history of breast cancer in their mother",
+    "The patient lives with their parents, drinks beer four times a week, and has no allergies except to amoxycillin",
+    "The patient has regular periods with no unusual bleeding",
+    "Doctor Smith suspects a possible urinary infection and prescribes a three-day course of antibiotics",
+    "The patient is advised to start the medication immediately and to seek further consultation if symptoms worsen, new symptoms develop, or if there is a recurrence",
+    "The doctor confirms the pharmacy allocation and concludes the consultation",
+    ""
+  ]
+}

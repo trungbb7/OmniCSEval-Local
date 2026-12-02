@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacted Safaricom Care regarding a mistaken payment to the wrong till number. Initially, the provided transaction IDs (LKUCFY05K8, LKUCFYO5K8, LKU6FY05K8) were deemed incorrect by the agent. Upon further verification, the customer shared a screenshot of the incorrect transaction message. The agent then requested additional details—customer’s name, transaction amount, phone number, and ID number—via DM for reversal assistance. The customer provided the incorrect transaction details again, prompting the agent to direct them to Safaricom’s reversal assistance link (https://t.co/jF6LqBUAqM). The conversation ended without resolving the reversal request.",
+  "summ_sents": [
+    "A customer contacted Safaricom Care regarding a mistaken payment to the wrong till number",
+    "Initially, the provided transaction IDs (LKUCFY05K8, LKUCFYO5K8, LKU6FY05K8) were deemed incorrect by the agent",
+    "Upon further verification, the customer shared a screenshot of the incorrect transaction message",
+    "The agent then requested additional details—customer’s name, transaction amount, phone number, and ID number—via DM for reversal assistance",
+    "The customer provided the incorrect transaction details again, prompting the agent to direct them to Safaricom’s reversal assistance link (https://t.co/jF6LqBUAqM)",
+    "The conversation ended without resolving the reversal request",
+    ""
+  ]
+}

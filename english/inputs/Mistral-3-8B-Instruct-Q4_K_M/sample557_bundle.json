@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Dax introduces himself to Cheryl, a 34-year-old female with hypertension, who presents with lower back pain that started six days ago during a walk. Cheryl describes the pain as a sudden, stiffening sensation in her lower back, occurring bilaterally, possibly exacerbated by deadlifts. She has been managing the pain with ibuprofen and heat. Doctor Dax reviews her medical history, noting her increased physical activity and recent lifting. Cheryl mentions her blood pressure is well-controlled with lisinopril and home monitoring, aided by dietary changes. During the physical exam, Doctor Dax finds localized tenderness and pain with movement in Cheryl’s lumbar spine, but no neurological symptoms like numbness, tingling, or weakness. An x-ray and labs show no abnormalities, ruling out fractures or infections. Doctor Dax diagnoses Cheryl with a lumbar strain and prescribes meloxicam 15mg daily, recommending ice/heat application and physical therapy for back strengthening. He continues her lisinopril 10mg daily for hypertension and orders a refill. The nurse will follow up shortly.",
+  "summ_sents": [
+    "Doctor Dax introduces himself to Cheryl, a 34-year-old female with hypertension, who presents with lower back pain that started six days ago during a walk",
+    "Cheryl describes the pain as a sudden, stiffening sensation in her lower back, occurring bilaterally, possibly exacerbated by deadlifts",
+    "She has been managing the pain with ibuprofen and heat",
+    "Doctor Dax reviews her medical history, noting her increased physical activity and recent lifting",
+    "Cheryl mentions her blood pressure is well-controlled with lisinopril and home monitoring, aided by dietary changes",
+    "During the physical exam, Doctor Dax finds localized tenderness and pain with movement in Cheryl’s lumbar spine, but no neurological symptoms like numbness, tingling, or weakness",
+    "An x-ray and labs show no abnormalities, ruling out fractures or infections",
+    "Doctor Dax diagnoses Cheryl with a lumbar strain and prescribes meloxicam 15mg daily, recommending ice/heat application and physical therapy for back strengthening",
+    "He continues her lisinopril 10mg daily for hypertension and orders a refill",
+    "The nurse will follow up shortly",
+    ""
+  ]
+}

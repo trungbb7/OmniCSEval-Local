@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor initiates the appointment by confirming the patient’s (Mason) referral for evaluation of kidney stones, which were diagnosed by his primary care physician (PCP). Mason describes experiencing sudden, severe pain in his right back and groin area about a week prior while working with horses, accompanied by sweating and nausea. The pain radiated almost to his groin but was not constant, occurring intermittently after diagnosis. He has not noticed blood or darker urine but has been straining his urine without seeing any stones. Mason has no prior history of kidney stones, though his father has had them. The doctor performs a physical exam, noting tenderness over Mason’s right kidney but no signs of abdominal issues or fever. The CT scan confirms a 0.5 cm stone in the proximal right ureter with no evidence of hydronephrosis. The doctor’s assessment and plan include increasing fluid intake, prescribing oxycodone (5 mg every 6-8 hours) for pain and acetaminophen for breakthrough pain, continuing to use a urine strainer, and ordering a BMP, urinalysis, and urine culture to check for infection. Follow-up is scheduled in one to two weeks to assess if the stone has passed. If not, further treatment like lithotripsy may be discussed. Mason expresses understanding and gratitude, and the doctor concludes by arranging for the nurse to provide the prescription.",
+  "summ_sents": [
+    "The doctor initiates the appointment by confirming the patient’s (Mason) referral for evaluation of kidney stones, which were diagnosed by his primary care physician (PCP). Mason describes experiencing sudden, severe pain in his right back and groin area about a week prior while working with horses, accompanied by sweating and nausea",
+    "The pain radiated almost to his groin but was not constant, occurring intermittently after diagnosis",
+    "He has not noticed blood or darker urine but has been straining his urine without seeing any stones",
+    "Mason has no prior history of kidney stones, though his father has had them",
+    "The doctor performs a physical exam, noting tenderness over Mason’s right kidney but no signs of abdominal issues or fever",
+    "The CT scan confirms a 0.5 cm stone in the proximal right ureter with no evidence of hydronephrosis",
+    "The doctor’s assessment and plan include increasing fluid intake, prescribing oxycodone (5 mg every 6-8 hours) for pain and acetaminophen for breakthrough pain, continuing to use a urine strainer, and ordering a BMP, urinalysis, and urine culture to check for infection",
+    "Follow-up is scheduled in one to two weeks to assess if the stone has passed",
+    "If not, further treatment like lithotripsy may be discussed",
+    "Mason expresses understanding and gratitude, and the doctor concludes by arranging for the nurse to provide the prescription."
+  ]
+}

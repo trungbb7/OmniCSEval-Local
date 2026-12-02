@@ -1,0 +1,12 @@
+{
+  "summary": "A parent and two children using **Windows 10** encountered an issue where their child’s account, despite multiple permissions granted via **Microsoft Family**, still required additional adult approval to access certain websites. The problem persisted even after authorizing the websites through the parent account. The parent had not accessed these websites before setting up Microsoft Family. The agent suggested revisiting the **content restrictions** in Microsoft Family settings. The customer was directed to a guide for adjusting parental controls. The conversation concluded without further resolution, implying the issue may require deeper troubleshooting or additional steps to resolve the persistent permission block.",
+  "summ_sents": [
+    "A parent and two children using **Windows 10** encountered an issue where their child’s account, despite multiple permissions granted via **Microsoft Family**, still required additional adult approval to access certain websites",
+    "The problem persisted even after authorizing the websites through the parent account",
+    "The parent had not accessed these websites before setting up Microsoft Family",
+    "The agent suggested revisiting the **content restrictions** in Microsoft Family settings",
+    "The customer was directed to a guide for adjusting parental controls",
+    "The conversation concluded without further resolution, implying the issue may require deeper troubleshooting or additional steps to resolve the persistent permission block",
+    ""
+  ]
+}

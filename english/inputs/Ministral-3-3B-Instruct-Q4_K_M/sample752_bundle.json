@@ -1,0 +1,16 @@
+{
+  "summary": "Sarah, a 27-year-old female, attends her annual exam due to concerns about worsening depression stemming from prolonged remote work and isolation during the past year. Her current medication, Prozac 20 mg daily, has helped but she requests an increase to 40 mg daily to manage her current depressive episode. She also reports chronic back pain, exacerbated by prolonged sitting at work, with occasional stiffness and discomfort when returning to seated positions. The pain is manageable with movement but causes noticeable discomfort. She experiences mild, intermittent numbness in her legs without tingling or weakness, which improves with standing or changing positions. She has no other neurological symptoms. Sarah has a history of coronary artery bypass grafting (CABG) at age 27 due to congenital heart condition, with stable post-operative heart health. Doctor’s findings include stable ECG and lumbar spine X-ray. Doctor recommends physical therapy for back pain and prescribes increased Prozac dosage. Additional orders include an echocardiogram and continuation of aspirin 81 mg daily for cardiac management.",
+  "summ_sents": [
+    "Sarah, a 27-year-old female, attends her annual exam due to concerns about worsening depression stemming from prolonged remote work and isolation during the past year",
+    "Her current medication, Prozac 20 mg daily, has helped but she requests an increase to 40 mg daily to manage her current depressive episode",
+    "She also reports chronic back pain, exacerbated by prolonged sitting at work, with occasional stiffness and discomfort when returning to seated positions",
+    "The pain is manageable with movement but causes noticeable discomfort",
+    "She experiences mild, intermittent numbness in her legs without tingling or weakness, which improves with standing or changing positions",
+    "She has no other neurological symptoms",
+    "Sarah has a history of coronary artery bypass grafting (CABG) at age 27 due to congenital heart condition, with stable post-operative heart health",
+    "Doctor’s findings include stable ECG and lumbar spine X-ray",
+    "Doctor recommends physical therapy for back pain and prescribes increased Prozac dosage",
+    "Additional orders include an echocardiogram and continuation of aspirin 81 mg daily for cardiac management",
+    ""
+  ]
+}

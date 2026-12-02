@@ -1,0 +1,19 @@
+{
+  "summary": "A patient reports left knee pain sustained during a fall while running with their five-year-old niece, who was learning to ride a bike without training wheels. The fall resulted in a suspected medial collateral ligament (MCL) strain. The patient initially limped and experienced throbbing pain, rating it initially as a 4/10 but worsening. They had a prior ulcer and avoided NSAIDs, so they used Tylenol intermittently and kinesiology tape. Physical exam revealed mild swelling (effusion), moderate range of motion, and pain on flexion/extension. No ligament tears or fractures were found on X-ray. Doctor diagnosed an MCL strain. Prescribed tramadol (50mg twice daily) and a knee immobilizer for one week. Advised icing three to four times daily for swelling. Recommended avoiding running for three weeks. Expected full recovery in about a month. Patient was advised to call if pain worsens. Follow-up suggested in two days.",
+  "summ_sents": [
+    "A patient reports left knee pain sustained during a fall while running with their five-year-old niece, who was learning to ride a bike without training wheels",
+    "The fall resulted in a suspected medial collateral ligament (MCL) strain",
+    "The patient initially limped and experienced throbbing pain, rating it initially as a 4/10 but worsening",
+    "They had a prior ulcer and avoided NSAIDs, so they used Tylenol intermittently and kinesiology tape",
+    "Physical exam revealed mild swelling (effusion), moderate range of motion, and pain on flexion/extension",
+    "No ligament tears or fractures were found on X-ray",
+    "Doctor diagnosed an MCL strain",
+    "Prescribed tramadol (50mg twice daily) and a knee immobilizer for one week",
+    "Advised icing three to four times daily for swelling",
+    "Recommended avoiding running for three weeks",
+    "Expected full recovery in about a month",
+    "Patient was advised to call if pain worsens",
+    "Follow-up suggested in two days",
+    ""
+  ]
+}

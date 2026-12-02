@@ -1,0 +1,12 @@
+{
+  "summary": "A user inquires about a train from Stevenage to Cambridge, specifying they want to arrive by 08:00 on Wednesday. The suggested train is TR9448, departing Stevenage at 05:54 and arriving by 06:43. The cost for the ticket is £12.80. The user also asks for information about 'Whale of a Time,' an entertainment venue in Cambridge. The venue’s phone number is provided as 01954781018. The conversation concludes with the user thanking the assistant and expressing readiness for more information.",
+  "summ_sents": [
+    "A user inquires about a train from Stevenage to Cambridge, specifying they want to arrive by 08:00 on Wednesday",
+    "The suggested train is TR9448, departing Stevenage at 05:54 and arriving by 06:43",
+    "The cost for the ticket is £12.80",
+    "The user also asks for information about 'Whale of a Time,' an entertainment venue in Cambridge",
+    "The venue’s phone number is provided as 01954781018",
+    "The conversation concludes with the user thanking the assistant and expressing readiness for more information",
+    ""
+  ]
+}

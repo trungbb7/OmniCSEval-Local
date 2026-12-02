@@ -1,0 +1,20 @@
+{
+  "summary": "A 61-year-old male patient, John, presents with persistent back pain that began on the right side, shifted to the left, and has been constant for the last 48 hours. He also reports blood in his urine, mild dizziness upon exertion, and abdominal discomfort. His past medical history includes kidney stones, migraines, and reflux. John has been managing migraines with imitrex and reflux with dietary adjustments. Physical exam reveals tenderness in the right lower quadrant and elevated blood pressure. Laboratory results show slightly elevated creatinine, suggesting possible obstruction. Abdominal X-rays indicate a possible kidney stone. Doctor’s assessment: Recurrence of kidney stones. Prescribed: CT scan without contrast of abdomen and pelvis. Ultram 50mg every 6 hours PRN for pain. Protonix refill. Emphasized to strain urine and increase fluid intake. Follow-up scheduled within a day. Urgent contact advised if symptoms worsen.",
+  "summ_sents": [
+    "A 61-year-old male patient, John, presents with persistent back pain that began on the right side, shifted to the left, and has been constant for the last 48 hours",
+    "He also reports blood in his urine, mild dizziness upon exertion, and abdominal discomfort",
+    "His past medical history includes kidney stones, migraines, and reflux",
+    "John has been managing migraines with imitrex and reflux with dietary adjustments",
+    "Physical exam reveals tenderness in the right lower quadrant and elevated blood pressure",
+    "Laboratory results show slightly elevated creatinine, suggesting possible obstruction",
+    "Abdominal X-rays indicate a possible kidney stone",
+    "Doctor’s assessment: Recurrence of kidney stones",
+    "Prescribed: CT scan without contrast of abdomen and pelvis",
+    "Ultram 50mg every 6 hours PRN for pain",
+    "Protonix refill",
+    "Emphasized to strain urine and increase fluid intake",
+    "Follow-up scheduled within a day",
+    "Urgent contact advised if symptoms worsen",
+    ""
+  ]
+}

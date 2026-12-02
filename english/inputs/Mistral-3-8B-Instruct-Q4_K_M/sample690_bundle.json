@@ -1,0 +1,12 @@
+{
+  "summary": "A customs officer (#Person1#) asks #Person2# if they have anything to declare upon arrival, to which #Person2# responds with a bottle of perfume and a watch purchased in Boston. The officer inquires about the purchase location and learns #Person2# visits their sister in Boston twice a year, where she has lived for nearly ten years. When asked about the watch’s cost, #Person2# admits they don’t remember but offers to show the receipt. The officer reveals the watch was bought last week, requiring duty payment. #Person2# is charged **seven pounds** for both items and pays up. The officer wishes #Person2# a pleasant stay in Boston, to which they respond they enjoyed their trip.",
+  "summ_sents": [
+    "A customs officer (#Person1#) asks #Person2# if they have anything to declare upon arrival, to which #Person2# responds with a bottle of perfume and a watch purchased in Boston",
+    "The officer inquires about the purchase location and learns #Person2# visits their sister in Boston twice a year, where she has lived for nearly ten years",
+    "When asked about the watch’s cost, #Person2# admits they don’t remember but offers to show the receipt",
+    "The officer reveals the watch was bought last week, requiring duty payment",
+    "#Person2# is charged **seven pounds** for both items and pays up",
+    "The officer wishes #Person2# a pleasant stay in Boston, to which they respond they enjoyed their trip",
+    ""
+  ]
+}

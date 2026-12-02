@@ -1,0 +1,12 @@
+{
+  "summary": "Person1# asks Person2# if they’ve been waiting long, to which Person2# replies about ten minutes. Person1# inquires if the No. 7 bus has passed, and Person2# admits they’re also waiting for it. They discuss the unusually hot weather for March, noting it’s dry and unlike previous years. Person1# clarifies they were born in New York, not Florida, and has lived in the area for ten years. Person2# mentions they recently moved from Indiana to escape the cold but are surprised by the heat, joking they should have gone to California instead. Person2# worries they’ve missed the bus after waiting 20 minutes, but Person1# reassures them the bus is usually late.",
+  "summ_sents": [
+    "Person1# asks Person2# if they’ve been waiting long, to which Person2# replies about ten minutes",
+    "Person1# inquires if the No. 7 bus has passed, and Person2# admits they’re also waiting for it",
+    "They discuss the unusually hot weather for March, noting it’s dry and unlike previous years",
+    "Person1# clarifies they were born in New York, not Florida, and has lived in the area for ten years",
+    "Person2# mentions they recently moved from Indiana to escape the cold but are surprised by the heat, joking they should have gone to California instead",
+    "Person2# worries they’ve missed the bus after waiting 20 minutes, but Person1# reassures them the bus is usually late",
+    ""
+  ]
+}

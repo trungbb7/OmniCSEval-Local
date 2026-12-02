@@ -1,0 +1,12 @@
+{
+  "summary": "Customer Justin cancelled a payment for a suspicious listing after the seller failed to communicate. The seller did not approve the cancellation, and the system indicated the order was unpaid. Justin reported the suspicious behavior, including the seller’s unresponsiveness, unusual username, and delayed shipping. Despite the concerns, Justin was advised to proceed with the payment. The agent reported the listing to relevant teams and assured Justin of Buyer’s Protection. Justin was instructed to use the Report Item Link for further action.",
+  "summ_sents": [
+    "Customer Justin cancelled a payment for a suspicious listing after the seller failed to communicate",
+    "The seller did not approve the cancellation, and the system indicated the order was unpaid",
+    "Justin reported the suspicious behavior, including the seller’s unresponsiveness, unusual username, and delayed shipping",
+    "Despite the concerns, Justin was advised to proceed with the payment",
+    "The agent reported the listing to relevant teams and assured Justin of Buyer’s Protection",
+    "Justin was instructed to use the Report Item Link for further action",
+    ""
+  ]
+}

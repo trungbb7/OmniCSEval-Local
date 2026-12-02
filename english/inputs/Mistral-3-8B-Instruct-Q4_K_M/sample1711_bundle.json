@@ -1,0 +1,10 @@
+{
+  "summary": "User requests a moderately priced guesthouse with free parking in the north, and the assistant books **Archway House** for 4 people from Friday for 3 nights, providing reference **GJA79LYP**. User then asks for train tickets from Cambridge to Bishops Stortford on Sunday after 15:00. Assistant suggests and books the **TR3600** train (departs 15:29, arrives 16:07) for 4 tickets, providing reference **ZQ7T3ROI**. User confirms no further assistance is needed, and the assistant bids farewell.",
+  "summ_sents": [
+    "User requests a moderately priced guesthouse with free parking in the north, and the assistant books **Archway House** for 4 people from Friday for 3 nights, providing reference **GJA79LYP**",
+    "User then asks for train tickets from Cambridge to Bishops Stortford on Sunday after 15:00",
+    "Assistant suggests and books the **TR3600** train (departs 15:29, arrives 16:07) for 4 tickets, providing reference **ZQ7T3ROI**",
+    "User confirms no further assistance is needed, and the assistant bids farewell",
+    ""
+  ]
+}

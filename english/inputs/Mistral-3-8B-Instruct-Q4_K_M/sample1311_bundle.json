@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor, Dax, begins the annual exam with Andrea, a 52-year-old female with a history of rheumatoid arthritis, atrial fibrillation (A-fib), and reflux. Andrea reports feeling well and notes improvements in her arthritis due to consistent walking, exercising, and yoga, with no recent joint pain or flare-ups. She continues taking methotrexate weekly without issues. For her A-fib, Andrea mentions ongoing palpitations triggered by stress, despite trying meditation and running with her dog. She had a recent event monitor placed last month. Her reflux has improved significantly since cutting out soda and adhering to dietary modifications, with no flare-ups for over five months. During the physical exam, her heart rate is controlled, though a slight systolic murmur is noted. The doctor finds pain and erythema on her right elbow. The event monitor confirms intermittent A-fib with conversion pauses. Autoimmune panel results show well-controlled rheumatoid arthritis. The doctor’s assessment and plan include: continuing methotrexate 2.5 mg weekly with a refill, referring Andrea to cardiology for a cardiac ablation to maintain normal sinus rhythm, and continuing protonix 40 mg daily with dietary modifications for reflux. Andrea has no questions and leaves with a finalized note.",
+  "summ_sents": [
+    "The doctor, Dax, begins the annual exam with Andrea, a 52-year-old female with a history of rheumatoid arthritis, atrial fibrillation (A-fib), and reflux. Andrea reports feeling well and notes improvements in her arthritis due to consistent walking, exercising, and yoga, with no recent joint pain or flare-ups",
+    "She continues taking methotrexate weekly without issues",
+    "For her A-fib, Andrea mentions ongoing palpitations triggered by stress, despite trying meditation and running with her dog",
+    "She had a recent event monitor placed last month",
+    "Her reflux has improved significantly since cutting out soda and adhering to dietary modifications, with no flare-ups for over five months",
+    "During the physical exam, her heart rate is controlled, though a slight systolic murmur is noted",
+    "The doctor finds pain and erythema on her right elbow",
+    "The event monitor confirms intermittent A-fib with conversion pauses",
+    "Autoimmune panel results show well-controlled rheumatoid arthritis",
+    "The doctor’s assessment and plan include: continuing methotrexate 2.5 mg weekly with a refill, referring Andrea to cardiology for a cardiac ablation to maintain normal sinus rhythm, and continuing protonix 40 mg daily with dietary modifications for reflux",
+    "Andrea has no questions and leaves with a finalized note",
+    ""
+  ]
+}

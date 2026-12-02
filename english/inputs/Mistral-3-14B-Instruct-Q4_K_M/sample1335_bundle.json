@@ -1,0 +1,10 @@
+{
+  "summary": "User inquires about entertainment options and is suggested **Cherry Hinton Hall and grounds** in Cambridge’s east area with postcode **CB18DW**, though the cost is unknown. User then requests train details from **Stevenage to Cambridge** for **Thursday**, specifying arrival by **11:30 AM**. A suitable train (**TR3330**) arriving at **10:43 AM** is confirmed for **4 people**, with a total fee of **£51.20** payable at the station and a reference number (**XX5DNFKS**) provided. User confirms satisfaction and ends the conversation.",
+  "summ_sents": [
+    "User inquires about entertainment options and is suggested **Cherry Hinton Hall and grounds** in Cambridge’s east area with postcode **CB18DW**, though the cost is unknown",
+    "User then requests train details from **Stevenage to Cambridge** for **Thursday**, specifying arrival by **11:30 AM**",
+    "A suitable train (**TR3330**) arriving at **10:43 AM** is confirmed for **4 people**, with a total fee of **£51.20** payable at the station and a reference number (**XX5DNFKS**) provided",
+    "User confirms satisfaction and ends the conversation",
+    ""
+  ]
+}

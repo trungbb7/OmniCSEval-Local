@@ -1,0 +1,19 @@
+{
+  "summary": "A project team meeting is held to discuss the redesign of a remote control. The Project Manager outlines the agenda, including reviewing last meeting notes, presentations from Marketing, User Interface (UI), and Industrial Design teams, and finalizing requirements for the new remote. Marketing presents survey results indicating users dislike the look and feel of current remotes, with 75% finding them ugly and 80% willing to pay more for a stylish remote. Key findings include the need for a modern appearance, fewer buttons, and a locator function to address frequent loss. Younger users favor speech recognition, but its practicality and cost are questioned. The UI Designer suggests focusing on a TV-specific remote due to the complexity of universal remotes and proposes a user-centered design with fewer buttons, possibly hidden functions, and a trendy appearance. The Industrial Designer explains the internal components of a remote, emphasizing the need to discuss the user interface, energy source, and infrared lamp. The team decides to focus on a TV remote with a minimalist design, incorporating grey and yellow corporate colors and the slogan 'We put the fashion in electronics'. Speech recognition is deemed impractical and costly for now. The team explores design ideas, including a rounded, one-handed design with a scroll wheel and ergonomic considerations. A two-in-one remote concept is discussed, with a smaller zapping device fitting into a larger full-function remote. Tasks are assigned for the next meeting: Marketing to watch trends, the Industrial Designer to work on components, and the UI Designer to focus on user interaction. The meeting concludes with plans to resume after lunch.",
+  "summ_sents": [
+    "A project team meeting is held to discuss the redesign of a remote control",
+    "The Project Manager outlines the agenda, including reviewing last meeting notes, presentations from Marketing, User Interface (UI), and Industrial Design teams, and finalizing requirements for the new remote",
+    "Marketing presents survey results indicating users dislike the look and feel of current remotes, with 75% finding them ugly and 80% willing to pay more for a stylish remote",
+    "Key findings include the need for a modern appearance, fewer buttons, and a locator function to address frequent loss",
+    "Younger users favor speech recognition, but its practicality and cost are questioned",
+    "The UI Designer suggests focusing on a TV-specific remote due to the complexity of universal remotes and proposes a user-centered design with fewer buttons, possibly hidden functions, and a trendy appearance",
+    "The Industrial Designer explains the internal components of a remote, emphasizing the need to discuss the user interface, energy source, and infrared lamp",
+    "The team decides to focus on a TV remote with a minimalist design, incorporating grey and yellow corporate colors and the slogan 'We put the fashion in electronics'",
+    "Speech recognition is deemed impractical and costly for now",
+    "The team explores design ideas, including a rounded, one-handed design with a scroll wheel and ergonomic considerations",
+    "A two-in-one remote concept is discussed, with a smaller zapping device fitting into a larger full-function remote",
+    "Tasks are assigned for the next meeting: Marketing to watch trends, the Industrial Designer to work on components, and the UI Designer to focus on user interaction",
+    "The meeting concludes with plans to resume after lunch",
+    ""
+  ]
+}

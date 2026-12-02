@@ -1,0 +1,12 @@
+{
+  "summary": "A 49-year-old white patient visits the doctor for evaluation of unresolved medical issues. The patient reports two main injuries: a severe injury to the back of their left thigh from an unspecified incident in location ABCD and a significant knee injury from a boating accident while fishing. The knee injury required a helicopter transfer to hospital XYZ, where they underwent surgery involving grafting and full-thickness skin grafting for a large defect. The doctor examines the patient and notes hypergranulation tissue around the graft site in the left thigh and lower leg. The patient denies any fever or infection symptoms, and the doctor confirms no signs of infection. The patient expresses confusion about the medical terminology used to describe their condition.",
+  "summ_sents": [
+    "A 49-year-old white patient visits the doctor for evaluation of unresolved medical issues",
+    "The patient reports two main injuries: a severe injury to the back of their left thigh from an unspecified incident in location ABCD and a significant knee injury from a boating accident while fishing",
+    "The knee injury required a helicopter transfer to hospital XYZ, where they underwent surgery involving grafting and full-thickness skin grafting for a large defect",
+    "The doctor examines the patient and notes hypergranulation tissue around the graft site in the left thigh and lower leg",
+    "The patient denies any fever or infection symptoms, and the doctor confirms no signs of infection",
+    "The patient expresses confusion about the medical terminology used to describe their condition",
+    ""
+  ]
+}

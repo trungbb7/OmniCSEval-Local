@@ -1,0 +1,15 @@
+{
+  "summary": "CNN reports on multiple key developments. President Donald Trump’s younger brother, Robert Trump, is hospitalized in New York for the second time this year, with the president planning to visit him later in the day. A senior administration official highlights the close relationship between the two brothers. Meanwhile, Nevada’s Las Vegas economy faces a critical dilemma due to COVID-19 restrictions, with bars and entertainment venues remaining closed to curb infections but risking severe financial losses, as the state’s unemployment rate stands at 15%. Illinois Governor J.B. Pritzker expresses concern over rising coronavirus cases, with the state surpassing 200,000 total cases and positivity rates climbing above 5% in Chicago, particularly among young adults aged 18–29. AMC theaters reopen with limited capacity and safety measures, including 15-cent tickets on the first day of reopening, as part of their phased comeback after closing in March. High school football resumes in Utah and other states, with strict safety protocols like 25% capacity, mask mandates, and assigned seating to facilitate contact tracing. The president is set to address the press amid ongoing controversy over his amplification of a racist ‘Birther’ lie about Vice President-elect Kamala Harris, with his son-in-law Jared Kushner not disputing it. Experts warn the U.S. needs millions more COVID-19 tests urgently as the nation faces one of its deadliest pandemic weeks.",
+  "summ_sents": [
+    "CNN reports on multiple key developments",
+    "President Donald Trump’s younger brother, Robert Trump, is hospitalized in New York for the second time this year, with the president planning to visit him later in the day",
+    "A senior administration official highlights the close relationship between the two brothers",
+    "Meanwhile, Nevada’s Las Vegas economy faces a critical dilemma due to COVID-19 restrictions, with bars and entertainment venues remaining closed to curb infections but risking severe financial losses, as the state’s unemployment rate stands at 15%",
+    "Illinois Governor J.B. Pritzker expresses concern over rising coronavirus cases, with the state surpassing 200,000 total cases and positivity rates climbing above 5% in Chicago, particularly among young adults aged 18–29",
+    "AMC theaters reopen with limited capacity and safety measures, including 15-cent tickets on the first day of reopening, as part of their phased comeback after closing in March",
+    "High school football resumes in Utah and other states, with strict safety protocols like 25% capacity, mask mandates, and assigned seating to facilitate contact tracing",
+    "The president is set to address the press amid ongoing controversy over his amplification of a racist ‘Birther’ lie about Vice President-elect Kamala Harris, with his son-in-law Jared Kushner not disputing it",
+    "Experts warn the U.S. needs millions more COVID-19 tests urgently as the nation faces one of its deadliest pandemic weeks",
+    ""
+  ]
+}

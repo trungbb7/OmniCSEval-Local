@@ -1,0 +1,12 @@
+{
+  "summary": "User requests booking a train from Cambridge to London Liverpool Street, preferring a departure after 14:45. Five train options are provided, all taking 88 minutes and costing £16.60, with departure times at 15:59, 17:59, 19:59, 21:59, and 23:59. Arrival time for the 15:59 train is confirmed as 17:27. User inquires about a concert hall in the south, but none are available. User then asks about a nightclub, and 'The Place' at 22 Sidney Street is suggested with a phone number (01223324600). User is asked if they want to book the 15:59 train.",
+  "summ_sents": [
+    "User requests booking a train from Cambridge to London Liverpool Street, preferring a departure after 14:45",
+    "Five train options are provided, all taking 88 minutes and costing £16.60, with departure times at 15:59, 17:59, 19:59, 21:59, and 23:59",
+    "Arrival time for the 15:59 train is confirmed as 17:27",
+    "User inquires about a concert hall in the south, but none are available",
+    "User then asks about a nightclub, and 'The Place' at 22 Sidney Street is suggested with a phone number (01223324600)",
+    "User is asked if they want to book the 15:59 train",
+    ""
+  ]
+}

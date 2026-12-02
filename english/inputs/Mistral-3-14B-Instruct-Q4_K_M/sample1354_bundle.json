@@ -1,0 +1,17 @@
+{
+  "summary": "User requests help finding a 3-star hotel with free Wi-Fi in Cambridge. Assistant suggests multiple options but confirms no hotels meet the criteria in the centre. User agrees to explore the west area. Hobsons House is recommended as a suitable guesthouse with free parking. Phone number provided as 01223304906. User asks for an architecture-related attraction near the hotel. Assistant finds no matches but suggests museums instead. Café Jello Gallery is highlighted as a free museum in the west. Address (13 Magdalene Street, Cambridge, CB30AF), postcode (CB30AF), and phone number (01223312112) provided. User requests a taxi to leave by 4 PM. A blue BMW is booked with contact number 07359941913.",
+  "summ_sents": [
+    "User requests help finding a 3-star hotel with free Wi-Fi in Cambridge",
+    "Assistant suggests multiple options but confirms no hotels meet the criteria in the centre",
+    "User agrees to explore the west area",
+    "Hobsons House is recommended as a suitable guesthouse with free parking",
+    "Phone number provided as 01223304906",
+    "User asks for an architecture-related attraction near the hotel",
+    "Assistant finds no matches but suggests museums instead",
+    "Café Jello Gallery is highlighted as a free museum in the west",
+    "Address (13 Magdalene Street, Cambridge, CB30AF), postcode (CB30AF), and phone number (01223312112) provided",
+    "User requests a taxi to leave by 4 PM",
+    "A blue BMW is booked with contact number 07359941913",
+    ""
+  ]
+}

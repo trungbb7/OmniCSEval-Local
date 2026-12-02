@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor and nurse discuss a patient with a two-year history of small cell lung cancer that has metastasized to both femurs, lower lumbar spine, and pelvis. The patient has undergone multiple rounds of chemotherapy and radiation treatments, including a recent series of ten radiation sessions for pain relief. During the consultation, the patient reports severe, radiating pain primarily in the lower right side of her back, radiating down to her right leg and knee, rated as a ten on a scale of zero to ten. She also experiences sharp, dull, and constant aching pain in her mid-back. The pain worsens during prolonged sitting, standing, and walking. The patient has numbness and sharp pain in her left foot. She is currently on a regimen of narcotics for pain management.",
+  "summ_sents": [
+    "The doctor and nurse discuss a patient with a two-year history of small cell lung cancer that has metastasized to both femurs, lower lumbar spine, and pelvis",
+    "The patient has undergone multiple rounds of chemotherapy and radiation treatments, including a recent series of ten radiation sessions for pain relief",
+    "During the consultation, the patient reports severe, radiating pain primarily in the lower right side of her back, radiating down to her right leg and knee, rated as a ten on a scale of zero to ten",
+    "She also experiences sharp, dull, and constant aching pain in her mid-back",
+    "The pain worsens during prolonged sitting, standing, and walking",
+    "The patient has numbness and sharp pain in her left foot",
+    "She is currently on a regimen of narcotics for pain management",
+    ""
+  ]
+}

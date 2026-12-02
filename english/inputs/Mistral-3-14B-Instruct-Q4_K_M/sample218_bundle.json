@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about museums in the town center and is informed there are 11 options. They express interest in the Castle Galleries, and the assistant provides the address (Unit SU43, Grande Arcade, Saint Andrews Street) and phone number (01223307402). User then requests train information for Broxbourne on Saturday, departing from Cambridge after 21:30. Assistant suggests the TR5034 train departing Cambridge at 22:01 and arriving in Broxbourne at 23:01. User books 8 tickets for the train, totaling 114.56 GBP. Assistant confirms the booking and provides the reference number (UWNPYQIB).",
+  "summ_sents": [
+    "User inquires about museums in the town center and is informed there are 11 options",
+    "They express interest in the Castle Galleries, and the assistant provides the address (Unit SU43, Grande Arcade, Saint Andrews Street) and phone number (01223307402)",
+    "User then requests train information for Broxbourne on Saturday, departing from Cambridge after 21:30",
+    "Assistant suggests the TR5034 train departing Cambridge at 22:01 and arriving in Broxbourne at 23:01",
+    "User books 8 tickets for the train, totaling 114.56 GBP",
+    "Assistant confirms the booking and provides the reference number (UWNPYQIB)",
+    ""
+  ]
+}

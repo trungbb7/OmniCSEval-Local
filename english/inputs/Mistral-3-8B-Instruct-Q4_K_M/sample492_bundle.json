@@ -1,0 +1,11 @@
+{
+  "summary": "A customer expresses frustration with Southwest Airlines after experiencing delays at Orlando International Airport (MCO) due to what they claim is a prolonged and unresolved terminal closure. The customer insists the terminal has been open for over an hour but is being kept on an inbound flight despite the terminal being cleared. Southwest agents repeatedly deny the terminal is open, directing the customer to check another account (@126260) for updates. The customer accuses Southwest of providing incorrect information and threatens to bill the airline for lost time. The agent eventually acknowledges the delay and assures the customer they will resolve the situation as soon as possible.",
+  "summ_sents": [
+    "A customer expresses frustration with Southwest Airlines after experiencing delays at Orlando International Airport (MCO) due to what they claim is a prolonged and unresolved terminal closure",
+    "The customer insists the terminal has been open for over an hour but is being kept on an inbound flight despite the terminal being cleared",
+    "Southwest agents repeatedly deny the terminal is open, directing the customer to check another account (@126260) for updates",
+    "The customer accuses Southwest of providing incorrect information and threatens to bill the airline for lost time",
+    "The agent eventually acknowledges the delay and assures the customer they will resolve the situation as soon as possible",
+    ""
+  ]
+}

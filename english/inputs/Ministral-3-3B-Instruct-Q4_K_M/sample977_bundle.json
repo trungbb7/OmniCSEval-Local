@@ -1,0 +1,14 @@
+{
+  "summary": "A customer complained to Delta Flight 2166 about missing Comfort+ seats for their flight, despite having 8+ Comfort+ seats open and no upgrades cleared. The agent confirmed that all Comfort+ seats were assigned according to inventory. The customer provided a screenshot showing a Comfort+ seat assigned to a passenger who was not on the flight. The agent acknowledged the issue and apologized for the poor handling. The agent noted that upgrades for no-shows would typically be offered by this time. The customer expressed frustration and disappointment. The agent promised to escalate the matter to leadership. The customer left the conversation with a negative sentiment, wishing for better luck in the future.",
+  "summ_sents": [
+    "A customer complained to Delta Flight 2166 about missing Comfort+ seats for their flight, despite having 8+ Comfort+ seats open and no upgrades cleared",
+    "The agent confirmed that all Comfort+ seats were assigned according to inventory",
+    "The customer provided a screenshot showing a Comfort+ seat assigned to a passenger who was not on the flight",
+    "The agent acknowledged the issue and apologized for the poor handling",
+    "The agent noted that upgrades for no-shows would typically be offered by this time",
+    "The customer expressed frustration and disappointment",
+    "The agent promised to escalate the matter to leadership",
+    "The customer left the conversation with a negative sentiment, wishing for better luck in the future",
+    ""
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "summary": "#Person1# greets #Person2# and asks how he's doing. #Person2# reveals he's falling in love. #Person1# inquires about the person he's in love with. #Person2# excitedly shares it's the girl in his econ class, describing her as attractive. #Person1# questions if they’ve already gone on a date. #Person2# clarifies he hasn’t talked to her yet but believes he’s in love. #Person1# asks if she has a boyfriend. #Person2# denies seeing another guy around campus. #Person1# jokes that #Person2# is being a stalker and suggests asking her out. #Person2# plans to approach her in the cafeteria when she’s alone. #Person1# asks why he thinks he’s in love. #Person2# explains she’s the only thing he can think about all day. #Person1# dismisses it as blind love. The conversation ends with #Person1# wishing #Person2# luck and #Person2# promising to report back next week.",
+  "summ_sents": [
+    "#Person1# greets #Person2# and asks how he's doing",
+    "#Person2# reveals he's falling in love",
+    "#Person1# inquires about the person he's in love with",
+    "#Person2# excitedly shares it's the girl in his econ class, describing her as attractive",
+    "#Person1# questions if they’ve already gone on a date",
+    "#Person2# clarifies he hasn’t talked to her yet but believes he’s in love",
+    "#Person1# asks if she has a boyfriend",
+    "#Person2# denies seeing another guy around campus",
+    "#Person1# jokes that #Person2# is being a stalker and suggests asking her out",
+    "#Person2# plans to approach her in the cafeteria when she’s alone",
+    "#Person1# asks why he thinks he’s in love",
+    "#Person2# explains she’s the only thing he can think about all day",
+    "#Person1# dismisses it as blind love",
+    "The conversation ends with #Person1# wishing #Person2# luck and #Person2# promising to report back next week",
+    ""
+  ]
+}

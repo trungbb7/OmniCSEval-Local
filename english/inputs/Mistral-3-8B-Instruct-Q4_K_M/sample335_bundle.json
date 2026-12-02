@@ -1,0 +1,13 @@
+{
+  "summary": "A user plans a trip to Cambridge and seeks restaurant recommendations and train booking assistance. The assistant suggests Bedouin for African cuisine (expensive) at 100 Mill Road, Cambridge (phone: 01223367660). The user then requests a train from Cambridge to Bishops Stortford arriving before 14:45. The assistant proposes a 13:29 train (arrival 14:07, £10.10) but the user declines booking. The user then asks for a Lebanese restaurant in the city centre, and the assistant recommends Ali Baba. The user books a table for 5 at 11:45 on Friday at Ali Baba, receiving the reference number **UHPZFTUK**. The conversation concludes with gratitude from both sides.",
+  "summ_sents": [
+    "A user plans a trip to Cambridge and seeks restaurant recommendations and train booking assistance",
+    "The assistant suggests Bedouin for African cuisine (expensive) at 100 Mill Road, Cambridge (phone: 01223367660)",
+    "The user then requests a train from Cambridge to Bishops Stortford arriving before 14:45",
+    "The assistant proposes a 13:29 train (arrival 14:07, £10.10) but the user declines booking",
+    "The user then asks for a Lebanese restaurant in the city centre, and the assistant recommends Ali Baba",
+    "The user books a table for 5 at 11:45 on Friday at Ali Baba, receiving the reference number **UHPZFTUK**",
+    "The conversation concludes with gratitude from both sides",
+    ""
+  ]
+}

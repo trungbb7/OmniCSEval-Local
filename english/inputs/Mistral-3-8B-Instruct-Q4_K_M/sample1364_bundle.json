@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation involves a group of PhD students and a professor discussing various aspects of speech recognition systems, particularly focusing on noise handling, feature extraction, and system performance improvements. The group discusses the Signal-to-Noise Ratio (SNR) of recordings, noting that it is around 9 dB in a room with a video projector and air conditioning as significant noise sources. They explore the use of high-pass filters and the impact of different filter configurations on speech recognition performance. The conversation touches on the use of Linear Discriminant Analysis (LDA) and neural networks for feature transformation and noise compensation. PhD C presents results showing a 57.6% error rate reduction using a neural network-based Voice Activity Detector (VAD) with noise-compensated features, compared to previous results of 54.5% and 49%. The group discusses latency issues with the VAD system, aiming to reduce it from 220 ms to under 200 ms. They explore the use of tandem neural networks and the potential benefits and drawbacks of combining discriminative and non-discriminative features. PhD D mentions an alternative VAD approach using energy ratios before and after noise cleaning, which showed a slight improvement in performance. The group also discusses the potential of using additional features like VAD flags in the neural network to improve performance. The professor mentions his upcoming travel plans and the schedule for future meetings, noting that he will be away for the next three weeks. The conversation concludes with plans to continue exploring different configurations and improvements for the speech recognition system.",
+  "summ_sents": [
+    "The conversation involves a group of PhD students and a professor discussing various aspects of speech recognition systems, particularly focusing on noise handling, feature extraction, and system performance improvements",
+    "The group discusses the Signal-to-Noise Ratio (SNR) of recordings, noting that it is around 9 dB in a room with a video projector and air conditioning as significant noise sources",
+    "They explore the use of high-pass filters and the impact of different filter configurations on speech recognition performance",
+    "The conversation touches on the use of Linear Discriminant Analysis (LDA) and neural networks for feature transformation and noise compensation",
+    "PhD C presents results showing a 57.6% error rate reduction using a neural network-based Voice Activity Detector (VAD) with noise-compensated features, compared to previous results of 54.5% and 49%",
+    "The group discusses latency issues with the VAD system, aiming to reduce it from 220 ms to under 200 ms",
+    "They explore the use of tandem neural networks and the potential benefits and drawbacks of combining discriminative and non-discriminative features",
+    "PhD D mentions an alternative VAD approach using energy ratios before and after noise cleaning, which showed a slight improvement in performance",
+    "The group also discusses the potential of using additional features like VAD flags in the neural network to improve performance",
+    "The professor mentions his upcoming travel plans and the schedule for future meetings, noting that he will be away for the next three weeks",
+    "The conversation concludes with plans to continue exploring different configurations and improvements for the speech recognition system",
+    ""
+  ]
+}

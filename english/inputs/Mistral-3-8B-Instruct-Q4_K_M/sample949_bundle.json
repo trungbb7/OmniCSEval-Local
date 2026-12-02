@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor and Betty discuss her recent heart attack and subsequent medical interventions. Betty expresses gratitude for being alive but admits to feeling anxious and struggling with recovery. She mentions taking it easy at home, doing light activities, and taking her prescribed medications (Brilinta and baby aspirin). Betty reports no recent chest pain but experiences shortness of breath when climbing stairs. Her wrist, where the cardiac catheterization was performed, is healing without signs of infection. The doctor confirms Betty’s blood pressure is good and notes a mild heart murmur due to mild mitral regurgitation, which is monitored. The doctor’s plan includes continuing Brilinta for at least one year, lifelong aspirin, adding Crestor, and scheduling a follow-up echocardiogram in six months. Betty asks if she can swim again, to which the doctor responds positively with caution and recommends cardiac rehab. The doctor also prescribes Toprol and orders liver function studies and a lipid panel. Betty’s next appointment is set for six weeks. The conversation ends with Betty expressing no further questions.",
+  "summ_sents": [
+    "The doctor and Betty discuss her recent heart attack and subsequent medical interventions",
+    "Betty expresses gratitude for being alive but admits to feeling anxious and struggling with recovery",
+    "She mentions taking it easy at home, doing light activities, and taking her prescribed medications (Brilinta and baby aspirin)",
+    "Betty reports no recent chest pain but experiences shortness of breath when climbing stairs",
+    "Her wrist, where the cardiac catheterization was performed, is healing without signs of infection",
+    "The doctor confirms Betty’s blood pressure is good and notes a mild heart murmur due to mild mitral regurgitation, which is monitored",
+    "The doctor’s plan includes continuing Brilinta for at least one year, lifelong aspirin, adding Crestor, and scheduling a follow-up echocardiogram in six months",
+    "Betty asks if she can swim again, to which the doctor responds positively with caution and recommends cardiac rehab",
+    "The doctor also prescribes Toprol and orders liver function studies and a lipid panel",
+    "Betty’s next appointment is set for six weeks",
+    "The conversation ends with Betty expressing no further questions",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "A 27-year-old female patient, Sarah, visits for her annual exam. The doctor begins by asking how she’s been, and Sarah reports ongoing struggles with depression exacerbated by remote work and confinement during the past year. She mentions taking Prozac 20mg daily and considers increasing the dose for relief. She also discusses chronic back pain, which worsens with prolonged sitting but improves with movement, with occasional numbness in her legs. Sarah had a congenital heart condition requiring a coronary artery bypass grafting (CABG) at a young age, but her heart has been stable. The doctor performs a physical exam, noting a stable systolic ejection murmur, clear lungs, and localized lumbar spine pain. Lab results and imaging (ECG and lumbar spine X-ray) appear unchanged from previous visits. The doctor’s plan includes: ordering a physical therapy referral for back pain, increasing Prozac from 20mg to 40mg daily, scheduling an echocardiogram, and continuing aspirin 81mg daily. Sarah prefers physical therapy over pain medication for her back. The nurse will assist with scheduling the ordered tests and follow-ups.",
+  "summ_sents": [
+    "A 27-year-old female patient, Sarah, visits for her annual exam",
+    "The doctor begins by asking how she’s been, and Sarah reports ongoing struggles with depression exacerbated by remote work and confinement during the past year",
+    "She mentions taking Prozac 20mg daily and considers increasing the dose for relief",
+    "She also discusses chronic back pain, which worsens with prolonged sitting but improves with movement, with occasional numbness in her legs",
+    "Sarah had a congenital heart condition requiring a coronary artery bypass grafting (CABG) at a young age, but her heart has been stable",
+    "The doctor performs a physical exam, noting a stable systolic ejection murmur, clear lungs, and localized lumbar spine pain",
+    "Lab results and imaging (ECG and lumbar spine X-ray) appear unchanged from previous visits",
+    "The doctor’s plan includes: ordering a physical therapy referral for back pain, increasing Prozac from 20mg to 40mg daily, scheduling an echocardiogram, and continuing aspirin 81mg daily",
+    "Sarah prefers physical therapy over pain medication for her back",
+    "The nurse will assist with scheduling the ordered tests and follow-ups",
+    ""
+  ]
+}

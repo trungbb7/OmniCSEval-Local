@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# invites #Person2# to join them for a trip to Zhang Jiakou in February. They express willingness to attend if #Person1# has no prior commitments. #Person2# suggests visiting during the Spring Festival. #Person1# confirms Spring Festival is acceptable and inquires about the planned destinations. #Person2# mentions they want to explore ski resorts and other attractions in Zhang Jiakou, which hosted the Winter Olympic Games in 2022. Both agree to research online and create a detailed itinerary for their trip.",
+  "summ_sents": [
+    "#Person1# invites #Person2# to join them for a trip to Zhang Jiakou in February",
+    "They express willingness to attend if #Person1# has no prior commitments",
+    "#Person2# suggests visiting during the Spring Festival",
+    "#Person1# confirms Spring Festival is acceptable and inquires about the planned destinations",
+    "#Person2# mentions they want to explore ski resorts and other attractions in Zhang Jiakou, which hosted the Winter Olympic Games in 2022",
+    "Both agree to research online and create a detailed itinerary for their trip",
+    ""
+  ]
+}

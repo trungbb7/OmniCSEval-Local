@@ -1,0 +1,20 @@
+{
+  "summary": "The doctor, Sophia, begins by asking Sophia how she is doing, to which the patient responds that she has been better due to persistent knee pain for about six months. The patient recalls no specific event causing the pain but describes it as a deep, achy sensation behind the kneecap, sometimes accompanied by creaking sounds. The pain worsens during activities like standing up from a seated position, watching TV, and climbing stairs. Rest helps alleviate the pain. The patient has tried ice, an ACE bandage, and occasional ibuprofen or Aleve for relief. The patient enjoys running but has had to reduce their distance significantly due to the pain, from five to six miles daily to less than half a mile. The patient prefers running outdoors and has noticed no swelling or redness in the knees. There is no prior history of knee injury, though the patient did break an arm in sixth grade. During the physical exam, the doctor notes tenderness to palpation around the retinaculum and a positive patellar grind test. The patient’s strength and reflexes are mostly normal, and there are no signs of fractures or osteoarthritis on the X-rays. The doctor diagnoses the patient with patellofemoral pain syndrome, a common condition affecting the kneecap’s movement. The treatment plan includes continuing anti-inflammatory medication as needed and starting physical therapy to improve strength, mobility, and running mechanics. The patient asks if they can run anytime soon, to which the doctor responds that running will be a gradual goal but they should take it easy initially. The doctor schedules a follow-up visit.",
+  "summ_sents": [
+    "The doctor, Sophia, begins by asking Sophia how she is doing, to which the patient responds that she has been better due to persistent knee pain for about six months",
+    "The patient recalls no specific event causing the pain but describes it as a deep, achy sensation behind the kneecap, sometimes accompanied by creaking sounds",
+    "The pain worsens during activities like standing up from a seated position, watching TV, and climbing stairs",
+    "Rest helps alleviate the pain",
+    "The patient has tried ice, an ACE bandage, and occasional ibuprofen or Aleve for relief",
+    "The patient enjoys running but has had to reduce their distance significantly due to the pain, from five to six miles daily to less than half a mile",
+    "The patient prefers running outdoors and has noticed no swelling or redness in the knees",
+    "There is no prior history of knee injury, though the patient did break an arm in sixth grade",
+    "During the physical exam, the doctor notes tenderness to palpation around the retinaculum and a positive patellar grind test",
+    "The patient’s strength and reflexes are mostly normal, and there are no signs of fractures or osteoarthritis on the X-rays",
+    "The doctor diagnoses the patient with patellofemoral pain syndrome, a common condition affecting the kneecap’s movement",
+    "The treatment plan includes continuing anti-inflammatory medication as needed and starting physical therapy to improve strength, mobility, and running mechanics",
+    "The patient asks if they can run anytime soon, to which the doctor responds that running will be a gradual goal but they should take it easy initially",
+    "The doctor schedules a follow-up visit",
+    ""
+  ]
+}

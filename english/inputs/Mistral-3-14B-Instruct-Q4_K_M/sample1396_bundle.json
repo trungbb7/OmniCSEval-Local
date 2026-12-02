@@ -1,0 +1,11 @@
+{
+  "summary": "Mr Suzuki from Video TV calls Craftsman Company to speak with Mr Johnson but is informed he is unavailable. Person1 offers to take a message. Mr Suzuki requests Mr Johnson call him back regarding videotapes. He provides his name (John Suzuki, S-U-Z-U-K-I), company (Video TV), and contact details (area code 413, phone number 447-9626, extension 162). Person1 confirms the message and contact info before ending the call.",
+  "summ_sents": [
+    "Mr Suzuki from Video TV calls Craftsman Company to speak with Mr Johnson but is informed he is unavailable",
+    "Person1 offers to take a message",
+    "Mr Suzuki requests Mr Johnson call him back regarding videotapes",
+    "He provides his name (John Suzuki, S-U-Z-U-K-I), company (Video TV), and contact details (area code 413, phone number 447-9626, extension 162)",
+    "Person1 confirms the message and contact info before ending the call",
+    ""
+  ]
+}

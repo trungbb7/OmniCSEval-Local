@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor initiates a conversation with the patient about their diet and health concerns, noting high lipid levels, high blood pressure, and potential metabolic syndrome. The patient admits they struggled with the prescribed meal plan, feeling they were gaining weight instead of losing it. They mention trying to follow the plan to the best of their ability but suspect they were not doing it correctly. The patient also shares they engage in regular physical activity, including walking one and a half to two miles every other day and extensive gardening and yard work. The patient reveals they temporarily returned to the South Beach Diet, which helped them lose some weight but felt it was not healthy for them. They seek the doctor’s guidance on a healthier plan to lose weight and maintain a low-fat diet. The doctor expresses readiness to set a new plan for the patient.",
+  "summ_sents": [
+    "The doctor initiates a conversation with the patient about their diet and health concerns, noting high lipid levels, high blood pressure, and potential metabolic syndrome",
+    "The patient admits they struggled with the prescribed meal plan, feeling they were gaining weight instead of losing it",
+    "They mention trying to follow the plan to the best of their ability but suspect they were not doing it correctly",
+    "The patient also shares they engage in regular physical activity, including walking one and a half to two miles every other day and extensive gardening and yard work",
+    "The patient reveals they temporarily returned to the South Beach Diet, which helped them lose some weight but felt it was not healthy for them",
+    "They seek the doctor’s guidance on a healthier plan to lose weight and maintain a low-fat diet",
+    "The doctor expresses readiness to set a new plan for the patient",
+    ""
+  ]
+}

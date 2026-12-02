@@ -1,0 +1,13 @@
+{
+  "summary": "A 56-year-old patient with a history of degenerative arthritis in both hips discusses her worsening left hip pain with her doctor. The doctor notes her obesity as a health concern but acknowledges her efforts to lose weight. The patient reports uncontrollable pain, currently managed with narcotics, and difficulty performing daily activities. The doctor recommends a left hip replacement surgery, citing its success with her prior right hip replacement in 2000. The patient inquires about risks, including infection (historically less than 1%), and confirms she wants the surgery under general anesthesia. The doctor outlines other risks such as scar, dislocation, need for further surgery, deep vein thrombosis, and implant failure, assuring her past success reduces these concerns. The patient expresses readiness to proceed with the procedure.",
+  "summ_sents": [
+    "A 56-year-old patient with a history of degenerative arthritis in both hips discusses her worsening left hip pain with her doctor",
+    "The doctor notes her obesity as a health concern but acknowledges her efforts to lose weight",
+    "The patient reports uncontrollable pain, currently managed with narcotics, and difficulty performing daily activities",
+    "The doctor recommends a left hip replacement surgery, citing its success with her prior right hip replacement in 2000",
+    "The patient inquires about risks, including infection (historically less than 1%), and confirms she wants the surgery under general anesthesia",
+    "The doctor outlines other risks such as scar, dislocation, need for further surgery, deep vein thrombosis, and implant failure, assuring her past success reduces these concerns",
+    "The patient expresses readiness to proceed with the procedure",
+    ""
+  ]
+}

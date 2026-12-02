@@ -1,0 +1,13 @@
+{
+  "summary": "A 13-year-old patient visits the doctor for a second opinion on an MRI report from Sierra Pacific Orthopedic Group. The MRI revealed osteochondritis dissecans (OCD) in the left knee. The doctor confirms the need for surgery due to instability of the fragment and advises against letting it worsen. The family asks about infection risks, and the doctor explains it is less than 1% with antibiotics used for prevention. Other risks mentioned include bleeding, altered sensation, limited motion, failure to relieve pain or restore cartilage, potential need for another procedure, and early arthritis. The doctor reassures the family that these risks are rare. The family confirms they want to proceed with surgery, and the doctor explains the patient will be fully asleep during the procedure.",
+  "summ_sents": [
+    "A 13-year-old patient visits the doctor for a second opinion on an MRI report from Sierra Pacific Orthopedic Group",
+    "The MRI revealed osteochondritis dissecans (OCD) in the left knee",
+    "The doctor confirms the need for surgery due to instability of the fragment and advises against letting it worsen",
+    "The family asks about infection risks, and the doctor explains it is less than 1% with antibiotics used for prevention",
+    "Other risks mentioned include bleeding, altered sensation, limited motion, failure to relieve pain or restore cartilage, potential need for another procedure, and early arthritis",
+    "The doctor reassures the family that these risks are rare",
+    "The family confirms they want to proceed with surgery, and the doctor explains the patient will be fully asleep during the procedure",
+    ""
+  ]
+}

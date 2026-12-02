@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacts Size’s support team to cancel order #83975908 due to selecting the wrong size (UK10/UK10.5) and requests a change to UK9.5 (US10). The agent confirms the order is still under review and will be cancellable once security checks pass. The customer clarifies that sizes on the UK website are in UK sizing and decides to re-order the correct size (UK9.5). The customer inquires about cancellation timeframe and whether they’ll receive an email notification about the refund. The customer later discovers the order has been dispatched despite the cancellation request and asks for verification. The agent instructs the customer to follow them and DM for further assistance, with the customer providing screenshots of prior interactions.",
+  "summ_sents": [
+    "A customer contacts Size’s support team to cancel order #83975908 due to selecting the wrong size (UK10/UK10.5) and requests a change to UK9.5 (US10)",
+    "The agent confirms the order is still under review and will be cancellable once security checks pass",
+    "The customer clarifies that sizes on the UK website are in UK sizing and decides to re-order the correct size (UK9.5)",
+    "The customer inquires about cancellation timeframe and whether they’ll receive an email notification about the refund",
+    "The customer later discovers the order has been dispatched despite the cancellation request and asks for verification",
+    "The agent instructs the customer to follow them and DM for further assistance, with the customer providing screenshots of prior interactions",
+    ""
+  ]
+}

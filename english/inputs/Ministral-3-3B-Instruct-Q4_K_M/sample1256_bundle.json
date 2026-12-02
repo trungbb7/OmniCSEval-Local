@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# shares excitement about finding a summer job at an amusement park. #Person2# responds positively. When asked about their own job options, #Person2# mentions two choices: working as a hospital assistant (answering phones) or as a gardener. #Person1# suggests the assistant role is more interesting due to better hours and less workload. However, #Person2# notes that gardening pays more.",
+  "summ_sents": [
+    "#Person1# shares excitement about finding a summer job at an amusement park",
+    "#Person2# responds positively",
+    "When asked about their own job options, #Person2# mentions two choices: working as a hospital assistant (answering phones) or as a gardener",
+    "#Person1# suggests the assistant role is more interesting due to better hours and less workload",
+    "However, #Person2# notes that gardening pays more",
+    ""
+  ]
+}

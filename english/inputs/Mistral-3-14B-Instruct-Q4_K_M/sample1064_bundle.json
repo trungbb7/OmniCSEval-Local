@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about places in the south of town and expresses interest in cinemas. Assistant provides details about Cineworld Cinema, including its location at Cambridge Leisure Park, Clifton Way, and postcode CB1 7DY. User requests train information from London Liverpool Street to Cambridge. Assistant confirms the first available train after 21:15 on Monday at 21:39 with reference number TR5906. Assistant books 3 tickets for 49.8 GBP and provides the payment reference number ETOI91ON. User thanks the assistant and confirms no further assistance is needed.",
+  "summ_sents": [
+    "User inquires about places in the south of town and expresses interest in cinemas",
+    "Assistant provides details about Cineworld Cinema, including its location at Cambridge Leisure Park, Clifton Way, and postcode CB1 7DY",
+    "User requests train information from London Liverpool Street to Cambridge",
+    "Assistant confirms the first available train after 21:15 on Monday at 21:39 with reference number TR5906",
+    "Assistant books 3 tickets for 49.8 GBP and provides the payment reference number ETOI91ON",
+    "User thanks the assistant and confirms no further assistance is needed",
+    ""
+  ]
+}

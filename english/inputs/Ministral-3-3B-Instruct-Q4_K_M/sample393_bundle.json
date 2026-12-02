@@ -1,0 +1,14 @@
+{
+  "summary": "A user is looking for dining options and transportation services. They initially inquire about a cheap place serving American food, but are directed to Mediterranean cuisine. Upon choosing Mediterranean, they book a table for 4 at the Gardenia restaurant at 19:15 on Wednesday. For train travel, they request a route from Bishops Stortford to Cambridge. They need to arrive by 12:30 on the same Wednesday. The latest available train departs at 11:29, taking 38 minutes. They book 4 tickets for this train, with a total cost of 40.4 GBP. Their reservation references are RD7BJGH1 (restaurant) and RQ2ETGPC (train).",
+  "summ_sents": [
+    "A user is looking for dining options and transportation services",
+    "They initially inquire about a cheap place serving American food, but are directed to Mediterranean cuisine",
+    "Upon choosing Mediterranean, they book a table for 4 at the Gardenia restaurant at 19:15 on Wednesday",
+    "For train travel, they request a route from Bishops Stortford to Cambridge",
+    "They need to arrive by 12:30 on the same Wednesday",
+    "The latest available train departs at 11:29, taking 38 minutes",
+    "They book 4 tickets for this train, with a total cost of 40.4 GBP",
+    "Their reservation references are RD7BJGH1 (restaurant) and RQ2ETGPC (train)",
+    ""
+  ]
+}

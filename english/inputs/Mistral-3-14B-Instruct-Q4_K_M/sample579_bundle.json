@@ -1,0 +1,15 @@
+{
+  "summary": "User requests dining options in the city center serving international food at a moderate price range. Assistant suggests The Varsity Restaurant (35 Saint Andrews Street) and Bloomsbury Restaurant (Crowne Plaza Hotel, 20 Downing Street). User asks to book a table for 1 person at 17:15 on Tuesday, but it fails. Assistant successfully books a table at The Varsity Restaurant for 16:15 on Tuesday with reference number **Z8WGAYFN**. User then asks for a 3-star hotel with free Wi-Fi in the center. Assistant recommends Gonville Hotel and confirms it meets the criteria. User requests a 5-night stay starting Tuesday for 1 person, but booking fails. Assistant successfully books a 1-night stay at Gonville Hotel with reference number **AAWVSXC4**. User expresses gratitude and ends the conversation.",
+  "summ_sents": [
+    "User requests dining options in the city center serving international food at a moderate price range",
+    "Assistant suggests The Varsity Restaurant (35 Saint Andrews Street) and Bloomsbury Restaurant (Crowne Plaza Hotel, 20 Downing Street)",
+    "User asks to book a table for 1 person at 17:15 on Tuesday, but it fails",
+    "Assistant successfully books a table at The Varsity Restaurant for 16:15 on Tuesday with reference number **Z8WGAYFN**",
+    "User then asks for a 3-star hotel with free Wi-Fi in the center",
+    "Assistant recommends Gonville Hotel and confirms it meets the criteria",
+    "User requests a 5-night stay starting Tuesday for 1 person, but booking fails",
+    "Assistant successfully books a 1-night stay at Gonville Hotel with reference number **AAWVSXC4**",
+    "User expresses gratitude and ends the conversation",
+    ""
+  ]
+}

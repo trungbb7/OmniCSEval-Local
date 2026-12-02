@@ -1,0 +1,19 @@
+{
+  "summary": "Professor B and PhD students C and D discuss various speech recognition system architectures and their performance metrics. They review a table of results comparing different feature extraction and processing methods, including KLT (Karhunen-Loeve Transform), MLP (Multi-Layer Perceptron), and low-pass filtering. The 'combo' system combines outputs from two MLPs—one processing raw features and another processing low-pass filtered features—followed by a KLT. The top-performing systems are highlighted in yellow. The discussion focuses on the trade-offs between complexity and performance, particularly in mismatched conditions like highly mismatched Italian data. A proposed second silence detection method is discarded due to delay constraints. The group decides to focus on three main architectures, with a potential fourth involving a single KLT. They also discuss the weighting scheme for evaluating results, with 40% for TI-digit, 35% for medium mismatch, and 25% for high mismatch. Professor B emphasizes the need to finalize the system by Tuesday for submission. They plan to start writing up results immediately, with Professor B offering to edit for clarity. The conversation touches on upcoming data from German and Danish datasets, which will require minimal changes to the system. Jeff’s offer of computational resources from a server farm is mentioned as a potential backup for CPU-intensive tasks. The group concludes by agreeing to record digits for their dataset and wraps up the meeting.",
+  "summ_sents": [
+    "Professor B and PhD students C and D discuss various speech recognition system architectures and their performance metrics",
+    "They review a table of results comparing different feature extraction and processing methods, including KLT (Karhunen-Loeve Transform), MLP (Multi-Layer Perceptron), and low-pass filtering",
+    "The 'combo' system combines outputs from two MLPs—one processing raw features and another processing low-pass filtered features—followed by a KLT",
+    "The top-performing systems are highlighted in yellow",
+    "The discussion focuses on the trade-offs between complexity and performance, particularly in mismatched conditions like highly mismatched Italian data",
+    "A proposed second silence detection method is discarded due to delay constraints",
+    "The group decides to focus on three main architectures, with a potential fourth involving a single KLT",
+    "They also discuss the weighting scheme for evaluating results, with 40% for TI-digit, 35% for medium mismatch, and 25% for high mismatch",
+    "Professor B emphasizes the need to finalize the system by Tuesday for submission",
+    "They plan to start writing up results immediately, with Professor B offering to edit for clarity",
+    "The conversation touches on upcoming data from German and Danish datasets, which will require minimal changes to the system",
+    "Jeff’s offer of computational resources from a server farm is mentioned as a potential backup for CPU-intensive tasks",
+    "The group concludes by agreeing to record digits for their dataset and wraps up the meeting",
+    ""
+  ]
+}

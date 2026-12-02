@@ -1,0 +1,11 @@
+{
+  "summary": "A 55-year-old patient with a history of stroke and urinary incontinence visits the doctor with her power of attorney. She reports frequent urges to urinate, accidental urine leakage, and worsening symptoms despite using medications like VESIcare and Enablex, which have not provided improvement. The nursing home has not conducted a voiding diary. She denies blood in urine, pain during urination, fever, chills, or bowel issues but uses multiple pairs of Depends daily. The doctor reviews her 2008 urodynamics results, which indicate significant detrusor instability with involuntary urinary incontinence and low bladder volumes, while the cystoscopy showed no abnormalities.",
+  "summ_sents": [
+    "A 55-year-old patient with a history of stroke and urinary incontinence visits the doctor with her power of attorney",
+    "She reports frequent urges to urinate, accidental urine leakage, and worsening symptoms despite using medications like VESIcare and Enablex, which have not provided improvement",
+    "The nursing home has not conducted a voiding diary",
+    "She denies blood in urine, pain during urination, fever, chills, or bowel issues but uses multiple pairs of Depends daily",
+    "The doctor reviews her 2008 urodynamics results, which indicate significant detrusor instability with involuntary urinary incontinence and low bladder volumes, while the cystoscopy showed no abnormalities",
+    ""
+  ]
+}

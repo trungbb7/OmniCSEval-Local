@@ -1,0 +1,16 @@
+{
+  "summary": "The patient, Bruce, a 60-year-old male with a past medical history of depression, type 2 diabetes, and hypertension, presents for a follow-up visit. His recent year and a half have been challenging due to stress, anxiety, and the pressure of preparing for Thanksgiving. Bruce reports managing holiday stress but acknowledges the difficulty in maintaining routines like morning walks due to changing seasons. He prefers alternative strategies over medication for depression and is open to therapy. He mentions trying to monitor his diabetes and diet better post-holidays, though he admits to some dietary slip-ups during Thanksgiving. His blood pressure and hypertension medications (lisinopril) are being continued. His recent hemoglobin A1c is elevated at 8%, prompting a plan to increase metformin dosage and monitor closely. A lipid panel and echocardiogram are ordered to assess heart health. The doctor refers Bruce to psychiatry for talk therapy regarding depression. The patient has no immediate concerns or questions.",
+  "summ_sents": [
+    "The patient, Bruce, a 60-year-old male with a past medical history of depression, type 2 diabetes, and hypertension, presents for a follow-up visit",
+    "His recent year and a half have been challenging due to stress, anxiety, and the pressure of preparing for Thanksgiving",
+    "Bruce reports managing holiday stress but acknowledges the difficulty in maintaining routines like morning walks due to changing seasons",
+    "He prefers alternative strategies over medication for depression and is open to therapy",
+    "He mentions trying to monitor his diabetes and diet better post-holidays, though he admits to some dietary slip-ups during Thanksgiving",
+    "His blood pressure and hypertension medications (lisinopril) are being continued",
+    "His recent hemoglobin A1c is elevated at 8%, prompting a plan to increase metformin dosage and monitor closely",
+    "A lipid panel and echocardiogram are ordered to assess heart health",
+    "The doctor refers Bruce to psychiatry for talk therapy regarding depression",
+    "The patient has no immediate concerns or questions",
+    ""
+  ]
+}

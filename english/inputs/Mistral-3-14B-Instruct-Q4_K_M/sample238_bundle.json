@@ -1,0 +1,14 @@
+{
+  "summary": "Laura Parkinson, a 45-year-old housekeeper with type 2 diabetes, consults a doctor about severe dryness, cracking, itching, and pain in her palms. The symptoms started around four months ago, coinciding with a job change to working in a hotel where she frequently handles cleaning products without gloves. Laura mentions general dryness on her legs but states it’s not severe. She has tried over-the-counter creams like E45 and antihistamines without success. The doctor suspects **contact dermatitis** due to exposure to cleaning chemicals. Treatment includes wearing gloves during work, using steroid creams for inflammation, and applying strong emollients three to four times daily for moisturization. Laura is prescribed medication and advised to return if symptoms persist or worsen within two weeks. She confirms understanding and asks about obtaining the prescription, which the doctor arranges to send to her pharmacy.",
+  "summ_sents": [
+    "Laura Parkinson, a 45-year-old housekeeper with type 2 diabetes, consults a doctor about severe dryness, cracking, itching, and pain in her palms",
+    "The symptoms started around four months ago, coinciding with a job change to working in a hotel where she frequently handles cleaning products without gloves",
+    "Laura mentions general dryness on her legs but states it’s not severe",
+    "She has tried over-the-counter creams like E45 and antihistamines without success",
+    "The doctor suspects **contact dermatitis** due to exposure to cleaning chemicals",
+    "Treatment includes wearing gloves during work, using steroid creams for inflammation, and applying strong emollients three to four times daily for moisturization",
+    "Laura is prescribed medication and advised to return if symptoms persist or worsen within two weeks",
+    "She confirms understanding and asks about obtaining the prescription, which the doctor arranges to send to her pharmacy",
+    ""
+  ]
+}

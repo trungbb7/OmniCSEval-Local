@@ -1,0 +1,10 @@
+{
+  "summary": "The patient reports having four healthy children. Their parents passed away within ten years: their father died at sixty-nine due to cardiovascular disease (CVA), and their mother died suddenly at seventy-nine. The patient also has eleven siblings, including themselves (total twelve). Six siblings passed away: four due to diabetes, one brother at seventy-two with an undetermined cause, and one sister’s cause of death remains unknown.",
+  "summ_sents": [
+    "The patient reports having four healthy children",
+    "Their parents passed away within ten years: their father died at sixty-nine due to cardiovascular disease (CVA), and their mother died suddenly at seventy-nine",
+    "The patient also has eleven siblings, including themselves (total twelve)",
+    "Six siblings passed away: four due to diabetes, one brother at seventy-two with an undetermined cause, and one sister’s cause of death remains unknown",
+    ""
+  ]
+}

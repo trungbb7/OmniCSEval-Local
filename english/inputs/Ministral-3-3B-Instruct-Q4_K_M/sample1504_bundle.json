@@ -1,0 +1,14 @@
+{
+  "summary": "A customer in the Dr. Phillips area reported frequent and prolonged outages of cable and internet service over several days. The customer mentioned repeated issues, including a generator running out of fuel, with neighbors helping to refill it. Spectrum agents initially requested account details and address for verification. The customer expressed frustration, citing repeated outages (10th in 7 days) and poor service, criticizing Spectrum’s handling of the issue. Despite acknowledging a known outage in the area, Spectrum agents stated they could not schedule a technician visit during the outage period. The customer demanded a technician visit once the outage resolved, but also expressed extreme dissatisfaction, threatening not to renew service. They accused Spectrum of neglect and poor customer service, comparing it unfavorably to Brighthouse. The customer’s tone escalated to sarcastic and dismissive, emphasizing their intent to avoid Spectrum in the future.",
+  "summ_sents": [
+    "A customer in the Dr. Phillips area reported frequent and prolonged outages of cable and internet service over several days",
+    "The customer mentioned repeated issues, including a generator running out of fuel, with neighbors helping to refill it",
+    "Spectrum agents initially requested account details and address for verification",
+    "The customer expressed frustration, citing repeated outages (10th in 7 days) and poor service, criticizing Spectrum’s handling of the issue",
+    "Despite acknowledging a known outage in the area, Spectrum agents stated they could not schedule a technician visit during the outage period",
+    "The customer demanded a technician visit once the outage resolved, but also expressed extreme dissatisfaction, threatening not to renew service",
+    "They accused Spectrum of neglect and poor customer service, comparing it unfavorably to Brighthouse",
+    "The customer’s tone escalated to sarcastic and dismissive, emphasizing their intent to avoid Spectrum in the future",
+    ""
+  ]
+}

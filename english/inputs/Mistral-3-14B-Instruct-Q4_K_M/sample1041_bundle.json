@@ -1,0 +1,14 @@
+{
+  "summary": "Mason visits the doctor for evaluation of kidney stones after experiencing sudden, severe pain in his right back and groin about a week prior while working with horses. The pain was accompanied by sweating and nausea, leading him to see his primary care provider, who ordered a CT scan confirming a 0.5 cm kidney stone in his right ureter. Mason reports no prior kidney stone history, though his father has had them. The doctor notes tenderness in Mason’s right side (CVA tenderness) but finds no fever, abdominal tenderness, or signs of obstruction (hydronephrosis) on the CT scan. The doctor recommends increasing fluid intake to help pass the stone, prescribes oxycodone for pain management, and advises continuing to strain urine for stone recovery. Additional tests (BMP, urinalysis, urine culture) are ordered to check for infection or other issues. If the stone hasn’t passed in 1–2 weeks, the doctor will discuss lithotripsy (shock wave therapy) as an option. Mason agrees to follow up in about a week.",
+  "summ_sents": [
+    "Mason visits the doctor for evaluation of kidney stones after experiencing sudden, severe pain in his right back and groin about a week prior while working with horses",
+    "The pain was accompanied by sweating and nausea, leading him to see his primary care provider, who ordered a CT scan confirming a 0.5 cm kidney stone in his right ureter",
+    "Mason reports no prior kidney stone history, though his father has had them",
+    "The doctor notes tenderness in Mason’s right side (CVA tenderness) but finds no fever, abdominal tenderness, or signs of obstruction (hydronephrosis) on the CT scan",
+    "The doctor recommends increasing fluid intake to help pass the stone, prescribes oxycodone for pain management, and advises continuing to strain urine for stone recovery",
+    "Additional tests (BMP, urinalysis, urine culture) are ordered to check for infection or other issues",
+    "If the stone hasn’t passed in 1–2 weeks, the doctor will discuss lithotripsy (shock wave therapy) as an option",
+    "Mason agrees to follow up in about a week",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "User inquires about fine-dining Catalan restaurants in Cambridge. Assistant confirms none exist in the city center or expensive price range. User requests British fine-dining options. Assistant lists **Fitzbillies Restaurant**, **the Cambridge Chop House**, and **Misdummer House Restaurant**. User books a reservation for **3 people at the Cambridge Chop House on Monday at 11:45**, receiving reference number **B7I50S2K**. User then asks for train info from Cambridge to **London Kings Cross**, needing arrival by **12:00 on Tuesday**. Assistant suggests **TR9536 (05:00 departure, 51 mins, £23.60)** and later confirms **11:00 departure** with same travel time and price. User confirms satisfaction.",
+  "summ_sents": [
+    "User inquires about fine-dining Catalan restaurants in Cambridge",
+    "Assistant confirms none exist in the city center or expensive price range",
+    "User requests British fine-dining options",
+    "Assistant lists **Fitzbillies Restaurant**, **the Cambridge Chop House**, and **Misdummer House Restaurant**",
+    "User books a reservation for **3 people at the Cambridge Chop House on Monday at 11:45**, receiving reference number **B7I50S2K**",
+    "User then asks for train info from Cambridge to **London Kings Cross**, needing arrival by **12:00 on Tuesday**",
+    "Assistant suggests **TR9536 (05:00 departure, 51 mins, £23.60)** and later confirms **11:00 departure** with same travel time and price",
+    "User confirms satisfaction",
+    ""
+  ]
+}

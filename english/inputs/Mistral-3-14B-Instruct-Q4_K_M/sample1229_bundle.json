@@ -1,0 +1,12 @@
+{
+  "summary": "A customer named Paul contacts British Airways about his partner’s return flight issue, as she couldn’t check in for the return leg after missing the outward journey due to an emergency. The airline agent explains that return tickets must be used in sequence (outward flight first, then return), and failure to do so results in the return leg being canceled. Paul argues that the rules are unfair and unclear, stating he paid for the flights and should have the flexibility to use them as needed. The agent insists the policy is outlined in the Terms & Conditions on their website and that return tickets cannot be used as one-way flights. Paul expresses frustration, claiming the rules are one-sided and only known after a problem arises. The agent reiterates the airline’s policy but acknowledges the customer’s dissatisfaction.",
+  "summ_sents": [
+    "A customer named Paul contacts British Airways about his partner’s return flight issue, as she couldn’t check in for the return leg after missing the outward journey due to an emergency",
+    "The airline agent explains that return tickets must be used in sequence (outward flight first, then return), and failure to do so results in the return leg being canceled",
+    "Paul argues that the rules are unfair and unclear, stating he paid for the flights and should have the flexibility to use them as needed",
+    "The agent insists the policy is outlined in the Terms & Conditions on their website and that return tickets cannot be used as one-way flights",
+    "Paul expresses frustration, claiming the rules are one-sided and only known after a problem arises",
+    "The agent reiterates the airline’s policy but acknowledges the customer’s dissatisfaction",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "A customer reports their brand-new 13-inch MacBook Pro (MBP) is draining 50% battery overnight while sleeping, despite being brand new and never experiencing this issue with previous Macs. The customer confirms they are running macOS High Sierra version 10.13.1 and using the original charging cable. They mention the battery dropped 20% overnight again without any usage. The customer clarifies they did not restore data from a backup, did not enable automatic updates or Power Nap, and set up the MBP as new. FileVault was enabled during setup, and they have restarted the device since noticing the issue. The battery dropped from 100% at 8 AM to 46% by 11 PM the next day. Apple Support acknowledges the issue and asks the customer to send a direct message (DM) to continue troubleshooting.",
+  "summ_sents": [
+    "A customer reports their brand-new 13-inch MacBook Pro (MBP) is draining 50% battery overnight while sleeping, despite being brand new and never experiencing this issue with previous Macs",
+    "The customer confirms they are running macOS High Sierra version 10.13.1 and using the original charging cable",
+    "They mention the battery dropped 20% overnight again without any usage",
+    "The customer clarifies they did not restore data from a backup, did not enable automatic updates or Power Nap, and set up the MBP as new",
+    "FileVault was enabled during setup, and they have restarted the device since noticing the issue",
+    "The battery dropped from 100% at 8 AM to 46% by 11 PM the next day",
+    "Apple Support acknowledges the issue and asks the customer to send a direct message (DM) to continue troubleshooting",
+    ""
+  ]
+}

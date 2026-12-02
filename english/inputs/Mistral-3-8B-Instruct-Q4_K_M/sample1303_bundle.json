@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor Angela examines a patient with left knee pain caused by a fall while helping her five-year-old niece learn to ride a bike without training wheels. The patient twisted her knee and heard a pop. She experiences pain rated initially as a 4 but now a throbbing pain around a 6-7, with swelling and difficulty bearing weight. The patient has been using Tylenol for pain relief due to a recent ulcer preventing NSAID use. The doctor performs an exam and finds no fractures or dislocations on X-ray, but notes an MCL strain (medial collateral ligament) with some effusion and moderate range of motion. The doctor prescribes Tramadol (50mg twice daily) for pain, a knee immobilizer for one week, and advises icing the knee three to four times daily for 20-30 minutes. The patient is advised to avoid running for three weeks and expects to recover fully in about a month. The doctor suggests returning if symptoms worsen or persist. The patient has no further questions.",
+  "summ_sents": [
+    "Doctor Angela examines a patient with left knee pain caused by a fall while helping her five-year-old niece learn to ride a bike without training wheels",
+    "The patient twisted her knee and heard a pop",
+    "She experiences pain rated initially as a 4 but now a throbbing pain around a 6-7, with swelling and difficulty bearing weight",
+    "The patient has been using Tylenol for pain relief due to a recent ulcer preventing NSAID use",
+    "The doctor performs an exam and finds no fractures or dislocations on X-ray, but notes an MCL strain (medial collateral ligament) with some effusion and moderate range of motion",
+    "The doctor prescribes Tramadol (50mg twice daily) for pain, a knee immobilizer for one week, and advises icing the knee three to four times daily for 20-30 minutes",
+    "The patient is advised to avoid running for three weeks and expects to recover fully in about a month",
+    "The doctor suggests returning if symptoms worsen or persist",
+    "The patient has no further questions",
+    ""
+  ]
+}

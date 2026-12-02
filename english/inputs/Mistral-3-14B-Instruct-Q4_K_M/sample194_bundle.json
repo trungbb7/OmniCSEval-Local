@@ -1,0 +1,19 @@
+{
+  "summary": "A 48-year-old patient named Robert consults a doctor about experiencing severe diarrhoea for the past three days. Initially, he also vomited a couple of times, but that has since stopped. The diarrhoea is frequent (5–6 times a day) and watery, with no visible blood. He feels dehydrated due to difficulty retaining fluids and has lost his appetite. He reports mild weakness and a slight fever at the beginning, but no headaches, muscle pains, or other symptoms. Robert cannot recall any specific triggers, such as contaminated food or contact with someone unwell. He lives alone, works as a software engineer, and has taken time off work. He has a family history of bowel cancer (father) and type 2 diabetes (mother). He occasionally drinks socially but does not smoke. The doctor diagnoses him with gastroenteritis (a stomach bug). Advice includes drinking plenty of fluids, using Dioralyte for rehydration, taking Paracetamol if needed, and resting for another day or two. Robert is advised to return if symptoms persist beyond a week. He expresses gratitude and agrees to follow the advice.",
+  "summ_sents": [
+    "A 48-year-old patient named Robert consults a doctor about experiencing severe diarrhoea for the past three days",
+    "Initially, he also vomited a couple of times, but that has since stopped",
+    "The diarrhoea is frequent (5–6 times a day) and watery, with no visible blood",
+    "He feels dehydrated due to difficulty retaining fluids and has lost his appetite",
+    "He reports mild weakness and a slight fever at the beginning, but no headaches, muscle pains, or other symptoms",
+    "Robert cannot recall any specific triggers, such as contaminated food or contact with someone unwell",
+    "He lives alone, works as a software engineer, and has taken time off work",
+    "He has a family history of bowel cancer (father) and type 2 diabetes (mother)",
+    "He occasionally drinks socially but does not smoke",
+    "The doctor diagnoses him with gastroenteritis (a stomach bug)",
+    "Advice includes drinking plenty of fluids, using Dioralyte for rehydration, taking Paracetamol if needed, and resting for another day or two",
+    "Robert is advised to return if symptoms persist beyond a week",
+    "He expresses gratitude and agrees to follow the advice",
+    ""
+  ]
+}

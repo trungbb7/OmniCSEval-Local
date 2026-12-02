@@ -1,0 +1,10 @@
+{
+  "summary": "User requests a taxi booking with departure from **City Centre North B&B** and arrival by **8:00 AM** at an unspecified destination. The taxi service confirms a **yellow Tesla** pickup with contact number **07308517542**. User confirms no further details needed and thanks. Assistant responds politely before ending the conversation.",
+  "summ_sents": [
+    "User requests a taxi booking with departure from **City Centre North B&B** and arrival by **8:00 AM** at an unspecified destination",
+    "The taxi service confirms a **yellow Tesla** pickup with contact number **07308517542**",
+    "User confirms no further details needed and thanks",
+    "Assistant responds politely before ending the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "summary": "A team meeting is held to discuss the design and features of a new remote control. The Project Manager opens the meeting and asks if there are any changes to the previous discussions. Marketing confirms no changes unless new information emerges. The team discusses the importance of innovation, aesthetics, and ease of use, with a focus on the younger demographic. Key findings include the preference for colorful, spongy materials and soft textures over traditional dark colors and hard materials. The older demographic prefers dark colors and simple shapes. The team considers various design options for the remote control, including different casing shapes (flat, single-curved, double-curved) and materials (plastic, rubber, wood, titanium). The Project Manager and Industrial Designer discuss energy sources, including traditional batteries, solar cells, hand dynamos, and kinetic energy. It is decided to use a combination of batteries and solar cells for reliability and cost-effectiveness. The team discusses user interface options, including push-buttons, scroll-wheels, and voice recognition. Voice recognition is decided upon, with the use of a regular chip for functionality. The scroll-wheel is chosen for volume control, with additional buttons for other functions. The team decides on a single-curved rubber casing with corporate colors (grey and yellow). The possibility of interchangeable covers is discussed but deemed impractical due to manufacturing limitations. The Project Manager and Industrial Designer debate the feasibility of printing images on the remote control, ultimately deciding against it. The team decides to use rubber for the spongy feel, with potential plastic buttons for durability. The Project Manager assigns the next steps, including designing the look and feel, product evaluation, and creating a prototype. The meeting concludes with a summary of decisions, including casing design, energy source, materials, and user interface features. The team agrees to finalize the prototype within thirty minutes.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design and features of a new remote control",
+    "The Project Manager opens the meeting and asks if there are any changes to the previous discussions",
+    "Marketing confirms no changes unless new information emerges",
+    "The team discusses the importance of innovation, aesthetics, and ease of use, with a focus on the younger demographic",
+    "Key findings include the preference for colorful, spongy materials and soft textures over traditional dark colors and hard materials",
+    "The older demographic prefers dark colors and simple shapes",
+    "The team considers various design options for the remote control, including different casing shapes (flat, single-curved, double-curved) and materials (plastic, rubber, wood, titanium)",
+    "The Project Manager and Industrial Designer discuss energy sources, including traditional batteries, solar cells, hand dynamos, and kinetic energy",
+    "It is decided to use a combination of batteries and solar cells for reliability and cost-effectiveness",
+    "The team discusses user interface options, including push-buttons, scroll-wheels, and voice recognition",
+    "Voice recognition is decided upon, with the use of a regular chip for functionality",
+    "The scroll-wheel is chosen for volume control, with additional buttons for other functions",
+    "The team decides on a single-curved rubber casing with corporate colors (grey and yellow)",
+    "The possibility of interchangeable covers is discussed but deemed impractical due to manufacturing limitations",
+    "The Project Manager and Industrial Designer debate the feasibility of printing images on the remote control, ultimately deciding against it",
+    "The team decides to use rubber for the spongy feel, with potential plastic buttons for durability",
+    "The Project Manager assigns the next steps, including designing the look and feel, product evaluation, and creating a prototype",
+    "The meeting concludes with a summary of decisions, including casing design, energy source, materials, and user interface features",
+    "The team agrees to finalize the prototype within thirty minutes",
+    ""
+  ]
+}

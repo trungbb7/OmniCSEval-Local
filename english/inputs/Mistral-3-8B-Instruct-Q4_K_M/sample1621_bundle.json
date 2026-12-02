@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# plans to travel to the United States for their daughter’s commencement and intends to convert some RMB to US dollars. They decide against carrying large amounts of cash and instead opt for traveler’s checks for added safety. #Person2# asks how #Person1# will cash the checks in the US. #Person1# explains they will visit a bank, present the checks, show identification, and sign to endorse them. #Person2# finds the process simple and mentions they will consider using traveler’s checks for their future travels.",
+  "summ_sents": [
+    "#Person1# plans to travel to the United States for their daughter’s commencement and intends to convert some RMB to US dollars",
+    "They decide against carrying large amounts of cash and instead opt for traveler’s checks for added safety",
+    "#Person2# asks how #Person1# will cash the checks in the US",
+    "#Person1# explains they will visit a bank, present the checks, show identification, and sign to endorse them",
+    "#Person2# finds the process simple and mentions they will consider using traveler’s checks for their future travels",
+    ""
+  ]
+}

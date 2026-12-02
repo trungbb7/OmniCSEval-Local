@@ -1,0 +1,13 @@
+{
+  "summary": "User requests a train from Cambridge to Peterborough on Sunday morning. They initially consider leaving after 09:00. Booked Train ID TR3211 departing at 09:06, arriving in Peterborough at 09:56. Confirmed booking for 4 passengers with a total cost of 52.8 GBP (13.2 GBP per person). Reference number provided: L3RH9ZWP. Requested information about Hobsons House, a moderately priced 3-star guesthouse at 96 Barton Rd, West. Proposed booking for the guesthouse for the trip.",
+  "summ_sents": [
+    "User requests a train from Cambridge to Peterborough on Sunday morning",
+    "They initially consider leaving after 09:00",
+    "Booked Train ID TR3211 departing at 09:06, arriving in Peterborough at 09:56",
+    "Confirmed booking for 4 passengers with a total cost of 52.8 GBP (13.2 GBP per person)",
+    "Reference number provided: L3RH9ZWP",
+    "Requested information about Hobsons House, a moderately priced 3-star guesthouse at 96 Barton Rd, West",
+    "Proposed booking for the guesthouse for the trip",
+    ""
+  ]
+}

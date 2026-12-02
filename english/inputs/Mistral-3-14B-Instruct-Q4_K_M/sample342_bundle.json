@@ -1,0 +1,13 @@
+{
+  "summary": "A 34-year-old patient discusses chronic back pain with their doctor. The pain, which started on August 27, 2003, after lifting something heavy at work, radiates into the left leg (outer side) and causes significant discomfort despite taking the generic version of Ultracet up to four times daily. The patient also reports leg weakness. The doctor confirms the patient is a candidate for surgery due to symptoms consistent with S1 nerve root involvement. The patient asks about surgery risks, and the doctor explains the infection risk is less than 1% with antibiotics used throughout. The patient is reassured they will be under anesthesia during the procedure. The patient agrees to proceed with the surgery.",
+  "summ_sents": [
+    "A 34-year-old patient discusses chronic back pain with their doctor",
+    "The pain, which started on August 27, 2003, after lifting something heavy at work, radiates into the left leg (outer side) and causes significant discomfort despite taking the generic version of Ultracet up to four times daily",
+    "The patient also reports leg weakness",
+    "The doctor confirms the patient is a candidate for surgery due to symptoms consistent with S1 nerve root involvement",
+    "The patient asks about surgery risks, and the doctor explains the infection risk is less than 1% with antibiotics used throughout",
+    "The patient is reassured they will be under anesthesia during the procedure",
+    "The patient agrees to proceed with the surgery",
+    ""
+  ]
+}

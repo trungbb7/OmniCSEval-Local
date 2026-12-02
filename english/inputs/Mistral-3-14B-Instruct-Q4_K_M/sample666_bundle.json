@@ -1,0 +1,15 @@
+{
+  "summary": "The WHO clarified that asymptomatic COVID-19 patients rarely spread the virus, though uncertainties remain and more research is needed. Meanwhile, the U.S. is reopening despite rising cases, with 22 states seeing over 10% increases in infections. Memorial Day gatherings and protests have fueled transmission, with outbreaks traced through cellphone data and social events. States like Georgia saw cases double post-reopening, while others like Illinois and New York managed declining trends. Hospitalizations are rising in states with increased cases, and the U.S. death toll nears 110,000 with cases approaching 2 million. Economically, the U.S. is in recession but stock markets have rebounded due to optimism, Fed liquidity, stimulus measures, and gains in select companies like Tesla and Amazon. The U.K. has over 50,000 COVID-19 deaths, with critics blaming slow action and lax lockdown enforcement. The U.K. introduced a 14-day quarantine for travelers only recently, raising questions about its impact. Lockdowns in the U.K. were less strict than in Spain, and enforcement remains inconsistent.",
+  "summ_sents": [
+    "The WHO clarified that asymptomatic COVID-19 patients rarely spread the virus, though uncertainties remain and more research is needed",
+    "Meanwhile, the U.S. is reopening despite rising cases, with 22 states seeing over 10% increases in infections",
+    "Memorial Day gatherings and protests have fueled transmission, with outbreaks traced through cellphone data and social events",
+    "States like Georgia saw cases double post-reopening, while others like Illinois and New York managed declining trends",
+    "Hospitalizations are rising in states with increased cases, and the U.S. death toll nears 110,000 with cases approaching 2 million",
+    "Economically, the U.S. is in recession but stock markets have rebounded due to optimism, Fed liquidity, stimulus measures, and gains in select companies like Tesla and Amazon",
+    "The U.K. has over 50,000 COVID-19 deaths, with critics blaming slow action and lax lockdown enforcement",
+    "The U.K. introduced a 14-day quarantine for travelers only recently, raising questions about its impact",
+    "Lockdowns in the U.K. were less strict than in Spain, and enforcement remains inconsistent",
+    ""
+  ]
+}

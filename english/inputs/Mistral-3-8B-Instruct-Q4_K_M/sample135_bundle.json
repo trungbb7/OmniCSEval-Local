@@ -1,0 +1,10 @@
+{
+  "summary": "The user requests information about Italian restaurants on the west side and learns that **Prezzo** and **La Margherita** are options. They choose not to book **La Margherita** but ask for its address (15 Magdalene Street, City Centre) and postcode (CB30AF). The user then inquires about a boat-related activity, specifically **Camboats** in the east, and receives its address (The Plough, Green End, Fen Ditton) and contact number (01223 902 112). Finally, the user arranges a taxi to travel from **La Margherita** to **Camboats** by 03:45, with the taxi details provided (contact number: 07041828683, vehicle: red Toyota).",
+  "summ_sents": [
+    "The user requests information about Italian restaurants on the west side and learns that **Prezzo** and **La Margherita** are options",
+    "They choose not to book **La Margherita** but ask for its address (15 Magdalene Street, City Centre) and postcode (CB30AF)",
+    "The user then inquires about a boat-related activity, specifically **Camboats** in the east, and receives its address (The Plough, Green End, Fen Ditton) and contact number (01223 902 112)",
+    "Finally, the user arranges a taxi to travel from **La Margherita** to **Camboats** by 03:45, with the taxi details provided (contact number: 07041828683, vehicle: red Toyota)",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "Patient reports celebrating their 77th birthday and follows up with the doctor. They identify as White and previously saw Doctor X Y Z for chronic lower back pain, lumbar scoliosis post-laminectomy syndrome, lumbar spinal stenosis, and symptomatic right L2 radiculopathy. The patient had undergone a laminectomy for spinal stenosis. Post-surgery, they experienced lower back pain and arthritis. Doctor X Y Z performed injections at the L2-L3 right side in March 2005. Symptoms worsened, leading to further evaluation, where Doctor X Y Z attributed pain to the right hip. Imaging from August 2004 showed degenerative changes, which progressed. Additional injections were done in the right hip on April 7, 2005, with the last visit on April 15, 2005. Current imaging reveals marked degenerative changes. Patient has persistent right hip pain, exacerbated by weight-bearing activities. They occasionally use a cane for mobility. Patient is scheduled for an orthopedic appointment in Newton. They take generic Ultracet, which does not adequately manage their pain.",
+  "summ_sents": [
+    "Patient reports celebrating their 77th birthday and follows up with the doctor",
+    "They identify as White and previously saw Doctor X Y Z for chronic lower back pain, lumbar scoliosis post-laminectomy syndrome, lumbar spinal stenosis, and symptomatic right L2 radiculopathy",
+    "The patient had undergone a laminectomy for spinal stenosis",
+    "Post-surgery, they experienced lower back pain and arthritis",
+    "Doctor X Y Z performed injections at the L2-L3 right side in March 2005",
+    "Symptoms worsened, leading to further evaluation, where Doctor X Y Z attributed pain to the right hip",
+    "Imaging from August 2004 showed degenerative changes, which progressed",
+    "Additional injections were done in the right hip on April 7, 2005, with the last visit on April 15, 2005",
+    "Current imaging reveals marked degenerative changes",
+    "Patient has persistent right hip pain, exacerbated by weight-bearing activities",
+    "They occasionally use a cane for mobility",
+    "Patient is scheduled for an orthopedic appointment in Newton",
+    "They take generic Ultracet, which does not adequately manage their pain",
+    ""
+  ]
+}

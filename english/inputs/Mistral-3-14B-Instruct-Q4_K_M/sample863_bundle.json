@@ -1,0 +1,19 @@
+{
+  "summary": "Donald Clark, a 79-year-old veteran with 1% disability due to neuropathy from his knees down to his feet, presents with a **2-week history of left arm pain**, primarily at night. The pain started suddenly around 2 AM, eased with ice, and recurred for several nights. He also experiences weakness in gripping and limited function in one finger from a prior injury. Previous evaluation by another doctor suggested a **pinched nerve**, and he was prescribed **numbing medicine, gabapentin, and a neck pill**, which provided minimal relief. His pain persists during the day following nights of disturbance. He denies neck or shoulder discomfort with movement, though mild neck strain is noted during examination. Physical exam reveals **no radicular pain**, but **mildly restricted cervical extension and rotation** with **negative bilateral reflexes**. Cervical X-ray shows **significant disc degeneration at C5-C6**, with lesser involvement at C4-C5 and C3-C4. The doctor suspects **cervical radiculopathy (left upper extremity neuropathy)**, possibly compounded by peripheral neuropathy. Plan includes **cervical MRI** to pinpoint nerve compression, followed by a **left C7-T1 epidural** (location pending MRI results). He will continue **gabapentin** and home exercises. Follow-up will assess symptom relief. Donald agrees to the plan and scheduling for the MRI.",
+  "summ_sents": [
+    "Donald Clark, a 79-year-old veteran with 1% disability due to neuropathy from his knees down to his feet, presents with a **2-week history of left arm pain**, primarily at night",
+    "The pain started suddenly around 2 AM, eased with ice, and recurred for several nights",
+    "He also experiences weakness in gripping and limited function in one finger from a prior injury",
+    "Previous evaluation by another doctor suggested a **pinched nerve**, and he was prescribed **numbing medicine, gabapentin, and a neck pill**, which provided minimal relief",
+    "His pain persists during the day following nights of disturbance",
+    "He denies neck or shoulder discomfort with movement, though mild neck strain is noted during examination",
+    "Physical exam reveals **no radicular pain**, but **mildly restricted cervical extension and rotation** with **negative bilateral reflexes**",
+    "Cervical X-ray shows **significant disc degeneration at C5-C6**, with lesser involvement at C4-C5 and C3-C4",
+    "The doctor suspects **cervical radiculopathy (left upper extremity neuropathy)**, possibly compounded by peripheral neuropathy",
+    "Plan includes **cervical MRI** to pinpoint nerve compression, followed by a **left C7-T1 epidural** (location pending MRI results)",
+    "He will continue **gabapentin** and home exercises",
+    "Follow-up will assess symptom relief",
+    "Donald agrees to the plan and scheduling for the MRI",
+    ""
+  ]
+}

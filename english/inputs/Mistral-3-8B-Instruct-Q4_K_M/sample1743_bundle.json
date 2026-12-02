@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# requests an appointment to view houses. #Person2# suggests mornings for the visit. #Person1# prefers weekdays over weekends. They agree to meet at the real estate office. #Person2# mentions they will view three houses, taking about two hours. #Person2# will confirm times with owners and email a schedule to #Person1# once ready.",
+  "summ_sents": [
+    "#Person1# requests an appointment to view houses",
+    "#Person2# suggests mornings for the visit",
+    "#Person1# prefers weekdays over weekends",
+    "They agree to meet at the real estate office",
+    "#Person2# mentions they will view three houses, taking about two hours",
+    "#Person2# will confirm times with owners and email a schedule to #Person1# once ready",
+    ""
+  ]
+}

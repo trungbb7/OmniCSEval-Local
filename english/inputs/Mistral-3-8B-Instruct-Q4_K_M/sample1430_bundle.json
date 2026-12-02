@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor inquires about the patient’s recent shortness of breath, lasting three days. The patient reports persistent symptoms including a severe cough, frequent headaches, chest congestion, and a low fever, all starting around the same time. The congestion is felt on both sides of the chest, rated as a three in pain intensity, and worsens with coughing. The patient denies radiating pain, numbness, or jaw pain. This is not the patient’s first experience with similar congestion, which occurred ten months prior and has intermittently returned, worsening over the past few days. The patient, a 69-year-old German man, initially delayed seeking medical attention due to his strong constitution. The doctor reassures him that consulting earlier would not be seen as weakness at his age.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s recent shortness of breath, lasting three days",
+    "The patient reports persistent symptoms including a severe cough, frequent headaches, chest congestion, and a low fever, all starting around the same time",
+    "The congestion is felt on both sides of the chest, rated as a three in pain intensity, and worsens with coughing",
+    "The patient denies radiating pain, numbness, or jaw pain",
+    "This is not the patient’s first experience with similar congestion, which occurred ten months prior and has intermittently returned, worsening over the past few days",
+    "The patient, a 69-year-old German man, initially delayed seeking medical attention due to his strong constitution",
+    "The doctor reassures him that consulting earlier would not be seen as weakness at his age",
+    ""
+  ]
+}

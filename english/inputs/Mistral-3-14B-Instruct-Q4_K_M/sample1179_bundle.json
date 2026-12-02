@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor examines 31-year-old Michelle, a patient with type 2 diabetes and hypertension, who presents with abnormal lab findings including a positive Lyme titer. Michelle reports feeling fatigued, lacking energy, experiencing swollen and painful elbow joints, body aches, nausea, and a bull’s-eye rash on her left abdomen. She also mentions occasional fluctuations in blood sugar but remains within a manageable range. Doctor confirms her adherence to metformin and lisinopril, noting her self-monitored blood pressure readings are good. Physical exam reveals bilateral elbow joint swelling with pain on palpation and a warm bull’s-eye rash on her abdomen, non-tender to touch. Lab results show no elevated white blood cell count, indicating early detection of Lyme disease. Doctor prescribes doxycycline 100 mg twice daily for three weeks and consults an infectious disease specialist for further guidance. Follow-up appointment scheduled for next week. Doctor orders a hemoglobin A1c test to monitor diabetes and a lipid panel to assess cardiovascular health. Lisinopril refill is ordered. Michelle has no questions and is prepared for discharge with the nurse.",
+  "summ_sents": [
+    "Doctor examines 31-year-old Michelle, a patient with type 2 diabetes and hypertension, who presents with abnormal lab findings including a positive Lyme titer",
+    "Michelle reports feeling fatigued, lacking energy, experiencing swollen and painful elbow joints, body aches, nausea, and a bull’s-eye rash on her left abdomen",
+    "She also mentions occasional fluctuations in blood sugar but remains within a manageable range",
+    "Doctor confirms her adherence to metformin and lisinopril, noting her self-monitored blood pressure readings are good",
+    "Physical exam reveals bilateral elbow joint swelling with pain on palpation and a warm bull’s-eye rash on her abdomen, non-tender to touch",
+    "Lab results show no elevated white blood cell count, indicating early detection of Lyme disease",
+    "Doctor prescribes doxycycline 100 mg twice daily for three weeks and consults an infectious disease specialist for further guidance",
+    "Follow-up appointment scheduled for next week",
+    "Doctor orders a hemoglobin A1c test to monitor diabetes and a lipid panel to assess cardiovascular health",
+    "Lisinopril refill is ordered",
+    "Michelle has no questions and is prepared for discharge with the nurse",
+    ""
+  ]
+}

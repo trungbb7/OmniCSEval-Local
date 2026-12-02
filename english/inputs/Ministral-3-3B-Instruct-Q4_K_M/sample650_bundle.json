@@ -1,0 +1,17 @@
+{
+  "summary": "#Person1# and #Person2# are planning a hike on Saturday afternoon with the following route details. The total distance is approximately six or seven miles. They start at the car park and walk to the waterfall. After turning left, they climb a small hill for a scenic view and snack. They then follow the path down to the old church. They spend a few minutes exploring the church. Afterward, they turn right to reach the cave. The cave is not particularly interesting. They turn south and return to the car park. The estimated total time for the walk, including breaks, is about four hours. There are signposts along the route to guide them.",
+  "summ_sents": [
+    "#Person1# and #Person2# are planning a hike on Saturday afternoon with the following route details",
+    "The total distance is approximately six or seven miles",
+    "They start at the car park and walk to the waterfall",
+    "After turning left, they climb a small hill for a scenic view and snack",
+    "They then follow the path down to the old church",
+    "They spend a few minutes exploring the church",
+    "Afterward, they turn right to reach the cave",
+    "The cave is not particularly interesting",
+    "They turn south and return to the car park",
+    "The estimated total time for the walk, including breaks, is about four hours",
+    "There are signposts along the route to guide them",
+    ""
+  ]
+}

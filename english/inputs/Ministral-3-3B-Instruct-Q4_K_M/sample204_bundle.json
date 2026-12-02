@@ -1,0 +1,14 @@
+{
+  "summary": "The user requested booking a train from Cambridge to London Liverpool Street, available every two hours between 5:59 and 13:59 at £16.60, lasting 88 minutes. They specifically asked for a departure after 13:45 on Friday. The user mentioned a train departing at 13:59 (TR4187) arriving by 15:27. They were then directed to book a restaurant for Jamaican food, which was unavailable. After exploring British cuisine options, they found The Oak Bistro at 6 Lensfield Road, CB21 EG. The user requested a reservation for 4 people at 10:45 on Friday. The booking was initially unavailable, and they were offered an alternative at 9:45. A reservation was successfully made with reference number 66TP23A1.",
+  "summ_sents": [
+    "The user requested booking a train from Cambridge to London Liverpool Street, available every two hours between 5:59 and 13:59 at £16.60, lasting 88 minutes",
+    "They specifically asked for a departure after 13:45 on Friday",
+    "The user mentioned a train departing at 13:59 (TR4187) arriving by 15:27",
+    "They were then directed to book a restaurant for Jamaican food, which was unavailable",
+    "After exploring British cuisine options, they found The Oak Bistro at 6 Lensfield Road, CB21 EG",
+    "The user requested a reservation for 4 people at 10:45 on Friday",
+    "The booking was initially unavailable, and they were offered an alternative at 9:45",
+    "A reservation was successfully made with reference number 66TP23A1",
+    ""
+  ]
+}

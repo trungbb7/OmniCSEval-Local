@@ -1,0 +1,14 @@
+{
+  "summary": "A 75-year-old male patient presents with worsening lower back pain that began on December 3, 1995, and has persisted for about ten days. The pain initially radiated into his right leg three days later, followed by the left leg three days after that. He experienced severe pain, weakness, and numbness in both legs, making it difficult to walk. He saw his primary care physician on December 11, who prescribed anti-inflammatory medication but could not diagnose the issue. The patient drove himself home but struggled significantly with mobility, managing only to feed his dogs and prepare dinner. He then saw an orthopedist the following day, who performed CT scans and X-rays of his lumbar spine (L5 spine) but found no abnormalities. The orthopedist recommended a follow-up at U I H C. The patient fell while walking to his car due to leg weakness and back pain.",
+  "summ_sents": [
+    "A 75-year-old male patient presents with worsening lower back pain that began on December 3, 1995, and has persisted for about ten days",
+    "The pain initially radiated into his right leg three days later, followed by the left leg three days after that",
+    "He experienced severe pain, weakness, and numbness in both legs, making it difficult to walk",
+    "He saw his primary care physician on December 11, who prescribed anti-inflammatory medication but could not diagnose the issue",
+    "The patient drove himself home but struggled significantly with mobility, managing only to feed his dogs and prepare dinner",
+    "He then saw an orthopedist the following day, who performed CT scans and X-rays of his lumbar spine (L5 spine) but found no abnormalities",
+    "The orthopedist recommended a follow-up at U I H C",
+    "The patient fell while walking to his car due to leg weakness and back pain",
+    ""
+  ]
+}

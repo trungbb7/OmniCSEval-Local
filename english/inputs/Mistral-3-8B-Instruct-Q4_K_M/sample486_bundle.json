@@ -1,0 +1,14 @@
+{
+  "summary": "A patient consults with Doctor Jacob via Babylon regarding a worsening skin condition, primarily characterized by redness, soreness, itchiness, and dryness over the past few days. The affected areas include the chest, hands, arms, and inside of the elbows. The patient has a history of eczema and uses Diprobase cream and Dermal shower product, but their symptoms have significantly worsened recently. They have also tried over-the-counter Hydrocortisone and antihistamines (like Cetirizine) without much relief. The patient has asthma, with occasional use of a blue inhaler, and mentions a family history of hypothyroidism and migraines. Doctor Jacob prescribes Fexofenadine (an antihistamine) and Betnovate (a stronger steroid cream) for the eczema. Instructions include applying a fingertip-sized amount of Betnovate twice daily to cover the affected areas and continuing to use emollients like Dermal and Diprobase. The patient is advised to collect the prescription from Boots pharmacy and to seek further medical advice if symptoms worsen or if there is an adverse reaction within two weeks. The patient confirms understanding and thanks the doctor.",
+  "summ_sents": [
+    "A patient consults with Doctor Jacob via Babylon regarding a worsening skin condition, primarily characterized by redness, soreness, itchiness, and dryness over the past few days. The affected areas include the chest, hands, arms, and inside of the elbows",
+    "The patient has a history of eczema and uses Diprobase cream and Dermal shower product, but their symptoms have significantly worsened recently",
+    "They have also tried over-the-counter Hydrocortisone and antihistamines (like Cetirizine) without much relief",
+    "The patient has asthma, with occasional use of a blue inhaler, and mentions a family history of hypothyroidism and migraines",
+    "Doctor Jacob prescribes Fexofenadine (an antihistamine) and Betnovate (a stronger steroid cream) for the eczema",
+    "Instructions include applying a fingertip-sized amount of Betnovate twice daily to cover the affected areas and continuing to use emollients like Dermal and Diprobase",
+    "The patient is advised to collect the prescription from Boots pharmacy and to seek further medical advice if symptoms worsen or if there is an adverse reaction within two weeks",
+    "The patient confirms understanding and thanks the doctor",
+    ""
+  ]
+}

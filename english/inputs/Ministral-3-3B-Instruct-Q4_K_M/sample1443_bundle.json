@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# at Beijing Hotel assists #Person2# in booking a double room with bath. The booking is for August fifth to August eighth. Upon confirming the dates, #Person2# provides his name as Li Gang. #Person1# requests payment in cash and specifies a 10% deposit is required before issuing a confirmation. #Person2# agrees to check the hotel’s details online and pay accordingly. The conversation concludes with a polite farewell.",
+  "summ_sents": [
+    "#Person1# at Beijing Hotel assists #Person2# in booking a double room with bath",
+    "The booking is for August fifth to August eighth",
+    "Upon confirming the dates, #Person2# provides his name as Li Gang",
+    "#Person1# requests payment in cash and specifies a 10% deposit is required before issuing a confirmation",
+    "#Person2# agrees to check the hotel’s details online and pay accordingly",
+    "The conversation concludes with a polite farewell",
+    ""
+  ]
+}

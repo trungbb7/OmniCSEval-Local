@@ -1,0 +1,11 @@
+{
+  "summary": "A user named Brandon encountered persistent issues while attempting to create a Spotify account across multiple devices and browsers (Firefox, Chrome, iPhone app). The errors included a generic 'oops something went wrong' message, an endless spinner in Chrome, and an 'unknown error' in the iPhone app. Despite clearing cache/cookies, resetting browser defaults, and switching between Wi-Fi and mobile data, the problem persisted. The user provided screenshots showing a spinning error in Chrome and a console error in Firefox. The agent suggested sending the email address used for signup and directed Brandon to DM it to Spotify for further assistance.",
+  "summ_sents": [
+    "A user named Brandon encountered persistent issues while attempting to create a Spotify account across multiple devices and browsers (Firefox, Chrome, iPhone app)",
+    "The errors included a generic 'oops something went wrong' message, an endless spinner in Chrome, and an 'unknown error' in the iPhone app",
+    "Despite clearing cache/cookies, resetting browser defaults, and switching between Wi-Fi and mobile data, the problem persisted",
+    "The user provided screenshots showing a spinning error in Chrome and a console error in Firefox",
+    "The agent suggested sending the email address used for signup and directed Brandon to DM it to Spotify for further assistance",
+    ""
+  ]
+}

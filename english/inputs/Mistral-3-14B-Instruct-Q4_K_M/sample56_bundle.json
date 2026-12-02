@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reports a CE-33992-6 error while trying to log in to their PlayStation account, with all games locked, suspecting account theft and similar issues from a previous incident. The agent advises power cycling network devices and restoring default settings via Safe Mode, which temporarily resolves the login issue. However, the customer then encounters a NP-34953-4 error when attempting to activate the PS4 as the primary console, preventing access to downloaded content. The agent suggests checking if the account is already activated on another console and provides a link for remote deactivation assistance. The customer confirms the console isn’t activated but remains stuck in the activation loop.",
+  "summ_sents": [
+    "A customer reports a CE-33992-6 error while trying to log in to their PlayStation account, with all games locked, suspecting account theft and similar issues from a previous incident",
+    "The agent advises power cycling network devices and restoring default settings via Safe Mode, which temporarily resolves the login issue",
+    "However, the customer then encounters a NP-34953-4 error when attempting to activate the PS4 as the primary console, preventing access to downloaded content",
+    "The agent suggests checking if the account is already activated on another console and provides a link for remote deactivation assistance",
+    "The customer confirms the console isn’t activated but remains stuck in the activation loop",
+    ""
+  ]
+}

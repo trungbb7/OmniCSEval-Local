@@ -1,0 +1,13 @@
+{
+  "summary": "A customer complains to American Airlines (AA) about the inconvenience of paper vouchers requiring mailing or in-person redemption, especially in Manila where postal services refuse to ship them due to their classification as money. AA acknowledges that electronic vouchers (eVouchers) are available but still issues paper vouchers in some cases. The customer expresses frustration as they cannot mail the voucher due to postal restrictions and lack of an AA desk at NAIA, while also needing to use it by October 16th. AA directs the customer to visit Airesources Inc. in Manila for redemption, despite the customer’s working hours and inconvenience. The customer also highlights dissatisfaction with AA’s handling of a canceled flight due to mechanical issues, questioning whether the voucher will be accepted and why they must take time off work. The customer repeatedly asks for a solution via email or digital processing instead of in-person redemption, criticizing AA’s outdated practices and questioning their place in the OneWorld alliance. AA insists that the voucher must be presented in person at Airesources Inc. for redemption, leaving the customer frustrated and unimpressed.",
+  "summ_sents": [
+    "A customer complains to American Airlines (AA) about the inconvenience of paper vouchers requiring mailing or in-person redemption, especially in Manila where postal services refuse to ship them due to their classification as money",
+    "AA acknowledges that electronic vouchers (eVouchers) are available but still issues paper vouchers in some cases",
+    "The customer expresses frustration as they cannot mail the voucher due to postal restrictions and lack of an AA desk at NAIA, while also needing to use it by October 16th",
+    "AA directs the customer to visit Airesources Inc. in Manila for redemption, despite the customer’s working hours and inconvenience",
+    "The customer also highlights dissatisfaction with AA’s handling of a canceled flight due to mechanical issues, questioning whether the voucher will be accepted and why they must take time off work",
+    "The customer repeatedly asks for a solution via email or digital processing instead of in-person redemption, criticizing AA’s outdated practices and questioning their place in the OneWorld alliance",
+    "AA insists that the voucher must be presented in person at Airesources Inc. for redemption, leaving the customer frustrated and unimpressed",
+    ""
+  ]
+}

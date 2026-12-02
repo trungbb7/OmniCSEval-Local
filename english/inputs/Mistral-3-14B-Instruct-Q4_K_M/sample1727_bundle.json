@@ -1,0 +1,20 @@
+{
+  "summary": "A team meeting is held to discuss the design of a new remote control. The Project Manager starts by rejecting the idea of a pinball machine and assigns presentations to the Industrial Designer, User Interface Designer, and Marketing. The User Interface Designer presents the current button layout including power, mute, channel buttons (0-9 and a higher channel button), volume and channel quadrants with arrows, and a menu button for the LCD display. They discuss button sizes, placements, and icons, with a preference for large, thin, and long buttons. The Project Manager asks for clarification on the menu button usage, and the team agrees to use arrows for navigation. The User Interface Designer suggests a yellow case with round edges and corporate logo placement, and recommends distinct colors for different button sets. The Industrial Designer presents insights on younger users' preferences, favoring soft materials, primary colors, curved shapes, and ergonomic designs like hand-shaped remotes. They discuss battery options, including basic and kinetic batteries, and propose a scroll push-button for channel and volume control. The Marketing team shares trend-watching findings, highlighting young and trendy consumers preferring fruit/vegetable themes and spongy materials, while older and richer consumers prefer dark colors and wood. The team decides to create two concepts: one with an LCD screen and scroll buttons, and one without. The Project Manager emphasizes the need for a small, durable design, and the team discusses the feasibility of a joystick-like design. They agree to use a normal battery and a regular chip for the scroll buttons, with the advanced chip reserved for the LCD version. The Industrial Designer is tasked with providing cost details and refining the design within the next meeting. The meeting concludes with the team agreeing to finalize the detailed design for the next session.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design of a new remote control",
+    "The Project Manager starts by rejecting the idea of a pinball machine and assigns presentations to the Industrial Designer, User Interface Designer, and Marketing",
+    "The User Interface Designer presents the current button layout including power, mute, channel buttons (0-9 and a higher channel button), volume and channel quadrants with arrows, and a menu button for the LCD display",
+    "They discuss button sizes, placements, and icons, with a preference for large, thin, and long buttons",
+    "The Project Manager asks for clarification on the menu button usage, and the team agrees to use arrows for navigation",
+    "The User Interface Designer suggests a yellow case with round edges and corporate logo placement, and recommends distinct colors for different button sets",
+    "The Industrial Designer presents insights on younger users' preferences, favoring soft materials, primary colors, curved shapes, and ergonomic designs like hand-shaped remotes",
+    "They discuss battery options, including basic and kinetic batteries, and propose a scroll push-button for channel and volume control",
+    "The Marketing team shares trend-watching findings, highlighting young and trendy consumers preferring fruit/vegetable themes and spongy materials, while older and richer consumers prefer dark colors and wood",
+    "The team decides to create two concepts: one with an LCD screen and scroll buttons, and one without",
+    "The Project Manager emphasizes the need for a small, durable design, and the team discusses the feasibility of a joystick-like design",
+    "They agree to use a normal battery and a regular chip for the scroll buttons, with the advanced chip reserved for the LCD version",
+    "The Industrial Designer is tasked with providing cost details and refining the design within the next meeting",
+    "The meeting concludes with the team agreeing to finalize the detailed design for the next session",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "The patient, Scott, reported a right knee injury sustained during a pickup soccer game three days prior, characterized by a sudden pop, swelling that has reduced, and persistent functional limitations (pain, reduced range of motion, and instability). He described pain ranging between 6 and 7 on a scale of 1 to 10, with occasional relief from ibuprofen. He could bend his knee but experienced pain at the end of motion, and straightening required assistance. He could bear weight but noted instability and a noticeable limp during walking. During the physical exam, the doctor noted significant effusion, mild ecchymosis, and tenderness at the medial joint line. Passive range of motion revealed reduced terminal extension (~115°) and flexion (~30° less than usual). The Lachman test was positive. Neurovascular assessment and muscle strength (5/5) were intact. The doctor suspected an ACL tear and ordered an MRI to evaluate ACL integrity. Prescribed meloxicam for pain/swelling reduction, knee immobilizer, crutches for weight-bearing support, and activity restriction (no jogging). Recommended moderate movement to prevent stiffness and limited desk work activities. Also advised to slow down dog exercise temporarily. Scheduled for MRI results follow-up.",
+  "summ_sents": [
+    "The patient, Scott, reported a right knee injury sustained during a pickup soccer game three days prior, characterized by a sudden pop, swelling that has reduced, and persistent functional limitations (pain, reduced range of motion, and instability)",
+    "He described pain ranging between 6 and 7 on a scale of 1 to 10, with occasional relief from ibuprofen",
+    "He could bend his knee but experienced pain at the end of motion, and straightening required assistance",
+    "He could bear weight but noted instability and a noticeable limp during walking",
+    "During the physical exam, the doctor noted significant effusion, mild ecchymosis, and tenderness at the medial joint line",
+    "Passive range of motion revealed reduced terminal extension (~115°) and flexion (~30° less than usual)",
+    "The Lachman test was positive",
+    "Neurovascular assessment and muscle strength (5/5) were intact",
+    "The doctor suspected an ACL tear and ordered an MRI to evaluate ACL integrity",
+    "Prescribed meloxicam for pain/swelling reduction, knee immobilizer, crutches for weight-bearing support, and activity restriction (no jogging)",
+    "Recommended moderate movement to prevent stiffness and limited desk work activities",
+    "Also advised to slow down dog exercise temporarily",
+    "Scheduled for MRI results follow-up",
+    ""
+  ]
+}

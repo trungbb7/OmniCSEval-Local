@@ -1,0 +1,17 @@
+{
+  "summary": "The patient, a 27-year-old female (DOB: 14th November 1996), residing at 28 Great Road SW19 1EZ, reports experiencing shortness of breath, wheezing, and coughing for the past two to three days. Initially, these symptoms appeared while running but have since persisted during brisk walking. She uses a blue inhaler (Salbutamol) as needed for symptoms and twice daily as a preventative measure. The patient also uses Cetraben and Hydrocortisone for what she suspects might be eczema. She has no recent hospital admissions for asthma and her last asthma attack was about three to four years ago, managed with inhalers. Her last asthma review was around two years ago. She occasionally checks her peak flow, with a normal reading around 380. The patient has hay fever but no known medication allergies. The doctor advises increasing the brown inhaler (Clenil) to four puffs twice daily and using the blue inhaler every two to four hours. If symptoms worsen, she should seek emergency care at A&E. The doctor recommends a face-to-face appointment with a GP for further examination, peak flow testing, and potential prescription of antibiotics or steroids.",
+  "summ_sents": [
+    "The patient, a 27-year-old female (DOB: 14th November 1996), residing at 28 Great Road SW19 1EZ, reports experiencing shortness of breath, wheezing, and coughing for the past two to three days",
+    "Initially, these symptoms appeared while running but have since persisted during brisk walking",
+    "She uses a blue inhaler (Salbutamol) as needed for symptoms and twice daily as a preventative measure",
+    "The patient also uses Cetraben and Hydrocortisone for what she suspects might be eczema",
+    "She has no recent hospital admissions for asthma and her last asthma attack was about three to four years ago, managed with inhalers",
+    "Her last asthma review was around two years ago",
+    "She occasionally checks her peak flow, with a normal reading around 380",
+    "The patient has hay fever but no known medication allergies",
+    "The doctor advises increasing the brown inhaler (Clenil) to four puffs twice daily and using the blue inhaler every two to four hours",
+    "If symptoms worsen, she should seek emergency care at A&E",
+    "The doctor recommends a face-to-face appointment with a GP for further examination, peak flow testing, and potential prescription of antibiotics or steroids",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "User inquired about booking a train ticket from Cambridge to Kings Lynn for Sunday, arriving by 20:00. They selected Train TR6088 departing at 09:11. The booking was for 3 people with a total cost of 23.52 GBP. Payment was to be made at the station. User requested dining options in the eastern part of town within a moderate price range. Three options were provided: two Indian restaurants and one Italian. The Italian restaurant suggested was Pizza Hut Fen Ditton. Details included its location at Cambridge Retail Park, Newmarket Road, Fen Ditton. Phone number provided was 01223 323737. User confirmed they had all needed information.",
+  "summ_sents": [
+    "User inquired about booking a train ticket from Cambridge to Kings Lynn for Sunday, arriving by 20:00",
+    "They selected Train TR6088 departing at 09:11",
+    "The booking was for 3 people with a total cost of 23.52 GBP",
+    "Payment was to be made at the station",
+    "User requested dining options in the eastern part of town within a moderate price range",
+    "Three options were provided: two Indian restaurants and one Italian",
+    "The Italian restaurant suggested was Pizza Hut Fen Ditton",
+    "Details included its location at Cambridge Retail Park, Newmarket Road, Fen Ditton",
+    "Phone number provided was 01223 323737",
+    "User confirmed they had all needed information",
+    ""
+  ]
+}

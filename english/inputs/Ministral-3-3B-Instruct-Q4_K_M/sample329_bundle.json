@@ -1,0 +1,12 @@
+{
+  "summary": "A group of 6 people booked a train from Cambridge to Stevenage on Friday, departing at 05:21 and arriving at 06:10. The trip duration was 49 minutes. The booking reference was 1RMGSH2B. The individual requested details about local entertainment in Stevenage. The assistant suggested two free museums in the town centre: Castle Galleries at Unit SU43, Grande Arcade, Saint Andrews Street, CB23BJ. and Primavera at 10 King’s Parade, CB21SJ.",
+  "summ_sents": [
+    "A group of 6 people booked a train from Cambridge to Stevenage on Friday, departing at 05:21 and arriving at 06:10",
+    "The trip duration was 49 minutes",
+    "The booking reference was 1RMGSH2B",
+    "The individual requested details about local entertainment in Stevenage",
+    "The assistant suggested two free museums in the town centre: Castle Galleries at Unit SU43, Grande Arcade, Saint Andrews Street, CB23BJ",
+    "and Primavera at 10 King’s Parade, CB21SJ",
+    ""
+  ]
+}

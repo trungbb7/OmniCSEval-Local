@@ -1,0 +1,11 @@
+{
+  "summary": "A 36-year-old Caucasian patient visits the doctor to discuss persistent right knee pain diagnosed as chondromalacia. She has tried anti-inflammatory medication, rest, and activity modifications without improvement. The doctor suggests arthroscopy with a lateral release and tubercle transfer to reduce joint stress. The patient asks about infection risks, which the doctor states are less than 1% due to prophylactic antibiotics. The patient confirms she wants to proceed with the surgery, which will be performed under general anesthesia.",
+  "summ_sents": [
+    "A 36-year-old Caucasian patient visits the doctor to discuss persistent right knee pain diagnosed as chondromalacia",
+    "She has tried anti-inflammatory medication, rest, and activity modifications without improvement",
+    "The doctor suggests arthroscopy with a lateral release and tubercle transfer to reduce joint stress",
+    "The patient asks about infection risks, which the doctor states are less than 1% due to prophylactic antibiotics",
+    "The patient confirms she wants to proceed with the surgery, which will be performed under general anesthesia",
+    ""
+  ]
+}

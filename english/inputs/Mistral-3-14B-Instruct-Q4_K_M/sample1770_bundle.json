@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about the address of The Ashley Hotel, which is provided as 74 Chesterton Road, Cambridge, with postcode **cb41er**. User clarifies they are just seeking information and asks if it is a hotel or guest house, confirming it is a hotel. User declines the phone number but asks about Cambridge Artworks, receiving its address as 5 Greens Road, Cambridge, with postcode **cb13ef** and phone number **01223902168**. User requests a taxi between the two locations, specifying a departure from The Ashley Hotel by **24:00**. A red Volvo taxi is booked with contact number **07468930777**. User declines additional restaurant recommendations and ends the conversation.",
+  "summ_sents": [
+    "User inquires about the address of The Ashley Hotel, which is provided as 74 Chesterton Road, Cambridge, with postcode **cb41er**",
+    "User clarifies they are just seeking information and asks if it is a hotel or guest house, confirming it is a hotel",
+    "User declines the phone number but asks about Cambridge Artworks, receiving its address as 5 Greens Road, Cambridge, with postcode **cb13ef** and phone number **01223902168**",
+    "User requests a taxi between the two locations, specifying a departure from The Ashley Hotel by **24:00**",
+    "A red Volvo taxi is booked with contact number **07468930777**",
+    "User declines additional restaurant recommendations and ends the conversation",
+    ""
+  ]
+}

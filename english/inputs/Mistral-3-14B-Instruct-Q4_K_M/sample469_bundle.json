@@ -1,0 +1,17 @@
+{
+  "summary": "Mrs Peterson visits Dr Taylor for pain in her right upper leg. She explains she injured herself while bowling when she swung her bowling ball forward and hit her leg instead of the lane, causing her to fall. The ball missed the lane and landed in another player’s gutter. She reports minimal swelling but some bruising on the back of her leg. Walking and climbing stairs (if present) is painful. She has a history of atopic eczema, treated with fluocinonide, and a past colectomy due to diverticulitis. Dr Taylor examines her leg, noting tenderness on the lateral aspect of her right upper leg but no pain during flexion or extension. X-rays show no fracture or swelling, confirming a contusion. Dr Taylor prescribes **Mobic (meloxicam) 15 mg once daily** and advises using ice for pain. He expects the injury to improve within a week but instructs her to return if symptoms persist. The doctor directs **Dragon** (likely a medical scribe or AI assistant) to process orders and finalize the note.",
+  "summ_sents": [
+    "Mrs Peterson visits Dr Taylor for pain in her right upper leg",
+    "She explains she injured herself while bowling when she swung her bowling ball forward and hit her leg instead of the lane, causing her to fall",
+    "The ball missed the lane and landed in another player’s gutter",
+    "She reports minimal swelling but some bruising on the back of her leg",
+    "Walking and climbing stairs (if present) is painful",
+    "She has a history of atopic eczema, treated with fluocinonide, and a past colectomy due to diverticulitis",
+    "Dr Taylor examines her leg, noting tenderness on the lateral aspect of her right upper leg but no pain during flexion or extension",
+    "X-rays show no fracture or swelling, confirming a contusion",
+    "Dr Taylor prescribes **Mobic (meloxicam) 15 mg once daily** and advises using ice for pain",
+    "He expects the injury to improve within a week but instructs her to return if symptoms persist",
+    "The doctor directs **Dragon** (likely a medical scribe or AI assistant) to process orders and finalize the note",
+    ""
+  ]
+}

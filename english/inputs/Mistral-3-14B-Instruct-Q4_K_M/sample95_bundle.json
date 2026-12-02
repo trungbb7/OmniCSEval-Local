@@ -1,0 +1,20 @@
+{
+  "summary": "A functional design meeting for a new remote control project begins with the Project Manager outlining the agenda. The team discusses the minutes from the previous meeting and shares the PowerPoint slides in a shared folder. Marketing presents findings from market research indicating that 75% of users find remotes ugly and 80% would pay more for a stylish remote. Key frustrations include losing remotes and difficulty in use, with 50% of users mentioning losing their remote as a major issue. Users primarily use only 10% of remote buttons, with channel and volume controls being the most frequently used. The team discusses the importance of simplicity and fashion in the design. The User Interface team presents on technical functions, emphasizing the need for a balance between features and simplicity. Two extreme remote designs are compared: one fully featured and another minimal. The Industrial Designer discusses the working design, focusing on components like the energy source, chip, user interface, and infrared bulb. New project requirements are shared, including excluding teletext and focusing solely on TV functionality. The team decides to target a younger demographic (15-35) due to the emphasis on fashion and simplicity. Voice recognition is deemed unnecessary due to cost and complexity. The team agrees on key functions: large buttons for essential tasks, hidden extra functions, a feature to prevent loss, and a focus on fashion and usability. The meeting concludes with individual tasks assigned and a plan to address frustrations with web access.",
+  "summ_sents": [
+    "A functional design meeting for a new remote control project begins with the Project Manager outlining the agenda",
+    "The team discusses the minutes from the previous meeting and shares the PowerPoint slides in a shared folder",
+    "Marketing presents findings from market research indicating that 75% of users find remotes ugly and 80% would pay more for a stylish remote",
+    "Key frustrations include losing remotes and difficulty in use, with 50% of users mentioning losing their remote as a major issue",
+    "Users primarily use only 10% of remote buttons, with channel and volume controls being the most frequently used",
+    "The team discusses the importance of simplicity and fashion in the design",
+    "The User Interface team presents on technical functions, emphasizing the need for a balance between features and simplicity",
+    "Two extreme remote designs are compared: one fully featured and another minimal",
+    "The Industrial Designer discusses the working design, focusing on components like the energy source, chip, user interface, and infrared bulb",
+    "New project requirements are shared, including excluding teletext and focusing solely on TV functionality",
+    "The team decides to target a younger demographic (15-35) due to the emphasis on fashion and simplicity",
+    "Voice recognition is deemed unnecessary due to cost and complexity",
+    "The team agrees on key functions: large buttons for essential tasks, hidden extra functions, a feature to prevent loss, and a focus on fashion and usability",
+    "The meeting concludes with individual tasks assigned and a plan to address frustrations with web access",
+    ""
+  ]
+}

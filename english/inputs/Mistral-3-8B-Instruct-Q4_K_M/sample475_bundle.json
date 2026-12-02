@@ -1,0 +1,19 @@
+{
+  "summary": "During the meeting, PhD students and professors discuss their recent research progress and plans. PhD C reports that their paper on Aurora system was accepted for Eurospeech in Aalborg, Denmark, in September. They discuss various experiments on online normalization, including different approaches to handling time constants and noise estimation, with mixed results. PhD C mentions issues with C-1 coefficient trajectories and attempts to improve normalization by adjusting time constants and using different means for silence and speech. Professor B suggests analyzing error types to understand the impact of different methods. PhD C also talks about adding white noise to smooth MFCC trajectories, which did not degrade performance. PhD D mentions issues with implementing Wiener filtering and plans to use filters from Carlos’s thesis. PhD E discusses experiments with Vectorial Taylor Series (VTS) for noise reduction, noting that VTS alone does not outperform other methods when combined with Voice Activity Detection (VAD). Professor B suggests using known nonspeech sections for noise estimation to better evaluate VTS. Grad A plans to conduct experiments to evaluate the effectiveness of intermediate categories in speech recognition using TIMIT and a hybrid recognition framework. Grad G reports progress on phase normalization experiments, noting that fixing a bug improved results but still lagged behind magnitude normalization. Grad G plans to implement phase normalization in the SmartKom system and adapt a Broadcast News network. The meeting concludes with a brief discussion on digit recognition forms and the decision to keep microphones on for distant information.",
+  "summ_sents": [
+    "During the meeting, PhD students and professors discuss their recent research progress and plans",
+    "PhD C reports that their paper on Aurora system was accepted for Eurospeech in Aalborg, Denmark, in September",
+    "They discuss various experiments on online normalization, including different approaches to handling time constants and noise estimation, with mixed results",
+    "PhD C mentions issues with C-1 coefficient trajectories and attempts to improve normalization by adjusting time constants and using different means for silence and speech",
+    "Professor B suggests analyzing error types to understand the impact of different methods",
+    "PhD C also talks about adding white noise to smooth MFCC trajectories, which did not degrade performance",
+    "PhD D mentions issues with implementing Wiener filtering and plans to use filters from Carlos’s thesis",
+    "PhD E discusses experiments with Vectorial Taylor Series (VTS) for noise reduction, noting that VTS alone does not outperform other methods when combined with Voice Activity Detection (VAD)",
+    "Professor B suggests using known nonspeech sections for noise estimation to better evaluate VTS",
+    "Grad A plans to conduct experiments to evaluate the effectiveness of intermediate categories in speech recognition using TIMIT and a hybrid recognition framework",
+    "Grad G reports progress on phase normalization experiments, noting that fixing a bug improved results but still lagged behind magnitude normalization",
+    "Grad G plans to implement phase normalization in the SmartKom system and adapt a Broadcast News network",
+    "The meeting concludes with a brief discussion on digit recognition forms and the decision to keep microphones on for distant information",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# reports to #Person2# about experiencing excessive fatigue and frequent drowsiness for the past two months, including during meetings, work hours, and even while eating. He was recently fired after dozing off during a critical meeting in front of his boss, causing significant embarrassment. Upon questioning, #Person1# mentions his appetite remains good and he has gained two pounds. #Person2# examines him and requests a blood test and urine test for further investigation. #Person1# is advised to return next week at 4 pm to review the test results.",
+  "summ_sents": [
+    "#Person1# reports to #Person2# about experiencing excessive fatigue and frequent drowsiness for the past two months, including during meetings, work hours, and even while eating",
+    "He was recently fired after dozing off during a critical meeting in front of his boss, causing significant embarrassment",
+    "Upon questioning, #Person1# mentions his appetite remains good and he has gained two pounds",
+    "#Person2# examines him and requests a blood test and urine test for further investigation",
+    "#Person1# is advised to return next week at 4 pm to review the test results",
+    ""
+  ]
+}

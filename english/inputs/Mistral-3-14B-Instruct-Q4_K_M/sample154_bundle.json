@@ -1,0 +1,22 @@
+{
+  "summary": "Doctor Jacob initiates a consultation with patient John Doe on the Babylon platform. John Doe confirms his identity as John Doe, date of birth as 21st December 1986, and address as 1 London Street, NW3 6PQ. He reports experiencing a severe headache for four days, accompanied by a fever, though he hasn’t measured his temperature. The headache started first, followed by the fever. He has taken Paracetamol and Ibuprofen without relief. Light doesn’t bother him much, but he experiences general muscle aches. He hasn’t vomited, has no cough, earaches, pins and needles, or muscle weakness. John Doe has no known medical conditions or allergies but recently traveled to Thailand, where he had mosquito bites. A friend has also been unwell. He feels cold but not shivering. He mentions a generalized red, itchy rash that blanches (disappears when pressed). Doctor Jacob advises urgent in-person examination due to concerns about potential viral illnesses, including dengue (though no bleeding is present). Meningitis is also considered but ruled out due to the lack of non-blanching rash and light sensitivity. Doctor Jacob strongly recommends visiting a Babylon hub or a GP urgently, possibly within hours, for a physical exam and blood tests. If no appointment is available, he advises going to the hospital. John Doe agrees and thanks the doctor.",
+  "summ_sents": [
+    "Doctor Jacob initiates a consultation with patient John Doe on the Babylon platform",
+    "John Doe confirms his identity as John Doe, date of birth as 21st December 1986, and address as 1 London Street, NW3 6PQ",
+    "He reports experiencing a severe headache for four days, accompanied by a fever, though he hasn’t measured his temperature",
+    "The headache started first, followed by the fever",
+    "He has taken Paracetamol and Ibuprofen without relief",
+    "Light doesn’t bother him much, but he experiences general muscle aches",
+    "He hasn’t vomited, has no cough, earaches, pins and needles, or muscle weakness",
+    "John Doe has no known medical conditions or allergies but recently traveled to Thailand, where he had mosquito bites",
+    "A friend has also been unwell",
+    "He feels cold but not shivering",
+    "He mentions a generalized red, itchy rash that blanches (disappears when pressed)",
+    "Doctor Jacob advises urgent in-person examination due to concerns about potential viral illnesses, including dengue (though no bleeding is present)",
+    "Meningitis is also considered but ruled out due to the lack of non-blanching rash and light sensitivity",
+    "Doctor Jacob strongly recommends visiting a Babylon hub or a GP urgently, possibly within hours, for a physical exam and blood tests",
+    "If no appointment is available, he advises going to the hospital",
+    "John Doe agrees and thanks the doctor",
+    ""
+  ]
+}

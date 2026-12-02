@@ -1,0 +1,15 @@
+{
+  "summary": "Larry visits his doctor for chronic back pain that has persisted for two years. Initially, the pain started after moving furniture and has since worsened, causing sharp stabbing pain in the lower back radiating down to the right leg and toe. He also experiences discomfort when sitting and reports numbness and tingling in the right leg and foot. Larry has tried physical therapy and strong pain medications in the past, with temporary relief, and surgery was previously suggested but he wants to avoid it. His daily life has been affected by the pain, leading to weight gain and an inability to continue playing golf. The doctor performs a physical exam and reviews Larry’s MRI results, confirming an L4-L5 herniated disk with nerve impingement causing radiculopathy. The doctor recommends a corticosteroid injection under fluoroscopy to reduce inflammation and alleviate pain. Larry inquires about the frequency of the injections, and the doctor explains they are typically done no more than four times a year. Larry agrees to proceed with the first injection and schedules it for the same day.",
+  "summ_sents": [
+    "Larry visits his doctor for chronic back pain that has persisted for two years",
+    "Initially, the pain started after moving furniture and has since worsened, causing sharp stabbing pain in the lower back radiating down to the right leg and toe",
+    "He also experiences discomfort when sitting and reports numbness and tingling in the right leg and foot",
+    "Larry has tried physical therapy and strong pain medications in the past, with temporary relief, and surgery was previously suggested but he wants to avoid it",
+    "His daily life has been affected by the pain, leading to weight gain and an inability to continue playing golf",
+    "The doctor performs a physical exam and reviews Larry’s MRI results, confirming an L4-L5 herniated disk with nerve impingement causing radiculopathy",
+    "The doctor recommends a corticosteroid injection under fluoroscopy to reduce inflammation and alleviate pain",
+    "Larry inquires about the frequency of the injections, and the doctor explains they are typically done no more than four times a year",
+    "Larry agrees to proceed with the first injection and schedules it for the same day",
+    ""
+  ]
+}

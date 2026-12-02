@@ -1,0 +1,22 @@
+{
+  "summary": "Patient Sarah Smith, aged 30 (born November 2nd, 1992), presents with persistent symptoms including fever, excessive sweating, muscle aches, nausea, fatigue, and alternating periods of feeling hot and cold. She reports no cold/flu symptoms like cough, sore throat, or ear pain. Her symptoms have been worsening over the past week. She has taken over-the-counter pain relievers (ibuprofen and paracetamol) but finds them only partially effective. She recently traveled to Vietnam four weeks prior, visiting rural and urban areas, including trekking and cycling. She took malaria preventative medication but cannot recall the exact type. She has a history of chronic back pain (from desk work and poor posture) and is under physiotherapy. She has a pollen allergy (hay fever) and takes Seroxat for depression. She works as a nurse but is currently struggling with fatigue at work. Her family history includes a heart attack in her father at age 68. Doctor Dean suspects possible undiagnosed infection or exotic illness due to recent travel. Recommended next steps include a clinic examination followed by blood tests (thick/thin blood films for malaria, inflammatory markers). Urgent referral required for immediate assessment. Patient agrees to attend central London clinic today for examination and testing. Admin will book her appointment. Doctor advises she should not return to work until resolved.",
+  "summ_sents": [
+    "Patient Sarah Smith, aged 30 (born November 2nd, 1992), presents with persistent symptoms including fever, excessive sweating, muscle aches, nausea, fatigue, and alternating periods of feeling hot and cold",
+    "She reports no cold/flu symptoms like cough, sore throat, or ear pain",
+    "Her symptoms have been worsening over the past week",
+    "She has taken over-the-counter pain relievers (ibuprofen and paracetamol) but finds them only partially effective",
+    "She recently traveled to Vietnam four weeks prior, visiting rural and urban areas, including trekking and cycling",
+    "She took malaria preventative medication but cannot recall the exact type",
+    "She has a history of chronic back pain (from desk work and poor posture) and is under physiotherapy",
+    "She has a pollen allergy (hay fever) and takes Seroxat for depression",
+    "She works as a nurse but is currently struggling with fatigue at work",
+    "Her family history includes a heart attack in her father at age 68",
+    "Doctor Dean suspects possible undiagnosed infection or exotic illness due to recent travel",
+    "Recommended next steps include a clinic examination followed by blood tests (thick/thin blood films for malaria, inflammatory markers)",
+    "Urgent referral required for immediate assessment",
+    "Patient agrees to attend central London clinic today for examination and testing",
+    "Admin will book her appointment",
+    "Doctor advises she should not return to work until resolved",
+    ""
+  ]
+}

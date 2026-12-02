@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor confirms that the patient’s son underwent a circumcision at Children’s Hospital on **September 16, 2007**. The procedure addressed phimosis (tight foreskin) but proceeded smoothly. The doctor notes minor post-operative bleeding requiring additional sutures. The family reports the child took pain medication briefly but now appears pain-free and urinates/bowels normally. The doctor confirms all signs are positive.",
+  "summ_sents": [
+    "The doctor confirms that the patient’s son underwent a circumcision at Children’s Hospital on **September 16, 2007**",
+    "The procedure addressed phimosis (tight foreskin) but proceeded smoothly",
+    "The doctor notes minor post-operative bleeding requiring additional sutures",
+    "The family reports the child took pain medication briefly but now appears pain-free and urinates/bowels normally",
+    "The doctor confirms all signs are positive",
+    ""
+  ]
+}

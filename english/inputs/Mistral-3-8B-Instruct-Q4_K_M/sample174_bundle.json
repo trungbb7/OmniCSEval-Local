@@ -1,0 +1,13 @@
+{
+  "summary": "The conversation revolves around a group of graduate students (Grad A, B, C, and D) discussing a project involving Bayesian networks to classify user intentions (Tango, Enter, Vista) based on discourse features and hidden variables. They explore the structure of their Bayesian network, including the middle layer that represents hidden variables like whether the user is a tourist, in a hurry, or running an errand. They debate the inclusion of specific features such as 'nice walls,' 'admission fee,' and 'landmark-ness,' and how these features should be connected to the nodes. Grad A introduces the concept of a hierarchical Bayesian network with multiple layers of hidden variables for different tasks and cues. They discuss the need for a trial run with a wizard (Fey) to test the data collection process, with Liz volunteering to be the first subject. The group also touches on the broader goal of collecting rich linguistic data to understand human-machine interaction and pragmatic differences. They plan to refine their Bayesian network structure and consider using other Bayesian network tools or packages. The meeting concludes with a discussion on the next steps, including a trial run for data collection and further refinement of the Bayesian network.",
+  "summ_sents": [
+    "The conversation revolves around a group of graduate students (Grad A, B, C, and D) discussing a project involving Bayesian networks to classify user intentions (Tango, Enter, Vista) based on discourse features and hidden variables",
+    "They explore the structure of their Bayesian network, including the middle layer that represents hidden variables like whether the user is a tourist, in a hurry, or running an errand",
+    "They debate the inclusion of specific features such as 'nice walls,' 'admission fee,' and 'landmark-ness,' and how these features should be connected to the nodes",
+    "Grad A introduces the concept of a hierarchical Bayesian network with multiple layers of hidden variables for different tasks and cues",
+    "They discuss the need for a trial run with a wizard (Fey) to test the data collection process, with Liz volunteering to be the first subject",
+    "The group also touches on the broader goal of collecting rich linguistic data to understand human-machine interaction and pragmatic differences",
+    "They plan to refine their Bayesian network structure and consider using other Bayesian network tools or packages",
+    "The meeting concludes with a discussion on the next steps, including a trial run for data collection and further refinement of the Bayesian network."
+  ]
+}

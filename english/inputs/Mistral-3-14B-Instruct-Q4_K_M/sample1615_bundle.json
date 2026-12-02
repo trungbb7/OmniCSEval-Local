@@ -1,0 +1,15 @@
+{
+  "summary": "User requests a moderately priced Chinese restaurant. Assistant suggests four options, three in the city centre and one in the north. User confirms the north location. Assistant books a table for four at **The Golden Wok** (phone: **01223350688**, postcode: **CB4 3HL**) for **12:15 PM on Saturday**, with a **15-minute reservation** and reference number **YI8BKDR2**. User asks for nearby parks. Assistant provides **Milton Country Park** and its phone number (**01223420060**). User requests a taxi from the park to the restaurant, arriving by the booked time. Assistant arranges a **grey Lexus** via a taxi company (phone: **07607417770**). User confirms no further needs, and the conversation ends.",
+  "summ_sents": [
+    "User requests a moderately priced Chinese restaurant",
+    "Assistant suggests four options, three in the city centre and one in the north",
+    "User confirms the north location",
+    "Assistant books a table for four at **The Golden Wok** (phone: **01223350688**, postcode: **CB4 3HL**) for **12:15 PM on Saturday**, with a **15-minute reservation** and reference number **YI8BKDR2**",
+    "User asks for nearby parks",
+    "Assistant provides **Milton Country Park** and its phone number (**01223420060**)",
+    "User requests a taxi from the park to the restaurant, arriving by the booked time",
+    "Assistant arranges a **grey Lexus** via a taxi company (phone: **07607417770**)",
+    "User confirms no further needs, and the conversation ends",
+    ""
+  ]
+}

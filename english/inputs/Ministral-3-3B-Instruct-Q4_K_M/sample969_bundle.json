@@ -1,0 +1,12 @@
+{
+  "summary": "Doctor greets the guest family and asks how they are related to the patient. They identify themselves as the patient’s mother and sister. Doctor inquires about suspected drug abuse. Guest family admits uncertainty but mentions past use of smoking or weed. Doctor suspects drug use but cannot specify the substance. Doctor concludes by expressing hope they understood the case and offers contact for further questions.",
+  "summ_sents": [
+    "Doctor greets the guest family and asks how they are related to the patient",
+    "They identify themselves as the patient’s mother and sister",
+    "Doctor inquires about suspected drug abuse",
+    "Guest family admits uncertainty but mentions past use of smoking or weed",
+    "Doctor suspects drug use but cannot specify the substance",
+    "Doctor concludes by expressing hope they understood the case and offers contact for further questions",
+    ""
+  ]
+}

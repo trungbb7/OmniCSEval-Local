@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor asks a patient about their living situation, and the patient responds that they live alone. The doctor inquires about their occupation, and the patient reveals they have worked as a plumber for the last five years, primarily in the city. When asked about substance use, the patient admits to occasional drinking and smoking but denies using hard drugs. The doctor then asks about recent travel, and the patient mentions a relaxing trip to Mexico earlier in the year. The doctor proceeds with further questions about sexual history, and the patient confirms being sexually active with women but notes their sex life has declined since leaving Japan, where they previously engaged with prostitutes. The patient admits not always using protection during those encounters. They report being recently tested and currently negative for STDs. The patient denies any history of incarceration or needing a blood transfusion.",
+  "summ_sents": [
+    "A doctor asks a patient about their living situation, and the patient responds that they live alone",
+    "The doctor inquires about their occupation, and the patient reveals they have worked as a plumber for the last five years, primarily in the city",
+    "When asked about substance use, the patient admits to occasional drinking and smoking but denies using hard drugs",
+    "The doctor then asks about recent travel, and the patient mentions a relaxing trip to Mexico earlier in the year",
+    "The doctor proceeds with further questions about sexual history, and the patient confirms being sexually active with women but notes their sex life has declined since leaving Japan, where they previously engaged with prostitutes",
+    "The patient admits not always using protection during those encounters",
+    "They report being recently tested and currently negative for STDs",
+    "The patient denies any history of incarceration or needing a blood transfusion",
+    ""
+  ]
+}

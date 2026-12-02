@@ -1,0 +1,18 @@
+{
+  "summary": "The doctor initiates the conversation by acknowledging the patient’s prolonged back pain and inquires about his current condition. The patient responds that he feels generally okay but notes that his symptoms worsen due to sitting in the waiting area. The doctor asks about the onset and progression of the back pain, to which the patient describes a long-standing issue, exacerbated about a month ago. The patient points to the lower back and left leg, describing radiating pain resembling an 'electrical toothache' that reaches down to the big toe. He rates his current pain at six out of ten but mentions it can reach thirteen out of ten. The patient mentions that lying down alleviates the pain, while standing, walking, coughing, and sneezing worsen it. He also reports weakness in his back and legs, numbness, and difficulty walking, requiring a cane. The doctor performs a physical exam, noting pain on palpation at the L4 vertebra and positive pain with flexion/extension. The patient shows reduced strength in the left leg (four out of five) compared to the right. The MRI results reveal a disk herniation at L4-L5 with nerve root impingement. The doctor proposes an epidural steroid injection for immediate anti-inflammatory treatment, followed by physical therapy and a follow-up visit in a month. The patient agrees to the treatment plan.",
+  "summ_sents": [
+    "The doctor initiates the conversation by acknowledging the patient’s prolonged back pain and inquires about his current condition",
+    "The patient responds that he feels generally okay but notes that his symptoms worsen due to sitting in the waiting area",
+    "The doctor asks about the onset and progression of the back pain, to which the patient describes a long-standing issue, exacerbated about a month ago",
+    "The patient points to the lower back and left leg, describing radiating pain resembling an 'electrical toothache' that reaches down to the big toe",
+    "He rates his current pain at six out of ten but mentions it can reach thirteen out of ten",
+    "The patient mentions that lying down alleviates the pain, while standing, walking, coughing, and sneezing worsen it",
+    "He also reports weakness in his back and legs, numbness, and difficulty walking, requiring a cane",
+    "The doctor performs a physical exam, noting pain on palpation at the L4 vertebra and positive pain with flexion/extension",
+    "The patient shows reduced strength in the left leg (four out of five) compared to the right",
+    "The MRI results reveal a disk herniation at L4-L5 with nerve root impingement",
+    "The doctor proposes an epidural steroid injection for immediate anti-inflammatory treatment, followed by physical therapy and a follow-up visit in a month",
+    "The patient agrees to the treatment plan",
+    ""
+  ]
+}

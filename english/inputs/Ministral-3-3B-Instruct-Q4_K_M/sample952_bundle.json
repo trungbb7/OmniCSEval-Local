@@ -1,0 +1,14 @@
+{
+  "summary": "A customer contacted IHG Service after spending an hour attempting to book a hotel room at an advertised rate that was not honored. The customer confirmed the rate was visible on IHG’s official website at 11 AM CST. They called both the IHG reservation line and the hotel directly, but both parties denied recognizing the advertised rate. The hotel confirmed the lowest available rate was $314.67 per night (including tax) and denied any third-party or IHG website discrepancies. The customer later verified the advertised rate on a third-party booking site (not a third-party site) and still requested its honor. Despite the hotel and IHG’s refusal, the customer accused false advertising. The agent suggested the customer call the hotel directly for immediate clarification. The conversation ended with the customer’s persistent frustration over the unfulfilled rate.",
+  "summ_sents": [
+    "A customer contacted IHG Service after spending an hour attempting to book a hotel room at an advertised rate that was not honored",
+    "The customer confirmed the rate was visible on IHG’s official website at 11 AM CST",
+    "They called both the IHG reservation line and the hotel directly, but both parties denied recognizing the advertised rate",
+    "The hotel confirmed the lowest available rate was $314.67 per night (including tax) and denied any third-party or IHG website discrepancies",
+    "The customer later verified the advertised rate on a third-party booking site (not a third-party site) and still requested its honor",
+    "Despite the hotel and IHG’s refusal, the customer accused false advertising",
+    "The agent suggested the customer call the hotel directly for immediate clarification",
+    "The conversation ended with the customer’s persistent frustration over the unfulfilled rate",
+    ""
+  ]
+}

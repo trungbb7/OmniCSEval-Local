@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# expresses concern about Sam’s recent decline in mood. #Person2# reveals that Sam failed the civil service exam. Sam has been isolating himself for four days, spending time in his room every day. #Person1# suggests taking Sam out to distract him and show support. #Person2# agrees and proposes calling Sam to check in. #Person1# agrees and plans to call back after speaking with Sam. They decide to coordinate efforts to help Sam cope with his disappointment.",
+  "summ_sents": [
+    "#Person1# expresses concern about Sam’s recent decline in mood",
+    "#Person2# reveals that Sam failed the civil service exam",
+    "Sam has been isolating himself for four days, spending time in his room every day",
+    "#Person1# suggests taking Sam out to distract him and show support",
+    "#Person2# agrees and proposes calling Sam to check in",
+    "#Person1# agrees and plans to call back after speaking with Sam",
+    "They decide to coordinate efforts to help Sam cope with his disappointment",
+    ""
+  ]
+}

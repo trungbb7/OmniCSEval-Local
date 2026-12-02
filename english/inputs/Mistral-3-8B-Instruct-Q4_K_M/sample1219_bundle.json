@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor examines patient Alexis, who reports persistent numbness, tingling, and pain in the right hand, particularly when typing or using a mouse. Symptoms have been ongoing for about six months, worsening over the last month. Alexis uses ibuprofen for pain relief and finds rest helpful. Doctor observes pain on wrist flexion/extension, reduced grip strength, and a positive Tinel’s sign. Diagnosis suggests carpal tunnel syndrome due to nerve compression in the wrist. Doctor’s plan includes prescribing a wrist splint for nighttime use, increasing ibuprofen dosage to 600 mg four times daily, and ordering an EMG/nerve conduction study. If conservative measures fail, surgery may be considered. Alexis expresses preference for therapy over surgery and agrees to follow-up based on test results.",
+  "summ_sents": [
+    "Doctor examines patient Alexis, who reports persistent numbness, tingling, and pain in the right hand, particularly when typing or using a mouse",
+    "Symptoms have been ongoing for about six months, worsening over the last month",
+    "Alexis uses ibuprofen for pain relief and finds rest helpful",
+    "Doctor observes pain on wrist flexion/extension, reduced grip strength, and a positive Tinel’s sign",
+    "Diagnosis suggests carpal tunnel syndrome due to nerve compression in the wrist",
+    "Doctor’s plan includes prescribing a wrist splint for nighttime use, increasing ibuprofen dosage to 600 mg four times daily, and ordering an EMG/nerve conduction study",
+    "If conservative measures fail, surgery may be considered",
+    "Alexis expresses preference for therapy over surgery and agrees to follow-up based on test results",
+    ""
+  ]
+}

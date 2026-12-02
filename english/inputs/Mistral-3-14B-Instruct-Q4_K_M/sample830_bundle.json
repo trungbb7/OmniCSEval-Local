@@ -1,0 +1,14 @@
+{
+  "summary": "User requests help finding a moderately priced guesthouse with free parking for 3 people, preferring a guesthouse over a hotel. Assistant suggests narrowing down by area, stars, or booking details. User confirms booking for 4 nights starting Sunday, and **The Acorn Guest House** is selected. Assistant books the room and provides reference number **RKBQJ4LX**. User then asks for help booking a train from **Cambridge to Stansted Airport** on Thursday. Assistant filters trains departing after **14:45** and finds **TR9427** (15:40 departure, 28 minutes, £10.10 per ticket). Assistant books 3 tickets with reference number **EH1JDWFV** and confirms total cost of **£30.29** payable at the station. User thanks the assistant and ends the conversation.",
+  "summ_sents": [
+    "User requests help finding a moderately priced guesthouse with free parking for 3 people, preferring a guesthouse over a hotel",
+    "Assistant suggests narrowing down by area, stars, or booking details",
+    "User confirms booking for 4 nights starting Sunday, and **The Acorn Guest House** is selected",
+    "Assistant books the room and provides reference number **RKBQJ4LX**",
+    "User then asks for help booking a train from **Cambridge to Stansted Airport** on Thursday",
+    "Assistant filters trains departing after **14:45** and finds **TR9427** (15:40 departure, 28 minutes, £10.10 per ticket)",
+    "Assistant books 3 tickets with reference number **EH1JDWFV** and confirms total cost of **£30.29** payable at the station",
+    "User thanks the assistant and ends the conversation",
+    ""
+  ]
+}

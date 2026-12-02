@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# initiates a call to request a room change for #Person2# due to air conditioning issues in their room. The Front Desk informs #Person2# that they must relocate and asks for the most convenient time. #Person2# plans to leave in half an hour and returns around seven o'clock. The Front Desk suggests moving the luggage during the absence and asks #Person2# to bring valuables. #Person2# agrees to retrieve their new room key (No. 216) from the Front Desk upon return. Both parties express gratitude for the assistance.",
+  "summ_sents": [
+    "#Person1# initiates a call to request a room change for #Person2# due to air conditioning issues in their room",
+    "The Front Desk informs #Person2# that they must relocate and asks for the most convenient time",
+    "#Person2# plans to leave in half an hour and returns around seven o'clock",
+    "The Front Desk suggests moving the luggage during the absence and asks #Person2# to bring valuables",
+    "#Person2# agrees to retrieve their new room key (No. 216) from the Front Desk upon return",
+    "Both parties express gratitude for the assistance",
+    ""
+  ]
+}

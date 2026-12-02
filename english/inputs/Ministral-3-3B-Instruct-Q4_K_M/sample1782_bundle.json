@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# inquires about the languages #Person2# speaks. #Person2# mentions studying French, Russian, and Spanish, with Japanese spoken at home. #Person1# shares their experience of learning Chinese online, highlighting challenges with listening and speaking due to poor internet. #Person2# notes the difficulty of writing Chinese characters, acknowledging similarities with Japanese. #Person1# confirms that reading/writing are easier than speaking/listening. #Person2# compares Spanish learning to Chinese, noting some English similarities but emphasizing the need for listening and speaking practice.",
+  "summ_sents": [
+    "#Person1# inquires about the languages #Person2# speaks",
+    "#Person2# mentions studying French, Russian, and Spanish, with Japanese spoken at home",
+    "#Person1# shares their experience of learning Chinese online, highlighting challenges with listening and speaking due to poor internet",
+    "#Person2# notes the difficulty of writing Chinese characters, acknowledging similarities with Japanese",
+    "#Person1# confirms that reading/writing are easier than speaking/listening",
+    "#Person2# compares Spanish learning to Chinese, noting some English similarities but emphasizing the need for listening and speaking practice",
+    ""
+  ]
+}

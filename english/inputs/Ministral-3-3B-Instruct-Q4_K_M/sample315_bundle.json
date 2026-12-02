@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# suggests various items like a ring, CD player, and leather jacket, but #Person2# declines each due to personal preferences or existing possessions. #Person2# initially rejects the CD player due to damage and scratches on records. #Person1# offers records from the 1960s at a steep price, starting at $50. #Person2# counters with $25, leading to a negotiation where #Person1# eventually settles at $28. #Person2# accepts the deal after seeing a competitor’s lower price.",
+  "summ_sents": [
+    "#Person1# suggests various items like a ring, CD player, and leather jacket, but #Person2# declines each due to personal preferences or existing possessions",
+    "#Person2# initially rejects the CD player due to damage and scratches on records",
+    "#Person1# offers records from the 1960s at a steep price, starting at $50",
+    "#Person2# counters with $25, leading to a negotiation where #Person1# eventually settles at $28",
+    "#Person2# accepts the deal after seeing a competitor’s lower price",
+    ""
+  ]
+}

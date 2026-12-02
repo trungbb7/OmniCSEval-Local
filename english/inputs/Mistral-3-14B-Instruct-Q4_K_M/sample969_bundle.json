@@ -1,0 +1,11 @@
+{
+  "summary": "Doctor greets the family and asks how they are, to which they respond positively. Doctor inquires about their relation to the patient, and they identify themselves as her mother and sister. Doctor asks if they suspect drug abuse, and the family admits uncertainty but mentions the patient may have smoked or consumed weed. Doctor confirms suspicion of drug use but cannot specify the type. Doctor concludes by encouraging the family to reach out if they have any questions.",
+  "summ_sents": [
+    "Doctor greets the family and asks how they are, to which they respond positively",
+    "Doctor inquires about their relation to the patient, and they identify themselves as her mother and sister",
+    "Doctor asks if they suspect drug abuse, and the family admits uncertainty but mentions the patient may have smoked or consumed weed",
+    "Doctor confirms suspicion of drug use but cannot specify the type",
+    "Doctor concludes by encouraging the family to reach out if they have any questions",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A group of PhD students and Professor C discuss progress and plans related to speech recognition research. They start by catching up on missed conference updates, where decisions on latency rules were supposed to be made but were not communicated. PhD B and PhD D report on their work redesigning filters to reduce latency in speech processing, replacing FIR filters with IIR filters to achieve shorter delays. They discuss the trade-offs between latency and performance, noting that their current system has a total latency of 330 milliseconds, with a goal to reduce it. Professor C emphasizes the importance of communication and coordination among team members, especially with Sunil. They explore the use of spectral subtraction techniques to handle additive noise, with PhD D proposing to apply spectral subtraction from Ericsson and modify the contextual KLT for LDA. Professor C discusses the potential use of a third-party VAD (Voice Activity Detector) to standardize speech boundaries for the evaluation. Grad E presents a summary of his proposed research, inspired by work from Larry Saul and John Allen, focusing on multi-band phonetic feature detection using logistic regression and EM algorithms. The group discusses potential low-level detectors for features like sonorance, voicing, frication, and nasality. Grad F discusses methods for far-field microphone speech recognition, focusing on handling reverberation, and mentions approaches like MSG/PLP and de-reverberation techniques. They discuss the use of single and multiple microphones, including echo cancellation and the potential use of head shadow effects for better directionality. The meeting concludes with administrative notes about digit forms and credit card numbers for documentation.",
+  "summ_sents": [
+    "A group of PhD students and Professor C discuss progress and plans related to speech recognition research",
+    "They start by catching up on missed conference updates, where decisions on latency rules were supposed to be made but were not communicated",
+    "PhD B and PhD D report on their work redesigning filters to reduce latency in speech processing, replacing FIR filters with IIR filters to achieve shorter delays",
+    "They discuss the trade-offs between latency and performance, noting that their current system has a total latency of 330 milliseconds, with a goal to reduce it",
+    "Professor C emphasizes the importance of communication and coordination among team members, especially with Sunil",
+    "They explore the use of spectral subtraction techniques to handle additive noise, with PhD D proposing to apply spectral subtraction from Ericsson and modify the contextual KLT for LDA",
+    "Professor C discusses the potential use of a third-party VAD (Voice Activity Detector) to standardize speech boundaries for the evaluation",
+    "Grad E presents a summary of his proposed research, inspired by work from Larry Saul and John Allen, focusing on multi-band phonetic feature detection using logistic regression and EM algorithms",
+    "The group discusses potential low-level detectors for features like sonorance, voicing, frication, and nasality",
+    "Grad F discusses methods for far-field microphone speech recognition, focusing on handling reverberation, and mentions approaches like MSG/PLP and de-reverberation techniques",
+    "They discuss the use of single and multiple microphones, including echo cancellation and the potential use of head shadow effects for better directionality",
+    "The meeting concludes with administrative notes about digit forms and credit card numbers for documentation",
+    ""
+  ]
+}

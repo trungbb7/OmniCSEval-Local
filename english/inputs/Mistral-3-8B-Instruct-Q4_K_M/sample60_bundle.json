@@ -1,0 +1,8 @@
+{
+  "summary": "A customer calls Spend Mart’s Customer Service Desk to report an incorrect size on a sweater purchased a week ago (labeled as size 12 but actually fits a size 10). The representative apologizes and instructs the customer to bring the receipt and sweater to exchange it for the correct size. The customer thanks the representative, and the call concludes",
+  "summ_sents": [
+    "A customer calls Spend Mart’s Customer Service Desk to report an incorrect size on a sweater purchased a week ago (labeled as size 12 but actually fits a size 10)",
+    "The representative apologizes and instructs the customer to bring the receipt and sweater to exchange it for the correct size",
+    "The customer thanks the representative, and the call concludes"
+  ]
+}

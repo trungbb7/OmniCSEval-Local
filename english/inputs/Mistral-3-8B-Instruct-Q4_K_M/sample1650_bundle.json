@@ -1,0 +1,13 @@
+{
+  "summary": "A customer visited Tesco Express at Boar Lane, Leeds, and asked an assistant for Bovril, but the assistant claimed never to have heard of it. The customer found this response odd and humorous, especially since they were more upset about the assistant’s lack of knowledge than the product’s unavailability. The agent apologized and checked, confirming Bovril isn’t stocked at that store but is available at Tesco Metro in Bond St. The customer humorously requested four cans of BrewDog Elvis Juice as compensation for using an Oxo cube instead, but the agent politely declined. The agent offered to log the suggestion for Bovril to be stocked at the local store. The customer also jokingly rebuked the agent for a sarcastic comment about not being ‘a grass’. The conversation ended with the agent thanking the customer and logging the feedback.",
+  "summ_sents": [
+    "A customer visited Tesco Express at Boar Lane, Leeds, and asked an assistant for Bovril, but the assistant claimed never to have heard of it",
+    "The customer found this response odd and humorous, especially since they were more upset about the assistant’s lack of knowledge than the product’s unavailability",
+    "The agent apologized and checked, confirming Bovril isn’t stocked at that store but is available at Tesco Metro in Bond St",
+    "The customer humorously requested four cans of BrewDog Elvis Juice as compensation for using an Oxo cube instead, but the agent politely declined",
+    "The agent offered to log the suggestion for Bovril to be stocked at the local store",
+    "The customer also jokingly rebuked the agent for a sarcastic comment about not being ‘a grass’",
+    "The conversation ended with the agent thanking the customer and logging the feedback",
+    ""
+  ]
+}

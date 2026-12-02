@@ -1,0 +1,14 @@
+{
+  "summary": "The American health care system is facing significant stress due to widespread unemployment, leading to a substantial decline in insurance memberships among insurers like WellPoint and UnitedHealth Group. The largest drop, nearly half a million members for WellPoint in the first quarter, is attributed to broad and evenly distributed unemployment across age groups. Unemployment correlates with states experiencing the highest declines in health coverage. Kaiser Family Foundation data reveals that six in ten people are delaying necessary medical care due to cost. Hospitals report reduced elective procedures as healthcare becomes another expense for many. The federal stimulus plan includes COBRA subsidies (65% reduction in premiums) to help the unemployed maintain coverage. While subsidies provide some relief, they are insufficient for those with lost income. Insurers are exploring cheaper policies to attract newly uninsured individuals.",
+  "summ_sents": [
+    "The American health care system is facing significant stress due to widespread unemployment, leading to a substantial decline in insurance memberships among insurers like WellPoint and UnitedHealth Group",
+    "The largest drop, nearly half a million members for WellPoint in the first quarter, is attributed to broad and evenly distributed unemployment across age groups",
+    "Unemployment correlates with states experiencing the highest declines in health coverage",
+    "Kaiser Family Foundation data reveals that six in ten people are delaying necessary medical care due to cost",
+    "Hospitals report reduced elective procedures as healthcare becomes another expense for many",
+    "The federal stimulus plan includes COBRA subsidies (65% reduction in premiums) to help the unemployed maintain coverage",
+    "While subsidies provide some relief, they are insufficient for those with lost income",
+    "Insurers are exploring cheaper policies to attract newly uninsured individuals",
+    ""
+  ]
+}

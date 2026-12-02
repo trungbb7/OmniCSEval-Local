@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor greets Natalie and confirms the nurse has introduced Dax, asking if it’s okay to share her medical background with Dax. Natalie agrees. Doctor provides an overview of Natalie’s medical history—39-year-old female with high blood pressure, diabetes, and a prior ACL repair. Natalie explains she received routine blood work showing elevated blood sugar levels, despite no symptoms. Doctor confirms Natalie is on metformin (1,000 mg/day) and notes her hemoglobin A1c is elevated at 8.1. Natalie reports maintaining a strict diet, avoiding sugars, monitoring weight, and power walking daily. Doctor asks about fasting blood sugar checks, which Natalie confirms. Doctor reviews Natalie’s stable blood pressure and good knee recovery post-ACL surgery. Doctor examines Natalie, noting clear lungs, a systolic ejection murmur (3/6), and no other abnormalities. Doctor decides to add Jardiance (10 mg/day) to Natalie’s diabetes medication and orders additional labs (CBC, CMP, lipid panel). Doctor keeps lisinopril for blood pressure and encourages continued home monitoring. Doctor advises Natalie to maintain her exercise routine for her knee. Natalie has no further questions. Doctor finalizes the note and concludes the visit.",
+  "summ_sents": [
+    "Doctor greets Natalie and confirms the nurse has introduced Dax, asking if it’s okay to share her medical background with Dax",
+    "Natalie agrees",
+    "Doctor provides an overview of Natalie’s medical history—39-year-old female with high blood pressure, diabetes, and a prior ACL repair",
+    "Natalie explains she received routine blood work showing elevated blood sugar levels, despite no symptoms",
+    "Doctor confirms Natalie is on metformin (1,000 mg/day) and notes her hemoglobin A1c is elevated at 8.1",
+    "Natalie reports maintaining a strict diet, avoiding sugars, monitoring weight, and power walking daily",
+    "Doctor asks about fasting blood sugar checks, which Natalie confirms",
+    "Doctor reviews Natalie’s stable blood pressure and good knee recovery post-ACL surgery",
+    "Doctor examines Natalie, noting clear lungs, a systolic ejection murmur (3/6), and no other abnormalities",
+    "Doctor decides to add Jardiance (10 mg/day) to Natalie’s diabetes medication and orders additional labs (CBC, CMP, lipid panel)",
+    "Doctor keeps lisinopril for blood pressure and encourages continued home monitoring",
+    "Doctor advises Natalie to maintain her exercise routine for her knee",
+    "Natalie has no further questions",
+    "Doctor finalizes the note and concludes the visit",
+    ""
+  ]
+}

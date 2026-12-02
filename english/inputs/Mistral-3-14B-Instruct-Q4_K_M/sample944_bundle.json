@@ -1,0 +1,17 @@
+{
+  "summary": "CNN’s *EARLY START* covers multiple major news stories. Severe storms and tornadoes hit the Southeast, with at least 12 tornado reports and two confirmed EF-1 tornadoes in Alabama, causing significant damage including collapsed roofs and destroyed buildings. A medical chopper crash in Illinois kills three crew members en route to a hospital. Oklahoma City Police investigate pipe bombs attached to a truck’s fuel tank, which were safely dismantled by a bomb squad. Michigan’s right-to-work battle intensifies with 10,000 union workers expected to protest at the state capitol, as President Obama criticizes the law for undermining unions. Navy SEAL Petty Officer First Class Nicholas Cheque, who helped rescue an American doctor from the Taliban, dies at 28. Defense Secretary Leon Panetta warns Syria against using chemical weapons, though he acknowledges potential risks. Colorado legalizes marijuana for recreational use, despite federal prohibition. The Air Force’s secretive X-37B space plane prepares for its third mission, with unknown payload and classified costs. Negotiations over the fiscal cliff show hints of progress on Capitol Hill. A judge rules in a politically charged case involving license plates in one state.",
+  "summ_sents": [
+    "CNN’s *EARLY START* covers multiple major news stories",
+    "Severe storms and tornadoes hit the Southeast, with at least 12 tornado reports and two confirmed EF-1 tornadoes in Alabama, causing significant damage including collapsed roofs and destroyed buildings",
+    "A medical chopper crash in Illinois kills three crew members en route to a hospital",
+    "Oklahoma City Police investigate pipe bombs attached to a truck’s fuel tank, which were safely dismantled by a bomb squad",
+    "Michigan’s right-to-work battle intensifies with 10,000 union workers expected to protest at the state capitol, as President Obama criticizes the law for undermining unions",
+    "Navy SEAL Petty Officer First Class Nicholas Cheque, who helped rescue an American doctor from the Taliban, dies at 28",
+    "Defense Secretary Leon Panetta warns Syria against using chemical weapons, though he acknowledges potential risks",
+    "Colorado legalizes marijuana for recreational use, despite federal prohibition",
+    "The Air Force’s secretive X-37B space plane prepares for its third mission, with unknown payload and classified costs",
+    "Negotiations over the fiscal cliff show hints of progress on Capitol Hill",
+    "A judge rules in a politically charged case involving license plates in one state",
+    ""
+  ]
+}

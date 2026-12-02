@@ -1,0 +1,14 @@
+{
+  "summary": "A customer reports missing channels on their Verizon TV service for weeks, with customer service directing them to hire a technician after a modem upgrade. The agent acknowledges the issue and asks if the customer receives a 'channel unavailable' message. The customer confirms this and clarifies that only one of their three TVs is affected. The agent suggests checking the coax connection, which the customer has already done without success. The agent then proposes swapping TV boxes to determine if the issue is with the box or location. The customer swaps boxes and finds the problem persists at the location, not the box. The agent suggests swapping coaxial cables but the customer is unable to do so. The agent instructs the customer to follow up via direct message (DM).",
+  "summ_sents": [
+    "A customer reports missing channels on their Verizon TV service for weeks, with customer service directing them to hire a technician after a modem upgrade",
+    "The agent acknowledges the issue and asks if the customer receives a 'channel unavailable' message",
+    "The customer confirms this and clarifies that only one of their three TVs is affected",
+    "The agent suggests checking the coax connection, which the customer has already done without success",
+    "The agent then proposes swapping TV boxes to determine if the issue is with the box or location",
+    "The customer swaps boxes and finds the problem persists at the location, not the box",
+    "The agent suggests swapping coaxial cables but the customer is unable to do so",
+    "The agent instructs the customer to follow up via direct message (DM)",
+    ""
+  ]
+}

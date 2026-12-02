@@ -1,0 +1,15 @@
+{
+  "summary": "User requests a train from Cambridge to Kings Lynn arriving by 08:00 on Monday, with flexible departure time. Three train options are provided: 05:11, 06:11, or 07:11. User selects the 05:11 departure. Train details confirmed: ID **TR7964**, duration **47 minutes**. User asks for a 4-star accommodation on the west side of Kings Lynn with free internet and parking. Three options are suggested, with one being a guesthouse (**Finches Bed and Breakfast**). User books **Finches Bed and Breakfast** for two people, two nights starting Saturday, reference **#0XOCDLH2**. User confirms no further assistance needed. Conversation ends.",
+  "summ_sents": [
+    "User requests a train from Cambridge to Kings Lynn arriving by 08:00 on Monday, with flexible departure time",
+    "Three train options are provided: 05:11, 06:11, or 07:11",
+    "User selects the 05:11 departure",
+    "Train details confirmed: ID **TR7964**, duration **47 minutes**",
+    "User asks for a 4-star accommodation on the west side of Kings Lynn with free internet and parking",
+    "Three options are suggested, with one being a guesthouse (**Finches Bed and Breakfast**)",
+    "User books **Finches Bed and Breakfast** for two people, two nights starting Saturday, reference **#0XOCDLH2**",
+    "User confirms no further assistance needed",
+    "Conversation ends",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor calls in **59-year-old HIV-positive patient Paul Edwards** for hypogonadism follow-up, noting he is on **1 mL testosterone every 10 days**, **finasteride (5 mg, half-pill)**, and **daily Cialis**. Patient reports feeling better with improved energy, sleep, and bloodwork despite no noticeable physical changes. Doctor conducts a general exam, finding no concerns with heart and lungs. Patient shares **remarkable improvement in cholesterol/triglycerides** (from **265 to 145 mg/dL**), attributing it to testosterone therapy. Doctor acknowledges the improvement but notes limited data on testosterone’s cholesterol impact. Patient inquires about **indole-3-carbinol/broccoli extract** for estrogen control, but doctor confirms his **estradiol levels are fine** and suggests no immediate need for further testing. Patient asks about **increasing testosterone dose from 140 to 175 mg**, but doctor advises against it due to **high peaks (>1,500 ng/dL)** increasing blood thickness risks. Doctor emphasizes **current dose is sufficient** and warns against overuse, referencing past cases of excessive dosing leading to health issues. Patient confirms using **Walmart Pharmacy** and requests **paper prescriptions** for Cialis and finasteride. Doctor agrees and prepares prescriptions.",
+  "summ_sents": [
+    "Doctor calls in **59-year-old HIV-positive patient Paul Edwards** for hypogonadism follow-up, noting he is on **1 mL testosterone every 10 days**, **finasteride (5 mg, half-pill)**, and **daily Cialis**",
+    "Patient reports feeling better with improved energy, sleep, and bloodwork despite no noticeable physical changes",
+    "Doctor conducts a general exam, finding no concerns with heart and lungs",
+    "Patient shares **remarkable improvement in cholesterol/triglycerides** (from **265 to 145 mg/dL**), attributing it to testosterone therapy",
+    "Doctor acknowledges the improvement but notes limited data on testosterone’s cholesterol impact",
+    "Patient inquires about **indole-3-carbinol/broccoli extract** for estrogen control, but doctor confirms his **estradiol levels are fine** and suggests no immediate need for further testing",
+    "Patient asks about **increasing testosterone dose from 140 to 175 mg**, but doctor advises against it due to **high peaks (>1,500 ng/dL)** increasing blood thickness risks",
+    "Doctor emphasizes **current dose is sufficient** and warns against overuse, referencing past cases of excessive dosing leading to health issues",
+    "Patient confirms using **Walmart Pharmacy** and requests **paper prescriptions** for Cialis and finasteride",
+    "Doctor agrees and prepares prescriptions",
+    ""
+  ]
+}

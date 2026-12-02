@@ -1,0 +1,13 @@
+{
+  "summary": "The user requests assistance for accommodation and attraction details in a city. The assistant suggests **Allenbell**, a 4-star guesthouse with WiFi, and successfully books a room for 4 people for 5 nights starting Wednesday. The assistant provides details about **Gonville and Caius College**, including its location (Trinity Street, postcode **CB21TA**), phone number (**01223332400**), and confirms the entrance fee is free. The user then requests a taxi from the college to **Allenbell**, with a pickup time of 5:30 PM. The assistant books a taxi in a white BMW with contact number **07606742990**. The user confirms everything is set and thanks the assistant. The conversation concludes with the assistant wishing the user a great trip.",
+  "summ_sents": [
+    "The user requests assistance for accommodation and attraction details in a city",
+    "The assistant suggests **Allenbell**, a 4-star guesthouse with WiFi, and successfully books a room for 4 people for 5 nights starting Wednesday",
+    "The assistant provides details about **Gonville and Caius College**, including its location (Trinity Street, postcode **CB21TA**), phone number (**01223332400**), and confirms the entrance fee is free",
+    "The user then requests a taxi from the college to **Allenbell**, with a pickup time of 5:30 PM",
+    "The assistant books a taxi in a white BMW with contact number **07606742990**",
+    "The user confirms everything is set and thanks the assistant",
+    "The conversation concludes with the assistant wishing the user a great trip",
+    ""
+  ]
+}

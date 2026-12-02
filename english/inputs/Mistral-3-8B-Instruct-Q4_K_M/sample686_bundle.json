@@ -1,0 +1,11 @@
+{
+  "summary": "The user searches for a moderately priced, three-star-rated accommodation in the north part of town, initially considering **Alpha-Milton Guesthouse** and **Hamilton Lodge** for 6 people and 5 nights starting Wednesday. However, no availability exists for 5 nights, so the user settles for 4 nights at **Hamilton Lodge** (with parking and internet). The booking reference is **YT12CF24**. The user then requests a dinner reservation for 6 at **Nirala** (north area) at 17:45 on Wednesday, with a reference of **HEFMWBTN**. Finally, a taxi (White Volkswagen) is booked to transport them from the hotel to the restaurant, with contact number **07713150675**.",
+  "summ_sents": [
+    "The user searches for a moderately priced, three-star-rated accommodation in the north part of town, initially considering **Alpha-Milton Guesthouse** and **Hamilton Lodge** for 6 people and 5 nights starting Wednesday",
+    "However, no availability exists for 5 nights, so the user settles for 4 nights at **Hamilton Lodge** (with parking and internet)",
+    "The booking reference is **YT12CF24**",
+    "The user then requests a dinner reservation for 6 at **Nirala** (north area) at 17:45 on Wednesday, with a reference of **HEFMWBTN**",
+    "Finally, a taxi (White Volkswagen) is booked to transport them from the hotel to the restaurant, with contact number **07713150675**",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A 42-year-old white patient visits the doctor for an asthma follow-up, reporting worsening symptoms over the last three months. The patient attributes her increased allergies to her husband bringing in more corn during busy season. She uses an inhaler daily for asthma but takes Allegra only when needed, which provides partial relief. She previously used Flonase and Advair but stopped the latter due to irritation in her private area. The patient also mentions heightened irritability and impatience before her period, which improves after menstruation begins. She notes reduced bleeding during her cycle but no hot flashes or night sweats. The doctor confirms a prior UTI with blood in urine and orders additional urine and lab tests. The patient shares recent lab results from a life insurance application, including cholesterol levels, and agrees to send them to the doctor.",
+  "summ_sents": [
+    "A 42-year-old white patient visits the doctor for an asthma follow-up, reporting worsening symptoms over the last three months",
+    "The patient attributes her increased allergies to her husband bringing in more corn during busy season",
+    "She uses an inhaler daily for asthma but takes Allegra only when needed, which provides partial relief",
+    "She previously used Flonase and Advair but stopped the latter due to irritation in her private area",
+    "The patient also mentions heightened irritability and impatience before her period, which improves after menstruation begins",
+    "She notes reduced bleeding during her cycle but no hot flashes or night sweats",
+    "The doctor confirms a prior UTI with blood in urine and orders additional urine and lab tests",
+    "The patient shares recent lab results from a life insurance application, including cholesterol levels, and agrees to send them to the doctor",
+    ""
+  ]
+}

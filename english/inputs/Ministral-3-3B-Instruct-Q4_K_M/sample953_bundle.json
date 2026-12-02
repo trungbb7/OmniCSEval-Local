@@ -1,0 +1,13 @@
+{
+  "summary": "A 58-year-old male patient, Logan, presents with lower back pain following a recent heavy lifting incident involving his daughter, accompanied by a brief history of right foot tingling that resolved by Sunday afternoon. His symptoms include persistent stiffness, discomfort while sleeping on his right side, and no other notable systemic symptoms (e.g., fever, chest pain, nausea). Logan reports managing his Type 2 diabetes, hypertension, and osteoarthritis reasonably well but acknowledges dietary lapses during the summer due to travel. His physical exam reveals a mild systolic heart murmur (stable), lumbar spine pain on palpation and movement, and elevated blood pressure. Key findings include an elevated hemoglobin A1c (8%), no visible fractures on X-ray, and controlled hypertension on lisinopril. Doctor’s plan includes: prescribing meloxicam for back pain, increasing metformin for diabetes management, raising lisinopril for hypertension, and referring Logan to physical therapy. Logan agrees with the plan and has no questions at this time.",
+  "summ_sents": [
+    "A 58-year-old male patient, Logan, presents with lower back pain following a recent heavy lifting incident involving his daughter, accompanied by a brief history of right foot tingling that resolved by Sunday afternoon",
+    "His symptoms include persistent stiffness, discomfort while sleeping on his right side, and no other notable systemic symptoms (e.g., fever, chest pain, nausea)",
+    "Logan reports managing his Type 2 diabetes, hypertension, and osteoarthritis reasonably well but acknowledges dietary lapses during the summer due to travel",
+    "His physical exam reveals a mild systolic heart murmur (stable), lumbar spine pain on palpation and movement, and elevated blood pressure",
+    "Key findings include an elevated hemoglobin A1c (8%), no visible fractures on X-ray, and controlled hypertension on lisinopril",
+    "Doctor’s plan includes: prescribing meloxicam for back pain, increasing metformin for diabetes management, raising lisinopril for hypertension, and referring Logan to physical therapy",
+    "Logan agrees with the plan and has no questions at this time",
+    ""
+  ]
+}

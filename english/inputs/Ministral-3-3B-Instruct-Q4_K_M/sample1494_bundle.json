@@ -1,0 +1,17 @@
+{
+  "summary": "Michelle King, a 39-year-old female with quadriplegia due to a prior spinal cord injury, presented with symptoms of increasing spasms, lightheadedness, significant constipation, diaphoresis, labile blood pressure, headache, and vomiting. Her admission on 06/29/2021 was followed by discharge on 07/02/2021 after an ER evaluation for suspected urinary tract infection (UTI), despite her symptoms improving. Despite elevated white blood cell count (23,000) and fever, cultures were non-contributory, and she was discharged with clinical improvement. Michelle attributes her hospitalization to constipation rather than a UTI, noting relief after a bowel movement. She had been using miralax and lactulose regularly for constipation management. Her doctor recommended follow-up labs in two to three weeks to monitor CBC and cholesterol. Michelle’s concerns were about dysreflexia potentially affecting her white blood cell count, but the doctor clarified it typically does not. She expressed skepticism about the COVID-19 vaccine due to perceived risks and misinformation, despite the doctor’s recommendation for vaccination due to her high risk. Michelle remains hesitant but acknowledges the potential benefits of vaccination. She is open to discussing further preventive measures and monitoring. The conversation concluded with a plan for follow-up labs and a discussion on COVID-19 vaccination status.",
+  "summ_sents": [
+    "Michelle King, a 39-year-old female with quadriplegia due to a prior spinal cord injury, presented with symptoms of increasing spasms, lightheadedness, significant constipation, diaphoresis, labile blood pressure, headache, and vomiting",
+    "Her admission on 06/29/2021 was followed by discharge on 07/02/2021 after an ER evaluation for suspected urinary tract infection (UTI), despite her symptoms improving",
+    "Despite elevated white blood cell count (23,000) and fever, cultures were non-contributory, and she was discharged with clinical improvement",
+    "Michelle attributes her hospitalization to constipation rather than a UTI, noting relief after a bowel movement",
+    "She had been using miralax and lactulose regularly for constipation management",
+    "Her doctor recommended follow-up labs in two to three weeks to monitor CBC and cholesterol",
+    "Michelle’s concerns were about dysreflexia potentially affecting her white blood cell count, but the doctor clarified it typically does not",
+    "She expressed skepticism about the COVID-19 vaccine due to perceived risks and misinformation, despite the doctor’s recommendation for vaccination due to her high risk",
+    "Michelle remains hesitant but acknowledges the potential benefits of vaccination",
+    "She is open to discussing further preventive measures and monitoring",
+    "The conversation concluded with a plan for follow-up labs and a discussion on COVID-19 vaccination status",
+    ""
+  ]
+}

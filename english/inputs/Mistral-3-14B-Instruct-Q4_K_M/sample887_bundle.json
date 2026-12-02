@@ -1,0 +1,13 @@
+{
+  "summary": "At Happy Buddah, a waitress greets two customers and asks if they’d like anything to drink. Person2 orders a Coke, and Person3 requests a Sprite. The waitress confirms the restaurant is MSG-free. Person3 excitedly shares their craving for Chinese food and praises the sesame chicken, deciding to order sesame chicken with fried rice, a spring roll, and egg drop soup. Person2 also expresses their craving and orders General Tso’s chicken, hot and sour soup, fried wontons, and white rice. Person3 teases Person2 about dieting but agrees to indulge in greasy Chinese food, jokingly adding broccoli beef to their order. Both agree they’re hungry and decide to call the waitress.",
+  "summ_sents": [
+    "At Happy Buddah, a waitress greets two customers and asks if they’d like anything to drink",
+    "Person2 orders a Coke, and Person3 requests a Sprite",
+    "The waitress confirms the restaurant is MSG-free",
+    "Person3 excitedly shares their craving for Chinese food and praises the sesame chicken, deciding to order sesame chicken with fried rice, a spring roll, and egg drop soup",
+    "Person2 also expresses their craving and orders General Tso’s chicken, hot and sour soup, fried wontons, and white rice",
+    "Person3 teases Person2 about dieting but agrees to indulge in greasy Chinese food, jokingly adding broccoli beef to their order",
+    "Both agree they’re hungry and decide to call the waitress",
+    ""
+  ]
+}

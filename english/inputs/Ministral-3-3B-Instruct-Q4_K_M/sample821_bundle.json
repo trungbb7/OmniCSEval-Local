@@ -1,0 +1,15 @@
+{
+  "summary": "A patient experienced severe heart palpitations and weakness, reporting symptoms unlike anything they had felt before. The patient’s blood pressure was recorded at 195/83 and heart rate at 121. They were prescribed IV Metoprolol to manage their elevated heart rate. Upon further inquiry, the patient revealed they were 66 years old. The guest family noted their mother had stopped taking her medications for several months. Her blood pressure was high, and she was also a heavy smoker and drinker. The patient admitted to drinking four to five glasses of wine daily, including last night. The doctor advised reducing alcohol intake. The patient was then prescribed 5 mg of Metoprolol, bringing their heart rate down to 70.",
+  "summ_sents": [
+    "A patient experienced severe heart palpitations and weakness, reporting symptoms unlike anything they had felt before",
+    "The patient’s blood pressure was recorded at 195/83 and heart rate at 121",
+    "They were prescribed IV Metoprolol to manage their elevated heart rate",
+    "Upon further inquiry, the patient revealed they were 66 years old",
+    "The guest family noted their mother had stopped taking her medications for several months",
+    "Her blood pressure was high, and she was also a heavy smoker and drinker",
+    "The patient admitted to drinking four to five glasses of wine daily, including last night",
+    "The doctor advised reducing alcohol intake",
+    "The patient was then prescribed 5 mg of Metoprolol, bringing their heart rate down to 70",
+    ""
+  ]
+}

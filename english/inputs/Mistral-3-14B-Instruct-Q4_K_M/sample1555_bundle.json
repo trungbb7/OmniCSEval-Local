@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports an issue with Idea Cellular’s automated voice system in Mumbai, where Gujarati is being used instead of Marathi when the phone is out of coverage. The customer insists that Mumbai is part of Maharashtra and requests the language to be changed from Gujarati to Marathi. The Idea customer care team responds by explaining that numbers are circle-specific and directs the customer to dial 12345 or 198 for assistance. The customer clarifies they understand the circle-specific nature but still wants the language changed. The agent suggests selecting the language preference while dialing the helpline. The customer reiterates their request to change the Gujarati message to Marathi for clarity.",
+  "summ_sents": [
+    "A customer reports an issue with Idea Cellular’s automated voice system in Mumbai, where Gujarati is being used instead of Marathi when the phone is out of coverage",
+    "The customer insists that Mumbai is part of Maharashtra and requests the language to be changed from Gujarati to Marathi",
+    "The Idea customer care team responds by explaining that numbers are circle-specific and directs the customer to dial 12345 or 198 for assistance",
+    "The customer clarifies they understand the circle-specific nature but still wants the language changed",
+    "The agent suggests selecting the language preference while dialing the helpline",
+    "The customer reiterates their request to change the Gujarati message to Marathi for clarity",
+    ""
+  ]
+}

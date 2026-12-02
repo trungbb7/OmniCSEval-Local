@@ -1,0 +1,13 @@
+{
+  "summary": "A patient, aged fifty-five, reports chronic iron deficiency anemia and persistent diarrhea with blood in the stool. The patient has had these symptoms for several months. Doctor notes hemoglobin at nine and MCV at sixty-five, both low. Patient also mentions chronic itching (pruritus) and a CBC was conducted. Patient last had a colonoscopy three years prior, during which hyperplastic polyps were removed. Diagnosed with lymphocytic colitis. Last treatment for diarrhea occurred over three years ago.",
+  "summ_sents": [
+    "A patient, aged fifty-five, reports chronic iron deficiency anemia and persistent diarrhea with blood in the stool",
+    "The patient has had these symptoms for several months",
+    "Doctor notes hemoglobin at nine and MCV at sixty-five, both low",
+    "Patient also mentions chronic itching (pruritus) and a CBC was conducted",
+    "Patient last had a colonoscopy three years prior, during which hyperplastic polyps were removed",
+    "Diagnosed with lymphocytic colitis",
+    "Last treatment for diarrhea occurred over three years ago",
+    ""
+  ]
+}

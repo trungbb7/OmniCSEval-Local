@@ -1,0 +1,15 @@
+{
+  "summary": "Diana visits the doctor due to a painful, swollen right wrist injury sustained while slipping and falling during laundry. She describes the incident where she tried to catch herself, resulting in immediate severe pain (rated 9/10) and swelling. She has applied ice, used an ACE wrap, and taken ibuprofen for temporary relief. The doctor conducts a physical exam, noting tenderness, limited mobility, swelling, bruising, and potential bony crepitus. X-ray results reveal a **Colles’ fracture** (distal radius fracture with dorsal angulation and possible ulnar styloid fracture). The doctor diagnoses the injury and recommends immediate surgery to realign the bone and prevent malformation. Diana will wear a brace for **6 weeks** post-surgery and attend **physical therapy** (3x/week) to regain strength. She asks about an upcoming vacation in a month, and the doctor advises postponing it until a follow-up checkup to assess recovery progress. Surgery is scheduled as soon as possible, with an overnight hospital stay.",
+  "summ_sents": [
+    "Diana visits the doctor due to a painful, swollen right wrist injury sustained while slipping and falling during laundry",
+    "She describes the incident where she tried to catch herself, resulting in immediate severe pain (rated 9/10) and swelling",
+    "She has applied ice, used an ACE wrap, and taken ibuprofen for temporary relief",
+    "The doctor conducts a physical exam, noting tenderness, limited mobility, swelling, bruising, and potential bony crepitus",
+    "X-ray results reveal a **Colles’ fracture** (distal radius fracture with dorsal angulation and possible ulnar styloid fracture)",
+    "The doctor diagnoses the injury and recommends immediate surgery to realign the bone and prevent malformation",
+    "Diana will wear a brace for **6 weeks** post-surgery and attend **physical therapy** (3x/week) to regain strength",
+    "She asks about an upcoming vacation in a month, and the doctor advises postponing it until a follow-up checkup to assess recovery progress",
+    "Surgery is scheduled as soon as possible, with an overnight hospital stay",
+    ""
+  ]
+}

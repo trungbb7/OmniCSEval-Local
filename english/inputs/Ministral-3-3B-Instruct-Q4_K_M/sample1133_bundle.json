@@ -1,0 +1,14 @@
+{
+  "summary": "A customer, John Hall, reported receiving **Sainsbury’s lemon and raisin pancakes with only one raisin** instead of the expected quantity. The customer purchased the product from the **Liphook store in Hampshire**. Upon receiving the product, John mistakenly linked the wrong URL (the lemon and raisin variant). The agent confirmed the correct product link (the raisin variant). John provided his **Nectar card details** for a potential refund. The agent processed the feedback, added **140 Nectar points (70p)** to John’s card, and noted the points would clear in **72 hours**. The agent ensured the issue was escalated for review. The conversation concluded with a polite farewell and reassurance for John’s weekend.",
+  "summ_sents": [
+    "A customer, John Hall, reported receiving **Sainsbury’s lemon and raisin pancakes with only one raisin** instead of the expected quantity",
+    "The customer purchased the product from the **Liphook store in Hampshire**",
+    "Upon receiving the product, John mistakenly linked the wrong URL (the lemon and raisin variant)",
+    "The agent confirmed the correct product link (the raisin variant)",
+    "John provided his **Nectar card details** for a potential refund",
+    "The agent processed the feedback, added **140 Nectar points (70p)** to John’s card, and noted the points would clear in **72 hours**",
+    "The agent ensured the issue was escalated for review",
+    "The conversation concluded with a polite farewell and reassurance for John’s weekend",
+    ""
+  ]
+}

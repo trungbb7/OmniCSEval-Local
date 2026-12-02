@@ -1,0 +1,22 @@
+{
+  "summary": "The meeting discusses several topics related to transcription, data management, and tools for meeting analysis. Key points include the following. Postdoc A reports that transcription progress is good, with several new transcribers hired, though double-checking will take another week. Grad H requests access to the transcription data for testing information retrieval (IR) tools, which are now functional using THISL tools. The group decides to use the Tcl-TK THISL GUI front-end for the user interface due to its ease of porting to Windows. Discussion on the THISL IR system’s capabilities, including keyword searches and ranked results, with plans to add features like query by speaker and meeting. Professor B suggests using freeBSD for easier porting of THISL tools. Postdoc A suggests merging Transcriber and THISL IR interfaces for a unified system. The group discusses the prosody work by Don and plans to include it in the demo. Grad H mentions the need to update transcription formats to XML for better compatibility with various tools. Issues with the current transcription format, such as lack of start/end markers for utterances, are noted. Grad H shares progress on XML tools and converting Key files to XML for easier data extraction. Discussion on the need for more disk space and backup strategies, with a consensus to keep Meeting Recorder data backed up. Postdoc A and Grad H discuss the CrossPad devices, which were used minimally and have potential but require more infrastructure. The group considers keeping one CrossPad for a year for potential use in marking time periods or events. Professor B suggests using a PDA with wireless capabilities as an alternative to CrossPads for marking events. The meeting concludes with plans to have a demo ready by the end of June, including various tools and features.",
+  "summ_sents": [
+    "The meeting discusses several topics related to transcription, data management, and tools for meeting analysis. Key points include the following",
+    "Postdoc A reports that transcription progress is good, with several new transcribers hired, though double-checking will take another week",
+    "Grad H requests access to the transcription data for testing information retrieval (IR) tools, which are now functional using THISL tools",
+    "The group decides to use the Tcl-TK THISL GUI front-end for the user interface due to its ease of porting to Windows",
+    "Discussion on the THISL IR system’s capabilities, including keyword searches and ranked results, with plans to add features like query by speaker and meeting",
+    "Professor B suggests using freeBSD for easier porting of THISL tools",
+    "Postdoc A suggests merging Transcriber and THISL IR interfaces for a unified system",
+    "The group discusses the prosody work by Don and plans to include it in the demo",
+    "Grad H mentions the need to update transcription formats to XML for better compatibility with various tools",
+    "Issues with the current transcription format, such as lack of start/end markers for utterances, are noted",
+    "Grad H shares progress on XML tools and converting Key files to XML for easier data extraction",
+    "Discussion on the need for more disk space and backup strategies, with a consensus to keep Meeting Recorder data backed up",
+    "Postdoc A and Grad H discuss the CrossPad devices, which were used minimally and have potential but require more infrastructure",
+    "The group considers keeping one CrossPad for a year for potential use in marking time periods or events",
+    "Professor B suggests using a PDA with wireless capabilities as an alternative to CrossPads for marking events",
+    "The meeting concludes with plans to have a demo ready by the end of June, including various tools and features",
+    ""
+  ]
+}

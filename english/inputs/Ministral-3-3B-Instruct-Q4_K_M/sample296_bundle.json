@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor greets the patient and asks about her marriage duration. Patient admits she doesn’t recall the exact length. Doctor assumes they live together. Patient confirms they do. Doctor inquires about her occupation. Patient reveals she is a school nurse, passionate about working with children. Doctor asks about her habits. Patient states she does not drink or smoke. Patient quit smoking cigarettes about twenty-five years ago. Doctor praises her for quitting",
+  "summ_sents": [
+    "Doctor greets the patient and asks about her marriage duration",
+    "Patient admits she doesn’t recall the exact length",
+    "Doctor assumes they live together",
+    "Patient confirms they do",
+    "Doctor inquires about her occupation",
+    "Patient reveals she is a school nurse, passionate about working with children",
+    "Doctor asks about her habits",
+    "Patient states she does not drink or smoke",
+    "Patient quit smoking cigarettes about twenty-five years ago",
+    "Doctor praises her for quitting"
+  ]
+}

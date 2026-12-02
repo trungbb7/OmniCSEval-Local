@@ -1,0 +1,11 @@
+{
+  "summary": "The patient reports having irregular menstrual periods since their first period at age ten, which is also irregular and hereditary on their mother’s side. The patient’s mother and aunt have both undergone total hysterectomies. The patient denies pregnancy, stating they have not had sex in two years. The patient has a history of an abnormal heart valve condition, managed by Doctor X Y Z Allen, and is on SBE prophylaxis. They must limit physical activity due to their heart condition and avoid decongestants.",
+  "summ_sents": [
+    "The patient reports having irregular menstrual periods since their first period at age ten, which is also irregular and hereditary on their mother’s side",
+    "The patient’s mother and aunt have both undergone total hysterectomies",
+    "The patient denies pregnancy, stating they have not had sex in two years",
+    "The patient has a history of an abnormal heart valve condition, managed by Doctor X Y Z Allen, and is on SBE prophylaxis",
+    "They must limit physical activity due to their heart condition and avoid decongestants",
+    ""
+  ]
+}

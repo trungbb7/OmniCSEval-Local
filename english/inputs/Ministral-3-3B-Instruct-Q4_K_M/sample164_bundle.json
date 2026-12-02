@@ -1,0 +1,16 @@
+{
+  "summary": "Hannah, a 52-year-old female, presents for evaluation of persistently high blood sugar, initially detected in the emergency room due to symptoms like light-headedness, dizziness, and visual spots. She attributed her elevated blood sugar to excessive holiday sweets consumption (e.g., work treats, family gatherings). Despite ER treatment (IV fluids and dietary adjustments), she remains at risk due to ongoing exposure to sugary foods at home. Her review of systems was otherwise negative except for pre-existing osteoarthritis, atrial fibrillation (AFib), and reflux (managed with Protonix). Physical exam revealed irregular heart rhythm (AFib), no distress, and no edema. Key findings included elevated blood glucose and hemoglobin A1c, prompting a diabetes diagnosis (type 1 or 2 uncertain). Metformin 500 mg twice daily was prescribed to control blood sugar. Autoimmune labs ordered to differentiate between type 1/2 diabetes. Metoprolol refill requested for AFib management. Instructions included avoiding high-sugar foods, self-monitoring with a glucometer, and follow-up with a nurse.",
+  "summ_sents": [
+    "Hannah, a 52-year-old female, presents for evaluation of persistently high blood sugar, initially detected in the emergency room due to symptoms like light-headedness, dizziness, and visual spots",
+    "She attributed her elevated blood sugar to excessive holiday sweets consumption (e.g., work treats, family gatherings)",
+    "Despite ER treatment (IV fluids and dietary adjustments), she remains at risk due to ongoing exposure to sugary foods at home",
+    "Her review of systems was otherwise negative except for pre-existing osteoarthritis, atrial fibrillation (AFib), and reflux (managed with Protonix)",
+    "Physical exam revealed irregular heart rhythm (AFib), no distress, and no edema",
+    "Key findings included elevated blood glucose and hemoglobin A1c, prompting a diabetes diagnosis (type 1 or 2 uncertain)",
+    "Metformin 500 mg twice daily was prescribed to control blood sugar",
+    "Autoimmune labs ordered to differentiate between type 1/2 diabetes",
+    "Metoprolol refill requested for AFib management",
+    "Instructions included avoiding high-sugar foods, self-monitoring with a glucometer, and follow-up with a nurse",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacts @ChaseSupport about a nonsensical error message while attempting to book a hotel in Tel Aviv using their rewards points. The agent suggests clearing cache and cookies, but the customer confirms they’ve already tried this without success. The agent then recommends trying a different browser or calling the Travel Team for assistance, offering both US and international call options. The customer expresses frustration with the phone option due to long-distance charges and unfamiliarity with the city’s inventory, ultimately deciding to book using cash or other points. The agent thanks the customer and offers further assistance if needed. The conversation concludes with the customer opting to proceed without Chase rewards.",
+  "summ_sents": [
+    "A customer contacts @ChaseSupport about a nonsensical error message while attempting to book a hotel in Tel Aviv using their rewards points",
+    "The agent suggests clearing cache and cookies, but the customer confirms they’ve already tried this without success",
+    "The agent then recommends trying a different browser or calling the Travel Team for assistance, offering both US and international call options",
+    "The customer expresses frustration with the phone option due to long-distance charges and unfamiliarity with the city’s inventory, ultimately deciding to book using cash or other points",
+    "The agent thanks the customer and offers further assistance if needed",
+    "The conversation concludes with the customer opting to proceed without Chase rewards",
+    ""
+  ]
+}

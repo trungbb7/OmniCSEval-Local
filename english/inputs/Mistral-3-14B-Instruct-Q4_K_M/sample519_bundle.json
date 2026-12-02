@@ -1,0 +1,16 @@
+{
+  "summary": "A team meeting is held to discuss the detailed design of a new remote control product. The Project Manager outlines the agenda, which includes a presentation of the product, evaluation, financial discussion, and closing. The Industrial Designer and User Interface Designer present their prototype, highlighting features like a scroll wheel for channel zapping, a locator function to find the remote, a cradle for charging, and a durable design with rubber buttons. The Marketing representative praises the product, emphasizing its unique features like the scroll wheel, locator, durability, and ergonomics. They discuss potential pricing between €35-50, aiming for a premium market niche rather than mass-market pricing. The Project Manager reviews production costs, initially estimated at €15.80 per unit, and adjusts it down to €15.40 after accounting for manufacturing details. The team evaluates the product against criteria, noting creativity, teamwork, and successful adaptation to changing specs. They discuss potential improvements, such as adding a trigger button for the scroll wheel and making the product upgradable. The meeting concludes with a positive evaluation, noting that costs are within the revised budget and the project is on track. The team celebrates with a lighthearted mention of free coke and closes the meeting.",
+  "summ_sents": [
+    "A team meeting is held to discuss the detailed design of a new remote control product",
+    "The Project Manager outlines the agenda, which includes a presentation of the product, evaluation, financial discussion, and closing",
+    "The Industrial Designer and User Interface Designer present their prototype, highlighting features like a scroll wheel for channel zapping, a locator function to find the remote, a cradle for charging, and a durable design with rubber buttons",
+    "The Marketing representative praises the product, emphasizing its unique features like the scroll wheel, locator, durability, and ergonomics",
+    "They discuss potential pricing between €35-50, aiming for a premium market niche rather than mass-market pricing",
+    "The Project Manager reviews production costs, initially estimated at €15.80 per unit, and adjusts it down to €15.40 after accounting for manufacturing details",
+    "The team evaluates the product against criteria, noting creativity, teamwork, and successful adaptation to changing specs",
+    "They discuss potential improvements, such as adding a trigger button for the scroll wheel and making the product upgradable",
+    "The meeting concludes with a positive evaluation, noting that costs are within the revised budget and the project is on track",
+    "The team celebrates with a lighthearted mention of free coke and closes the meeting",
+    ""
+  ]
+}

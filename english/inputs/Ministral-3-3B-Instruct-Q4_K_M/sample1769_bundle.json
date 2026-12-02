@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacted Delta Airlines regarding a reservation change request, which they initially couldn’t complete due to a fee deadline. The customer expressed frustration with the delayed response from Delta. Upon sending a DM with their confirmation number, Delta’s agent provided assistance. The agent confirmed the cancellation and requested a return of miles or money. The customer later noted they did not receive confirmation of the cancellation or the refund. The agent assured the customer that the miles would be returned within 3-5 business days.",
+  "summ_sents": [
+    "A customer contacted Delta Airlines regarding a reservation change request, which they initially couldn’t complete due to a fee deadline",
+    "The customer expressed frustration with the delayed response from Delta",
+    "Upon sending a DM with their confirmation number, Delta’s agent provided assistance",
+    "The agent confirmed the cancellation and requested a return of miles or money",
+    "The customer later noted they did not receive confirmation of the cancellation or the refund",
+    "The agent assured the customer that the miles would be returned within 3-5 business days",
+    ""
+  ]
+}

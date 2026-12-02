@@ -1,0 +1,16 @@
+{
+  "summary": "During the consultation, Dr. [Doctor] inquired about Jacqueline’s ankle injury, which she sustained during a mountain biking accident three years prior. The patient reported falling and twisting her right ankle outward, experiencing pain primarily on the outer ankle. with some tingling and mild numbing in unrelated areas (including her heart, though the doctor dismissed this as irrelevant). She had limited mobility, limped, and took Tylenol without relief.. Jacqueline heard a crack upon injury and had a fever shortly after.. Physical exam revealed swelling (edema), redness (erythema), bruising (ecchymosis), and tenderness at the lateral malleolus of her right ankle.. There was reduced ankle movement, including flexion, extension, and rotation.. X-rays showed no acute fractures but confirmed soft tissue damage.. The doctor diagnosed an acute right ankle sprain. and prescribed an air cast, crutches, meloxicam (15 mg daily), and a 20-minute ice regimen five times daily.. Weight-bearing was advised as tolerated, with a note to return if symptoms persist or worsen.. Physical therapy or further imaging was suggested if recovery didn’t progress within a few weeks..",
+  "summ_sents": [
+    "During the consultation, Dr. [Doctor] inquired about Jacqueline’s ankle injury, which she sustained during a mountain biking accident three years prior. The patient reported falling and twisting her right ankle outward, experiencing pain primarily on the outer ankle",
+    "with some tingling and mild numbing in unrelated areas (including her heart, though the doctor dismissed this as irrelevant). She had limited mobility, limped, and took Tylenol without relief",
+    ". Jacqueline heard a crack upon injury and had a fever shortly after",
+    ". Physical exam revealed swelling (edema), redness (erythema), bruising (ecchymosis), and tenderness at the lateral malleolus of her right ankle",
+    ". There was reduced ankle movement, including flexion, extension, and rotation",
+    ". X-rays showed no acute fractures but confirmed soft tissue damage",
+    ". The doctor diagnosed an acute right ankle sprain",
+    "and prescribed an air cast, crutches, meloxicam (15 mg daily), and a 20-minute ice regimen five times daily",
+    ". Weight-bearing was advised as tolerated, with a note to return if symptoms persist or worsen",
+    ". Physical therapy or further imaging was suggested if recovery didn’t progress within a few weeks",
+    "."
+  ]
+}

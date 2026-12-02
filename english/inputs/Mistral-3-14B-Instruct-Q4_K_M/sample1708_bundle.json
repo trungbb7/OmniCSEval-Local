@@ -1,0 +1,18 @@
+{
+  "summary": "Sophia Jackson, a 57-year-old female, visits for a surgical consult regarding a newly diagnosed **0.7 mm melanoma** on her right inferior back, identified through a biopsy by her dermatologist. She first noticed the lesion when her mom pointed it out during a visit last month, leading her to see the dermatologist on **April 10th**. Sophia has a **family history of melanoma** (her mom and aunt) and **pancreatic cancer** (maternal grandfather), but no prior personal history of skin cancer. She owns an auto repair shop, occasionally smokes, and has a history of **gallbladder and appendix surgeries**. Her current health is otherwise good, with no unintended weight changes or symptoms. The doctor examines her back, finding a **1 cm biopsy site with no residual pigmentation or suspicious moles**, but notes a **soft, nontender lymph node in the right groin**, warranting an **ultrasound** to rule out metastasis. The doctor explains that, assuming the ultrasound is normal, she will undergo a **wide local excision** with a **1–2 cm margin** for the melanoma, resulting in a long scar but no need for follow-up with the surgeon unless issues arise. She is advised to **continue dermatologist follow-ups** due to increased risk of developing another melanoma. The doctor emphasizes the importance of **sunscreen use** and **regular skin self-exams**. Sophia has no further questions and agrees to proceed with the recommended plan. The pathology report confirms **superficial spreading melanoma (Clark level 4, Breslow thickness 0.7 mm)**, with no ulceration, lymphatic invasion, or vertical growth phase identified. The doctor notes the lesion was **asymmetric, black/brown with irregular borders** and reviews follow-up guidelines, risks, and sun protection measures with Sophia.",
+  "summ_sents": [
+    "Sophia Jackson, a 57-year-old female, visits for a surgical consult regarding a newly diagnosed **0.7 mm melanoma** on her right inferior back, identified through a biopsy by her dermatologist",
+    "She first noticed the lesion when her mom pointed it out during a visit last month, leading her to see the dermatologist on **April 10th**",
+    "Sophia has a **family history of melanoma** (her mom and aunt) and **pancreatic cancer** (maternal grandfather), but no prior personal history of skin cancer",
+    "She owns an auto repair shop, occasionally smokes, and has a history of **gallbladder and appendix surgeries**",
+    "Her current health is otherwise good, with no unintended weight changes or symptoms",
+    "The doctor examines her back, finding a **1 cm biopsy site with no residual pigmentation or suspicious moles**, but notes a **soft, nontender lymph node in the right groin**, warranting an **ultrasound** to rule out metastasis",
+    "The doctor explains that, assuming the ultrasound is normal, she will undergo a **wide local excision** with a **1–2 cm margin** for the melanoma, resulting in a long scar but no need for follow-up with the surgeon unless issues arise",
+    "She is advised to **continue dermatologist follow-ups** due to increased risk of developing another melanoma",
+    "The doctor emphasizes the importance of **sunscreen use** and **regular skin self-exams**",
+    "Sophia has no further questions and agrees to proceed with the recommended plan",
+    "The pathology report confirms **superficial spreading melanoma (Clark level 4, Breslow thickness 0.7 mm)**, with no ulceration, lymphatic invasion, or vertical growth phase identified",
+    "The doctor notes the lesion was **asymmetric, black/brown with irregular borders** and reviews follow-up guidelines, risks, and sun protection measures with Sophia",
+    ""
+  ]
+}

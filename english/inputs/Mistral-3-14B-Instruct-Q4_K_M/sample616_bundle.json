@@ -1,0 +1,26 @@
+{
+  "summary": "Grad A introduces a meeting recording project called Meeting Recorder, focusing on capturing and analyzing meeting data using both close-talking and far-field microphones. The goal is to create a corpus for research on information retrieval, speech recognition, and discourse analysis. Grad A explains the need for digit strings as a constrained task to compare with existing datasets like TI-digits. Participants are instructed to read digit strings individually and fill out consent and speaker forms. Professor C clarifies that names will be anonymized in transcripts but not in audio. Grad B discusses a research project on inferring user intentions from natural language queries in a tourist domain. Three types of intentions are identified: Vista mode (viewing), Enter mode (entering), and Tango mode (touching). The challenge is to differentiate these intentions using linguistic and contextual features. Professor C proposes using a belief-net to model these intentions, starting with manually extracted features. Grad F and Grad D are tasked with selecting a belief-net package (like JavaBayes) and creating a preliminary model. The team plans to use XML for data interchange and will eventually integrate with the SmartKom system. Grad B describes a data collection experiment involving subjects interacting with a simulated tourist information system. The experiment includes tasks like finding locations, taking pictures, and gathering historical information. The system will use GPS and a map display to simulate real-world scenarios. Grad E and Grad D discuss the ambiguity in interpreting user intentions and the need for contextual and situational factors. Professor C emphasizes the importance of understanding how to extract and combine features for the belief-net. Grad B and Grad F will present their progress on the belief-net package next week. Grad B mentions ongoing efforts to adapt the SmartKom system to English and improve its functionality. The team aims to eventually merge the belief-net model with the SmartKom system to enhance navigation tasks. The Powder-Tower example is used to illustrate the importance of understanding user intentions for accurate navigation.",
+  "summ_sents": [
+    "Grad A introduces a meeting recording project called Meeting Recorder, focusing on capturing and analyzing meeting data using both close-talking and far-field microphones",
+    "The goal is to create a corpus for research on information retrieval, speech recognition, and discourse analysis",
+    "Grad A explains the need for digit strings as a constrained task to compare with existing datasets like TI-digits",
+    "Participants are instructed to read digit strings individually and fill out consent and speaker forms",
+    "Professor C clarifies that names will be anonymized in transcripts but not in audio",
+    "Grad B discusses a research project on inferring user intentions from natural language queries in a tourist domain",
+    "Three types of intentions are identified: Vista mode (viewing), Enter mode (entering), and Tango mode (touching)",
+    "The challenge is to differentiate these intentions using linguistic and contextual features",
+    "Professor C proposes using a belief-net to model these intentions, starting with manually extracted features",
+    "Grad F and Grad D are tasked with selecting a belief-net package (like JavaBayes) and creating a preliminary model",
+    "The team plans to use XML for data interchange and will eventually integrate with the SmartKom system",
+    "Grad B describes a data collection experiment involving subjects interacting with a simulated tourist information system",
+    "The experiment includes tasks like finding locations, taking pictures, and gathering historical information",
+    "The system will use GPS and a map display to simulate real-world scenarios",
+    "Grad E and Grad D discuss the ambiguity in interpreting user intentions and the need for contextual and situational factors",
+    "Professor C emphasizes the importance of understanding how to extract and combine features for the belief-net",
+    "Grad B and Grad F will present their progress on the belief-net package next week",
+    "Grad B mentions ongoing efforts to adapt the SmartKom system to English and improve its functionality",
+    "The team aims to eventually merge the belief-net model with the SmartKom system to enhance navigation tasks",
+    "The Powder-Tower example is used to illustrate the importance of understanding user intentions for accurate navigation",
+    ""
+  ]
+}

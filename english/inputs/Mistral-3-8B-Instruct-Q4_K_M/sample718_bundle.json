@@ -1,0 +1,15 @@
+{
+  "summary": "Dr. Diaz meets Grace Ross, a new patient, for a full-spectrum STD testing appointment. Ross discloses recent emotional distress due to discovering her boyfriend’s infidelity over the past three months. She reports symptoms including abnormal vaginal discharge (changed color, consistency, and odor), localized right-sided vaginal pain, and no systemic symptoms like fever or chills. Ross confirms a history of an irregular Pap smear at age 20, with her last Pap smear six months prior returning normal. Dr. Diaz performs a pelvic exam, noting no external lesions, normal labia, and physiological discharge. Swabs are collected for gonorrhea, chlamydia, and trichomoniasis, with blood tests ordered for syphilis, HIV, and hepatitis C. Ross is informed that results may take up to three days and should follow up if asymptomatic. Dr. Diaz notes Ross as high-risk due to her partner’s infidelity and past abnormal Pap smear. Plan includes STD screening and scheduling her for a future annual checkup.",
+  "summ_sents": [
+    "Dr. Diaz meets Grace Ross, a new patient, for a full-spectrum STD testing appointment",
+    "Ross discloses recent emotional distress due to discovering her boyfriend’s infidelity over the past three months",
+    "She reports symptoms including abnormal vaginal discharge (changed color, consistency, and odor), localized right-sided vaginal pain, and no systemic symptoms like fever or chills",
+    "Ross confirms a history of an irregular Pap smear at age 20, with her last Pap smear six months prior returning normal",
+    "Dr. Diaz performs a pelvic exam, noting no external lesions, normal labia, and physiological discharge",
+    "Swabs are collected for gonorrhea, chlamydia, and trichomoniasis, with blood tests ordered for syphilis, HIV, and hepatitis C",
+    "Ross is informed that results may take up to three days and should follow up if asymptomatic",
+    "Dr. Diaz notes Ross as high-risk due to her partner’s infidelity and past abnormal Pap smear",
+    "Plan includes STD screening and scheduling her for a future annual checkup",
+    ""
+  ]
+}

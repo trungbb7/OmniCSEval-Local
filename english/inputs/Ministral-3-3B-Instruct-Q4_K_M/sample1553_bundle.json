@@ -1,0 +1,16 @@
+{
+  "summary": "A 58-year-old male patient, Keith, presents with uncontrolled high blood sugar levels, consistently in the 300s, despite no recent dietary changes. His diet primarily consists of fruit, with no added sugars or processed foods reported. His symptoms include mild joint pain in the right knee, occasional nausea attributed to discomfort in a moving vehicle, and no recent fever, chills, or urinary symptoms. Keith reports some improvement in reflux symptoms since starting Protonix. He has a history of congestive heart failure, a right rotator cuff issue, and reports an enlarged thyroid during the physical exam. Physical findings include erythema and fluctuant swelling on his right knee (likely an insect bite), and right lower extremity edema. Lab results reveal an elevated Lyme titer and a positive rapid strep test. Doctor’s diagnosis suggests hyperglycemia linked to infections (likely strep and Lyme disease). Treatment plan includes amoxicillin (500 mg, three times daily for 10 days) and a referral for a Western blot/PCR to confirm Lyme disease. The doctor reassures Keith that while Lyme disease is suspected, alpha-gal syndrome is not confirmed. Patient agrees to follow up if any complications arise.",
+  "summ_sents": [
+    "A 58-year-old male patient, Keith, presents with uncontrolled high blood sugar levels, consistently in the 300s, despite no recent dietary changes. His diet primarily consists of fruit, with no added sugars or processed foods reported",
+    "His symptoms include mild joint pain in the right knee, occasional nausea attributed to discomfort in a moving vehicle, and no recent fever, chills, or urinary symptoms",
+    "Keith reports some improvement in reflux symptoms since starting Protonix",
+    "He has a history of congestive heart failure, a right rotator cuff issue, and reports an enlarged thyroid during the physical exam",
+    "Physical findings include erythema and fluctuant swelling on his right knee (likely an insect bite), and right lower extremity edema",
+    "Lab results reveal an elevated Lyme titer and a positive rapid strep test",
+    "Doctor’s diagnosis suggests hyperglycemia linked to infections (likely strep and Lyme disease)",
+    "Treatment plan includes amoxicillin (500 mg, three times daily for 10 days) and a referral for a Western blot/PCR to confirm Lyme disease",
+    "The doctor reassures Keith that while Lyme disease is suspected, alpha-gal syndrome is not confirmed",
+    "Patient agrees to follow up if any complications arise",
+    ""
+  ]
+}

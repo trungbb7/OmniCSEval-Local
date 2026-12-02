@@ -1,0 +1,11 @@
+{
+  "summary": "A customer named Shirley reports repeated internet outages to **@VerizonSupport**, despite resetting the router twice. The agent confirms the internet lights on the router are both white initially. Shirley mentions resetting the **battery backup box**, but the Wi-Fi service drops again after an hour. The agent checks if the internet light turned red again, but Shirley reports it came back on without issues. The agent thanks Shirley and offers further assistance if needed.",
+  "summ_sents": [
+    "A customer named Shirley reports repeated internet outages to **@VerizonSupport**, despite resetting the router twice",
+    "The agent confirms the internet lights on the router are both white initially",
+    "Shirley mentions resetting the **battery backup box**, but the Wi-Fi service drops again after an hour",
+    "The agent checks if the internet light turned red again, but Shirley reports it came back on without issues",
+    "The agent thanks Shirley and offers further assistance if needed",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor: Greets Mister B and inquires about a fall reported by the nurse. Patient: Confirms experiencing a severe fall while running to catch a taxi. Patient: Describes falling face down after hitting the sidewalk with the head, remaining conscious afterward and noticing immediate assistance. Doctor: Asks if Mister B lost consciousness after the fall. Patient: States no consciousness loss. Doctor: Checks for head pain. Patient: Reports pain only in the right forehead (scrape) and chin. Doctor: Follows up on neck, back, stomach, and extremity pain. Patient: Reaffirms no pain in any other areas. Doctor: Asks Mister B’s age. Patient: States he is forty-two years old.",
+  "summ_sents": [
+    "Doctor: Greets Mister B and inquires about a fall reported by the nurse",
+    "Patient: Confirms experiencing a severe fall while running to catch a taxi",
+    "Patient: Describes falling face down after hitting the sidewalk with the head, remaining conscious afterward and noticing immediate assistance",
+    "Doctor: Asks if Mister B lost consciousness after the fall",
+    "Patient: States no consciousness loss",
+    "Doctor: Checks for head pain",
+    "Patient: Reports pain only in the right forehead (scrape) and chin",
+    "Doctor: Follows up on neck, back, stomach, and extremity pain",
+    "Patient: Reaffirms no pain in any other areas",
+    "Doctor: Asks Mister B’s age",
+    "Patient: States he is forty-two years old",
+    ""
+  ]
+}

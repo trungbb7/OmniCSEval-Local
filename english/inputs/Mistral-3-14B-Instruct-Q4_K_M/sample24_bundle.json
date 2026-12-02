@@ -1,0 +1,15 @@
+{
+  "summary": "User inquires about entertainment attractions in town. Assistant suggests checking the town center. User struggles to find anything under 'entertainment' in the center. Assistant recommends the **Primavera museum** (free) at **10 King’s Parade**. User requests a Portuguese restaurant in the same area. Assistant confirms **Nandos City Centre** and books a table for **1 person at 13:00 on Monday** (reference: **WVD19D0M**). User requests a taxi from the museum to the restaurant by 13:00. Assistant arranges a **yellow Volvo** with pickup details (contact: **07669038434**). User confirms no further needs and ends the conversation.",
+  "summ_sents": [
+    "User inquires about entertainment attractions in town",
+    "Assistant suggests checking the town center",
+    "User struggles to find anything under 'entertainment' in the center",
+    "Assistant recommends the **Primavera museum** (free) at **10 King’s Parade**",
+    "User requests a Portuguese restaurant in the same area",
+    "Assistant confirms **Nandos City Centre** and books a table for **1 person at 13:00 on Monday** (reference: **WVD19D0M**)",
+    "User requests a taxi from the museum to the restaurant by 13:00",
+    "Assistant arranges a **yellow Volvo** with pickup details (contact: **07669038434**)",
+    "User confirms no further needs and ends the conversation",
+    ""
+  ]
+}

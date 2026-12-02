@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@117153) reports repeated issues with Spotify on their iPhone 6s running the latest version, where skipping tracks—especially on Kendrick Lamar’s album *DAMN*—causes the app to crash or log them out without error messages. The customer tried troubleshooting steps including deleting and reinstalling the app, restarting their phone, and creating a new account, but the problem persists across all music. The agent (@438202) asks if the issue occurs with other albums and requests a link to the problematic album (shared as https://t.co/elADsyTg3w). The agent then asks the customer to DM their account’s username or email for further investigation. The customer confirms the issue affects all music, not just Kendrick Lamar’s album.",
+  "summ_sents": [
+    "A customer (@117153) reports repeated issues with Spotify on their iPhone 6s running the latest version, where skipping tracks—especially on Kendrick Lamar’s album *DAMN*—causes the app to crash or log them out without error messages",
+    "The customer tried troubleshooting steps including deleting and reinstalling the app, restarting their phone, and creating a new account, but the problem persists across all music",
+    "The agent (@438202) asks if the issue occurs with other albums and requests a link to the problematic album (shared as https://t.co/elADsyTg3w)",
+    "The agent then asks the customer to DM their account’s username or email for further investigation",
+    "The customer confirms the issue affects all music, not just Kendrick Lamar’s album",
+    ""
+  ]
+}

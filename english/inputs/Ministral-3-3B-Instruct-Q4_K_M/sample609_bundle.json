@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor Welch begins by inquiring about the guest family’s daughter’s age, confirming she is three years old. The doctor then asks about the family’s pregnancy history, including prior pregnancies and complications. The mother reports a very early miscarriage before conceiving her daughter, followed by a joyful pregnancy with no major issues except for the flu in the seventh or eighth month. She gave birth at 36 weeks through a regular vaginal delivery without tools, lasting eleven hours. Anesthesia included minimal laughing gas, and the baby weighed seven pounds and ten ounces. The mother does not recall her daughter’s Apgar score. She stayed in the hospital for five days. Regarding her daughter’s development, the mother notes delays: she did not walk until well past two years old, only rolled at two, spoke her first words around one or two years old, and started self-feeding at two. She has not been toilet trained yet, despite efforts.",
+  "summ_sents": [
+    "Doctor Welch begins by inquiring about the guest family’s daughter’s age, confirming she is three years old",
+    "The doctor then asks about the family’s pregnancy history, including prior pregnancies and complications. The mother reports a very early miscarriage before conceiving her daughter, followed by a joyful pregnancy with no major issues except for the flu in the seventh or eighth month",
+    "She gave birth at 36 weeks through a regular vaginal delivery without tools, lasting eleven hours",
+    "Anesthesia included minimal laughing gas, and the baby weighed seven pounds and ten ounces",
+    "The mother does not recall her daughter’s Apgar score",
+    "She stayed in the hospital for five days",
+    "Regarding her daughter’s development, the mother notes delays: she did not walk until well past two years old, only rolled at two, spoke her first words around one or two years old, and started self-feeding at two",
+    "She has not been toilet trained yet, despite efforts",
+    ""
+  ]
+}

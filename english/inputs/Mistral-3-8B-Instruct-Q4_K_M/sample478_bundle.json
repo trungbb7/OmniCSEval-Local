@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@115714) complains about poor customer service at a SprintCare store, noting that despite having at least eight employees present, only two are assisting customers. The customer directly engages with an agent (@321437) and requests immediate attention. The agent (@321437) acknowledges the concern and asks for details via DM, including store information. A Resolution Supervisor (@Resolution SupervisorNP) and a Resolution Supervisor KS (@321437) follow up with the customer (@Marshall) via DM, inquiring about whether the issue was resolved at the store. The agents also encourage the customer to submit feedback through a provided link. The conversation concludes without a clear resolution or confirmation from the customer",
+  "summ_sents": [
+    "A customer (@115714) complains about poor customer service at a SprintCare store, noting that despite having at least eight employees present, only two are assisting customers",
+    "The customer directly engages with an agent (@321437) and requests immediate attention",
+    "The agent (@321437) acknowledges the concern and asks for details via DM, including store information",
+    "A Resolution Supervisor (@Resolution SupervisorNP) and a Resolution Supervisor KS (@321437) follow up with the customer (@Marshall) via DM, inquiring about whether the issue was resolved at the store",
+    "The agents also encourage the customer to submit feedback through a provided link",
+    "The conversation concludes without a clear resolution or confirmation from the customer"
+  ]
+}

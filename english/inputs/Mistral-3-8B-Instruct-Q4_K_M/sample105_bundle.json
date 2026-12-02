@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about train options from Ely to Cambridge on Monday with an arrival time before 10:00 AM. The assistant suggests Train TR2987 arriving at 9:52 AM and confirms booking for 6 tickets with reference number VKWMNP74. User requests recommendations for museums in Cambridge. The assistant recommends the Castle Galleries as free and provides its address (Unit SU43, Grande Arcade, Saint Andrews Street) and phone number (01223307402). User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User inquires about train options from Ely to Cambridge on Monday with an arrival time before 10:00 AM",
+    "The assistant suggests Train TR2987 arriving at 9:52 AM and confirms booking for 6 tickets with reference number VKWMNP74",
+    "User requests recommendations for museums in Cambridge",
+    "The assistant recommends the Castle Galleries as free and provides its address (Unit SU43, Grande Arcade, Saint Andrews Street) and phone number (01223307402)",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

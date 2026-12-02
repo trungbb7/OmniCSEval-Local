@@ -1,0 +1,13 @@
+{
+  "summary": "Traveler expresses excitement about trying local restaurants in Cambridge. Assistant recommends **Bedouin**, an African restaurant in the city center, providing its address (**100 Mill Road, City Centre**) and phone number (**01223367660**). Traveler also requests train details from Cambridge to Bishops Stortford, needing to arrive by **14:45 on Friday**. Assistant finds **TR8585** (departs **13:29**, arrives **14:07**, £10.10) but declines booking. Traveler then asks for a **Lebanese restaurant** in the city center. Assistant suggests **Ali Baba** and confirms a reservation for **5 people at 11:45 on Friday**, providing the reference number (**UHPZFTUK**). Traveler thanks the assistant, concluding the conversation.",
+  "summ_sents": [
+    "Traveler expresses excitement about trying local restaurants in Cambridge",
+    "Assistant recommends **Bedouin**, an African restaurant in the city center, providing its address (**100 Mill Road, City Centre**) and phone number (**01223367660**)",
+    "Traveler also requests train details from Cambridge to Bishops Stortford, needing to arrive by **14:45 on Friday**",
+    "Assistant finds **TR8585** (departs **13:29**, arrives **14:07**, £10.10) but declines booking",
+    "Traveler then asks for a **Lebanese restaurant** in the city center",
+    "Assistant suggests **Ali Baba** and confirms a reservation for **5 people at 11:45 on Friday**, providing the reference number (**UHPZFTUK**)",
+    "Traveler thanks the assistant, concluding the conversation",
+    ""
+  ]
+}

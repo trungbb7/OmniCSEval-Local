@@ -1,0 +1,15 @@
+{
+  "summary": "Customer reports a continuous **paper jam** error on their **HP DeskJet 3515 All-in-One** printer. Agent @173898 initially asks for the printer model and suggests a **power cycle**. Customer confirms the model and states the issue persists after a hard reboot. Agent instructs the customer to check for obstructions in the **input tray, output tray, cartridge access area, and underneath the printer** and provides a link for instructions. Customer replies that the issue remains unresolved after resetting and rebooting. Agent requests the customer to send a **private message** for further assistance. Customer reiterates the need for a technician visit. Agent provides a link for a **direct message** to escalate the issue. Conversation ends with no resolution.",
+  "summ_sents": [
+    "Customer reports a continuous **paper jam** error on their **HP DeskJet 3515 All-in-One** printer",
+    "Agent @173898 initially asks for the printer model and suggests a **power cycle**",
+    "Customer confirms the model and states the issue persists after a hard reboot",
+    "Agent instructs the customer to check for obstructions in the **input tray, output tray, cartridge access area, and underneath the printer** and provides a link for instructions",
+    "Customer replies that the issue remains unresolved after resetting and rebooting",
+    "Agent requests the customer to send a **private message** for further assistance",
+    "Customer reiterates the need for a technician visit",
+    "Agent provides a link for a **direct message** to escalate the issue",
+    "Conversation ends with no resolution",
+    ""
+  ]
+}

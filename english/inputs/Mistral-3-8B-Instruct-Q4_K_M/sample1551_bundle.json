@@ -1,0 +1,11 @@
+{
+  "summary": "A doctor discusses treatment options for a five-year-old patient who suffered complete fractures of both forearm bones (radius and ulna) with shortening and bayonet apposition after a fall in December 2007. The parents initially prefer non-surgical treatment with casting, as they believe in the child’s natural healing ability. The doctor explains that surgery is also an option with a low infection risk (<1%) and minimal other risks (bleeding, sensation/motion changes, hardware failure, or later hardware removal). The parents decide to proceed with surgery, as they want to ensure complete correction. The doctor confirms the child will be under anesthesia during the procedure and reassures them about the high success rate.",
+  "summ_sents": [
+    "A doctor discusses treatment options for a five-year-old patient who suffered complete fractures of both forearm bones (radius and ulna) with shortening and bayonet apposition after a fall in December 2007",
+    "The parents initially prefer non-surgical treatment with casting, as they believe in the child’s natural healing ability",
+    "The doctor explains that surgery is also an option with a low infection risk (<1%) and minimal other risks (bleeding, sensation/motion changes, hardware failure, or later hardware removal)",
+    "The parents decide to proceed with surgery, as they want to ensure complete correction",
+    "The doctor confirms the child will be under anesthesia during the procedure and reassures them about the high success rate",
+    ""
+  ]
+}

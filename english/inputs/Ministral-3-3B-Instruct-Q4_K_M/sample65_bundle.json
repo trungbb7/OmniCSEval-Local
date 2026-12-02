@@ -1,0 +1,14 @@
+{
+  "summary": "A customer, Robert, reported that their Xbox One X order was unexpectedly canceled by Amazon without prior notice. The agent, @423984, initially inquired about an email regarding the cancellation. Robert clarified that the email indicated a declined payment but also mentioned the cancellation. Due to a recent account breach, Robert had recently received a new payment card. Amazon’s policy states that orders with payment issues are canceled if the payment isn’t updated within 3 days. Robert argued that the email was only 1 day old, making the cancellation inexplicable. He expressed frustration, stating that the order should have been reordered since it was a pre-order for a product that should be available. The customer felt misled and demanded a resolution for their pre-ordered item.",
+  "summ_sents": [
+    "A customer, Robert, reported that their Xbox One X order was unexpectedly canceled by Amazon without prior notice",
+    "The agent, @423984, initially inquired about an email regarding the cancellation",
+    "Robert clarified that the email indicated a declined payment but also mentioned the cancellation",
+    "Due to a recent account breach, Robert had recently received a new payment card",
+    "Amazon’s policy states that orders with payment issues are canceled if the payment isn’t updated within 3 days",
+    "Robert argued that the email was only 1 day old, making the cancellation inexplicable",
+    "He expressed frustration, stating that the order should have been reordered since it was a pre-order for a product that should be available",
+    "The customer felt misled and demanded a resolution for their pre-ordered item",
+    ""
+  ]
+}

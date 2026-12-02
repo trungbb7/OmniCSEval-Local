@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@Tesco) tweets about finding an insect in grapes purchased from the Lincoln Tesco store on Saturday. The agent (@514048, George) responds empathetically, asking if the grapes are still in date. The agent (now identified as Mark) apologizes for the incident and offers a refund if the customer returns the product to any Tesco Extra/Super/Metro store. Mark requests the customer’s full name, address, a clear photo of the product barcode, and the supplier code for logging purposes. The customer agrees to provide the details via a direct message.",
+  "summ_sents": [
+    "A customer (@Tesco) tweets about finding an insect in grapes purchased from the Lincoln Tesco store on Saturday",
+    "The agent (@514048, George) responds empathetically, asking if the grapes are still in date",
+    "The agent (now identified as Mark) apologizes for the incident and offers a refund if the customer returns the product to any Tesco Extra/Super/Metro store",
+    "Mark requests the customer’s full name, address, a clear photo of the product barcode, and the supplier code for logging purposes",
+    "The customer agrees to provide the details via a direct message",
+    ""
+  ]
+}

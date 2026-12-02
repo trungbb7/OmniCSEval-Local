@@ -1,0 +1,12 @@
+{
+  "summary": "User requests help finding a cheap Italian restaurant in the city center and is given **Zizzi Cambridge** as a recommendation. A reservation is successfully booked for **4 people at 18:15 on Thursday**, with reference number **T8HBG78O**. User then asks for a **2-star guesthouse** in the same area, but none are available, so **The Acorn Guest House** is suggested instead. Booking is confirmed for **4 people**, and the address is provided as **154 Chesterton Road**. User requests a cab to arrive at the restaurant by 18:15, and a **white Lexus** is arranged with driver contact **07179268142**. All requests are fulfilled, and the conversation ends.",
+  "summ_sents": [
+    "User requests help finding a cheap Italian restaurant in the city center and is given **Zizzi Cambridge** as a recommendation",
+    "A reservation is successfully booked for **4 people at 18:15 on Thursday**, with reference number **T8HBG78O**",
+    "User then asks for a **2-star guesthouse** in the same area, but none are available, so **The Acorn Guest House** is suggested instead",
+    "Booking is confirmed for **4 people**, and the address is provided as **154 Chesterton Road**",
+    "User requests a cab to arrive at the restaurant by 18:15, and a **white Lexus** is arranged with driver contact **07179268142**",
+    "All requests are fulfilled, and the conversation ends",
+    ""
+  ]
+}

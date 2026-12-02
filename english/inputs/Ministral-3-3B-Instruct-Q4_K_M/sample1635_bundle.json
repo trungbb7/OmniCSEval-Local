@@ -1,0 +1,15 @@
+{
+  "summary": "During the visit, the doctor and guest clinician discuss the patient’s recent health concerns. The patient reports experiencing a recent fall and sudden weakness in her legs, which she had never noticed before. The guest clinician confirms the fall occurred about a month ago. The patient also mentions an incident where she accidentally had an accident in the bathroom (specifically, an incident in the sink), which she does not recall. The nurses report that the patient has trouble walking and has had minor accidents while trying to move around. The patient admits to eating half of her meals, with the guest clinician noting a slight weight loss. The patient expresses low energy and disinterest in activities. She mentions wanting to try Ensure drinks. The doctor and guest clinician are concerned about the patient’s sudden balance issues, reduced mobility, and potential nutritional decline.",
+  "summ_sents": [
+    "During the visit, the doctor and guest clinician discuss the patient’s recent health concerns",
+    "The patient reports experiencing a recent fall and sudden weakness in her legs, which she had never noticed before",
+    "The guest clinician confirms the fall occurred about a month ago",
+    "The patient also mentions an incident where she accidentally had an accident in the bathroom (specifically, an incident in the sink), which she does not recall",
+    "The nurses report that the patient has trouble walking and has had minor accidents while trying to move around",
+    "The patient admits to eating half of her meals, with the guest clinician noting a slight weight loss",
+    "The patient expresses low energy and disinterest in activities",
+    "She mentions wanting to try Ensure drinks",
+    "The doctor and guest clinician are concerned about the patient’s sudden balance issues, reduced mobility, and potential nutritional decline",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Dean initiates a consultation with Sarah Smith (DOB: November 2, 1992), who reports a week-long fever, persistent sweating, muscle aches, nausea, fatigue, and alternating hot/cold sensations. She has been using over-the-counter pain relievers (ibuprofen and paracetamol) with limited relief. Sarah denies symptoms like cough, sore throat, diarrhea, neck stiffness, headaches (beyond usual), rash, joint pain, or urinary issues. She recently traveled to Vietnam four weeks ago, engaging in rural trekking and cycling, and took malaria preventative medication. Her medical history includes chronic back pain (treated by a physiotherapist for posture and muscle strengthening), hay fever, and a family history of heart disease. She works as a nurse, takes the antidepressant Seroxat, and has moderate alcohol intake. Doctor Dean suspects an infection or exotic illness (e.g., malaria) due to her symptoms and travel history. He recommends an in-person examination and blood tests (thick/thin films for malaria, inflammatory markers). Sarah agrees to visit a clinic in central London or a local A&E for further evaluation. Doctor Dean advises against returning to work until the issue is resolved.",
+  "summ_sents": [
+    "Doctor Dean initiates a consultation with Sarah Smith (DOB: November 2, 1992), who reports a week-long fever, persistent sweating, muscle aches, nausea, fatigue, and alternating hot/cold sensations",
+    "She has been using over-the-counter pain relievers (ibuprofen and paracetamol) with limited relief",
+    "Sarah denies symptoms like cough, sore throat, diarrhea, neck stiffness, headaches (beyond usual), rash, joint pain, or urinary issues",
+    "She recently traveled to Vietnam four weeks ago, engaging in rural trekking and cycling, and took malaria preventative medication",
+    "Her medical history includes chronic back pain (treated by a physiotherapist for posture and muscle strengthening), hay fever, and a family history of heart disease",
+    "She works as a nurse, takes the antidepressant Seroxat, and has moderate alcohol intake",
+    "Doctor Dean suspects an infection or exotic illness (e.g., malaria) due to her symptoms and travel history",
+    "He recommends an in-person examination and blood tests (thick/thin films for malaria, inflammatory markers)",
+    "Sarah agrees to visit a clinic in central London or a local A&E for further evaluation",
+    "Doctor Dean advises against returning to work until the issue is resolved",
+    ""
+  ]
+}

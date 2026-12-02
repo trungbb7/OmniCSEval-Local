@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reports experiencing severe neck and back pain that began abruptly after an accident. The pain is localized to the neck initially but later worsens into lower back pain radiating down both legs. No pins and needles or radiating numbness has been observed. Stiffness in the back increases with physical exertion during the day. Sleep has been significantly disrupted due to difficulty finding a comfortable position. Chiropractic treatment provided some relief but did not significantly improve overall pain. Pain levels have remained roughly the same since the onset. No prior back or neck issues were present before the accident.",
+  "summ_sents": [
+    "The patient reports experiencing severe neck and back pain that began abruptly after an accident",
+    "The pain is localized to the neck initially but later worsens into lower back pain radiating down both legs",
+    "No pins and needles or radiating numbness has been observed",
+    "Stiffness in the back increases with physical exertion during the day",
+    "Sleep has been significantly disrupted due to difficulty finding a comfortable position",
+    "Chiropractic treatment provided some relief but did not significantly improve overall pain",
+    "Pain levels have remained roughly the same since the onset",
+    "No prior back or neck issues were present before the accident",
+    ""
+  ]
+}

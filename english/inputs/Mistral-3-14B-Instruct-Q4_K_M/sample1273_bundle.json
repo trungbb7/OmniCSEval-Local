@@ -1,0 +1,23 @@
+{
+  "summary": "The team holds a meeting to discuss the design and features of a new remote control. The Project Manager welcomes everyone back and starts the meeting. Roo (User Interface Designer) accidentally opens the C_D_ ROM box, but it is dismissed as a minor issue. The Project Manager outlines the meeting’s agenda, including new project requirements. Key requirements include not supporting teletext, focusing on TV-only functionality, targeting users under 40, and incorporating the corporate image in the product design. Roo presents two types of remote controls: a multi-function remote and an ease-of-use remote, leaning towards the latter for its user-friendliness and trendiness. Sebastian (Industrial Designer) explains the technical aspects, emphasizing infrared communication and energy-efficient components. Ruud (Marketing) highlights that younger users prefer user-friendly designs and innovative features. The team discusses the inclusion of a sound signal feature to help users locate their remote control, with Sebastian noting potential technical and cost challenges. The team decides to focus on basic functions like volume and program selection, with a potential dual-channel feature. There is debate over whether to include ten-digit buttons or voice recognition, with voice recognition seen as more innovative and user-friendly. The team agrees to explore voice recognition further, considering its advantages like ease of use and the ability to implement a remote-finding function. Sebastian mentions potential solutions like solar-powered charging and a cradle for recharging. The meeting concludes with the decision to focus on a simple design with advanced features like voice recognition and LED lighting. The next steps involve Roo creating a user interface concept and Sebastian providing a components concept. The team agrees to discuss voice recognition further in the next meeting. The Project Manager announces a lunch break and wraps up the meeting.",
+  "summ_sents": [
+    "The team holds a meeting to discuss the design and features of a new remote control",
+    "The Project Manager welcomes everyone back and starts the meeting",
+    "Roo (User Interface Designer) accidentally opens the C_D_ ROM box, but it is dismissed as a minor issue",
+    "The Project Manager outlines the meeting’s agenda, including new project requirements",
+    "Key requirements include not supporting teletext, focusing on TV-only functionality, targeting users under 40, and incorporating the corporate image in the product design",
+    "Roo presents two types of remote controls: a multi-function remote and an ease-of-use remote, leaning towards the latter for its user-friendliness and trendiness",
+    "Sebastian (Industrial Designer) explains the technical aspects, emphasizing infrared communication and energy-efficient components",
+    "Ruud (Marketing) highlights that younger users prefer user-friendly designs and innovative features",
+    "The team discusses the inclusion of a sound signal feature to help users locate their remote control, with Sebastian noting potential technical and cost challenges",
+    "The team decides to focus on basic functions like volume and program selection, with a potential dual-channel feature",
+    "There is debate over whether to include ten-digit buttons or voice recognition, with voice recognition seen as more innovative and user-friendly",
+    "The team agrees to explore voice recognition further, considering its advantages like ease of use and the ability to implement a remote-finding function",
+    "Sebastian mentions potential solutions like solar-powered charging and a cradle for recharging",
+    "The meeting concludes with the decision to focus on a simple design with advanced features like voice recognition and LED lighting",
+    "The next steps involve Roo creating a user interface concept and Sebastian providing a components concept",
+    "The team agrees to discuss voice recognition further in the next meeting",
+    "The Project Manager announces a lunch break and wraps up the meeting",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reported to the doctor due to abnormal lab results from their primary care physician (PCP), specifically a low immunoglobulin A (IgA) level. The patient explained they had frequent infections, particularly lingering colds, but denied abdominal infections like diarrhea. The patient’s family is generally healthy, and they have recently been diagnosed with type 2 diabetes, partly attributed to their job at a donut shop. The doctor performed a physical exam, noting no acute concerns (no fever, abnormal heart/lung sounds, or abdominal tenderness). The patient’s IgA deficiency is mild and often asymptomatic, but they were advised to monitor for persistent or severe infections or gastrointestinal issues. Additional blood work is ordered to check for other potential immunodeficiencies. The doctor emphasized that the patient should inform healthcare providers about their IgA deficiency if they require blood products, as there is a risk of adverse reactions. The patient was reassured that no immediate action is needed but should watch for worsening symptoms.",
+  "summ_sents": [
+    "The patient reported to the doctor due to abnormal lab results from their primary care physician (PCP), specifically a low immunoglobulin A (IgA) level",
+    "The patient explained they had frequent infections, particularly lingering colds, but denied abdominal infections like diarrhea",
+    "The patient’s family is generally healthy, and they have recently been diagnosed with type 2 diabetes, partly attributed to their job at a donut shop",
+    "The doctor performed a physical exam, noting no acute concerns (no fever, abnormal heart/lung sounds, or abdominal tenderness)",
+    "The patient’s IgA deficiency is mild and often asymptomatic, but they were advised to monitor for persistent or severe infections or gastrointestinal issues",
+    "Additional blood work is ordered to check for other potential immunodeficiencies",
+    "The doctor emphasized that the patient should inform healthcare providers about their IgA deficiency if they require blood products, as there is a risk of adverse reactions",
+    "The patient was reassured that no immediate action is needed but should watch for worsening symptoms",
+    ""
+  ]
+}

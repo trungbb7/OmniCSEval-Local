@@ -1,0 +1,15 @@
+{
+  "summary": "Professor D discusses the results of speech recognition experiments, comparing their findings with those from other teams, particularly from French Telecom and Alcatel. The team has been working on improving error rates in noisy speech recognition, with mixed results across different languages like Danish and German. Key points include the identification of specific improvements in some cases, while others remain challenging. The team has a few days left to debug issues, particularly with Danish data, before leaving for a meeting in Amsterdam. They plan to investigate the causes of degradation in recognition performance, focusing on noise characteristics and phoneme class recognition. The team also discusses potential future experiments, such as using multi-language data for training neural networks, though initial attempts were unsuccessful. Professor D mentions the need to explore more realistic acoustic conditions and potential improvements in multi-band processing and articulatory features. The team will reconvene after their trip to discuss outcomes and next steps. They decide to run digit recognition tests before concluding the session.",
+  "summ_sents": [
+    "Professor D discusses the results of speech recognition experiments, comparing their findings with those from other teams, particularly from French Telecom and Alcatel",
+    "The team has been working on improving error rates in noisy speech recognition, with mixed results across different languages like Danish and German",
+    "Key points include the identification of specific improvements in some cases, while others remain challenging",
+    "The team has a few days left to debug issues, particularly with Danish data, before leaving for a meeting in Amsterdam",
+    "They plan to investigate the causes of degradation in recognition performance, focusing on noise characteristics and phoneme class recognition",
+    "The team also discusses potential future experiments, such as using multi-language data for training neural networks, though initial attempts were unsuccessful",
+    "Professor D mentions the need to explore more realistic acoustic conditions and potential improvements in multi-band processing and articulatory features",
+    "The team will reconvene after their trip to discuss outcomes and next steps",
+    "They decide to run digit recognition tests before concluding the session",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "The user inquires about booking a room at **Express by Holiday Inn Cambridge** located at **15-17 Norman Way, Coldhams Business Park**, with the phone number **01223866800**. Initially, the booking for **3 people and 3 nights starting Wednesday** fails. The user then requests a booking for **1 night**, which succeeds with a reference number **SERCRCLN**. The user asks about **Castle Galleries**, a museum in Cambridge, and obtains its phone number **(01223307402)** and postcode **(CB23 3BJ)**. Finally, a taxi (Blue Ford) is arranged to pick them up at **9:45 AM** from the museum, with the contact number **07985144147**. The conversation concludes with the user expressing gratitude and confirming they are all set.",
+  "summ_sents": [
+    "The user inquires about booking a room at **Express by Holiday Inn Cambridge** located at **15-17 Norman Way, Coldhams Business Park**, with the phone number **01223866800**",
+    "Initially, the booking for **3 people and 3 nights starting Wednesday** fails",
+    "The user then requests a booking for **1 night**, which succeeds with a reference number **SERCRCLN**",
+    "The user asks about **Castle Galleries**, a museum in Cambridge, and obtains its phone number **(01223307402)** and postcode **(CB23 3BJ)**",
+    "Finally, a taxi (Blue Ford) is arranged to pick them up at **9:45 AM** from the museum, with the contact number **07985144147**",
+    "The conversation concludes with the user expressing gratitude and confirming they are all set",
+    ""
+  ]
+}

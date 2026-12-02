@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about train times from Stansted Airport to Cambridge after 16:15 on Wednesday, and the assistant suggests **TR1342** departing at 16:42, which the user accepts. The assistant successfully books a single ticket for £10.1 GBP payable at the station, with reference **8MKSM72E**. User requests an expensive Italian restaurant in Cambridge’s city centre, and the assistant recommends **Caffè Uno**. The assistant books a table for one at 20:15, with a 15-minute reservation window and reference **LTN9KTVQ**. User confirms no further assistance is needed, and the assistant concludes the conversation.",
+  "summ_sents": [
+    "User inquires about train times from Stansted Airport to Cambridge after 16:15 on Wednesday, and the assistant suggests **TR1342** departing at 16:42, which the user accepts",
+    "The assistant successfully books a single ticket for £10.1 GBP payable at the station, with reference **8MKSM72E**",
+    "User requests an expensive Italian restaurant in Cambridge’s city centre, and the assistant recommends **Caffè Uno**",
+    "The assistant books a table for one at 20:15, with a 15-minute reservation window and reference **LTN9KTVQ**",
+    "User confirms no further assistance is needed, and the assistant concludes the conversation",
+    ""
+  ]
+}

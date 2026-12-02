@@ -1,0 +1,13 @@
+{
+  "summary": "Customer Evelyn contacted O2 regarding discrepancies between upgrade pricing displayed on their mobile app and the O2 website login page. The app and website both indicated no cost for upgrading, but a discrepancy of £56 appeared in a third link (t.co/EbKr65ViMF). Evelyn reported this inconsistency and suspected a technical issue at O2’s end. She also highlighted that her contract ended on 5 Jan 2018, despite the app still showing upgrade details for March 2018. Despite multiple attempts, she faced delays in accessing web chat (1-hour wait) and confusion during phone transfers across departments. Eventually, she sent an email to O2’s provided address. The agent acknowledged the issue and promised the email team would respond promptly from Monday to Friday.",
+  "summ_sents": [
+    "Customer Evelyn contacted O2 regarding discrepancies between upgrade pricing displayed on their mobile app and the O2 website login page",
+    "The app and website both indicated no cost for upgrading, but a discrepancy of £56 appeared in a third link (t.co/EbKr65ViMF)",
+    "Evelyn reported this inconsistency and suspected a technical issue at O2’s end",
+    "She also highlighted that her contract ended on 5 Jan 2018, despite the app still showing upgrade details for March 2018",
+    "Despite multiple attempts, she faced delays in accessing web chat (1-hour wait) and confusion during phone transfers across departments",
+    "Eventually, she sent an email to O2’s provided address",
+    "The agent acknowledged the issue and promised the email team would respond promptly from Monday to Friday",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A 44-year-old patient presents with persistent lower back pain that radiates intermittently into the right thigh. The pain flared up while working at Taco Bell, which is linked to an open workers' compensation claim. The patient last visited the clinic in April 2005, reporting an 8/10 pain level. They had previously been prescribed a Medrol Dosepak, reducing pain to about a 4–5/10. The patient points to pain localized between L4 and the sacrum. They report two prior laminectomies (1990 and 1994) and a discectomy at L4–L5. Imaging reveals multi-level degenerative changes at L2–L3, L3–L4, and L5–S1 with facet involvement. No neural impingement was initially noted on the MRI. A myelogram showed severe spinal stenosis at L3–L4, though this finding may have been artifactual.",
+  "summ_sents": [
+    "A 44-year-old patient presents with persistent lower back pain that radiates intermittently into the right thigh",
+    "The pain flared up while working at Taco Bell, which is linked to an open workers' compensation claim",
+    "The patient last visited the clinic in April 2005, reporting an 8/10 pain level",
+    "They had previously been prescribed a Medrol Dosepak, reducing pain to about a 4–5/10",
+    "The patient points to pain localized between L4 and the sacrum",
+    "They report two prior laminectomies (1990 and 1994) and a discectomy at L4–L5",
+    "Imaging reveals multi-level degenerative changes at L2–L3, L3–L4, and L5–S1 with facet involvement",
+    "No neural impingement was initially noted on the MRI",
+    "A myelogram showed severe spinal stenosis at L3–L4, though this finding may have been artifactual",
+    ""
+  ]
+}

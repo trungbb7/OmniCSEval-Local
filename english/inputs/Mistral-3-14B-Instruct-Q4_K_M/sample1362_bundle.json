@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor reviews John’s case, a 55-year-old male with a history of anxiety and epilepsy, who presented with uncontrolled blood sugar and was treated in the ER. John explains his high blood sugar was due to poor monitoring, stress, and excessive activity from recent travel and visitors. Doctor notes John’s hemoglobin A1c is now 8 (previously borderline at 6) and confirms he was started on metformin 500 mg twice daily in the ER. Doctor plans to continue metformin and monitor future A1c levels. John reports no recent seizures, and the doctor confirms continuation of Keppra while recommending a follow-up with his neurologist. Regarding anxiety, John mentions recent stress but feels better as the weekend approaches. Doctor suggests exploring new anxiety management strategies. Physical exam reveals trace pitting edema in John’s lower extremities, likely due to IV fluids received in the ER. Current glucose level is 162 (measured 2 hours post-meal). No other symptoms like chest pain, shortness of breath, fever, or dizziness are reported. Doctor finalizes the note and confirms no further questions from John.",
+  "summ_sents": [
+    "Doctor reviews John’s case, a 55-year-old male with a history of anxiety and epilepsy, who presented with uncontrolled blood sugar and was treated in the ER",
+    "John explains his high blood sugar was due to poor monitoring, stress, and excessive activity from recent travel and visitors",
+    "Doctor notes John’s hemoglobin A1c is now 8 (previously borderline at 6) and confirms he was started on metformin 500 mg twice daily in the ER",
+    "Doctor plans to continue metformin and monitor future A1c levels",
+    "John reports no recent seizures, and the doctor confirms continuation of Keppra while recommending a follow-up with his neurologist",
+    "Regarding anxiety, John mentions recent stress but feels better as the weekend approaches",
+    "Doctor suggests exploring new anxiety management strategies",
+    "Physical exam reveals trace pitting edema in John’s lower extremities, likely due to IV fluids received in the ER",
+    "Current glucose level is 162 (measured 2 hours post-meal)",
+    "No other symptoms like chest pain, shortness of breath, fever, or dizziness are reported",
+    "Doctor finalizes the note and confirms no further questions from John",
+    ""
+  ]
+}

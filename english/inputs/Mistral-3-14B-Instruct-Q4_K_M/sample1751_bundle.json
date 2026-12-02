@@ -1,0 +1,15 @@
+{
+  "summary": "A doctor examines Sean regarding his persistent left lower back pain, which began after a **microdiscectomy surgery in November 2020** due to a herniated disc pressing on his spinal thecal sac. Sean describes **severe nerve pain** in his back and leg, previously managed with **high-dose gabapentin**, which he found difficult to withdraw from. His pain is aggravated by **bending over** and **weight-bearing**, but **stretching** and **flexion/extension movements** temporarily relieve it. Pain is localized to the **left side (L5 area)**, with occasional right-side discomfort. The doctor performs a physical exam, noting **pain with palpation on the left side** but no nerve pain down the legs. X-rays show **no fractures or misalignment**, confirming proper healing post-surgery. The doctor diagnoses a **muscle pull due to spinal misalignment** and prescribes **physical therapy** (which Sean has used before) and **meloxicam** for pain management. Sean requests **Vicodin or Demerol**, but the doctor declines, instead referring him to **pain management** for non-narcotic alternatives. The visit concludes with Sean expressing gratitude and the doctor offering further assistance if needed.",
+  "summ_sents": [
+    "A doctor examines Sean regarding his persistent left lower back pain, which began after a **microdiscectomy surgery in November 2020** due to a herniated disc pressing on his spinal thecal sac",
+    "Sean describes **severe nerve pain** in his back and leg, previously managed with **high-dose gabapentin**, which he found difficult to withdraw from",
+    "His pain is aggravated by **bending over** and **weight-bearing**, but **stretching** and **flexion/extension movements** temporarily relieve it",
+    "Pain is localized to the **left side (L5 area)**, with occasional right-side discomfort",
+    "The doctor performs a physical exam, noting **pain with palpation on the left side** but no nerve pain down the legs",
+    "X-rays show **no fractures or misalignment**, confirming proper healing post-surgery",
+    "The doctor diagnoses a **muscle pull due to spinal misalignment** and prescribes **physical therapy** (which Sean has used before) and **meloxicam** for pain management",
+    "Sean requests **Vicodin or Demerol**, but the doctor declines, instead referring him to **pain management** for non-narcotic alternatives",
+    "The visit concludes with Sean expressing gratitude and the doctor offering further assistance if needed",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reports fluctuating blood sugar levels around 120–188 mg/dL, with no immediate concerns but ongoing monitoring required. Doctor notes this and asks about general well-being. Patient mentions managing hemorrhoids (painless), occasional constipation (treated with prune juice), and a mild, occasional cough. Doctor prescribes a laxative for constipation and inquires about rib pain during coughing. Patient denies any pain, headaches, nerve issues, falls, agitation, or breathing problems. Patient also mentions occasional Tylenol use for minor pain. Doctor confirms the patient is under psychiatric care (Doctor Hudyncia) for depression, which is under control with Cymbalta (no side effects noted). Treatment plan is for at least one year.",
+  "summ_sents": [
+    "The patient reports fluctuating blood sugar levels around 120–188 mg/dL, with no immediate concerns but ongoing monitoring required",
+    "Doctor notes this and asks about general well-being",
+    "Patient mentions managing hemorrhoids (painless), occasional constipation (treated with prune juice), and a mild, occasional cough",
+    "Doctor prescribes a laxative for constipation and inquires about rib pain during coughing",
+    "Patient denies any pain, headaches, nerve issues, falls, agitation, or breathing problems",
+    "Patient also mentions occasional Tylenol use for minor pain",
+    "Doctor confirms the patient is under psychiatric care (Doctor Hudyncia) for depression, which is under control with Cymbalta (no side effects noted)",
+    "Treatment plan is for at least one year",
+    ""
+  ]
+}

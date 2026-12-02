@@ -1,0 +1,11 @@
+{
+  "summary": "A 55-year-old patient meets with a new doctor after being referred by Doctor A. The patient reports symptoms of iron deficiency anemia, chronic diarrhea, and blood in stool (both dark and bright red) for about five months. Initial diagnosis included unusual pruritus and a CBC test revealing low hemoglobin (9) and low MCV (65). The patient had a colonoscopy three years prior in Las Cruces, where hyperplastic polyps were removed and lymphocytic colitis was diagnosed. No recent treatment for diarrhea has been administered.",
+  "summ_sents": [
+    "A 55-year-old patient meets with a new doctor after being referred by Doctor A",
+    "The patient reports symptoms of iron deficiency anemia, chronic diarrhea, and blood in stool (both dark and bright red) for about five months",
+    "Initial diagnosis included unusual pruritus and a CBC test revealing low hemoglobin (9) and low MCV (65)",
+    "The patient had a colonoscopy three years prior in Las Cruces, where hyperplastic polyps were removed and lymphocytic colitis was diagnosed",
+    "No recent treatment for diarrhea has been administered",
+    ""
+  ]
+}

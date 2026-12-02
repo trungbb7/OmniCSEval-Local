@@ -1,0 +1,13 @@
+{
+  "summary": "Customer Andy reports difficulties accessing his online credit card account for over a month. Initially, an agent asks for his name, address, and contact number via email to assist. Andy confirms sending the details. After 10 days without contact, Andy escalates the issue, highlighting the prolonged access problem and the need to change his address. An agent acknowledges the delay and promises to escalate with the team. Later, Andy explains his wife missed a callback due to mistaking it for a junk call and requests a recall. The agent assures Andy they will follow up.",
+  "summ_sents": [
+    "Customer Andy reports difficulties accessing his online credit card account for over a month",
+    "Initially, an agent asks for his name, address, and contact number via email to assist",
+    "Andy confirms sending the details",
+    "After 10 days without contact, Andy escalates the issue, highlighting the prolonged access problem and the need to change his address",
+    "An agent acknowledges the delay and promises to escalate with the team",
+    "Later, Andy explains his wife missed a callback due to mistaking it for a junk call and requests a recall",
+    "The agent assures Andy they will follow up",
+    ""
+  ]
+}

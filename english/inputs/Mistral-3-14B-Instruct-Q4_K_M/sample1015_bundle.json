@@ -1,0 +1,16 @@
+{
+  "summary": "Jacqueline expresses anxiety about her recent blood work revealing a positive hepatitis C antibody test, though she has felt fine and was unaware of the condition. The doctor asks about her medical history, including past intravenous drug use, alcohol consumption, and smoking, to which Jacqueline admits to past substance use but states she has been clean for over 15 years. She mentions she drinks about one beer daily and smokes one to two cigarettes a day, having significantly reduced from her past habits. Jacqueline reports no other medical conditions except for fatigue after work, which she attributes to busy work life and lack of sleep. She mentions a family history of hypertension, diabetes, and depression. During the physical exam, the doctor finds no signs of distress, jaundice, or abnormalities in her heart, lungs, or abdomen. The doctor explains that her liver panel shows elevated AST (39) but normal ALT, albumin, and bilirubin levels, indicating possible hepatitis C infection. The doctor plans to confirm the diagnosis with additional blood work (HCV RNA and genotype) and assess liver fibrosis via ultrasound to determine treatment. Jacqueline asks if her wife and kids should be tested, and the doctor advises screening them with the same initial tests. The doctor schedules a follow-up in three weeks and assures Jacqueline she will guide her through the next steps.",
+  "summ_sents": [
+    "Jacqueline expresses anxiety about her recent blood work revealing a positive hepatitis C antibody test, though she has felt fine and was unaware of the condition",
+    "The doctor asks about her medical history, including past intravenous drug use, alcohol consumption, and smoking, to which Jacqueline admits to past substance use but states she has been clean for over 15 years",
+    "She mentions she drinks about one beer daily and smokes one to two cigarettes a day, having significantly reduced from her past habits",
+    "Jacqueline reports no other medical conditions except for fatigue after work, which she attributes to busy work life and lack of sleep",
+    "She mentions a family history of hypertension, diabetes, and depression",
+    "During the physical exam, the doctor finds no signs of distress, jaundice, or abnormalities in her heart, lungs, or abdomen",
+    "The doctor explains that her liver panel shows elevated AST (39) but normal ALT, albumin, and bilirubin levels, indicating possible hepatitis C infection",
+    "The doctor plans to confirm the diagnosis with additional blood work (HCV RNA and genotype) and assess liver fibrosis via ultrasound to determine treatment",
+    "Jacqueline asks if her wife and kids should be tested, and the doctor advises screening them with the same initial tests",
+    "The doctor schedules a follow-up in three weeks and assures Jacqueline she will guide her through the next steps",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor and Doctor_2 review the medical records of a 76-year-old female patient (Miss X Y Z) from A S D F with a history of hyperlipidemia, hypertension, and atherosclerotic cerebrovascular disease. The patient confirms previous diagnoses and a decompression surgery at L3 and L4 performed by Dr. Stanley Gertzbein, along with surgery on her lower legs. She reports persistent pain in the front of her right lower leg and right hip, described as burning, shooting, aching, and constant. Pain worsens with walking and standing, but improves with rest, sitting, sleeping, or massage. She can walk around a block before experiencing weakness. Her average daily pain is rated a nine on a scale of ten, with the lowest pain level being a five. The patient denies bowel or bladder dysfunction, saddle area hypoesthesia, numbness, tingling, weakness, or Valsalva-related exacerbation. Recent MRI and CT myelogram reveal grade two L4 anterior spondylolisthesis, facet joint disease, right foraminal disc protrusion, and severe degeneration at L3-L4. The patient is being considered for an L4 selective nerve root block to assess candidacy for TLIF at L4-L5. She reports taking Tylenol for pain.",
+  "summ_sents": [
+    "Doctor and Doctor_2 review the medical records of a 76-year-old female patient (Miss X Y Z) from A S D F with a history of hyperlipidemia, hypertension, and atherosclerotic cerebrovascular disease",
+    "The patient confirms previous diagnoses and a decompression surgery at L3 and L4 performed by Dr. Stanley Gertzbein, along with surgery on her lower legs",
+    "She reports persistent pain in the front of her right lower leg and right hip, described as burning, shooting, aching, and constant",
+    "Pain worsens with walking and standing, but improves with rest, sitting, sleeping, or massage",
+    "She can walk around a block before experiencing weakness",
+    "Her average daily pain is rated a nine on a scale of ten, with the lowest pain level being a five",
+    "The patient denies bowel or bladder dysfunction, saddle area hypoesthesia, numbness, tingling, weakness, or Valsalva-related exacerbation",
+    "Recent MRI and CT myelogram reveal grade two L4 anterior spondylolisthesis, facet joint disease, right foraminal disc protrusion, and severe degeneration at L3-L4",
+    "The patient is being considered for an L4 selective nerve root block to assess candidacy for TLIF at L4-L5",
+    "She reports taking Tylenol for pain",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "A patient aged eighty-five reports experiencing persistent irritating muscle pain in the right buttocks region, which they believe radiates from the lower back or spine. The pain is localized to the right side and has not been accompanied by nausea, vomiting, diarrhea, weakness, dizziness, constipation, stomach pain, shortness of breath, chest pain, breathing issues during sleep, or leg pain. They previously visited a renal clinic four months ago and have been managing their high blood pressure effectively without side effects. The patient tried Tylenol for the pain but found it only partially effective. The doctor prescribes a stronger medication for a week and plans to follow up with X-rays if the pain does not improve.",
+  "summ_sents": [
+    "A patient aged eighty-five reports experiencing persistent irritating muscle pain in the right buttocks region, which they believe radiates from the lower back or spine",
+    "The pain is localized to the right side and has not been accompanied by nausea, vomiting, diarrhea, weakness, dizziness, constipation, stomach pain, shortness of breath, chest pain, breathing issues during sleep, or leg pain",
+    "They previously visited a renal clinic four months ago and have been managing their high blood pressure effectively without side effects",
+    "The patient tried Tylenol for the pain but found it only partially effective",
+    "The doctor prescribes a stronger medication for a week and plans to follow up with X-rays if the pain does not improve",
+    ""
+  ]
+}

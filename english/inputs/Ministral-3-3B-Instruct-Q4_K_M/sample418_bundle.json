@@ -1,0 +1,14 @@
+{
+  "summary": "Customer reports random disconnections from the internet lasting up to 30 seconds, with occasional flickering of the modem lights. Agent asks if the issue occurs throughout the day, randomly, or at specific times. Customer confirms it happens randomly and the lights occasionally go out. Agent inquires if the modem is plugged directly into the wall or via a surge protector. Customer states it's directly plugged into the wall, with a direct connection to a PC and has cycled power multiple times. Despite troubleshooting, the problem persists. Agent suggests scheduling a technician for further investigation. Customer agrees to provide availability and a contact number.",
+  "summ_sents": [
+    "Customer reports random disconnections from the internet lasting up to 30 seconds, with occasional flickering of the modem lights",
+    "Agent asks if the issue occurs throughout the day, randomly, or at specific times",
+    "Customer confirms it happens randomly and the lights occasionally go out",
+    "Agent inquires if the modem is plugged directly into the wall or via a surge protector",
+    "Customer states it's directly plugged into the wall, with a direct connection to a PC and has cycled power multiple times",
+    "Despite troubleshooting, the problem persists",
+    "Agent suggests scheduling a technician for further investigation",
+    "Customer agrees to provide availability and a contact number",
+    ""
+  ]
+}

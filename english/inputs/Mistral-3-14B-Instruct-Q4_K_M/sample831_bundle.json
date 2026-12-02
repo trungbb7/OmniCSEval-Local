@@ -1,0 +1,13 @@
+{
+  "summary": "A doctor examines a 10-year-old boy who has used a walker since he was about a year old. The boy complains about tightness in the back of his legs. Upon examination, the doctor finds limited flexibility in his legs (around 20 degrees) when they should ideally flex to 90 degrees. The doctor observes the boy toe-walking and recommends surgery to address both the hamstring tightness and toe-walking. The family asks about risks, including infection (less than 1%), anesthesia, bleeding, sensation changes, and potential stiffness or cast issues. The doctor assures them the risks are low and the procedure is worthwhile. The family agrees to proceed with the surgery after consulting with the husband.",
+  "summ_sents": [
+    "A doctor examines a 10-year-old boy who has used a walker since he was about a year old",
+    "The boy complains about tightness in the back of his legs",
+    "Upon examination, the doctor finds limited flexibility in his legs (around 20 degrees) when they should ideally flex to 90 degrees",
+    "The doctor observes the boy toe-walking and recommends surgery to address both the hamstring tightness and toe-walking",
+    "The family asks about risks, including infection (less than 1%), anesthesia, bleeding, sensation changes, and potential stiffness or cast issues",
+    "The doctor assures them the risks are low and the procedure is worthwhile",
+    "The family agrees to proceed with the surgery after consulting with the husband",
+    ""
+  ]
+}

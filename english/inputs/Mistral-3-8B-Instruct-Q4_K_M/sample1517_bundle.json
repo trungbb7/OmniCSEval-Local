@@ -1,0 +1,17 @@
+{
+  "summary": "A federal expert panel, convened by the National Institutes of Health (NIH), concluded that up to 70% of newly diagnosed prostate cancers are slow-growing and may not require immediate treatment. These tumors, affecting around 168,000 men annually, are unlikely to threaten their lives. The panel, led by Dr. Patricia Ganz of UCLA, recommends offering most men with low-risk prostate cancer the option of postponing treatment and opting for 'watchful waiting' instead. Currently, only about 1 in 10 men are given this choice. Dr. Ganz noted that financial incentives for doctors and societal pressure from family members often influence treatment decisions. The panel’s stance was influenced by a study led by Dr. Timothy Wilt, showing that surgery does not significantly reduce the risk of death from prostate cancer over 15 years. Wilt argued that surgery’s benefits are minimal, while side effects like sexual dysfunction and urinary issues are significant. He suggested reclassifying these slow-growing tumors as something other than cancer, like 'idle tumors'. Dr. Barry Kogan, an Albany urologist, acknowledged the panel’s reasoning but noted that younger men (under 60) might still consider treatment due to their longer life expectancy. He chose surgery for his own slightly higher-risk prostate cancer diagnosis. The panel’s goal is not cost-saving but to provide more informed choices for patients.",
+  "summ_sents": [
+    "A federal expert panel, convened by the National Institutes of Health (NIH), concluded that up to 70% of newly diagnosed prostate cancers are slow-growing and may not require immediate treatment",
+    "These tumors, affecting around 168,000 men annually, are unlikely to threaten their lives",
+    "The panel, led by Dr. Patricia Ganz of UCLA, recommends offering most men with low-risk prostate cancer the option of postponing treatment and opting for 'watchful waiting' instead",
+    "Currently, only about 1 in 10 men are given this choice",
+    "Dr. Ganz noted that financial incentives for doctors and societal pressure from family members often influence treatment decisions",
+    "The panel’s stance was influenced by a study led by Dr. Timothy Wilt, showing that surgery does not significantly reduce the risk of death from prostate cancer over 15 years",
+    "Wilt argued that surgery’s benefits are minimal, while side effects like sexual dysfunction and urinary issues are significant",
+    "He suggested reclassifying these slow-growing tumors as something other than cancer, like 'idle tumors'",
+    "Dr. Barry Kogan, an Albany urologist, acknowledged the panel’s reasoning but noted that younger men (under 60) might still consider treatment due to their longer life expectancy",
+    "He chose surgery for his own slightly higher-risk prostate cancer diagnosis",
+    "The panel’s goal is not cost-saving but to provide more informed choices for patients",
+    ""
+  ]
+}

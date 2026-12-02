@@ -1,0 +1,15 @@
+{
+  "summary": "User inquires about a restaurant called Galleria and finds it located at 33 Bridge Street in the town center. Assistant offers to make a reservation, and the user requests a table for Sunday at 16:45 for three people. The assistant informs that the requested time is unavailable and suggests trying another time. User requests a reservation for the same restaurant at 15:45 on Sunday. Assistant confirms the reservation for 3 people at Galleria on Sunday at 15:45 with reference number DUY4H6WY. User then asks for help booking a train from Peterborough to Cambridge arriving by 09:45 on Sunday. Assistant provides 8 available train options and suggests the latest one leaving at 08:48 and arriving at 09:38. User requests travel time and price, and the assistant provides a 50-minute travel time and a cost of 13.20 pounds. User thanks the assistant for help.",
+  "summ_sents": [
+    "User inquires about a restaurant called Galleria and finds it located at 33 Bridge Street in the town center",
+    "Assistant offers to make a reservation, and the user requests a table for Sunday at 16:45 for three people",
+    "The assistant informs that the requested time is unavailable and suggests trying another time",
+    "User requests a reservation for the same restaurant at 15:45 on Sunday",
+    "Assistant confirms the reservation for 3 people at Galleria on Sunday at 15:45 with reference number DUY4H6WY",
+    "User then asks for help booking a train from Peterborough to Cambridge arriving by 09:45 on Sunday",
+    "Assistant provides 8 available train options and suggests the latest one leaving at 08:48 and arriving at 09:38",
+    "User requests travel time and price, and the assistant provides a 50-minute travel time and a cost of 13.20 pounds",
+    "User thanks the assistant for help",
+    ""
+  ]
+}

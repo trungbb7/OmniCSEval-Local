@@ -1,0 +1,15 @@
+{
+  "summary": "April, a 50-year-old woman with type 2 diabetes and high blood pressure (managed with Metformin and Lisinopril), calls her doctor to report symptoms that started around five to six days prior. She describes a persistent dry cough, runny nose, and general fatigue, which disrupts her sleep and daily activities. She also mentions occasional chills, muscle aches (especially in arms and legs), and a brief episode of diarrhea that has since resolved. April denies fever, sore throat, congestion, chest pain, breathlessness, nausea, vomiting, or urinary issues. Her partner remains unaffected. April works as a software developer and has stopped smoking six months ago but drinks wine occasionally. The doctor diagnoses her with a likely viral illness and advises rest, hydration, and Paracetamol. April is advised to take a couple of days off work to recover and return if symptoms persist beyond three days or worsen. The doctor reassures her that there is nothing to worry about at this stage.",
+  "summ_sents": [
+    "April, a 50-year-old woman with type 2 diabetes and high blood pressure (managed with Metformin and Lisinopril), calls her doctor to report symptoms that started around five to six days prior",
+    "She describes a persistent dry cough, runny nose, and general fatigue, which disrupts her sleep and daily activities",
+    "She also mentions occasional chills, muscle aches (especially in arms and legs), and a brief episode of diarrhea that has since resolved",
+    "April denies fever, sore throat, congestion, chest pain, breathlessness, nausea, vomiting, or urinary issues",
+    "Her partner remains unaffected",
+    "April works as a software developer and has stopped smoking six months ago but drinks wine occasionally",
+    "The doctor diagnoses her with a likely viral illness and advises rest, hydration, and Paracetamol",
+    "April is advised to take a couple of days off work to recover and return if symptoms persist beyond three days or worsen",
+    "The doctor reassures her that there is nothing to worry about at this stage",
+    ""
+  ]
+}

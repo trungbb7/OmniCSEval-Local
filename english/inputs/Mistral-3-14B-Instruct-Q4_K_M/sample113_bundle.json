@@ -1,0 +1,15 @@
+{
+  "summary": "Dr examines Mrs Lee for back pain. Mrs Lee explains she injured her back at a surprise birthday party while jumping out to surprise the guest and falling down a small staircase, hitting her back against the railing. The pain is localized on her right side, worsens when lying flat or twisting, but does not radiate down her legs. She has a history of lumbar fusion surgery at T4. X-ray shows no significant abnormalities like compression fractures. Physical exam reveals stiffness with rotation but no signs of pinched nerve or radiculopathy. Doctor diagnoses a lower back strain. Mrs Lee is advised to continue taking ibuprofen (800mg three times a day with food), use alternating ice and heat, and maintain walking. She is instructed to return if symptoms persist or worsen within the next week.",
+  "summ_sents": [
+    "Dr examines Mrs Lee for back pain",
+    "Mrs Lee explains she injured her back at a surprise birthday party while jumping out to surprise the guest and falling down a small staircase, hitting her back against the railing",
+    "The pain is localized on her right side, worsens when lying flat or twisting, but does not radiate down her legs",
+    "She has a history of lumbar fusion surgery at T4",
+    "X-ray shows no significant abnormalities like compression fractures",
+    "Physical exam reveals stiffness with rotation but no signs of pinched nerve or radiculopathy",
+    "Doctor diagnoses a lower back strain",
+    "Mrs Lee is advised to continue taking ibuprofen (800mg three times a day with food), use alternating ice and heat, and maintain walking",
+    "She is instructed to return if symptoms persist or worsen within the next week",
+    ""
+  ]
+}

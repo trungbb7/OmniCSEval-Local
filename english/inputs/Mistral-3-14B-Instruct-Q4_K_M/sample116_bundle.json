@@ -1,0 +1,27 @@
+{
+  "summary": "CNN’s *EARLY START* covers multiple major stories on March 17th. Donald Trump asserts confidence in securing the Republican nomination, warning of potential riots in Cleveland if blocked. He pulls out of the upcoming debate in Utah, forcing its cancellation, while Ted Cruz mocks Trump’s avoidance and challenges him to a debate. Ben Carson, a Trump supporter, agrees with the possibility of turmoil if the establishment overrides Trump’s perceived popular mandate. John Kasich insists he remains a viable candidate, emphasizing his record and ability to win Ohio. Kasich gains Senator James Inhofe’s endorsement, while Nikki Haley switches support from Rubio to Cruz. On the Democratic side, Hillary Clinton’s campaign claims her delegate lead over Bernie Sanders is insurmountable, while Sanders’ team argues the race continues, focusing on Western states like Arizona and California. Clinton releases a new ad featuring Gabby Giffords and makes a cameo on *Broad City* to appeal to younger voters. President Obama’s Supreme Court nominee, Merrick Garland, visits Capitol Hill but faces Republican opposition, with Mitch McConnell arguing the nomination should wait until after the election. Obama warns that obstruction could undermine confidence in the Supreme Court and democracy. New documents reveal Army Sergeant Bowe Bergdahl has a psychiatric disorder, complicating his desertion trial. Deadly flooding in Texas and Louisiana worsens, with Governor Greg Abbott warning of continued danger and requesting federal aid. Meteorologist Derek Van Dam forecasts more rain and potential flooding in the region. Michigan Governor Rick Snyder testifies before Congress on Flint’s water crisis, facing calls to resign. Newark schools begin testing students for lead poisoning after elevated levels were found in water samples. The Washington D.C. subway system reopens after a day-long shutdown due to power cable repairs. Five North Carolina deputies face suspension for failing to intervene during an attack at a Trump rally. The accused Kalamazoo shooter sues Uber for $10 million, blaming the company for his actions. The Federal Reserve keeps interest rates unchanged but lowers its economic growth forecast to 2.2% for 2016, signaling caution in a volatile environment. Stock markets globally rise, with investors reacting positively to the Fed’s cautious stance. Peace talks in Syria face new setbacks.",
+  "summ_sents": [
+    "CNN’s *EARLY START* covers multiple major stories on March 17th",
+    "Donald Trump asserts confidence in securing the Republican nomination, warning of potential riots in Cleveland if blocked",
+    "He pulls out of the upcoming debate in Utah, forcing its cancellation, while Ted Cruz mocks Trump’s avoidance and challenges him to a debate",
+    "Ben Carson, a Trump supporter, agrees with the possibility of turmoil if the establishment overrides Trump’s perceived popular mandate",
+    "John Kasich insists he remains a viable candidate, emphasizing his record and ability to win Ohio",
+    "Kasich gains Senator James Inhofe’s endorsement, while Nikki Haley switches support from Rubio to Cruz",
+    "On the Democratic side, Hillary Clinton’s campaign claims her delegate lead over Bernie Sanders is insurmountable, while Sanders’ team argues the race continues, focusing on Western states like Arizona and California",
+    "Clinton releases a new ad featuring Gabby Giffords and makes a cameo on *Broad City* to appeal to younger voters",
+    "President Obama’s Supreme Court nominee, Merrick Garland, visits Capitol Hill but faces Republican opposition, with Mitch McConnell arguing the nomination should wait until after the election",
+    "Obama warns that obstruction could undermine confidence in the Supreme Court and democracy",
+    "New documents reveal Army Sergeant Bowe Bergdahl has a psychiatric disorder, complicating his desertion trial",
+    "Deadly flooding in Texas and Louisiana worsens, with Governor Greg Abbott warning of continued danger and requesting federal aid",
+    "Meteorologist Derek Van Dam forecasts more rain and potential flooding in the region",
+    "Michigan Governor Rick Snyder testifies before Congress on Flint’s water crisis, facing calls to resign",
+    "Newark schools begin testing students for lead poisoning after elevated levels were found in water samples",
+    "The Washington D.C. subway system reopens after a day-long shutdown due to power cable repairs",
+    "Five North Carolina deputies face suspension for failing to intervene during an attack at a Trump rally",
+    "The accused Kalamazoo shooter sues Uber for $10 million, blaming the company for his actions",
+    "The Federal Reserve keeps interest rates unchanged but lowers its economic growth forecast to 2.2% for 2016, signaling caution in a volatile environment",
+    "Stock markets globally rise, with investors reacting positively to the Fed’s cautious stance",
+    "Peace talks in Syria face new setbacks",
+    ""
+  ]
+}

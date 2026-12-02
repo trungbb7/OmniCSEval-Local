@@ -1,0 +1,12 @@
+{
+  "summary": "Customer inquires about the status of the **09:31 Birmingham to Manchester Piccadilly** train, which is reported as delayed. Agent confirms no update on arrival time. Customer also asks about the **09:57** train, which is expected to arrive at **09:51** but is terminated at Bromsgrove due to the earlier train’s cancellation. Customer mentions a breakdown at Wolverhampton affecting the route. Agent clarifies the **09:57** service is no longer running. Customer insists on the **09:31** train’s status, which is updated to an expected arrival at **Manchester Piccadilly at 11:32**.",
+  "summ_sents": [
+    "Customer inquires about the status of the **09:31 Birmingham to Manchester Piccadilly** train, which is reported as delayed",
+    "Agent confirms no update on arrival time",
+    "Customer also asks about the **09:57** train, which is expected to arrive at **09:51** but is terminated at Bromsgrove due to the earlier train’s cancellation",
+    "Customer mentions a breakdown at Wolverhampton affecting the route",
+    "Agent clarifies the **09:57** service is no longer running",
+    "Customer insists on the **09:31** train’s status, which is updated to an expected arrival at **Manchester Piccadilly at 11:32**",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# suggests to #Person2# that hiring a nanny could alleviate their overwhelming schedule. #Person2# expresses gratitude for the suggestion but hesitates due to the challenges of finding the right candidate. They discuss the responsibilities, experience, and compatibility with the kids that need to be considered. #Person1# recommends Amy, a nanny previously employed by their neighbors, known for her reliability, cooking skills, and childcare abilities. #Person2# agrees to explore this option, mentioning they will discuss it with Dan and call Amy tomorrow. They hope this could reduce daily exhaustion and potentially allow them to spend more quality time together, including planning a date.",
+  "summ_sents": [
+    "#Person1# suggests to #Person2# that hiring a nanny could alleviate their overwhelming schedule",
+    "#Person2# expresses gratitude for the suggestion but hesitates due to the challenges of finding the right candidate",
+    "They discuss the responsibilities, experience, and compatibility with the kids that need to be considered",
+    "#Person1# recommends Amy, a nanny previously employed by their neighbors, known for her reliability, cooking skills, and childcare abilities",
+    "#Person2# agrees to explore this option, mentioning they will discuss it with Dan and call Amy tomorrow",
+    "They hope this could reduce daily exhaustion and potentially allow them to spend more quality time together, including planning a date",
+    ""
+  ]
+}

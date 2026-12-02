@@ -1,0 +1,11 @@
+{
+  "summary": "Customer contacted Apple Support regarding an unexplained daily alarm on their Apple Watch Series 3 that isn’t visible in the Watch’s alarm settings. The issue began after switching from a previous watch model. Customer attempted several troubleshooting steps, including checking alarms manually, using Siri to clear them, and recreating the alarm, but the alarm persisted. Agent advised restarting both the iPhone and Apple Watch. Customer followed instructions, restarted both devices, and awaited results to determine if the alarm was resolved.",
+  "summ_sents": [
+    "Customer contacted Apple Support regarding an unexplained daily alarm on their Apple Watch Series 3 that isn’t visible in the Watch’s alarm settings",
+    "The issue began after switching from a previous watch model",
+    "Customer attempted several troubleshooting steps, including checking alarms manually, using Siri to clear them, and recreating the alarm, but the alarm persisted",
+    "Agent advised restarting both the iPhone and Apple Watch",
+    "Customer followed instructions, restarted both devices, and awaited results to determine if the alarm was resolved",
+    ""
+  ]
+}

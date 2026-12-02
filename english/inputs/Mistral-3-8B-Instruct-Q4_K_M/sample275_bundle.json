@@ -1,0 +1,17 @@
+{
+  "summary": "Dr. Sanders meets Betty Hill, a new patient with a past medical history of uterine fibroids and anemia, referred from the ER for evaluation of esophagitis and chest pain that resolved three months prior. Dr. Sanders reviews ER records, including a normal cardiac workup. Betty Hill reports experiencing sharp, central chest pain for four days in early October 2020, which resolved after three days of ER treatment without a definitive diagnosis. The pain was exacerbated by eating and was accompanied by difficulty swallowing. Betty Hill denies heartburn but acknowledges a stressful job transition around the time of the episode. Physical exam reveals mild tenderness in the upper abdomen upon palpation, but otherwise normal. Dr. Sanders discusses possible etiologies including anxiety, esophagitis, GERD, dyspepsia, and musculoskeletal causes. Betty Hill’s symptoms are attributed to a likely anxiety attack, potentially exacerbated by musculoskeletal factors. Dr. Sanders proposes an EGD to investigate esophagitis but Betty Hill prefers to monitor her symptoms without immediate testing. Betty Hill agrees to call if symptoms recur or change. Plan involves self-monitoring with follow-up as needed.",
+  "summ_sents": [
+    "Dr. Sanders meets Betty Hill, a new patient with a past medical history of uterine fibroids and anemia, referred from the ER for evaluation of esophagitis and chest pain that resolved three months prior",
+    "Dr. Sanders reviews ER records, including a normal cardiac workup",
+    "Betty Hill reports experiencing sharp, central chest pain for four days in early October 2020, which resolved after three days of ER treatment without a definitive diagnosis",
+    "The pain was exacerbated by eating and was accompanied by difficulty swallowing",
+    "Betty Hill denies heartburn but acknowledges a stressful job transition around the time of the episode",
+    "Physical exam reveals mild tenderness in the upper abdomen upon palpation, but otherwise normal",
+    "Dr. Sanders discusses possible etiologies including anxiety, esophagitis, GERD, dyspepsia, and musculoskeletal causes",
+    "Betty Hill’s symptoms are attributed to a likely anxiety attack, potentially exacerbated by musculoskeletal factors",
+    "Dr. Sanders proposes an EGD to investigate esophagitis but Betty Hill prefers to monitor her symptoms without immediate testing",
+    "Betty Hill agrees to call if symptoms recur or change",
+    "Plan involves self-monitoring with follow-up as needed",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation involves a group discussion among graduate students, undergraduates, and a PhD student about an ongoing research project involving natural language processing, data collection, and task design for a system that helps users navigate and interact with their environment using natural language commands. The group introduces themselves and discusses the progress and future plans for their project. Fey, a recent addition to the group, is highlighted for her role in data collection and wizardry. The group plans to conduct a data collection session with a new setup involving high-level tasks like shopping, sightseeing, and taking pictures, using a schematic map to guide subjects. They discuss the need for a new person to facilitate these tasks and recruit subjects for the experiment. The group also talks about the EDU Project, focusing on modifications to the SmartKom parser and natural language generation module, with updates on the progress of the English language generation. They discuss the schema design for actions, including Source-Path-Goal (SPG) schemas and how to represent intentions and actions in a structured format. The conversation touches on the complexity of linking roles and schemas, and the need for clear examples and documentation. The group decides to meet on Fridays at 3 PM to continue their discussions and plan future steps. The meeting concludes with a focus on the need for more concrete examples and a clearer understanding of the system’s structure and functionality.",
+  "summ_sents": [
+    "The conversation involves a group discussion among graduate students, undergraduates, and a PhD student about an ongoing research project involving natural language processing, data collection, and task design for a system that helps users navigate and interact with their environment using natural language commands",
+    "The group introduces themselves and discusses the progress and future plans for their project",
+    "Fey, a recent addition to the group, is highlighted for her role in data collection and wizardry",
+    "The group plans to conduct a data collection session with a new setup involving high-level tasks like shopping, sightseeing, and taking pictures, using a schematic map to guide subjects",
+    "They discuss the need for a new person to facilitate these tasks and recruit subjects for the experiment",
+    "The group also talks about the EDU Project, focusing on modifications to the SmartKom parser and natural language generation module, with updates on the progress of the English language generation",
+    "They discuss the schema design for actions, including Source-Path-Goal (SPG) schemas and how to represent intentions and actions in a structured format",
+    "The conversation touches on the complexity of linking roles and schemas, and the need for clear examples and documentation",
+    "The group decides to meet on Fridays at 3 PM to continue their discussions and plan future steps",
+    "The meeting concludes with a focus on the need for more concrete examples and a clearer understanding of the system’s structure and functionality",
+    ""
+  ]
+}

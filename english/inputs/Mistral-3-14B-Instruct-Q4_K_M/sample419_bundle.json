@@ -1,0 +1,16 @@
+{
+  "summary": "Jeremy visits the doctor to discuss a lower back injury sustained four months prior while moving boxes during his son’s college dorm move. The injury initially caused sharp pain, temporary tingling in his right toes, and difficulty supporting his upper body weight, though these symptoms have mostly resolved except for occasional sharp pain when turning or rolling over in sleep. Jeremy tried physical therapy at his gym, Tylenol, ibuprofen, heat, and ice, with minimal relief. He previously visited urgent care but avoided an MRI due to insurance concerns. The doctor performs a physical exam, noting no fever, normal vitals, and no pain upon palpation of the lumbar spine but observing decreased flexibility, a positive straight leg raise, and paraspinal muscle spasms. X-rays showed no acute bony abnormalities. The doctor diagnoses a likely acute disk herniation and orders an **MRI** to assess soft tissue damage. A referral for **physical therapy** and a prescription for **meloxicam (15 mg/day)** are provided. The doctor mentions potential **epidural steroid injections** as a future option if needed. Jeremy has no further questions at this time.",
+  "summ_sents": [
+    "Jeremy visits the doctor to discuss a lower back injury sustained four months prior while moving boxes during his son’s college dorm move",
+    "The injury initially caused sharp pain, temporary tingling in his right toes, and difficulty supporting his upper body weight, though these symptoms have mostly resolved except for occasional sharp pain when turning or rolling over in sleep",
+    "Jeremy tried physical therapy at his gym, Tylenol, ibuprofen, heat, and ice, with minimal relief",
+    "He previously visited urgent care but avoided an MRI due to insurance concerns",
+    "The doctor performs a physical exam, noting no fever, normal vitals, and no pain upon palpation of the lumbar spine but observing decreased flexibility, a positive straight leg raise, and paraspinal muscle spasms",
+    "X-rays showed no acute bony abnormalities",
+    "The doctor diagnoses a likely acute disk herniation and orders an **MRI** to assess soft tissue damage",
+    "A referral for **physical therapy** and a prescription for **meloxicam (15 mg/day)** are provided",
+    "The doctor mentions potential **epidural steroid injections** as a future option if needed",
+    "Jeremy has no further questions at this time",
+    ""
+  ]
+}

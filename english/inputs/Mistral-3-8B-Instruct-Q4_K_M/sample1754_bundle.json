@@ -1,0 +1,10 @@
+{
+  "summary": "User requests taxi booking from Warkworth House to Rosa’s Bed and Breakfast with a preferred arrival time of 3 PM. Assistant confirms booking with a blue Skoda taxi, provides contact number (07517822602), and thanks the user. User responds with gratitude and farewell. Assistant replies politely, wishing further assistance and bidding goodbye.",
+  "summ_sents": [
+    "User requests taxi booking from Warkworth House to Rosa’s Bed and Breakfast with a preferred arrival time of 3 PM",
+    "Assistant confirms booking with a blue Skoda taxi, provides contact number (07517822602), and thanks the user",
+    "User responds with gratitude and farewell",
+    "Assistant replies politely, wishing further assistance and bidding goodbye",
+    ""
+  ]
+}

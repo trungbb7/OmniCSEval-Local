@@ -1,0 +1,18 @@
+{
+  "summary": "A team meeting is held to discuss the design and evaluation of a new remote control prototype called the 'weemote'. The Project Manager leads the meeting and outlines the agenda, which includes a prototype presentation by the Industrial Designers (G_ and G_), followed by an evaluation session led by the Marketing team (J_ and J_), and a financial evaluation to ensure production costs stay under €12.50. The Industrial Designers present their concept, which features a single touch-screen remote with a unique, ergonomic design, artistic bumps for grip, and a dynamic shape. They propose a mix of fruity and neutral colors to appeal to both younger and older users, with interchangeable covers. The Marketing team evaluates the prototype against predefined criteria using a 7-point scale, discussing aspects like target age group, aesthetics, functionality, and innovation. The team debates the cost of components, finding they exceed the budget and brainstorm solutions, such as simplifying the design to a single-curve shape and removing less essential features like kinetic charging. The Project Manager concludes that the design must be adjusted to meet the budget. The team discusses the use of the SMARTboard and digital pen, noting issues with usability and suggesting improvements like text and image insertion functions, predefined shapes, and a voting mechanism. The Project Manager mentions the need for an end report summarizing the meeting and decisions. The Marketing Expert suggests prioritizing essential functions like channel switching, volume control, and teletext on the remote. The meeting concludes with the team agreeing to finalize the end report and celebrate the project's completion. The Project Manager declares the meeting officially over.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design and evaluation of a new remote control prototype called the 'weemote'",
+    "The Project Manager leads the meeting and outlines the agenda, which includes a prototype presentation by the Industrial Designers (G_ and G_), followed by an evaluation session led by the Marketing team (J_ and J_), and a financial evaluation to ensure production costs stay under €12.50",
+    "The Industrial Designers present their concept, which features a single touch-screen remote with a unique, ergonomic design, artistic bumps for grip, and a dynamic shape",
+    "They propose a mix of fruity and neutral colors to appeal to both younger and older users, with interchangeable covers",
+    "The Marketing team evaluates the prototype against predefined criteria using a 7-point scale, discussing aspects like target age group, aesthetics, functionality, and innovation",
+    "The team debates the cost of components, finding they exceed the budget and brainstorm solutions, such as simplifying the design to a single-curve shape and removing less essential features like kinetic charging",
+    "The Project Manager concludes that the design must be adjusted to meet the budget",
+    "The team discusses the use of the SMARTboard and digital pen, noting issues with usability and suggesting improvements like text and image insertion functions, predefined shapes, and a voting mechanism",
+    "The Project Manager mentions the need for an end report summarizing the meeting and decisions",
+    "The Marketing Expert suggests prioritizing essential functions like channel switching, volume control, and teletext on the remote",
+    "The meeting concludes with the team agreeing to finalize the end report and celebrate the project's completion",
+    "The Project Manager declares the meeting officially over",
+    ""
+  ]
+}

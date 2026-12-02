@@ -1,0 +1,12 @@
+{
+  "summary": "A customer’s mother called Verizon support (@115722) due to a cable issue with their TV, resulting in an hour-long wait. The agent (@117904) transferred the issue and confirmed that only the TV service was down, with no error messages displayed. The agent suggested checking the coax/splitter connection, which the customer confirmed was secure. The agent then guided the customer to reset the network by pressing the 'Alarm Silence' or 'ONT Reset' button on the backup battery for 15 seconds, but nothing happened. The customer also tried rebooting the router after waiting 5 minutes, but the issue persisted. The agent thanked the customer for their efforts and instructed them to continue the conversation via direct message (DM).",
+  "summ_sents": [
+    "A customer’s mother called Verizon support (@115722) due to a cable issue with their TV, resulting in an hour-long wait",
+    "The agent (@117904) transferred the issue and confirmed that only the TV service was down, with no error messages displayed",
+    "The agent suggested checking the coax/splitter connection, which the customer confirmed was secure",
+    "The agent then guided the customer to reset the network by pressing the 'Alarm Silence' or 'ONT Reset' button on the backup battery for 15 seconds, but nothing happened",
+    "The customer also tried rebooting the router after waiting 5 minutes, but the issue persisted",
+    "The agent thanked the customer for their efforts and instructed them to continue the conversation via direct message (DM)",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A patient aged 84 reports having a fall on her driveway, hitting a rock on the left side. She was referred for evaluation of her heart conditions, including high blood pressure and multiple cardiac diagnoses (hypertension, severe tricuspid regurgitation with mild pulmonary hypertension, mild aortic stenosis, and previously moderate mitral regurgitation). Her medical records indicate a history of rapid atrial tachyarrhythmia. During the fall, she experienced extreme heart palpitations, feeling her heart race intensely like in a race. Emergency room tests revealed rapid heart rate, which was managed with Cardizem. Follow-up tests showed irregular heartbeats and a pacemaker malfunction. Her potassium level was low at 3.1. She reported no chest pain or shortness of breath before or after the fall. Her heart rate normalized post-incident and she did not experience similar symptoms afterward.",
+  "summ_sents": [
+    "A patient aged 84 reports having a fall on her driveway, hitting a rock on the left side",
+    "She was referred for evaluation of her heart conditions, including high blood pressure and multiple cardiac diagnoses (hypertension, severe tricuspid regurgitation with mild pulmonary hypertension, mild aortic stenosis, and previously moderate mitral regurgitation)",
+    "Her medical records indicate a history of rapid atrial tachyarrhythmia",
+    "During the fall, she experienced extreme heart palpitations, feeling her heart race intensely like in a race",
+    "Emergency room tests revealed rapid heart rate, which was managed with Cardizem",
+    "Follow-up tests showed irregular heartbeats and a pacemaker malfunction",
+    "Her potassium level was low at 3.1",
+    "She reported no chest pain or shortness of breath before or after the fall",
+    "Her heart rate normalized post-incident and she did not experience similar symptoms afterward",
+    ""
+  ]
+}

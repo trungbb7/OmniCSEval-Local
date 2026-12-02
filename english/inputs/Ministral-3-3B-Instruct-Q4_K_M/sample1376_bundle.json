@@ -1,0 +1,14 @@
+{
+  "summary": "A user seeks a train from Cambridge to London Liverpool Street arriving by 15:30 on Sunday. The available train leaves at 13:59 on Friday, which doesn’t meet the requirement. They are directed to 104 trains to London King’s Cross on Sunday. User opts for Liverpool Street for 8 people. Booked 8 train tickets with reference number U9G8K0GF. Requested a Vietnamese restaurant in the west. Recommended Thanh Binh, a budget-friendly option. Booked a reservation for 8 at 11:30 on Sunday with reference number RQ5HR7PY.",
+  "summ_sents": [
+    "A user seeks a train from Cambridge to London Liverpool Street arriving by 15:30 on Sunday",
+    "The available train leaves at 13:59 on Friday, which doesn’t meet the requirement",
+    "They are directed to 104 trains to London King’s Cross on Sunday",
+    "User opts for Liverpool Street for 8 people",
+    "Booked 8 train tickets with reference number U9G8K0GF",
+    "Requested a Vietnamese restaurant in the west",
+    "Recommended Thanh Binh, a budget-friendly option",
+    "Booked a reservation for 8 at 11:30 on Sunday with reference number RQ5HR7PY",
+    ""
+  ]
+}

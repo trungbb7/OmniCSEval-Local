@@ -1,0 +1,11 @@
+{
+  "summary": "A customer (@hulu_support) complains they cannot select individual episodes on Hulu to re-watch on their Roku TV, instead being forced to watch the next episode in the series. The agent (@399137) initially confirms that users can access episode listings by pressing * and selecting 'Details' on a Roku device, but the customer clarifies they are using a Roku TV, not a Roku stick. The agent then instructs the customer to look for the 'Episodes' option in the show's details, which should list all seasons and episodes. The customer reports this feature is missing since a recent update. The agent apologizes for the inconvenience and directs the customer to follow up via a provided support link for further investigation.",
+  "summ_sents": [
+    "A customer (@hulu_support) complains they cannot select individual episodes on Hulu to re-watch on their Roku TV, instead being forced to watch the next episode in the series",
+    "The agent (@399137) initially confirms that users can access episode listings by pressing * and selecting 'Details' on a Roku device, but the customer clarifies they are using a Roku TV, not a Roku stick",
+    "The agent then instructs the customer to look for the 'Episodes' option in the show's details, which should list all seasons and episodes",
+    "The customer reports this feature is missing since a recent update",
+    "The agent apologizes for the inconvenience and directs the customer to follow up via a provided support link for further investigation",
+    ""
+  ]
+}

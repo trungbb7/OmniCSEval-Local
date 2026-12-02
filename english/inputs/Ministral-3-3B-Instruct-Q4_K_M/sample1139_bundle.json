@@ -1,0 +1,13 @@
+{
+  "summary": "Customer contacted Xbox Support regarding missing notifications on their Xbox One console. Despite checking settings and performing a hard restart, notifications remained unresponsive. The agent suggested a soft factory reset (keeping games and content). Customer tried this but still faced the issue. Agent asked if other profiles (none available) or removing the single profile and power cycling would help. Customer agreed to remove their profile, power cycle the console, and sign back in. The agent directed them to the necessary steps for this process.",
+  "summ_sents": [
+    "Customer contacted Xbox Support regarding missing notifications on their Xbox One console",
+    "Despite checking settings and performing a hard restart, notifications remained unresponsive",
+    "The agent suggested a soft factory reset (keeping games and content)",
+    "Customer tried this but still faced the issue",
+    "Agent asked if other profiles (none available) or removing the single profile and power cycling would help",
+    "Customer agreed to remove their profile, power cycle the console, and sign back in",
+    "The agent directed them to the necessary steps for this process",
+    ""
+  ]
+}

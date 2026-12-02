@@ -1,0 +1,13 @@
+{
+  "summary": "John welcomes Person2 and compliments Person2 on the home decor. Person2 thanks John and suggests making dinner, as they are hungry. John directs Person2 to retrieve meat from the fridge and begins washing onions. Person2 comments on the pleasant aroma while John asks for the potatoes. Person2 inquires about the menu, to which John responds with a list of dishes including sweet and sour pork, beef with onions and green peppers, and side dishes like tomatoes with sugar. Person2 expresses excitement about the dumplings and asks for the recipe, prompting John to share the ingredients: onions, garlic, and melon. Person2 mentions liking garlic and melon.",
+  "summ_sents": [
+    "John welcomes Person2 and compliments Person2 on the home decor",
+    "Person2 thanks John and suggests making dinner, as they are hungry",
+    "John directs Person2 to retrieve meat from the fridge and begins washing onions",
+    "Person2 comments on the pleasant aroma while John asks for the potatoes",
+    "Person2 inquires about the menu, to which John responds with a list of dishes including sweet and sour pork, beef with onions and green peppers, and side dishes like tomatoes with sugar",
+    "Person2 expresses excitement about the dumplings and asks for the recipe, prompting John to share the ingredients: onions, garlic, and melon",
+    "Person2 mentions liking garlic and melon",
+    ""
+  ]
+}

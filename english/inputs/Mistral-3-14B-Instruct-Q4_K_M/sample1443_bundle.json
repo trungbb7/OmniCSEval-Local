@@ -1,0 +1,11 @@
+{
+  "summary": "Person2 calls Beijing Hotel to book a double room with a bath for August fifth to eighth. Person1 confirms availability and asks for Person2’s name, which is Li Gang. Person1 explains the hotel prefers cash payment and requires a 10 percent deposit for confirmation. Person2 agrees to pay online after checking the hotel’s details. Both parties conclude the conversation.",
+  "summ_sents": [
+    "Person2 calls Beijing Hotel to book a double room with a bath for August fifth to eighth",
+    "Person1 confirms availability and asks for Person2’s name, which is Li Gang",
+    "Person1 explains the hotel prefers cash payment and requires a 10 percent deposit for confirmation",
+    "Person2 agrees to pay online after checking the hotel’s details",
+    "Both parties conclude the conversation",
+    ""
+  ]
+}

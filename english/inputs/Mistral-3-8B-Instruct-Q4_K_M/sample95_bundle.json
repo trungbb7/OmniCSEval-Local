@@ -1,0 +1,19 @@
+{
+  "summary": "The meeting is a functional design session for a new television remote control, emphasizing fashion, simplicity, and usability. The Project Manager opens the meeting by distributing the agenda and minutes, outlining the objectives: user requirements, functional design, and working design. Marketing presents findings from market research, highlighting that 75% of subjects found remotes unattractive, and 80% would pay more for a fashionable one. Key frustrations include losing remotes, difficulty in learning to use them, and repetitive strain injuries. Marketing notes that people primarily use remotes for changing channels and volume, suggesting a focus on these functions. User Interface discusses the technical functions design, emphasizing the need for a balance between simplicity and innovation, and mentions the importance of conventional button placements. Industrial Designer talks about the working design, focusing on the components (energy source, chip, user interface, and infra-red bulb) and the need for a reliable infra-red signal. The team decides to exclude teletext functionality and focus on a television-specific remote. The target audience is initially discussed as being between 15-35 years old, but later broadened to include a broader age range with disposable income. Key functions to include are large, accessible buttons for essential functions, a way to prevent losing the remote, and a possibility for extra functions. The team also considers a rechargeable battery option and a fashionable design. The meeting concludes with individual tasks for each member, including completing questionnaires and summaries, and preparing specific concepts for their roles. Technical issues with sharing and accessing files are noted, with the Project Manager promising to address them.",
+  "summ_sents": [
+    "The meeting is a functional design session for a new television remote control, emphasizing fashion, simplicity, and usability",
+    "The Project Manager opens the meeting by distributing the agenda and minutes, outlining the objectives: user requirements, functional design, and working design",
+    "Marketing presents findings from market research, highlighting that 75% of subjects found remotes unattractive, and 80% would pay more for a fashionable one",
+    "Key frustrations include losing remotes, difficulty in learning to use them, and repetitive strain injuries",
+    "Marketing notes that people primarily use remotes for changing channels and volume, suggesting a focus on these functions",
+    "User Interface discusses the technical functions design, emphasizing the need for a balance between simplicity and innovation, and mentions the importance of conventional button placements",
+    "Industrial Designer talks about the working design, focusing on the components (energy source, chip, user interface, and infra-red bulb) and the need for a reliable infra-red signal",
+    "The team decides to exclude teletext functionality and focus on a television-specific remote",
+    "The target audience is initially discussed as being between 15-35 years old, but later broadened to include a broader age range with disposable income",
+    "Key functions to include are large, accessible buttons for essential functions, a way to prevent losing the remote, and a possibility for extra functions",
+    "The team also considers a rechargeable battery option and a fashionable design",
+    "The meeting concludes with individual tasks for each member, including completing questionnaires and summaries, and preparing specific concepts for their roles",
+    "Technical issues with sharing and accessing files are noted, with the Project Manager promising to address them",
+    ""
+  ]
+}

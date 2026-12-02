@@ -1,0 +1,13 @@
+{
+  "summary": "A customer, Paul, contacted British Airways regarding his partner’s return flight after she did not complete the outward journey. The agent initially stated that British Airways’ terms and conditions (T&Cs) require flights to be used in sequence, with cancellation of the remainder of the itinerary if not followed. Paul argued that his partner had paid for the flights and faced an emergency requiring her to fly out earlier with another carrier. The agent referenced the T&Cs on their website, emphasizing that return tickets must be used as return flights and not as one-way tickets. Paul insisted that the rules were not applicable and that the ticket should be used flexibly since payment was made. The agent reiterated the strict policy, stating that non-compliance with the sequence results in a no-show status for the return leg. The conversation ended with the agent apologizing for the poor experience.",
+  "summ_sents": [
+    "A customer, Paul, contacted British Airways regarding his partner’s return flight after she did not complete the outward journey",
+    "The agent initially stated that British Airways’ terms and conditions (T&Cs) require flights to be used in sequence, with cancellation of the remainder of the itinerary if not followed",
+    "Paul argued that his partner had paid for the flights and faced an emergency requiring her to fly out earlier with another carrier",
+    "The agent referenced the T&Cs on their website, emphasizing that return tickets must be used as return flights and not as one-way tickets",
+    "Paul insisted that the rules were not applicable and that the ticket should be used flexibly since payment was made",
+    "The agent reiterated the strict policy, stating that non-compliance with the sequence results in a no-show status for the return leg",
+    "The conversation ended with the agent apologizing for the poor experience",
+    ""
+  ]
+}

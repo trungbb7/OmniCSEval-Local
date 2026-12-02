@@ -1,0 +1,17 @@
+{
+  "summary": "A group of PhD students (PhD A, PhD B, and Grad C) and Professor D discuss the progress and findings of experiments related to speech recognition, noise robustness, and neural network integration. They review results from various experiments involving Perceptual Linear Prediction (PLP) features, Mel-frequency cepstral coefficients (MFCC), and Multi-Layer Perceptrons (MLPs). Key points include the importance of delta features, the effectiveness of multi-lingual training sets, and the challenges with combining different feature streams. The discussion highlights that using neural networks trained on target tasks improves performance, but mismatched training conditions can degrade results. They explore the potential of MSG (Multi-Space Gaussian) features, though they face issues with its performance on Italian datasets. The group considers different configurations for combining features and neural network outputs, including adjusting variances and scaling streams. They plan to integrate their system with another group’s (OGI) system, ensuring compatibility and testing improvements. The conversation touches on future work, including exploring articulatory targets, multi-band approaches, and addressing CPU/memory constraints. Professor D emphasizes focusing on core issues like training sets, targets, and integration with other systems. Grad C mentions working on a project involving coupling HMMs with bidirectional dependencies. The meeting concludes with plans to refine experiments and ensure they are on track for upcoming evaluations.",
+  "summ_sents": [
+    "A group of PhD students (PhD A, PhD B, and Grad C) and Professor D discuss the progress and findings of experiments related to speech recognition, noise robustness, and neural network integration",
+    "They review results from various experiments involving Perceptual Linear Prediction (PLP) features, Mel-frequency cepstral coefficients (MFCC), and Multi-Layer Perceptrons (MLPs)",
+    "Key points include the importance of delta features, the effectiveness of multi-lingual training sets, and the challenges with combining different feature streams",
+    "The discussion highlights that using neural networks trained on target tasks improves performance, but mismatched training conditions can degrade results",
+    "They explore the potential of MSG (Multi-Space Gaussian) features, though they face issues with its performance on Italian datasets",
+    "The group considers different configurations for combining features and neural network outputs, including adjusting variances and scaling streams",
+    "They plan to integrate their system with another group’s (OGI) system, ensuring compatibility and testing improvements",
+    "The conversation touches on future work, including exploring articulatory targets, multi-band approaches, and addressing CPU/memory constraints",
+    "Professor D emphasizes focusing on core issues like training sets, targets, and integration with other systems",
+    "Grad C mentions working on a project involving coupling HMMs with bidirectional dependencies",
+    "The meeting concludes with plans to refine experiments and ensure they are on track for upcoming evaluations",
+    ""
+  ]
+}

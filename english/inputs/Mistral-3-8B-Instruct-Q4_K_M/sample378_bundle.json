@@ -1,0 +1,16 @@
+{
+  "summary": "In this meeting, Professor D and PhD students (A, B, and C) discuss the robustness of noise in speech recognition systems, focusing on the use of neural networks (MLPs) and feature combinations, such as PLP (Perceptual Linear Prediction) and MSG (Multi-Spectral). Key points include the following. The group reviews experimental results showing that PLP with delta features and neural networks trained on TIMIT data generally perform well, especially when combined with on-line normalization. They note that adding other languages like French and Spanish to the training set sometimes reduces performance. The MSG feature does not seem to improve results for Italian mismatched conditions, possibly due to issues like lack of a high-pass filter or DC offset. The discussion touches on the dependency of neural network performance on language and noise conditions. They explore the idea of using articulatory targets and multi-band approaches to improve robustness. The group plans to integrate their neural network outputs with the OGI system, starting with a verification step to ensure identical results. They also discuss CPU and memory constraints, noting that while they are manageable, they need to be monitored. The meeting concludes with a decision to focus on training targets and training data to address language and noise dependencies. Graduate student C mentions a separate project involving multi-band belief-net structures to model asynchrony. The meeting ends with a brief technical check on the microphone setup.",
+  "summ_sents": [
+    "In this meeting, Professor D and PhD students (A, B, and C) discuss the robustness of noise in speech recognition systems, focusing on the use of neural networks (MLPs) and feature combinations, such as PLP (Perceptual Linear Prediction) and MSG (Multi-Spectral). Key points include the following",
+    "The group reviews experimental results showing that PLP with delta features and neural networks trained on TIMIT data generally perform well, especially when combined with on-line normalization",
+    "They note that adding other languages like French and Spanish to the training set sometimes reduces performance",
+    "The MSG feature does not seem to improve results for Italian mismatched conditions, possibly due to issues like lack of a high-pass filter or DC offset",
+    "The discussion touches on the dependency of neural network performance on language and noise conditions",
+    "They explore the idea of using articulatory targets and multi-band approaches to improve robustness",
+    "The group plans to integrate their neural network outputs with the OGI system, starting with a verification step to ensure identical results",
+    "They also discuss CPU and memory constraints, noting that while they are manageable, they need to be monitored",
+    "The meeting concludes with a decision to focus on training targets and training data to address language and noise dependencies",
+    "Graduate student C mentions a separate project involving multi-band belief-net structures to model asynchrony",
+    "The meeting ends with a brief technical check on the microphone setup."
+  ]
+}

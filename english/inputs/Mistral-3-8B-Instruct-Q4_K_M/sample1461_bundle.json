@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about trains departing from Peterborough in the evening and specifies a desired arrival time by 20:45. Assistant confirms two trains leave hourly and suggests TR4182 departing at 18:19, arriving in Cambridge at 19:09, which fits the user’s needs. User confirms the timing and asks for the price. Assistant provides the ticket price as £16.50. User thanks the assistant and ends the conversation. Assistant acknowledges and bids farewell.",
+  "summ_sents": [
+    "User inquires about trains departing from Peterborough in the evening and specifies a desired arrival time by 20:45",
+    "Assistant confirms two trains leave hourly and suggests TR4182 departing at 18:19, arriving in Cambridge at 19:09, which fits the user’s needs",
+    "User confirms the timing and asks for the price",
+    "Assistant provides the ticket price as £16.50",
+    "User thanks the assistant and ends the conversation",
+    "Assistant acknowledges and bids farewell",
+    ""
+  ]
+}

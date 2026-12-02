@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Albert initiates a follow-up discussion with Dax regarding his recent emergency room visit for elevated blood sugar levels, which were attributed to poor dietary control due to recent stress from caring for his hospitalized mother and irregular eating habits. The patient admits to inconsistent diet adherence, particularly on weekends, and acknowledges feeling better after the ER visit. Doctor confirms Albert’s kidney transplant is stable, with proper adherence to immunosuppression medications. Albert mentions managing depression through meditation and prefers to avoid medication or therapy for now. During the physical exam, Albert’s vitals are normal, though mild lower extremity edema is noted. Doctor notes Albert’s blood sugar is currently 162 despite fasting, with an elevated hemoglobin A1c of 8. Doctor’s plan includes increasing Albert’s Lantus insulin to 20 units nightly, monitoring blood sugar, and ordering another hemoglobin A1c in two months. Depression management is deferred, with encouragement to continue meditation and seek help if needed. Albert is referred back to Dr. Reyes for ongoing kidney transplant management. Nurse will discharge Albert shortly.",
+  "summ_sents": [
+    "Doctor Albert initiates a follow-up discussion with Dax regarding his recent emergency room visit for elevated blood sugar levels, which were attributed to poor dietary control due to recent stress from caring for his hospitalized mother and irregular eating habits",
+    "The patient admits to inconsistent diet adherence, particularly on weekends, and acknowledges feeling better after the ER visit",
+    "Doctor confirms Albert’s kidney transplant is stable, with proper adherence to immunosuppression medications",
+    "Albert mentions managing depression through meditation and prefers to avoid medication or therapy for now",
+    "During the physical exam, Albert’s vitals are normal, though mild lower extremity edema is noted",
+    "Doctor notes Albert’s blood sugar is currently 162 despite fasting, with an elevated hemoglobin A1c of 8",
+    "Doctor’s plan includes increasing Albert’s Lantus insulin to 20 units nightly, monitoring blood sugar, and ordering another hemoglobin A1c in two months",
+    "Depression management is deferred, with encouragement to continue meditation and seek help if needed",
+    "Albert is referred back to Dr. Reyes for ongoing kidney transplant management",
+    "Nurse will discharge Albert shortly",
+    ""
+  ]
+}

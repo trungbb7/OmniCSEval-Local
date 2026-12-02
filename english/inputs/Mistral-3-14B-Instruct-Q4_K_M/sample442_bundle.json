@@ -1,0 +1,14 @@
+{
+  "summary": "Customer asks AdobeCare if the new updates support macOS High Sierra. Agent requests clarification on the product being used. Customer specifies Photoshop CC. Agent directs customer to a document link. Customer reiterates question about Photoshop CC 2018’s compatibility with macOS High Sierra. Agent loops in an expert. Expert confirms compatibility and provides system requirements link. Customer thanks the agent.",
+  "summ_sents": [
+    "Customer asks AdobeCare if the new updates support macOS High Sierra",
+    "Agent requests clarification on the product being used",
+    "Customer specifies Photoshop CC",
+    "Agent directs customer to a document link",
+    "Customer reiterates question about Photoshop CC 2018’s compatibility with macOS High Sierra",
+    "Agent loops in an expert",
+    "Expert confirms compatibility and provides system requirements link",
+    "Customer thanks the agent",
+    ""
+  ]
+}

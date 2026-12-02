@@ -1,0 +1,14 @@
+{
+  "summary": "#Person1# inquires about how to add a class, and #Person2# responds by asking if they have a signed add slip. #Person1# mentions they will bring one next time. #Person2# clarifies that the signed add slip must be submitted to the Admissions and Records Office to finalize the class addition. #Person2# provides directions to the office, located across the courtyard on the right, and instructs #Person1# to follow the signs to the correct line. #Person1# confirms understanding. #Person2# reassures #Person1# that they won’t miss the office, and after adding the class, they will verify the registration later. #Person2# also mentions the same process applies for dropping a class using a drop slip. #Person1# expresses gratitude and thanks #Person2# for the help.",
+  "summ_sents": [
+    "#Person1# inquires about how to add a class, and #Person2# responds by asking if they have a signed add slip",
+    "#Person1# mentions they will bring one next time",
+    "#Person2# clarifies that the signed add slip must be submitted to the Admissions and Records Office to finalize the class addition",
+    "#Person2# provides directions to the office, located across the courtyard on the right, and instructs #Person1# to follow the signs to the correct line",
+    "#Person1# confirms understanding",
+    "#Person2# reassures #Person1# that they won’t miss the office, and after adding the class, they will verify the registration later",
+    "#Person2# also mentions the same process applies for dropping a class using a drop slip",
+    "#Person1# expresses gratitude and thanks #Person2# for the help",
+    ""
+  ]
+}

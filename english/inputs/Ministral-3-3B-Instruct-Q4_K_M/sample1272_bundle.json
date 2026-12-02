@@ -1,0 +1,17 @@
+{
+  "summary": "Patient Mary Jane Grey reports feeling unwell with symptoms including persistent dizziness, a spinning sensation, ear buzzing, nausea, and unsteady gait. She described the room feeling like it’s moving, causing difficulty walking straight. Symptoms began around two hours prior, following a brief episode of similar symptoms about a month ago that resolved quickly. No recent viral illness, ear pain, discharge, or fever was reported. Medical history includes premature ovarian failure and hormone replacement therapy (HRT). Doctor diagnoses possible labyrinthitis, an inflammation in the inner ear affecting balance. Prescribes symptomatic relief medication (one tablet three times daily for ~10 days). Recommends follow-up with a specialist for an ear examination. Advises monitoring for worsening symptoms (leg/arm weakness, severe headache, violent vomiting). Urges Mary Jane to book an appointment and calls Lloyd Pharmacy for the prescription. Encourages her to take the medication anytime, regardless of meals.",
+  "summ_sents": [
+    "Patient Mary Jane Grey reports feeling unwell with symptoms including persistent dizziness, a spinning sensation, ear buzzing, nausea, and unsteady gait",
+    "She described the room feeling like it’s moving, causing difficulty walking straight",
+    "Symptoms began around two hours prior, following a brief episode of similar symptoms about a month ago that resolved quickly",
+    "No recent viral illness, ear pain, discharge, or fever was reported",
+    "Medical history includes premature ovarian failure and hormone replacement therapy (HRT)",
+    "Doctor diagnoses possible labyrinthitis, an inflammation in the inner ear affecting balance",
+    "Prescribes symptomatic relief medication (one tablet three times daily for ~10 days)",
+    "Recommends follow-up with a specialist for an ear examination",
+    "Advises monitoring for worsening symptoms (leg/arm weakness, severe headache, violent vomiting)",
+    "Urges Mary Jane to book an appointment and calls Lloyd Pharmacy for the prescription",
+    "Encourages her to take the medication anytime, regardless of meals",
+    ""
+  ]
+}

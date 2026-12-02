@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 inquires about shipping a batch of cotton, primarily machine-printed rolls with some plain ones, totaling 5,000 rolls (200 rolls each for 20 print samples and 5 plain samples) within five to six weeks. Person2 confirms they can manage the plain rolls in six weeks but estimates eight weeks for the prints. Person1 agrees to wait for the extended timeline. Person2 proposes splitting the prints into two shipments: 2,000 rolls in seven weeks and the remaining 3,000 rolls a week later, which Person1 tentatively accepts pending approval from their Beijing office. Person2 confirms shipping arrangements via S.S. American as usual and asks for confirmation of the order, which Person1 plans to provide by Friday or Saturday.",
+  "summ_sents": [
+    "Person1 inquires about shipping a batch of cotton, primarily machine-printed rolls with some plain ones, totaling 5,000 rolls (200 rolls each for 20 print samples and 5 plain samples) within five to six weeks",
+    "Person2 confirms they can manage the plain rolls in six weeks but estimates eight weeks for the prints",
+    "Person1 agrees to wait for the extended timeline",
+    "Person2 proposes splitting the prints into two shipments: 2,000 rolls in seven weeks and the remaining 3,000 rolls a week later, which Person1 tentatively accepts pending approval from their Beijing office",
+    "Person2 confirms shipping arrangements via S.S. American as usual and asks for confirmation of the order, which Person1 plans to provide by Friday or Saturday",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# expresses interest in purchasing a house and initiates a conversation with #Person2# about potential locations. #Person2# asks where #Person1# would like to buy, and #Person1# mentions a preference for Pasadena or Arcadia, but remains open to other suggestions. #Person2# inquires about the number of bedrooms and bathrooms needed, to which #Person1# responds that they require a very large home due to multiple generations living together. #Person2# asks if a specific school district is necessary, and #Person1# states it does not matter as they do not have children. #Person2# then inquires about the importance of a view or a lakeshore location, and #Person1# expresses a preference for a home with a lake view. #Person2# thanks #Person1# for the details and commits to finding the perfect house.",
+  "summ_sents": [
+    "#Person1# expresses interest in purchasing a house and initiates a conversation with #Person2# about potential locations",
+    "#Person2# asks where #Person1# would like to buy, and #Person1# mentions a preference for Pasadena or Arcadia, but remains open to other suggestions",
+    "#Person2# inquires about the number of bedrooms and bathrooms needed, to which #Person1# responds that they require a very large home due to multiple generations living together",
+    "#Person2# asks if a specific school district is necessary, and #Person1# states it does not matter as they do not have children",
+    "#Person2# then inquires about the importance of a view or a lakeshore location, and #Person1# expresses a preference for a home with a lake view",
+    "#Person2# thanks #Person1# for the details and commits to finding the perfect house",
+    ""
+  ]
+}

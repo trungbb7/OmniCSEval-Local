@@ -1,0 +1,21 @@
+{
+  "summary": "A 55-year-old male patient, Bryan, presents with back pain following a recent incident where his wife helped move a refrigerator, causing discomfort in his lower right back. He reports past medical history of a prior discectomy. Bryan has been managing pain with ibuprofen and occasionally tylenol+ibuprofen. He denies leg pain, numbness, tingling, bladder/bowel issues, chest pain, shortness of breath, nausea, or vomiting. Physical exam reveals localized back pain, reduced spinal mobility, and a positive straight leg raise on the right side. No significant findings on vitals, heart, or lungs. X-ray shows normal bony alignment without fractures. Labs appear normal. Doctor diagnoses a lumbar strain. Orders an MRI for further evaluation. Prescribes meloxicam (15 mg daily) and ultram (50 mg every 4 hours PRN). Recommends stopping ibuprofen and continuing tylenol if needed. Plans to refer Bryan to physical therapy once MRI results are available. Advises Bryan to call if symptoms worsen. No questions from Bryan.",
+  "summ_sents": [
+    "A 55-year-old male patient, Bryan, presents with back pain following a recent incident where his wife helped move a refrigerator, causing discomfort in his lower right back",
+    "He reports past medical history of a prior discectomy",
+    "Bryan has been managing pain with ibuprofen and occasionally tylenol+ibuprofen",
+    "He denies leg pain, numbness, tingling, bladder/bowel issues, chest pain, shortness of breath, nausea, or vomiting",
+    "Physical exam reveals localized back pain, reduced spinal mobility, and a positive straight leg raise on the right side",
+    "No significant findings on vitals, heart, or lungs",
+    "X-ray shows normal bony alignment without fractures",
+    "Labs appear normal",
+    "Doctor diagnoses a lumbar strain",
+    "Orders an MRI for further evaluation",
+    "Prescribes meloxicam (15 mg daily) and ultram (50 mg every 4 hours PRN)",
+    "Recommends stopping ibuprofen and continuing tylenol if needed",
+    "Plans to refer Bryan to physical therapy once MRI results are available",
+    "Advises Bryan to call if symptoms worsen",
+    "No questions from Bryan",
+    ""
+  ]
+}

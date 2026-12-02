@@ -1,0 +1,13 @@
+{
+  "summary": "The patient, now fifty-nine and four months post-procedure, recalled undergoing a percutaneous screw fixation for a Schatzker I V tibial plateau fracture and nonoperative management of second and fifth toe fractures. Doctor confirmed the breaks were at the metatarsal heads. Patient expressed relief at being back home after leaving a nursing home. Patient reported no pain today but mentioned prior physical therapy sessions (2–3 times per week). Wound healed well without signs of infection, allowing him to wear shorts. Patient noted tingling in both feet, attributing it to pre-existing spinal stenosis and neuropathy. Doctor acknowledged the tingling as a common side effect given the patient’s history and recent surgeries.",
+  "summ_sents": [
+    "The patient, now fifty-nine and four months post-procedure, recalled undergoing a percutaneous screw fixation for a Schatzker I V tibial plateau fracture and nonoperative management of second and fifth toe fractures",
+    "Doctor confirmed the breaks were at the metatarsal heads",
+    "Patient expressed relief at being back home after leaving a nursing home",
+    "Patient reported no pain today but mentioned prior physical therapy sessions (2–3 times per week)",
+    "Wound healed well without signs of infection, allowing him to wear shorts",
+    "Patient noted tingling in both feet, attributing it to pre-existing spinal stenosis and neuropathy",
+    "Doctor acknowledged the tingling as a common side effect given the patient’s history and recent surgeries",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "The user inquired about the status of **The Traveller’s Rest** restaurant, confirming it was open and verifying their contact number (01223276182). The user then requested a table booking for six people at **12:15 PM on Sunday**, referencing **7WXPZ42X**. Next, they asked for train options from **Ely to Cambridge** on Sunday, specifying an arrival time by **08:15 AM**. The system provided 10 train choices, and the user selected the first option, successfully booking for six people with the reference number **CKRJK7NI**. The conversation concluded with gratitude and a farewell.",
+  "summ_sents": [
+    "The user inquired about the status of **The Traveller’s Rest** restaurant, confirming it was open and verifying their contact number (01223276182)",
+    "The user then requested a table booking for six people at **12:15 PM on Sunday**, referencing **7WXPZ42X**",
+    "Next, they asked for train options from **Ely to Cambridge** on Sunday, specifying an arrival time by **08:15 AM**",
+    "The system provided 10 train choices, and the user selected the first option, successfully booking for six people with the reference number **CKRJK7NI**",
+    "The conversation concluded with gratitude and a farewell",
+    ""
+  ]
+}

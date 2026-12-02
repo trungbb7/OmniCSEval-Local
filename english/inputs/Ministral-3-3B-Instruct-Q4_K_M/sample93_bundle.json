@@ -1,0 +1,17 @@
+{
+  "summary": "Mrs. Anderson, a 44-year-old female, visits the doctor complaining of persistent left shoulder pain that has lasted for about a week. The pain began after she was involved in gymnastics class, possibly due to an awkward movement. She initially took Tylenol but found it ineffective. The doctor notes no visible fractures in her recent X-ray. The doctor diagnoses a likely joint injury and prescribes ibuprofen (600 mg three times daily for a week). Additional recommendations include using ice or a heat pad for pain relief. Mrs. Anderson mentions past left arm surgery, which the doctor notes is unrelated to her current pain. She is advised to rest her left arm for at least three to four weeks, avoid heavy lifting, and use her right hand instead. She is instructed to return in three weeks for follow-up if pain persists. She is also allowed to call earlier if needed. The doctor suggests using Advil (Aleve) as an alternative.",
+  "summ_sents": [
+    "Mrs. Anderson, a 44-year-old female, visits the doctor complaining of persistent left shoulder pain that has lasted for about a week",
+    "The pain began after she was involved in gymnastics class, possibly due to an awkward movement",
+    "She initially took Tylenol but found it ineffective",
+    "The doctor notes no visible fractures in her recent X-ray",
+    "The doctor diagnoses a likely joint injury and prescribes ibuprofen (600 mg three times daily for a week)",
+    "Additional recommendations include using ice or a heat pad for pain relief",
+    "Mrs. Anderson mentions past left arm surgery, which the doctor notes is unrelated to her current pain",
+    "She is advised to rest her left arm for at least three to four weeks, avoid heavy lifting, and use her right hand instead",
+    "She is instructed to return in three weeks for follow-up if pain persists",
+    "She is also allowed to call earlier if needed",
+    "The doctor suggests using Advil (Aleve) as an alternative",
+    ""
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "summary": "A 26-year-old female patient, Anna, presents with left elbow pain due to repetitive desk work, characterized by stiffness, swelling, and pain upon movement. The pain is localized to the olecranon region of her non-dominant left elbow. Anna reports mild weakness but no numbness or tingling. Physical exam reveals erythema, edema, and tenderness to palpation, with warmth at the olecranon. X-ray confirms no fracture. Anna’s left elbow x-ray and endoscopy results show no acute abnormalities. Anna’s past medical history includes epilepsy, depression, and peptic ulcer disease. Her last seizure was a year ago, and she continues Keppra 500 mg twice daily. Anna’s depression is managed with therapy, though she occasionally feels stressed. She is on Protonix for her peptic ulcer disease, which resolved post-endoscopy. Doctor’s assessment diagnoses olecranon bursitis. Prescribed meloxicam 15 mg daily, ice application, and rest for the elbow. Keppra refill ordered. Lexapro 10 mg daily initiated for depression management. Protonix continued as prescribed. Doctor plans to revisit Anna in two weeks.",
+  "summ_sents": [
+    "A 26-year-old female patient, Anna, presents with left elbow pain due to repetitive desk work, characterized by stiffness, swelling, and pain upon movement",
+    "The pain is localized to the olecranon region of her non-dominant left elbow",
+    "Anna reports mild weakness but no numbness or tingling",
+    "Physical exam reveals erythema, edema, and tenderness to palpation, with warmth at the olecranon",
+    "X-ray confirms no fracture",
+    "Anna’s left elbow x-ray and endoscopy results show no acute abnormalities",
+    "Anna’s past medical history includes epilepsy, depression, and peptic ulcer disease",
+    "Her last seizure was a year ago, and she continues Keppra 500 mg twice daily",
+    "Anna’s depression is managed with therapy, though she occasionally feels stressed",
+    "She is on Protonix for her peptic ulcer disease, which resolved post-endoscopy",
+    "Doctor’s assessment diagnoses olecranon bursitis",
+    "Prescribed meloxicam 15 mg daily, ice application, and rest for the elbow",
+    "Keppra refill ordered",
+    "Lexapro 10 mg daily initiated for depression management",
+    "Protonix continued as prescribed",
+    "Doctor plans to revisit Anna in two weeks",
+    ""
+  ]
+}

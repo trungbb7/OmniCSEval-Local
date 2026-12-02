@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation is a kick-off meeting for a project to design a new remote control that is original, trendy, and user-friendly. The team consists of a Marketing Expert, an Industrial Designer, and a User Interface (UI) Designer, with a Project Manager facilitating the session. The meeting starts with a brief introduction and a demonstration of using a smart board and whiteboard for drawing and brainstorming. Each team member draws an animal using the smart board to practice and introduce themselves, explaining their choices (e.g., a giraffe for its uniqueness, a turtle for its slow nature, and a cat for being a favorite pet). The Project Manager outlines the project phases: functional design, conceptual design, and final prototype development. The Industrial Designer mentions starting with a functional design, focusing on basic operations like battery supply and button presses for TV functions. The Marketing Expert discusses gathering user requirements through market research and user interviews, focusing on current and future user needs. The UI Designer highlights key user requirements such as ease of use, appropriate button size, portability, and a good zapping range. The team agrees to start with basic functions for TV and video, planning to expand features later. The Project Manager assigns tasks and sets up a schedule for individual work and subsequent meetings. The meeting concludes with the team agreeing to continue their work and meet again when prompted by the computer, with the Project Manager summarizing the discussion and assigning notes to the project folder.",
+  "summ_sents": [
+    "The conversation is a kick-off meeting for a project to design a new remote control that is original, trendy, and user-friendly. The team consists of a Marketing Expert, an Industrial Designer, and a User Interface (UI) Designer, with a Project Manager facilitating the session",
+    "The meeting starts with a brief introduction and a demonstration of using a smart board and whiteboard for drawing and brainstorming",
+    "Each team member draws an animal using the smart board to practice and introduce themselves, explaining their choices (e.g., a giraffe for its uniqueness, a turtle for its slow nature, and a cat for being a favorite pet)",
+    "The Project Manager outlines the project phases: functional design, conceptual design, and final prototype development",
+    "The Industrial Designer mentions starting with a functional design, focusing on basic operations like battery supply and button presses for TV functions",
+    "The Marketing Expert discusses gathering user requirements through market research and user interviews, focusing on current and future user needs",
+    "The UI Designer highlights key user requirements such as ease of use, appropriate button size, portability, and a good zapping range",
+    "The team agrees to start with basic functions for TV and video, planning to expand features later",
+    "The Project Manager assigns tasks and sets up a schedule for individual work and subsequent meetings",
+    "The meeting concludes with the team agreeing to continue their work and meet again when prompted by the computer, with the Project Manager summarizing the discussion and assigning notes to the project folder",
+    ""
+  ]
+}

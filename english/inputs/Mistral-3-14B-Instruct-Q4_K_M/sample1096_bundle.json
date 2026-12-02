@@ -1,0 +1,12 @@
+{
+  "summary": "The doctor praises the patient’s improved blood pressure, noting significant progress from previous visits where it was difficult to control. The patient mentions feeling better and recalls their condition as refractory hypertension, which the doctor confirms. The doctor emphasizes the importance of rescheduling the patient’s appointment with the internal medicine doctor at the senior center, as the patient had forgotten about the previous appointment. The patient agrees to reschedule it immediately. The doctor also highlights that the patient’s GFR (glomerular filtration rate) is below 60%, which is a positive sign, and reassures the patient that overall progress is good. Both express gratitude and end the conversation.",
+  "summ_sents": [
+    "The doctor praises the patient’s improved blood pressure, noting significant progress from previous visits where it was difficult to control",
+    "The patient mentions feeling better and recalls their condition as refractory hypertension, which the doctor confirms",
+    "The doctor emphasizes the importance of rescheduling the patient’s appointment with the internal medicine doctor at the senior center, as the patient had forgotten about the previous appointment",
+    "The patient agrees to reschedule it immediately",
+    "The doctor also highlights that the patient’s GFR (glomerular filtration rate) is below 60%, which is a positive sign, and reassures the patient that overall progress is good",
+    "Both express gratitude and end the conversation",
+    ""
+  ]
+}

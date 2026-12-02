@@ -1,0 +1,17 @@
+{
+  "summary": "A group of PhD students and Professor B discuss progress on various speech recognition and signal processing projects. They start by recalling the TORRENT chip project, which was nearly completed but faced delays. Grad F (Barry) presents his work on classifying intermediate phonetic categories for speech recognition, planning to use TIMIT and Switchboard datasets, and aims to finalize his proposal draft by Monday for his upcoming qualifying exam in July. Grad E (Dave) reports on experiments with mean subtraction in speech processing, noting improvements in word error rates for far-mike data but worsening for near-mike data, and proposes further experiments with larger datasets and potential filtering techniques. Professor B suggests exploring Voice Activity Detection (VAD) and high-pass filtering to address artifacts in re-synthesized audio. Grad C (Stephane) shares results on improving the Aurora system’s performance using new LDA filters and DC offset compensation, achieving a 2.7% error rate on meeting digits. Discussions revolve around comparing the SRI system with the Aurora baseline, exploring gender-dependent models, and the potential impact of normalization techniques. Grad G (Pratibha) discusses Wiener filtering and spectral subtraction experiments, noting initial results are comparable to the baseline but exploring smoothing techniques and SNR floor adjustments. Grad D (Carmen) talks about applying Vector Taylor Series (VTS) in the cepstral domain and potential normalization strategies. The group discusses combining different noise compensation techniques and plans to continue experiments. Finally, they decide to read some digits for further discussion.",
+  "summ_sents": [
+    "A group of PhD students and Professor B discuss progress on various speech recognition and signal processing projects",
+    "They start by recalling the TORRENT chip project, which was nearly completed but faced delays",
+    "Grad F (Barry) presents his work on classifying intermediate phonetic categories for speech recognition, planning to use TIMIT and Switchboard datasets, and aims to finalize his proposal draft by Monday for his upcoming qualifying exam in July",
+    "Grad E (Dave) reports on experiments with mean subtraction in speech processing, noting improvements in word error rates for far-mike data but worsening for near-mike data, and proposes further experiments with larger datasets and potential filtering techniques",
+    "Professor B suggests exploring Voice Activity Detection (VAD) and high-pass filtering to address artifacts in re-synthesized audio",
+    "Grad C (Stephane) shares results on improving the Aurora system’s performance using new LDA filters and DC offset compensation, achieving a 2.7% error rate on meeting digits",
+    "Discussions revolve around comparing the SRI system with the Aurora baseline, exploring gender-dependent models, and the potential impact of normalization techniques",
+    "Grad G (Pratibha) discusses Wiener filtering and spectral subtraction experiments, noting initial results are comparable to the baseline but exploring smoothing techniques and SNR floor adjustments",
+    "Grad D (Carmen) talks about applying Vector Taylor Series (VTS) in the cepstral domain and potential normalization strategies",
+    "The group discusses combining different noise compensation techniques and plans to continue experiments",
+    "Finally, they decide to read some digits for further discussion",
+    ""
+  ]
+}

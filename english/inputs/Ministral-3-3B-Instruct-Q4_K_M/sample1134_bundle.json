@@ -1,0 +1,11 @@
+{
+  "summary": "Customer initially thought they had a Virtual Machine (VM) in Azure but clarified they were using an **App Service Basic Plan**. The issue was connecting their domain (hosted by 1&1) to their Azure-hosted application due to an inability to locate the server's IP address. Despite not seeing a Public IP in the VM overview, the agent provided documentation links for troubleshooting. The customer confirmed they lack direct VM access and rely on App Service, which inherently uses a dynamic IP for routing. The agent guided them toward Azure’s App Service DNS configuration steps to resolve the domain linking issue.",
+  "summ_sents": [
+    "Customer initially thought they had a Virtual Machine (VM) in Azure but clarified they were using an **App Service Basic Plan**",
+    "The issue was connecting their domain (hosted by 1&1) to their Azure-hosted application due to an inability to locate the server's IP address",
+    "Despite not seeing a Public IP in the VM overview, the agent provided documentation links for troubleshooting",
+    "The customer confirmed they lack direct VM access and rely on App Service, which inherently uses a dynamic IP for routing",
+    "The agent guided them toward Azure’s App Service DNS configuration steps to resolve the domain linking issue",
+    ""
+  ]
+}

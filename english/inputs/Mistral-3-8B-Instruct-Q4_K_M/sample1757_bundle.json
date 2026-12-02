@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor inquires about Mary’s well-being, noting she has a recurring ulcer on her right hip similar to a previous one that required three treatment cycles. Mary mentions she has residual spina bifida, causing frustration due to prolonged wheelchair use (around 16 hours daily). Doctor identifies the ulcer as a pressure sore on the right trochanter area. Mary recently turned thirty but spent the day in her wheelchair. She reports the ulcer has persisted for several weeks and seeks treatment. Doctor asks if she experienced chills or fever, to which Mary responds negatively. Mary also denies any other symptoms.",
+  "summ_sents": [
+    "Doctor inquires about Mary’s well-being, noting she has a recurring ulcer on her right hip similar to a previous one that required three treatment cycles",
+    "Mary mentions she has residual spina bifida, causing frustration due to prolonged wheelchair use (around 16 hours daily)",
+    "Doctor identifies the ulcer as a pressure sore on the right trochanter area",
+    "Mary recently turned thirty but spent the day in her wheelchair",
+    "She reports the ulcer has persisted for several weeks and seeks treatment",
+    "Doctor asks if she experienced chills or fever, to which Mary responds negatively",
+    "Mary also denies any other symptoms",
+    ""
+  ]
+}

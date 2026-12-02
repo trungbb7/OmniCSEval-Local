@@ -1,0 +1,14 @@
+{
+  "summary": "User initially requested dinner reservations for five people at **India House** (31 Newnham Road, Newnham) for **Saturday at 14:00**, but later clarified they needed a booking for **Wednesday at 14:00 for four people**. The booking was confirmed with reference number **MNFWDWLV**. Upon confirming Saturday evening reservations, they canceled the Saturday booking and requested a **Sunday reservation at the same time (14:00) for four people**. The new booking was made for **Monday at 14:00 for four people** with reference number **E7SLGC6T**. Afterward, the user sought an expensive 3-star hotel with free Wi-Fi and parking. Two options were provided: **Gonville Hotel** (centre) and **Lensfield Hotel** (south). The user selected either, specifying the **postcode** (not provided in context). The user then asked for a new reservation day and number of people, awaiting further details.",
+  "summ_sents": [
+    "User initially requested dinner reservations for five people at **India House** (31 Newnham Road, Newnham) for **Saturday at 14:00**, but later clarified they needed a booking for **Wednesday at 14:00 for four people**",
+    "The booking was confirmed with reference number **MNFWDWLV**",
+    "Upon confirming Saturday evening reservations, they canceled the Saturday booking and requested a **Sunday reservation at the same time (14:00) for four people**",
+    "The new booking was made for **Monday at 14:00 for four people** with reference number **E7SLGC6T**",
+    "Afterward, the user sought an expensive 3-star hotel with free Wi-Fi and parking",
+    "Two options were provided: **Gonville Hotel** (centre) and **Lensfield Hotel** (south)",
+    "The user selected either, specifying the **postcode** (not provided in context)",
+    "The user then asked for a new reservation day and number of people, awaiting further details",
+    ""
+  ]
+}

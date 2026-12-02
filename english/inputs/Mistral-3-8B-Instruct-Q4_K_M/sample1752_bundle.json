@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor Judy Gomez (MRN: 869723, DOB: 5/7/1961) visits for ongoing management of psoriatic arthritis. She reports feeling well and notes she is currently taking only one prednisone pill daily, though she occasionally took an extra dose (about once a week) for foot pain, especially on active days. She confirms the methotrexate has helped her joint pain, though she paused it before her COVID vaccine due to concerns about reduced efficacy, experiencing severe pain afterward but tolerating the second dose. The doctor confirms discontinuing prednisone today and emphasizes monitoring methotrexate due to its risks. Judy mentions new bruising from minor bumps, which the doctor attributes to prednisone. During the exam, Judy reports mild joint pain in her knees and feet, but improved range of motion and nail ridges from psoriasis. The doctor notes progress in treatment, schedules bloodwork for monitoring, and sets up a follow-up in three months. Judy expresses gratitude and leaves with instructions to book her bloodwork appointment",
+  "summ_sents": [
+    "Doctor Judy Gomez (MRN: 869723, DOB: 5/7/1961) visits for ongoing management of psoriatic arthritis",
+    "She reports feeling well and notes she is currently taking only one prednisone pill daily, though she occasionally took an extra dose (about once a week) for foot pain, especially on active days",
+    "She confirms the methotrexate has helped her joint pain, though she paused it before her COVID vaccine due to concerns about reduced efficacy, experiencing severe pain afterward but tolerating the second dose",
+    "The doctor confirms discontinuing prednisone today and emphasizes monitoring methotrexate due to its risks",
+    "Judy mentions new bruising from minor bumps, which the doctor attributes to prednisone",
+    "During the exam, Judy reports mild joint pain in her knees and feet, but improved range of motion and nail ridges from psoriasis",
+    "The doctor notes progress in treatment, schedules bloodwork for monitoring, and sets up a follow-up in three months",
+    "Judy expresses gratitude and leaves with instructions to book her bloodwork appointment"
+  ]
+}

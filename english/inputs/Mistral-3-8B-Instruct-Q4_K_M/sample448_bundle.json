@@ -1,0 +1,9 @@
+{
+  "summary": "User requests a taxi to travel from Gandhi Nagar to the ADC Theatre, preferring a departure after 15:45. The assistant confirms the booking, specifying a grey Audi taxi with contact number 07461616519 to arrive after the requested time. User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User requests a taxi to travel from Gandhi Nagar to the ADC Theatre, preferring a departure after 15:45",
+    "The assistant confirms the booking, specifying a grey Audi taxi with contact number 07461616519 to arrive after the requested time",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

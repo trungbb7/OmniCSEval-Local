@@ -1,0 +1,19 @@
+{
+  "summary": "A group of researchers and students discuss technical details and workflows related to speech recognition, transcription processes, and data handling. They begin by clarifying transcription conventions, such as using curly brackets for disfluencies and discussing the use of square brackets. Grad A mentions an upcoming trip to Japan and asks for urgent tasks. PhD G shares findings from a paper on speech overlap in meetings, noting that multi-party meetings have more overlap than two-party conversations. They discuss the impact of overlap on speech recognition performance, with PhD G explaining that ignoring background speech regions improves recognition accuracy. Grad E suggests adding noise to handle zeros in audio data, but Grad A and Professor F advise against it. The group discusses the IBM transcription process, with Postdoc C proposing a new method to focus transcription efforts on dominant speakers. They debate the best approach for handling audio segments with background noise, such as laptop sounds, and decide to send everything to IBM for initial transcription and handle corrections later. Professor F suggests sampling meetings to check the quality of automatic segmentation before sending them to IBM. They discuss the use of speech-nonspeech detectors and potential issues with breathy channels. Grad A and Postdoc C emphasize the importance of testing and sampling to ensure the quality of the data. The meeting concludes with a discussion on how to handle the laptop sound issue and the decision to send all data to IBM for transcription. Finally, they perform a digits exercise to end the meeting.",
+  "summ_sents": [
+    "A group of researchers and students discuss technical details and workflows related to speech recognition, transcription processes, and data handling",
+    "They begin by clarifying transcription conventions, such as using curly brackets for disfluencies and discussing the use of square brackets",
+    "Grad A mentions an upcoming trip to Japan and asks for urgent tasks",
+    "PhD G shares findings from a paper on speech overlap in meetings, noting that multi-party meetings have more overlap than two-party conversations",
+    "They discuss the impact of overlap on speech recognition performance, with PhD G explaining that ignoring background speech regions improves recognition accuracy",
+    "Grad E suggests adding noise to handle zeros in audio data, but Grad A and Professor F advise against it",
+    "The group discusses the IBM transcription process, with Postdoc C proposing a new method to focus transcription efforts on dominant speakers",
+    "They debate the best approach for handling audio segments with background noise, such as laptop sounds, and decide to send everything to IBM for initial transcription and handle corrections later",
+    "Professor F suggests sampling meetings to check the quality of automatic segmentation before sending them to IBM",
+    "They discuss the use of speech-nonspeech detectors and potential issues with breathy channels",
+    "Grad A and Postdoc C emphasize the importance of testing and sampling to ensure the quality of the data",
+    "The meeting concludes with a discussion on how to handle the laptop sound issue and the decision to send all data to IBM for transcription",
+    "Finally, they perform a digits exercise to end the meeting",
+    ""
+  ]
+}

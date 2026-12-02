@@ -1,0 +1,12 @@
+{
+  "summary": "User plans to travel from Cambridge to London King’s Cross on Thursday, departing after 19:45. The assistant confirms Train TR0720 departs Cambridge at 21:00 for King’s Cross. User requests booking for 4 tickets initially, then increases to 5, with each ticket priced at £23.60. Booking is successful with reference number **D8JELRTU**. User asks for a reservation at La Tasca restaurant (14-16 Bridge Street) for 5 people at 15:30 on Thursday, which is confirmed with reference number **XN08QJTD**. User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User plans to travel from Cambridge to London King’s Cross on Thursday, departing after 19:45",
+    "The assistant confirms Train TR0720 departs Cambridge at 21:00 for King’s Cross",
+    "User requests booking for 4 tickets initially, then increases to 5, with each ticket priced at £23.60",
+    "Booking is successful with reference number **D8JELRTU**",
+    "User asks for a reservation at La Tasca restaurant (14-16 Bridge Street) for 5 people at 15:30 on Thursday, which is confirmed with reference number **XN08QJTD**",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

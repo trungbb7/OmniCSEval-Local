@@ -1,0 +1,12 @@
+{
+  "summary": "A frustrated customer reaches out to AmazonHelp about a failed delivery. The agent apologizes and offers assistance, suggesting phone or chat support for further help. The customer later clarifies they found a solution online but is still awaiting delivery of both the original and replacement items. The customer confirms the replacement order arrived but not the original. Amazon sends an email acknowledging the non-delivery and issues a full refund. The agent thanks the customer for their patience and offers future support if needed.",
+  "summ_sents": [
+    "A frustrated customer reaches out to AmazonHelp about a failed delivery",
+    "The agent apologizes and offers assistance, suggesting phone or chat support for further help",
+    "The customer later clarifies they found a solution online but is still awaiting delivery of both the original and replacement items",
+    "The customer confirms the replacement order arrived but not the original",
+    "Amazon sends an email acknowledging the non-delivery and issues a full refund",
+    "The agent thanks the customer for their patience and offers future support if needed",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "The guest family discusses their son’s medical history and current concerns with the doctor. Their son is twelve years old, born prematurely at about a month and a half, exposed to drugs in the womb, and diagnosed with autism. He previously had a surgical procedure on his right knee in February 2007 due to severe leg alignment issues, which improved his mobility and allowed him to return to sports. Now, his left knee exhibits similar problems, preventing straightening. The doctor confirms the need for a repeat surgery on the left knee, specifically a distal medial hamstring release. The procedure will be under anesthesia, with historically low infection risk (<1%) managed with prophylactic antibiotics. Risks include bleeding, altered sensation/motion, failure to restore normal anatomy, and potential need for future procedures. The family agrees to proceed with the surgery and is directed to contact the surgical scheduler for further details.",
+  "summ_sents": [
+    "The guest family discusses their son’s medical history and current concerns with the doctor. Their son is twelve years old, born prematurely at about a month and a half, exposed to drugs in the womb, and diagnosed with autism",
+    "He previously had a surgical procedure on his right knee in February 2007 due to severe leg alignment issues, which improved his mobility and allowed him to return to sports",
+    "Now, his left knee exhibits similar problems, preventing straightening",
+    "The doctor confirms the need for a repeat surgery on the left knee, specifically a distal medial hamstring release",
+    "The procedure will be under anesthesia, with historically low infection risk (<1%) managed with prophylactic antibiotics",
+    "Risks include bleeding, altered sensation/motion, failure to restore normal anatomy, and potential need for future procedures",
+    "The family agrees to proceed with the surgery and is directed to contact the surgical scheduler for further details",
+    ""
+  ]
+}

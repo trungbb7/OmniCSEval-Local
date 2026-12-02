@@ -1,0 +1,15 @@
+{
+  "summary": "A CNN news segment covered several key topics. President Trump’s younger brother, Robert Trump, has been hospitalized in New York for the second time this year, with President Trump expected to visit him today. The White House noted their close relationship. Meanwhile, Las Vegas faces a difficult dilemma: reopening bars and entertainment venues risks a surge in COVID-19 cases, while keeping them closed threatens severe economic damage, with Nevada’s unemployment rate at 15 percent, the fourth-highest in the U.S. Illinois Governor J.B. Pritzker expressed concern over rising COVID-19 cases, with over 200,000 total cases and increasing positivity rates, particularly among young adults. AMC theaters reopened in New York with a special 15-cent ticket price on August 20th, implementing safety measures like mask mandates and reduced seating capacity. High school football games resumed in Utah and other states, with limited capacity, mask requirements, and assigned seating for contact tracing. The segment also previewed President Trump’s upcoming press briefing, where he continues to amplify a racist 'Birther' lie about Kamala Harris, with his son-in-law not disputing it. Experts emphasized the urgent need for millions more COVID-19 tests nationwide amid a deadly surge.",
+  "summ_sents": [
+    "A CNN news segment covered several key topics",
+    "President Trump’s younger brother, Robert Trump, has been hospitalized in New York for the second time this year, with President Trump expected to visit him today",
+    "The White House noted their close relationship",
+    "Meanwhile, Las Vegas faces a difficult dilemma: reopening bars and entertainment venues risks a surge in COVID-19 cases, while keeping them closed threatens severe economic damage, with Nevada’s unemployment rate at 15 percent, the fourth-highest in the U.S",
+    "Illinois Governor J.B. Pritzker expressed concern over rising COVID-19 cases, with over 200,000 total cases and increasing positivity rates, particularly among young adults",
+    "AMC theaters reopened in New York with a special 15-cent ticket price on August 20th, implementing safety measures like mask mandates and reduced seating capacity",
+    "High school football games resumed in Utah and other states, with limited capacity, mask requirements, and assigned seating for contact tracing",
+    "The segment also previewed President Trump’s upcoming press briefing, where he continues to amplify a racist 'Birther' lie about Kamala Harris, with his son-in-law not disputing it",
+    "Experts emphasized the urgent need for millions more COVID-19 tests nationwide amid a deadly surge",
+    ""
+  ]
+}

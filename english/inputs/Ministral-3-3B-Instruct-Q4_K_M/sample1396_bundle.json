@@ -1,0 +1,12 @@
+{
+  "summary": "A call is placed between Mr. Suzuki from Video TV and a representative at Craftsman Company. Mr. Suzuki requests to speak to Mr. Johnson, who is unavailable. The caller provides his name as John Suzuki (S-U-Z-U-K-I) and mentions Video TV. He asks to schedule a meeting about videotapes and requests Mr. Johnson to call him back at 413-447-9626. The representative confirms the correct number as 447-9626 with extension 162. Mr. Suzuki thanks the representative and ends the call.",
+  "summ_sents": [
+    "A call is placed between Mr. Suzuki from Video TV and a representative at Craftsman Company",
+    "Mr. Suzuki requests to speak to Mr. Johnson, who is unavailable",
+    "The caller provides his name as John Suzuki (S-U-Z-U-K-I) and mentions Video TV",
+    "He asks to schedule a meeting about videotapes and requests Mr. Johnson to call him back at 413-447-9626",
+    "The representative confirms the correct number as 447-9626 with extension 162",
+    "Mr. Suzuki thanks the representative and ends the call",
+    ""
+  ]
+}

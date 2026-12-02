@@ -1,0 +1,11 @@
+{
+  "summary": "A customer contacted PlayStation support regarding persistent PS4 issues that began after the latest system software update. The agent initially suggested following troubleshooting steps from a provided link. When those steps failed, the agent directed the customer to enter Safe Mode and restore default settings via another link. The customer reported initial success, but the problem returned. The agent then sent further instructions via a DM.",
+  "summ_sents": [
+    "A customer contacted PlayStation support regarding persistent PS4 issues that began after the latest system software update",
+    "The agent initially suggested following troubleshooting steps from a provided link",
+    "When those steps failed, the agent directed the customer to enter Safe Mode and restore default settings via another link",
+    "The customer reported initial success, but the problem returned",
+    "The agent then sent further instructions via a DM",
+    ""
+  ]
+}

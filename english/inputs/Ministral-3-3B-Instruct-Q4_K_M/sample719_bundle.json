@@ -1,0 +1,14 @@
+{
+  "summary": "User inquired about a **4-star guesthouse** in Cambridge with **moderate pricing, free Wi-Fi, and free parking**. They were shown **11 options** and preferred **Acorn Guest House** in the north, which is **4-star, moderately priced, and offers free Wi-Fi and parking**. User declined booking. Requested train details from Leicester to Cambridge on Sunday after 12:00 noon. Found available train at **12:09**, priced at **£30.24**, arriving by **13:54**. User booked this train with reference **R9Q27A3Z**. Acorn Guest House address: **154 Chesterton Road**. No further requests after this.",
+  "summ_sents": [
+    "User inquired about a **4-star guesthouse** in Cambridge with **moderate pricing, free Wi-Fi, and free parking**",
+    "They were shown **11 options** and preferred **Acorn Guest House** in the north, which is **4-star, moderately priced, and offers free Wi-Fi and parking**",
+    "User declined booking",
+    "Requested train details from Leicester to Cambridge on Sunday after 12:00 noon",
+    "Found available train at **12:09**, priced at **£30.24**, arriving by **13:54**",
+    "User booked this train with reference **R9Q27A3Z**",
+    "Acorn Guest House address: **154 Chesterton Road**",
+    "No further requests after this",
+    ""
+  ]
+}

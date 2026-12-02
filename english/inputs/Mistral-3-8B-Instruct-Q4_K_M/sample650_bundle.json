@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# proposes a six-to-seven-mile hike route starting at the car park, leading to a waterfall, a scenic hilltop with a snack stop, an old church, and a cave. #Person2# asks for details about the duration and signs. #Person1# confirms the route includes a left turn up the hill for a great view, a right turn after the church, and a cave visit (described as uninteresting). The return path heads south back to the car park. #Person2# inquires about the total time, to which #Person1# estimates about four hours including breaks. #Person2# also asks about signposts, and #Person1# confirms their presence to guide the way and indicate distances.",
+  "summ_sents": [
+    "#Person1# proposes a six-to-seven-mile hike route starting at the car park, leading to a waterfall, a scenic hilltop with a snack stop, an old church, and a cave",
+    "#Person2# asks for details about the duration and signs",
+    "#Person1# confirms the route includes a left turn up the hill for a great view, a right turn after the church, and a cave visit (described as uninteresting)",
+    "The return path heads south back to the car park",
+    "#Person2# inquires about the total time, to which #Person1# estimates about four hours including breaks",
+    "#Person2# also asks about signposts, and #Person1# confirms their presence to guide the way and indicate distances",
+    ""
+  ]
+}

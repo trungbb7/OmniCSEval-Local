@@ -1,0 +1,13 @@
+{
+  "summary": "The patient, a basketball player from the University of Houston, reported a severe foot injury sustained during a game while traveling to Duke. The injury occurred when they landed awkwardly on another player’s foot. They were initially angry but continued playing after being taped up by their trainer, John Houston. John recommended seeing the doctor, who examined the patient’s foot. The doctor noted tenderness around the navicular bone in the ankle, which twisted inward. The foot swelled significantly immediately after the injury and caused intense pain. The patient is currently limping due to persistent discomfort, particularly in the top, back, and middle of the foot.",
+  "summ_sents": [
+    "The patient, a basketball player from the University of Houston, reported a severe foot injury sustained during a game while traveling to Duke",
+    "The injury occurred when they landed awkwardly on another player’s foot",
+    "They were initially angry but continued playing after being taped up by their trainer, John Houston",
+    "John recommended seeing the doctor, who examined the patient’s foot",
+    "The doctor noted tenderness around the navicular bone in the ankle, which twisted inward",
+    "The foot swelled significantly immediately after the injury and caused intense pain",
+    "The patient is currently limping due to persistent discomfort, particularly in the top, back, and middle of the foot",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Person1 asks Person2 what’s on TV. Person2 complains there’s only endless commercials. Person1 suggests switching to the sports channel, but it’s just a replay of Brazil vs Spain. Person2 finds a rerun movie and more commercials. Person2 criticizes a low-quality, clumsy imitation of an American reality show. Person1 agrees such shows are annoying and prefers real life. Both lament the lack of good content on TV despite having many channels. Person1 proposes turning off the TV and going outside instead. Person2 agrees.",
+  "summ_sents": [
+    "Person1 asks Person2 what’s on TV",
+    "Person2 complains there’s only endless commercials",
+    "Person1 suggests switching to the sports channel, but it’s just a replay of Brazil vs Spain",
+    "Person2 finds a rerun movie and more commercials",
+    "Person2 criticizes a low-quality, clumsy imitation of an American reality show",
+    "Person1 agrees such shows are annoying and prefers real life",
+    "Both lament the lack of good content on TV despite having many channels",
+    "Person1 proposes turning off the TV and going outside instead",
+    "Person2 agrees",
+    ""
+  ]
+}

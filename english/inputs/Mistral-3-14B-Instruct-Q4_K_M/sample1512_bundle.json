@@ -1,0 +1,13 @@
+{
+  "summary": "Person1 asks Person2 about interesting listings in the newspaper. Person2 mentions a one-bedroom apartment near Lake Street for four hundred dollars. Person1 finds a cheaper two-bedroom apartment on Market Street for three hundred and fifty dollars but notes it has no furniture. Person2 expresses concern about the cost of buying furniture. Person1 then finds another two-bedroom apartment on South Street for four hundred and fifteen dollars, which Person2 finds appealing due to its location and quietness. Both agree to visit the South Street apartment. Person1 decides to call the listing to arrange a visit.",
+  "summ_sents": [
+    "Person1 asks Person2 about interesting listings in the newspaper",
+    "Person2 mentions a one-bedroom apartment near Lake Street for four hundred dollars",
+    "Person1 finds a cheaper two-bedroom apartment on Market Street for three hundred and fifty dollars but notes it has no furniture",
+    "Person2 expresses concern about the cost of buying furniture",
+    "Person1 then finds another two-bedroom apartment on South Street for four hundred and fifteen dollars, which Person2 finds appealing due to its location and quietness",
+    "Both agree to visit the South Street apartment",
+    "Person1 decides to call the listing to arrange a visit",
+    ""
+  ]
+}

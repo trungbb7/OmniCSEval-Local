@@ -1,0 +1,17 @@
+{
+  "summary": "CNN Student News segment covers several key topics. First, it reports on the Virgin Galactic Spaceship 2 disaster in California, where a test flight ended in a mid-air breakup at 45,000 feet, killing one pilot and injuring the other. The spacecraft, designed to carry six passengers, was part of a half-billion-dollar project aimed at private space travel. The accident follows another private spaceflight mishap in Virginia. Richard Branson, founder of Virgin Galactic, expresses determination to investigate the cause and ensure safety. Next, the segment discusses Nigeria’s ongoing crisis with Boko Haram, where a militant Islamic group denies a previously announced ceasefire and release of over 200 abducted schoolgirls. The Nigerian government continues its fight against the terrorist group. The news then shifts to midterm elections in the U.S., highlighting the prevalence of political dynasties, such as the Bushes, Clintons, and Kennedys. Candidates like Michelle Nunn (daughter of Senator Sam Nunn) and Jason Carter (grandson of former President Jimmy Carter) are running for office. The segment also covers the restoration of the Sistine Chapel, featuring new LED lighting and air purification systems to protect Michelangelo’s masterpiece from damage caused by visitors. Finally, it mentions a college class exercise at Florida International University where students design and test water shoes to cross a lake, emphasizing creativity and physical activity.",
+  "summ_sents": [
+    "CNN Student News segment covers several key topics",
+    "First, it reports on the Virgin Galactic Spaceship 2 disaster in California, where a test flight ended in a mid-air breakup at 45,000 feet, killing one pilot and injuring the other",
+    "The spacecraft, designed to carry six passengers, was part of a half-billion-dollar project aimed at private space travel",
+    "The accident follows another private spaceflight mishap in Virginia",
+    "Richard Branson, founder of Virgin Galactic, expresses determination to investigate the cause and ensure safety",
+    "Next, the segment discusses Nigeria’s ongoing crisis with Boko Haram, where a militant Islamic group denies a previously announced ceasefire and release of over 200 abducted schoolgirls",
+    "The Nigerian government continues its fight against the terrorist group",
+    "The news then shifts to midterm elections in the U.S., highlighting the prevalence of political dynasties, such as the Bushes, Clintons, and Kennedys",
+    "Candidates like Michelle Nunn (daughter of Senator Sam Nunn) and Jason Carter (grandson of former President Jimmy Carter) are running for office",
+    "The segment also covers the restoration of the Sistine Chapel, featuring new LED lighting and air purification systems to protect Michelangelo’s masterpiece from damage caused by visitors",
+    "Finally, it mentions a college class exercise at Florida International University where students design and test water shoes to cross a lake, emphasizing creativity and physical activity",
+    ""
+  ]
+}

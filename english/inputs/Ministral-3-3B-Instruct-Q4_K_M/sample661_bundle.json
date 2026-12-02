@@ -1,0 +1,24 @@
+{
+  "summary": "CNN news bulletin covered several global events including:. A warrant was issued for Guatemala’s President Otto Pérez Molina, accused of accepting bribes to lower taxes for companies, amid a political crisis ahead of upcoming elections... French farmers planned a tractor protest in Paris, with over 1,000 tractors expected to disrupt traffic, protesting falling food prices and concerns over cheap imports... The U.S. President Barack Obama secured enough Senate support to implement the Iran nuclear deal, with Secretary of State John Kerry emphasizing the agreement’s reliance on verification rather than trust... Critics, including many Republicans, remain skeptical, fearing the deal could enable Iran to develop nuclear weapons... A car bomb in Syria killed at least 10 people in Latakia, a stronghold of President Bashar al-Assad, with no claim of responsibility... The U.S. expanded drone strikes targeting senior ISIS leaders, with successful operations including the killing of key figures like Junaid Hussain and Haji Mutazz... The CIA’s expanded role in identifying targets for military strikes, despite efforts to maintain its intelligence-focused mandate... President Obama emphasized climate change impacts in Alaska, warning of severe consequences like rising temperatures, fires, and erosion if no action is taken... The segment ended with a preview of refugee arrivals in Germany and efforts to welcome them..",
+  "summ_sents": [
+    "CNN news bulletin covered several global events including:",
+    "A warrant was issued for Guatemala’s President Otto Pérez Molina, accused of accepting bribes to lower taxes for companies, amid a political crisis ahead of upcoming elections",
+    ".",
+    "French farmers planned a tractor protest in Paris, with over 1,000 tractors expected to disrupt traffic, protesting falling food prices and concerns over cheap imports",
+    ".",
+    "The U.S. President Barack Obama secured enough Senate support to implement the Iran nuclear deal, with Secretary of State John Kerry emphasizing the agreement’s reliance on verification rather than trust",
+    ".",
+    "Critics, including many Republicans, remain skeptical, fearing the deal could enable Iran to develop nuclear weapons",
+    ".",
+    "A car bomb in Syria killed at least 10 people in Latakia, a stronghold of President Bashar al-Assad, with no claim of responsibility",
+    ".",
+    "The U.S. expanded drone strikes targeting senior ISIS leaders, with successful operations including the killing of key figures like Junaid Hussain and Haji Mutazz",
+    ".",
+    "The CIA’s expanded role in identifying targets for military strikes, despite efforts to maintain its intelligence-focused mandate",
+    ".",
+    "President Obama emphasized climate change impacts in Alaska, warning of severe consequences like rising temperatures, fires, and erosion if no action is taken",
+    ".",
+    "The segment ended with a preview of refugee arrivals in Germany and efforts to welcome them",
+    "."
+  ]
+}

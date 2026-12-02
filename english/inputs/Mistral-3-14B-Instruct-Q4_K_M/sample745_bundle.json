@@ -1,0 +1,17 @@
+{
+  "summary": "A project kick-off meeting is held to develop a new **trendy, user-friendly, and original** television remote control. The team consists of a **Project Manager**, **Marketing Expert (Ruud)**, **User Interface Designer (Roo)**, and **Industrial Designer (Sebastian)**. The Project Manager introduces the **project goals**, including a **selling price of €25**, **profit target of €50 million**, and **production cost limit of €12.50**. The meeting includes a **tool training** for the **SMARTboard** and **presentation software**. The **three-stage design process** is outlined: **functional design**, **technical-functional design**, and **working design**. The **Industrial Designer** emphasizes **interoperability** (controlling multiple devices like TVs, DVD players, phones, etc.) and **communication methods** (preferring **Bluetooth** over **infrared**, though cost-effective infrared may still be needed). The **User Interface Designer** focuses on **ease of use**, suggesting **buttons, touchscreens, or joystick controls**, and highlights **tactile feedback** and **visibility in the dark** (e.g., glow-in-the-dark buttons or simple black-and-white designs). The **Marketing Expert** agrees with the **universal remote concept** and notes that **infrared compatibility** is likely necessary. Key **user experience considerations** include **button visibility**, **tactile feedback**, **low power consumption**, and **rechargeability**. The **Industrial Designer** warns about **cost limitations**, making high-end features like displays challenging. The meeting concludes with **individual tasks** and a **follow-up meeting in 30 minutes**.",
+  "summ_sents": [
+    "A project kick-off meeting is held to develop a new **trendy, user-friendly, and original** television remote control",
+    "The team consists of a **Project Manager**, **Marketing Expert (Ruud)**, **User Interface Designer (Roo)**, and **Industrial Designer (Sebastian)**",
+    "The Project Manager introduces the **project goals**, including a **selling price of €25**, **profit target of €50 million**, and **production cost limit of €12.50**",
+    "The meeting includes a **tool training** for the **SMARTboard** and **presentation software**",
+    "The **three-stage design process** is outlined: **functional design**, **technical-functional design**, and **working design**",
+    "The **Industrial Designer** emphasizes **interoperability** (controlling multiple devices like TVs, DVD players, phones, etc.) and **communication methods** (preferring **Bluetooth** over **infrared**, though cost-effective infrared may still be needed)",
+    "The **User Interface Designer** focuses on **ease of use**, suggesting **buttons, touchscreens, or joystick controls**, and highlights **tactile feedback** and **visibility in the dark** (e.g., glow-in-the-dark buttons or simple black-and-white designs)",
+    "The **Marketing Expert** agrees with the **universal remote concept** and notes that **infrared compatibility** is likely necessary",
+    "Key **user experience considerations** include **button visibility**, **tactile feedback**, **low power consumption**, and **rechargeability**",
+    "The **Industrial Designer** warns about **cost limitations**, making high-end features like displays challenging",
+    "The meeting concludes with **individual tasks** and a **follow-up meeting in 30 minutes**",
+    ""
+  ]
+}

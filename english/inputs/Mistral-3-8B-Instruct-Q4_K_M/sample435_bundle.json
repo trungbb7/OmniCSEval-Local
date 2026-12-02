@@ -1,0 +1,11 @@
+{
+  "summary": "Person1# asks where Bill is, noting the ambassador has arrived and the meeting starts at 9 am. Person2# speculates Bill is late due to traffic, despite his suburban commute. Person1# corrects that Bill takes the train, implying he likely overslept. They discuss Bill’s early start time and lengthy commute (over 2 hours) involving multiple train transfers from Lancaster. Person1# questions why Bill doesn’t drive, to which Person2# explains parking and traffic issues make driving impractical.",
+  "summ_sents": [
+    "Person1# asks where Bill is, noting the ambassador has arrived and the meeting starts at 9 am",
+    "Person2# speculates Bill is late due to traffic, despite his suburban commute",
+    "Person1# corrects that Bill takes the train, implying he likely overslept",
+    "They discuss Bill’s early start time and lengthy commute (over 2 hours) involving multiple train transfers from Lancaster",
+    "Person1# questions why Bill doesn’t drive, to which Person2# explains parking and traffic issues make driving impractical",
+    ""
+  ]
+}

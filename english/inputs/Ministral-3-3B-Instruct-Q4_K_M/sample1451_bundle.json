@@ -1,0 +1,15 @@
+{
+  "summary": "A patient reported experiencing right elbow pain for about four days, primarily localized to the medial (inner) side of the elbow, with occasional radiation down the forearm but not into the shoulder. The pain was rated around a six on a scale of zero to ten and kept them awake at night. They tried ibuprofen for relief but found it only partially effective. No history of prior elbow injury was noted. During the physical exam, the doctor identified tenderness at the medial epicondyle, pain with wrist pronation, and pain upon resistance against wrist flexion. An X-ray revealed no fractures or bony abnormalities. The doctor diagnosed medial epicondylitis (tennis elbow), likely caused by overuse from pottery work. The treatment plan included rest, a sling for daytime use, ice application (twenty minutes, three times daily), ibuprofen (600 mg q.6 h. with food for one week), and a hiatus from pottery activities for several weeks. Follow-up was scheduled for one week to assess progress.",
+  "summ_sents": [
+    "A patient reported experiencing right elbow pain for about four days, primarily localized to the medial (inner) side of the elbow, with occasional radiation down the forearm but not into the shoulder",
+    "The pain was rated around a six on a scale of zero to ten and kept them awake at night",
+    "They tried ibuprofen for relief but found it only partially effective",
+    "No history of prior elbow injury was noted",
+    "During the physical exam, the doctor identified tenderness at the medial epicondyle, pain with wrist pronation, and pain upon resistance against wrist flexion",
+    "An X-ray revealed no fractures or bony abnormalities",
+    "The doctor diagnosed medial epicondylitis (tennis elbow), likely caused by overuse from pottery work",
+    "The treatment plan included rest, a sling for daytime use, ice application (twenty minutes, three times daily), ibuprofen (600 mg q.6 h. with food for one week), and a hiatus from pottery activities for several weeks",
+    "Follow-up was scheduled for one week to assess progress",
+    ""
+  ]
+}

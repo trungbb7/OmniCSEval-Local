@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor extends belated birthday wishes to the patient, who is now 62 years old. Patient thanks the doctor and shares that she used to be right-handed but now writes with her left hand. Doctor confirms her identity as a white female. Patient reveals she was first diagnosed with tremors in fifth grade, initially in her right hand. She was prescribed Propranolol in her early twenties but switched to primidone and clonazepam about ten years ago. Patient notes improvement in tremors and anxiety with clonazepam, though writing remains difficult. Tremors have expanded to include head and voice tremors over the past six to seven years. Migraines without aura occur rarely. Patient mentions occasional stress incontinence. Last MRI in 2001 was normal.",
+  "summ_sents": [
+    "Doctor extends belated birthday wishes to the patient, who is now 62 years old",
+    "Patient thanks the doctor and shares that she used to be right-handed but now writes with her left hand",
+    "Doctor confirms her identity as a white female",
+    "Patient reveals she was first diagnosed with tremors in fifth grade, initially in her right hand",
+    "She was prescribed Propranolol in her early twenties but switched to primidone and clonazepam about ten years ago",
+    "Patient notes improvement in tremors and anxiety with clonazepam, though writing remains difficult",
+    "Tremors have expanded to include head and voice tremors over the past six to seven years",
+    "Migraines without aura occur rarely",
+    "Patient mentions occasional stress incontinence",
+    "Last MRI in 2001 was normal",
+    ""
+  ]
+}

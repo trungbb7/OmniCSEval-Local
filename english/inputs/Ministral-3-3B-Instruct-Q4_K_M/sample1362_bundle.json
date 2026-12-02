@@ -1,0 +1,14 @@
+{
+  "summary": "A 55-year-old male patient, John, with a past medical history of anxiety and epilepsy presents with an elevated blood sugar level, requiring treatment in the emergency room. His recent stress, lack of monitoring, and increased visitors contributed to his hyperglycemia. Despite borderline past hemoglobin A1c levels (~6), his current A1c is now 8. The patient was prescribed metformin (500 mg twice daily) for newly diagnosed diabetes. His physical exam revealed trace pitting edema in the lower extremities, likely due to fluid intake in the ER. No recent chest pain, shortness of breath, fever, or seizures were reported. The doctor plans to continue Keppra for epilepsy and discuss winter-related anxiety management. Follow-up hemoglobin A1c and neurologist appointment are scheduled.",
+  "summ_sents": [
+    "A 55-year-old male patient, John, with a past medical history of anxiety and epilepsy presents with an elevated blood sugar level, requiring treatment in the emergency room",
+    "His recent stress, lack of monitoring, and increased visitors contributed to his hyperglycemia",
+    "Despite borderline past hemoglobin A1c levels (~6), his current A1c is now 8",
+    "The patient was prescribed metformin (500 mg twice daily) for newly diagnosed diabetes",
+    "His physical exam revealed trace pitting edema in the lower extremities, likely due to fluid intake in the ER",
+    "No recent chest pain, shortness of breath, fever, or seizures were reported",
+    "The doctor plans to continue Keppra for epilepsy and discuss winter-related anxiety management",
+    "Follow-up hemoglobin A1c and neurologist appointment are scheduled",
+    ""
+  ]
+}

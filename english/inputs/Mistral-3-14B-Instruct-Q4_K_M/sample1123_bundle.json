@@ -1,0 +1,15 @@
+{
+  "summary": "Jack Armani, a 63-year-old patient with type 2 diabetes and high blood pressure, calls his GP for a telephone appointment. He reports waking up an hour prior with sudden inability to move his left arm, accompanied by tingling on the left side of his face, difficulty swallowing, and slightly impaired speech. He denies any pain, discoloration, coldness in the hand, or symptoms in his left leg. The doctor expresses concern over stroke-like symptoms and immediately arranges for an ambulance to be sent to his home. Jack confirms he lives alone, takes Metformin, losartan, and Amlodipine, and has a penicillin allergy. His father has heart disease, but no other significant family medical history is noted. Jack occasionally drinks a few beers over weekends. The doctor stays on the line to ensure Jack is accessible to the ambulance and reassures him that the stroke team will assess him at the hospital. Jack prepares to move to the front door while waiting for the ambulance.",
+  "summ_sents": [
+    "Jack Armani, a 63-year-old patient with type 2 diabetes and high blood pressure, calls his GP for a telephone appointment",
+    "He reports waking up an hour prior with sudden inability to move his left arm, accompanied by tingling on the left side of his face, difficulty swallowing, and slightly impaired speech",
+    "He denies any pain, discoloration, coldness in the hand, or symptoms in his left leg",
+    "The doctor expresses concern over stroke-like symptoms and immediately arranges for an ambulance to be sent to his home",
+    "Jack confirms he lives alone, takes Metformin, losartan, and Amlodipine, and has a penicillin allergy",
+    "His father has heart disease, but no other significant family medical history is noted",
+    "Jack occasionally drinks a few beers over weekends",
+    "The doctor stays on the line to ensure Jack is accessible to the ambulance and reassures him that the stroke team will assess him at the hospital",
+    "Jack prepares to move to the front door while waiting for the ambulance",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "Person1 shares their plan to visit New York on vacation and asks Person2 about the cost of a subway pass. Person2 explains that a one-way ticket costs $3 but suggests a seven-day pass for $31, which allows unlimited subway rides and avoids daily lines. Person1 finds the seven-day pass a better deal. They mention their interest in visiting many museums. Person2 expresses surprise at their interest in art. Person1 reveals they love painting and majored in art history, despite being a banker, as many assume they studied economics. Person2 admits they never would have guessed this about Person1.",
+  "summ_sents": [
+    "Person1 shares their plan to visit New York on vacation and asks Person2 about the cost of a subway pass",
+    "Person2 explains that a one-way ticket costs $3 but suggests a seven-day pass for $31, which allows unlimited subway rides and avoids daily lines",
+    "Person1 finds the seven-day pass a better deal",
+    "They mention their interest in visiting many museums",
+    "Person2 expresses surprise at their interest in art",
+    "Person1 reveals they love painting and majored in art history, despite being a banker, as many assume they studied economics",
+    "Person2 admits they never would have guessed this about Person1",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "Patient visits for a follow-up regarding their suspected atrial fibrillation. Doctor confirms the concern and notes the patient is not on Cardizem. Patient reports experiencing dizziness, vertigo, and lightheadedness. Doctor inquires about blood thinners (specifically Coumadin). Patient confirms they are on Coumadin but requests discontinuation due to frequent blood draws. Doctor acknowledges the inconvenience. Patient denies chest pain or shortness of breath but mentions improved mobility and reduced arm and back pain. Doctor reassures the patient and agrees to investigate further.",
+  "summ_sents": [
+    "Patient visits for a follow-up regarding their suspected atrial fibrillation",
+    "Doctor confirms the concern and notes the patient is not on Cardizem",
+    "Patient reports experiencing dizziness, vertigo, and lightheadedness",
+    "Doctor inquires about blood thinners (specifically Coumadin)",
+    "Patient confirms they are on Coumadin but requests discontinuation due to frequent blood draws",
+    "Doctor acknowledges the inconvenience",
+    "Patient denies chest pain or shortness of breath but mentions improved mobility and reduced arm and back pain",
+    "Doctor reassures the patient and agrees to investigate further",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "During the consultation, the doctor inquired about the patient’s urgent symptoms. The patient reported experiencing general dizziness, vertigo, and lightheadedness intermittently., along with occasional random headaches., intermittent neck pain, and muscle aches.. The patient also noted a new rash on their right calf, described as bruises., which they had noticed more frequently.. No fever, chills, or chest pain was currently present., though there had been some mild chest tightness previously.. The patient mentioned nausea during dizziness episodes but no vomiting or diarrhea.. Additionally, they experienced left shoulder discomfort, described as uncomfortable and tender., but not painful.. The doctor asked about blood sugar levels due to a history of gestational diabetes., and the patient reported a blood sugar level of 155 after lunch..",
+  "summ_sents": [
+    "During the consultation, the doctor inquired about the patient’s urgent symptoms",
+    "The patient reported experiencing general dizziness, vertigo, and lightheadedness intermittently",
+    ", along with occasional random headaches",
+    ", intermittent neck pain, and muscle aches",
+    ". The patient also noted a new rash on their right calf, described as bruises",
+    ", which they had noticed more frequently",
+    ". No fever, chills, or chest pain was currently present",
+    ", though there had been some mild chest tightness previously",
+    ". The patient mentioned nausea during dizziness episodes but no vomiting or diarrhea",
+    ". Additionally, they experienced left shoulder discomfort, described as uncomfortable and tender",
+    ", but not painful",
+    ". The doctor asked about blood sugar levels due to a history of gestational diabetes",
+    ", and the patient reported a blood sugar level of 155 after lunch",
+    "."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A group of PhD students and a professor discuss progress and plans related to speech recognition and image processing projects. PhD C reports on experiments with HTK backend training iterations, reducing them from 3, 7, 7, 7 to 3, 2, 2, 5, which significantly speeds up training without affecting results. PhD C also compiled HTK for Linux boxes, enabling parallel processing on a five-processor IBM machine. PhD A discusses a conference call regarding Aurora project metrics, specifically the weighting of error rates and improvements across different conditions (well-matched, medium-matched, highly-mismatched). There is debate on whether to average relative improvements or combine error rates first, with concerns about the inconsistency and potential bias towards well-matched cases. A new baseline system with MFCC and a voice activity detector (VAD) is proposed, with potential changes in improvement thresholds. PhD A shares results from experiments with spectral subtraction, LDA filtering, and online normalization, noting improvements in well-matched cases but slight degradation in mismatched cases. PhD A and PhD F discuss voicing detection features using FFT and mel filter banks, exploring the variance of the excitation spectrum to differentiate voiced and unvoiced sounds. The professor explains the intuition behind these features, relating them to the excitation signal and vocal tract model. PhD D mentions a change in approach for reverberation removal, opting to re-synthesize audio instead of integrating directly into feature computation. Grad E shares findings on modulation spectrum importance in speech recognition, referencing historical papers by Kanedera, Hermansky, and Arai. The group decides to move on to discussing digits.",
+  "summ_sents": [
+    "A group of PhD students and a professor discuss progress and plans related to speech recognition and image processing projects",
+    "PhD C reports on experiments with HTK backend training iterations, reducing them from 3, 7, 7, 7 to 3, 2, 2, 5, which significantly speeds up training without affecting results",
+    "PhD C also compiled HTK for Linux boxes, enabling parallel processing on a five-processor IBM machine",
+    "PhD A discusses a conference call regarding Aurora project metrics, specifically the weighting of error rates and improvements across different conditions (well-matched, medium-matched, highly-mismatched)",
+    "There is debate on whether to average relative improvements or combine error rates first, with concerns about the inconsistency and potential bias towards well-matched cases",
+    "A new baseline system with MFCC and a voice activity detector (VAD) is proposed, with potential changes in improvement thresholds",
+    "PhD A shares results from experiments with spectral subtraction, LDA filtering, and online normalization, noting improvements in well-matched cases but slight degradation in mismatched cases",
+    "PhD A and PhD F discuss voicing detection features using FFT and mel filter banks, exploring the variance of the excitation spectrum to differentiate voiced and unvoiced sounds",
+    "The professor explains the intuition behind these features, relating them to the excitation signal and vocal tract model",
+    "PhD D mentions a change in approach for reverberation removal, opting to re-synthesize audio instead of integrating directly into feature computation",
+    "Grad E shares findings on modulation spectrum importance in speech recognition, referencing historical papers by Kanedera, Hermansky, and Arai",
+    "The group decides to move on to discussing digits",
+    ""
+  ]
+}

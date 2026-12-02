@@ -1,0 +1,18 @@
+{
+  "summary": "The team holds their third meeting to discuss the conceptual design of a new remote control. The Project Manager starts by summarizing past decisions, including rejecting speech recognition technology and being undecided about using an LCD screen due to cost. Marketing presents user preferences, highlighting that users prioritize a fancy look and feel over functionality and technological innovation. They mention trends like fruit and vegetable textures in fashion and a 'spongy' feel in the USA. The team debates the shape of the remote, initially considering a banana but shifting towards a pepper (capsicum) due to better ergonomics. The Industrial Designer proposes a double-curve design with elastic plastic for durability and a base station for recharging and locating the remote. The User Interface expert suggests scroll wheels for channel and volume control, a turbo button for faster channel switching, and a stylized banana shape. The team decides against an LCD screen and speech recognition for the prototype. They agree to build a prototype with a stylized banana shape, scroll wheels, a turbo button, and a base station for recharging and locating. Marketing suggests keyword spotting for future prototypes. The next steps involve designing the prototype, with Marketing tasked to conduct product evaluation. The meeting concludes with a plan to revisit these ideas in the next meeting.",
+  "summ_sents": [
+    "The team holds their third meeting to discuss the conceptual design of a new remote control",
+    "The Project Manager starts by summarizing past decisions, including rejecting speech recognition technology and being undecided about using an LCD screen due to cost",
+    "Marketing presents user preferences, highlighting that users prioritize a fancy look and feel over functionality and technological innovation",
+    "They mention trends like fruit and vegetable textures in fashion and a 'spongy' feel in the USA",
+    "The team debates the shape of the remote, initially considering a banana but shifting towards a pepper (capsicum) due to better ergonomics",
+    "The Industrial Designer proposes a double-curve design with elastic plastic for durability and a base station for recharging and locating the remote",
+    "The User Interface expert suggests scroll wheels for channel and volume control, a turbo button for faster channel switching, and a stylized banana shape",
+    "The team decides against an LCD screen and speech recognition for the prototype",
+    "They agree to build a prototype with a stylized banana shape, scroll wheels, a turbo button, and a base station for recharging and locating",
+    "Marketing suggests keyword spotting for future prototypes",
+    "The next steps involve designing the prototype, with Marketing tasked to conduct product evaluation",
+    "The meeting concludes with a plan to revisit these ideas in the next meeting",
+    ""
+  ]
+}

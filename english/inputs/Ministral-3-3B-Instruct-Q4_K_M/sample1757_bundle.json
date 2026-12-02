@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor: Asks Mary how she is. Patient: Reports an ulcer on her right hip, similar to the previous one. Doctor: Remembers the previous ulcer took three treatment cycles to resolve. Patient: Mentions persistent concerns about a hidden spinal split (residual spina bifida). Doctor: Confirms residual spina bifida and links it to her wheelchair use. Patient: Expresses frustration over spending 16 hours daily in a wheelchair. Doctor: Explains the ulcer is a pressure sore on the right trochanter area. Patient: Reflects on celebrating her 30th birthday while confined to the wheelchair. Doctor: Notes the ulcer has been present for several weeks. Patient: Acknowledges no recent symptoms like chills or fever. Doctor: Asks if there are any other symptoms. Patient: Confirms no additional symptoms.",
+  "summ_sents": [
+    "Doctor: Asks Mary how she is",
+    "Patient: Reports an ulcer on her right hip, similar to the previous one",
+    "Doctor: Remembers the previous ulcer took three treatment cycles to resolve",
+    "Patient: Mentions persistent concerns about a hidden spinal split (residual spina bifida)",
+    "Doctor: Confirms residual spina bifida and links it to her wheelchair use",
+    "Patient: Expresses frustration over spending 16 hours daily in a wheelchair",
+    "Doctor: Explains the ulcer is a pressure sore on the right trochanter area",
+    "Patient: Reflects on celebrating her 30th birthday while confined to the wheelchair",
+    "Doctor: Notes the ulcer has been present for several weeks",
+    "Patient: Acknowledges no recent symptoms like chills or fever",
+    "Doctor: Asks if there are any other symptoms",
+    "Patient: Confirms no additional symptoms",
+    ""
+  ]
+}

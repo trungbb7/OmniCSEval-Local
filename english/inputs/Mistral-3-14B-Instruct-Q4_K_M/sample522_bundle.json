@@ -1,0 +1,10 @@
+{
+  "summary": "A customer is struggling to configure their Xbox Elite controller on PC using the Xbox app. They confirm they’re connected via USB but the app doesn’t recognize the controller, showing repeated prompts to 'connect controller to start'. The support agent suggests trying different USB ports and checking if a standard controller works, but the customer lacks one. The agent then directs them to a troubleshooting guide for further assistance.",
+  "summ_sents": [
+    "A customer is struggling to configure their Xbox Elite controller on PC using the Xbox app",
+    "They confirm they’re connected via USB but the app doesn’t recognize the controller, showing repeated prompts to 'connect controller to start'",
+    "The support agent suggests trying different USB ports and checking if a standard controller works, but the customer lacks one",
+    "The agent then directs them to a troubleshooting guide for further assistance",
+    ""
+  ]
+}

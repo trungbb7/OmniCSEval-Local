@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reaches out to **@AskPlayStation** for PS4 support after encountering issues post-system software update. The agent (@305746) first directs them to general troubleshooting steps. When those don’t resolve the problem, the agent suggests entering **Safe Mode** and restoring default settings, which temporarily fixes the issue. However, the problem recurs the next day. The agent apologizes and mentions sending further instructions via Twitter DM. The conversation ends without additional details on the follow-up",
+  "summ_sents": [
+    "A customer reaches out to **@AskPlayStation** for PS4 support after encountering issues post-system software update",
+    "The agent (@305746) first directs them to general troubleshooting steps",
+    "When those don’t resolve the problem, the agent suggests entering **Safe Mode** and restoring default settings, which temporarily fixes the issue",
+    "However, the problem recurs the next day",
+    "The agent apologizes and mentions sending further instructions via Twitter DM",
+    "The conversation ends without additional details on the follow-up"
+  ]
+}

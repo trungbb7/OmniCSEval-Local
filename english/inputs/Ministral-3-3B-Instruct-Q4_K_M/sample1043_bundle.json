@@ -1,0 +1,15 @@
+{
+  "summary": "#Person1# and #Person2# are planning to go to the supermarket. They initially discuss readiness and weather conditions. #Person2# notices freezing temperatures and heavy rain, including hail, outside. #Person1# suggests grabbing umbrellas and moving the car to avoid hail damage. They decide to wait for the hailstorm to clear. #Person2# suggests turning on the news for updates. #Person1# proposes making tea to warm up. #Person2# agrees and prepares tea while #Person1# moves the car. They remain uncertain about the duration of the hailstorm.",
+  "summ_sents": [
+    "#Person1# and #Person2# are planning to go to the supermarket",
+    "They initially discuss readiness and weather conditions",
+    "#Person2# notices freezing temperatures and heavy rain, including hail, outside",
+    "#Person1# suggests grabbing umbrellas and moving the car to avoid hail damage",
+    "They decide to wait for the hailstorm to clear",
+    "#Person2# suggests turning on the news for updates",
+    "#Person1# proposes making tea to warm up",
+    "#Person2# agrees and prepares tea while #Person1# moves the car",
+    "They remain uncertain about the duration of the hailstorm",
+    ""
+  ]
+}

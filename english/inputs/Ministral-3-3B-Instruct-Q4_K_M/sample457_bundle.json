@@ -1,0 +1,14 @@
+{
+  "summary": "A 33-year-old female patient named Janet presents with joint pain, primarily affecting her knees equally bilaterally, despite engaging in stair-based workouts she believed would strengthen them. Janet reports no other joint issues besides mentioning a prior right shoulder rotator cuff repair two years ago with no subsequent problems. Her blood sugars are well-controlled, she has no recent infections, and her hypertension is managed with medication (Norvasc 5 mg daily). During the physical exam, Janet shows mild erythema, edema, and effusion on her left knee, with reduced flexion/extension but normal strength in her lower extremities. X-rays reveal no abnormal findings, suggesting a possible strain. Lab results indicate a slightly elevated A1C (diabetes control) and no signs of infection. The doctor’s plan includes ordering autoimmune labs to investigate the knee pain, prescribing meloxicam (15 mg daily) for inflammation, and referring Janet to physical therapy. Additionally, she is advised to monitor her blood pressure at home and continue her current medications (metformin for diabetes and Norvasc for hypertension). A lipid profile is also ordered for further evaluation.",
+  "summ_sents": [
+    "A 33-year-old female patient named Janet presents with joint pain, primarily affecting her knees equally bilaterally, despite engaging in stair-based workouts she believed would strengthen them. Janet reports no other joint issues besides mentioning a prior right shoulder rotator cuff repair two years ago with no subsequent problems",
+    "Her blood sugars are well-controlled, she has no recent infections, and her hypertension is managed with medication (Norvasc 5 mg daily)",
+    "During the physical exam, Janet shows mild erythema, edema, and effusion on her left knee, with reduced flexion/extension but normal strength in her lower extremities",
+    "X-rays reveal no abnormal findings, suggesting a possible strain",
+    "Lab results indicate a slightly elevated A1C (diabetes control) and no signs of infection",
+    "The doctor’s plan includes ordering autoimmune labs to investigate the knee pain, prescribing meloxicam (15 mg daily) for inflammation, and referring Janet to physical therapy",
+    "Additionally, she is advised to monitor her blood pressure at home and continue her current medications (metformin for diabetes and Norvasc for hypertension)",
+    "A lipid profile is also ordered for further evaluation",
+    ""
+  ]
+}

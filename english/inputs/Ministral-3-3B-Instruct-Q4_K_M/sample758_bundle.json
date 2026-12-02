@@ -1,0 +1,16 @@
+{
+  "summary": "Matthew presents with right knee pain, hypertension, and uncontrolled diabetes. The knee pain occurred during a basketball game two years ago, leading to a pop, swelling, and difficulty walking. He plays basketball infrequently and reports pain localized to the medial aspect of the knee. Symptoms include achy pain (pain level ~4/10), reduced swelling overnight, and partial weight-bearing with favoring. Physical exam reveals medial knee tenderness, mild swelling, and no bony fractures (normal X-ray). Doctor diagnoses an MCL strain/tear. Prescriptions include Tylenol, Meloxicam, and a knee immobilizer for 2 weeks. Recommendations include daily blood sugar monitoring, improved diet, and increased Norvasc dosage. Follow-up scheduled in two weeks. Doctor advises caution with strawberries due to sugar content for diabetes management.",
+  "summ_sents": [
+    "Matthew presents with right knee pain, hypertension, and uncontrolled diabetes",
+    "The knee pain occurred during a basketball game two years ago, leading to a pop, swelling, and difficulty walking",
+    "He plays basketball infrequently and reports pain localized to the medial aspect of the knee",
+    "Symptoms include achy pain (pain level ~4/10), reduced swelling overnight, and partial weight-bearing with favoring",
+    "Physical exam reveals medial knee tenderness, mild swelling, and no bony fractures (normal X-ray)",
+    "Doctor diagnoses an MCL strain/tear",
+    "Prescriptions include Tylenol, Meloxicam, and a knee immobilizer for 2 weeks",
+    "Recommendations include daily blood sugar monitoring, improved diet, and increased Norvasc dosage",
+    "Follow-up scheduled in two weeks",
+    "Doctor advises caution with strawberries due to sugar content for diabetes management",
+    ""
+  ]
+}

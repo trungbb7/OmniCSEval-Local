@@ -1,0 +1,19 @@
+{
+  "summary": "The team holds a functional design meeting for a new remote control project. The Project Manager sets the agenda and asks team members to share their presentations. The Industrial Designer starts by explaining the functional components of the remote control, including the energy source, chip, user interface, and infrared terminal. He mentions that teletext functionality should be removed due to obsolescence and that the remote should focus solely on television use. The team discusses the need for a unique design incorporating company colors and slogans. The User Interface Designer presents findings on essential remote control functions, such as power, channel selection, and volume control. They agree to keep the design simple and minimal, focusing on core functionalities. Marketing presents survey results indicating that users dislike current remote designs and would pay more for stylish, functional remotes. They discuss the target audience, focusing on younger demographics (15-35 years old) due to their preference for stylish designs and higher willingness to pay. Voice recognition is considered as an additional feature but not a replacement for buttons. The team decides to target the 15-35 age group, aiming for a sleek, functional design with essential buttons and optional voice recognition. The Project Manager assigns follow-up tasks, including completing questionnaires, summarizing findings, and preparing for the next meeting. The next steps involve exploring component concepts and user interface trends.",
+  "summ_sents": [
+    "The team holds a functional design meeting for a new remote control project",
+    "The Project Manager sets the agenda and asks team members to share their presentations",
+    "The Industrial Designer starts by explaining the functional components of the remote control, including the energy source, chip, user interface, and infrared terminal",
+    "He mentions that teletext functionality should be removed due to obsolescence and that the remote should focus solely on television use",
+    "The team discusses the need for a unique design incorporating company colors and slogans",
+    "The User Interface Designer presents findings on essential remote control functions, such as power, channel selection, and volume control",
+    "They agree to keep the design simple and minimal, focusing on core functionalities",
+    "Marketing presents survey results indicating that users dislike current remote designs and would pay more for stylish, functional remotes",
+    "They discuss the target audience, focusing on younger demographics (15-35 years old) due to their preference for stylish designs and higher willingness to pay",
+    "Voice recognition is considered as an additional feature but not a replacement for buttons",
+    "The team decides to target the 15-35 age group, aiming for a sleek, functional design with essential buttons and optional voice recognition",
+    "The Project Manager assigns follow-up tasks, including completing questionnaires, summarizing findings, and preparing for the next meeting",
+    "The next steps involve exploring component concepts and user interface trends",
+    ""
+  ]
+}

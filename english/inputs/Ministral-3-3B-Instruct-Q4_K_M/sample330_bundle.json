@@ -1,0 +1,17 @@
+{
+  "summary": "Adriana, aged 26, presents with a persistent, worsening headache that has lasted for about three days. The pain is primarily around her right eye, dull but occasionally sharp. It fluctuates in intensity, with occasional nausea and eye sensitivity (including discomfort from bright lights and difficulty focusing). She reports neck stiffness and reduced work productivity due to focus issues. Adriana has a family history of migraines (her mother and sister frequently experience them, especially during seasonal changes). She tried Ibuprofen (three tablets daily) but found it ineffective. Her symptoms include occasional shooting lights and no vomiting, fever, or rashes. The doctor suspects a migraine-like condition. Recommended next steps include stronger pain relief (e.g., Naproxen, Paracetamol, or Codeine). A headache diary and follow-up in one to two weeks are advised. If symptoms worsen or new issues arise (e.g., vision loss, weakness), Adriana should seek prompt medical attention.",
+  "summ_sents": [
+    "Adriana, aged 26, presents with a persistent, worsening headache that has lasted for about three days",
+    "The pain is primarily around her right eye, dull but occasionally sharp",
+    "It fluctuates in intensity, with occasional nausea and eye sensitivity (including discomfort from bright lights and difficulty focusing)",
+    "She reports neck stiffness and reduced work productivity due to focus issues",
+    "Adriana has a family history of migraines (her mother and sister frequently experience them, especially during seasonal changes)",
+    "She tried Ibuprofen (three tablets daily) but found it ineffective",
+    "Her symptoms include occasional shooting lights and no vomiting, fever, or rashes",
+    "The doctor suspects a migraine-like condition",
+    "Recommended next steps include stronger pain relief (e.g., Naproxen, Paracetamol, or Codeine)",
+    "A headache diary and follow-up in one to two weeks are advised",
+    "If symptoms worsen or new issues arise (e.g., vision loss, weakness), Adriana should seek prompt medical attention",
+    ""
+  ]
+}

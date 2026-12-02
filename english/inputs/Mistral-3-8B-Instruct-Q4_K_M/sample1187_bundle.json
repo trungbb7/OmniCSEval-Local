@@ -1,0 +1,15 @@
+{
+  "summary": "Roberto Mendoza, a 48-year-old male (born January 1, 1992), consults with Doctor Gohil via Babylon regarding a three-day history of persistent diarrhea, abdominal pain, and vomiting. He mentions occasional nausea and frequent trips to the toilet, with no blood in stool or vomit. Roberto has asthma and uses an inhaler, though he suspects his recent inhaler change might be a contributing factor. He also expresses concern due to his father’s history of bowel cancer. Doctor Gohil assesses his symptoms as likely gastroenteritis (tummy infection) caused by possibly eating bad food. Recommendations include staying hydrated, monitoring for fever, and avoiding antibiotics. Roberto agrees to wait a day or two before seeing a GP in person if symptoms worsen. He remains concerned about bowel cancer risk but is reassured that current symptoms are unlikely to be related. The conversation concludes with Roberto thanking the doctor and scheduling a GP appointment if needed.",
+  "summ_sents": [
+    "Roberto Mendoza, a 48-year-old male (born January 1, 1992), consults with Doctor Gohil via Babylon regarding a three-day history of persistent diarrhea, abdominal pain, and vomiting",
+    "He mentions occasional nausea and frequent trips to the toilet, with no blood in stool or vomit",
+    "Roberto has asthma and uses an inhaler, though he suspects his recent inhaler change might be a contributing factor",
+    "He also expresses concern due to his father’s history of bowel cancer",
+    "Doctor Gohil assesses his symptoms as likely gastroenteritis (tummy infection) caused by possibly eating bad food",
+    "Recommendations include staying hydrated, monitoring for fever, and avoiding antibiotics",
+    "Roberto agrees to wait a day or two before seeing a GP in person if symptoms worsen",
+    "He remains concerned about bowel cancer risk but is reassured that current symptoms are unlikely to be related",
+    "The conversation concludes with Roberto thanking the doctor and scheduling a GP appointment if needed",
+    ""
+  ]
+}

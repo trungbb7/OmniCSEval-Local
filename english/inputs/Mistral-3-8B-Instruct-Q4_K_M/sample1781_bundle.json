@@ -1,0 +1,11 @@
+{
+  "summary": "#Person2# expresses interest in learning about the company’s operations and asks for a tour. #Person1# agrees and begins the tour by pointing out the office block, which houses all administrative departments. #Person2# inquires about the annual expenditure on research and development, to which #Person1# responds that it is roughly 3-4% of gross sales. #Person2# then asks about the building opposite them, and #Person1# identifies it as the warehouse, which stores fast-moving items to fulfill urgent orders quickly. Finally, #Person2# asks about the delivery time for an order, and #Person1# explains that it depends on the order size and the items requested.",
+  "summ_sents": [
+    "#Person2# expresses interest in learning about the company’s operations and asks for a tour",
+    "#Person1# agrees and begins the tour by pointing out the office block, which houses all administrative departments",
+    "#Person2# inquires about the annual expenditure on research and development, to which #Person1# responds that it is roughly 3-4% of gross sales",
+    "#Person2# then asks about the building opposite them, and #Person1# identifies it as the warehouse, which stores fast-moving items to fulfill urgent orders quickly",
+    "Finally, #Person2# asks about the delivery time for an order, and #Person1# explains that it depends on the order size and the items requested",
+    ""
+  ]
+}

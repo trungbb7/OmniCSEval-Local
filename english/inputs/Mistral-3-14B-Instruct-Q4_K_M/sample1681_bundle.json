@@ -1,0 +1,15 @@
+{
+  "summary": "Sebastian, the Project Manager, kicks off the meeting for a new project to develop a trendy, original, and user-friendly remote control. He introduces the team: Michael (User Interface Designer), Guillermo (Marketing Expert), and Hemant (Industrial Designer). The meeting starts with a quick training session on the tools in the smart meeting room, including the whiteboard. Michael draws a spider, Guillermo jokingly mentions a panther but struggles to draw it, and Hemant attempts to draw an elephant. The team then discusses the project’s financial goals: a target selling price of 25 Euros and a projected profit of 50 million Euros. The focus shifts to deciding the type of remote control—whether it should be specific to certain devices or universal. Michael raises concerns about the price point and the need for market research to understand consumer expectations. Sebastian assigns market research to Guillermo and assigns tasks for the next steps: Michael will work on functional design and user requirements, while Hemant will focus on technical functions. The meeting concludes with plans for a follow-up session to discuss further details.",
+  "summ_sents": [
+    "Sebastian, the Project Manager, kicks off the meeting for a new project to develop a trendy, original, and user-friendly remote control",
+    "He introduces the team: Michael (User Interface Designer), Guillermo (Marketing Expert), and Hemant (Industrial Designer)",
+    "The meeting starts with a quick training session on the tools in the smart meeting room, including the whiteboard",
+    "Michael draws a spider, Guillermo jokingly mentions a panther but struggles to draw it, and Hemant attempts to draw an elephant",
+    "The team then discusses the project’s financial goals: a target selling price of 25 Euros and a projected profit of 50 million Euros",
+    "The focus shifts to deciding the type of remote control—whether it should be specific to certain devices or universal",
+    "Michael raises concerns about the price point and the need for market research to understand consumer expectations",
+    "Sebastian assigns market research to Guillermo and assigns tasks for the next steps: Michael will work on functional design and user requirements, while Hemant will focus on technical functions",
+    "The meeting concludes with plans for a follow-up session to discuss further details",
+    ""
+  ]
+}

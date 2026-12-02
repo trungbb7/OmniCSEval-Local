@@ -1,0 +1,22 @@
+{
+  "summary": "Patient reports experiencing symptoms over the past four days, including a sore throat that initially caused pain on swallowing but has since improved. a runny nose with persistent congestion. a dry cough that started recently. general fatigue and weakness. night sweats. mild fever that has subsided with Paracetamol and Ibuprofen. occasional headaches. mild exertional shortness of breath. general muscle aches. no ear pain, rashes, nausea, vomiting, or vision issues. no significant medical history (except a family history of type 2 diabetes and eczema). Patient lives alone, works as an accountant, and occasionally smokes cigars at work events. Doctor diagnoses likely viral upper respiratory tract infection or early flu. Recommends rest, hydration, and taking two days off work. Advises monitoring for worsening symptoms (high fever, labored breathing, chest pain) and returning if not improved by next week. Patient agrees and plans to take care.",
+  "summ_sents": [
+    "Patient reports experiencing symptoms over the past four days, including a sore throat that initially caused pain on swallowing but has since improved",
+    "a runny nose with persistent congestion",
+    "a dry cough that started recently",
+    "general fatigue and weakness",
+    "night sweats",
+    "mild fever that has subsided with Paracetamol and Ibuprofen",
+    "occasional headaches",
+    "mild exertional shortness of breath",
+    "general muscle aches",
+    "no ear pain, rashes, nausea, vomiting, or vision issues",
+    "no significant medical history (except a family history of type 2 diabetes and eczema)",
+    "Patient lives alone, works as an accountant, and occasionally smokes cigars at work events",
+    "Doctor diagnoses likely viral upper respiratory tract infection or early flu",
+    "Recommends rest, hydration, and taking two days off work",
+    "Advises monitoring for worsening symptoms (high fever, labored breathing, chest pain) and returning if not improved by next week",
+    "Patient agrees and plans to take care",
+    ""
+  ]
+}

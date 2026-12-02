@@ -1,0 +1,15 @@
+{
+  "summary": "Person1# requests Person2# (John) to come to their office immediately for a discussion. Person2# initially plans to come after finishing a document but complies when told to come right away. Upon arrival, Person1# informs Person2# that they must be let go due to downsizing. Person2# argues they work hard but is told their work is inefficient and they struggle to collaborate with colleagues. Person1# acknowledges some teamwork challenges but insists it’s too late for changes. Person1# is told the company is downsizing and they will be laid off. Person2# protests the decision as unfair. Person1# offers a resignation option instead of firing to improve their resume. Person2# agrees to consider it and asks for a decision by the end of the day.",
+  "summ_sents": [
+    "Person1# requests Person2# (John) to come to their office immediately for a discussion",
+    "Person2# initially plans to come after finishing a document but complies when told to come right away",
+    "Upon arrival, Person1# informs Person2# that they must be let go due to downsizing",
+    "Person2# argues they work hard but is told their work is inefficient and they struggle to collaborate with colleagues",
+    "Person1# acknowledges some teamwork challenges but insists it’s too late for changes",
+    "Person1# is told the company is downsizing and they will be laid off",
+    "Person2# protests the decision as unfair",
+    "Person1# offers a resignation option instead of firing to improve their resume",
+    "Person2# agrees to consider it and asks for a decision by the end of the day",
+    ""
+  ]
+}

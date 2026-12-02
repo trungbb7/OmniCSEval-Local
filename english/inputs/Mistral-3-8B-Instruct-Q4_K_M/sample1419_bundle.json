@@ -1,0 +1,14 @@
+{
+  "summary": "A customer contacted XboxSupport regarding offline gameplay where they completed a game but their story-related achievements did not unlock upon reconnecting to Xbox Live. The agent suggested playing the game online and waiting for the achievements to register, as the customer had been online the whole time. The customer confirmed they were online and unlocked other achievements but not the story ones. The agent asked if the achievements appeared unlocked on True Achievements, to which the customer replied they were still locked. The agent recommended redoing the steps on True Achievements while online, but the customer repeated the steps and still did not unlock the achievement. The agent provided a troubleshooting link but the customer followed all steps and waited 72 hours without success. The agent suggested filling out a survey on a forum to alert the proper teams, and the customer completed it. The agent advised waiting to see if the achievement unlocks on its own. The conversation concluded with the customer thanking the agent.",
+  "summ_sents": [
+    "A customer contacted XboxSupport regarding offline gameplay where they completed a game but their story-related achievements did not unlock upon reconnecting to Xbox Live",
+    "The agent suggested playing the game online and waiting for the achievements to register, as the customer had been online the whole time",
+    "The customer confirmed they were online and unlocked other achievements but not the story ones",
+    "The agent asked if the achievements appeared unlocked on True Achievements, to which the customer replied they were still locked",
+    "The agent recommended redoing the steps on True Achievements while online, but the customer repeated the steps and still did not unlock the achievement",
+    "The agent provided a troubleshooting link but the customer followed all steps and waited 72 hours without success",
+    "The agent suggested filling out a survey on a forum to alert the proper teams, and the customer completed it",
+    "The agent advised waiting to see if the achievement unlocks on its own",
+    "The conversation concluded with the customer thanking the agent."
+  ]
+}

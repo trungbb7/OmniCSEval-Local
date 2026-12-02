@@ -1,0 +1,12 @@
+{
+  "summary": "Customer reports an issue with setting their Xbox as their home console. Agent provides a link to a guide for setting a home Xbox but the customer finds it unhelpful. Customer receives an error message when trying to save changes. Agent suggests re-adding the account and following additional steps, but the customer states it doesn’t work. Customer speculates their account may already have a designated home Xbox. Agent advises the customer to contact Xbox Support’s chat team for further assistance.",
+  "summ_sents": [
+    "Customer reports an issue with setting their Xbox as their home console",
+    "Agent provides a link to a guide for setting a home Xbox but the customer finds it unhelpful",
+    "Customer receives an error message when trying to save changes",
+    "Agent suggests re-adding the account and following additional steps, but the customer states it doesn’t work",
+    "Customer speculates their account may already have a designated home Xbox",
+    "Agent advises the customer to contact Xbox Support’s chat team for further assistance",
+    ""
+  ]
+}

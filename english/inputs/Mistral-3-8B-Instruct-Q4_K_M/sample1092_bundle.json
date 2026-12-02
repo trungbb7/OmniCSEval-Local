@@ -1,0 +1,13 @@
+{
+  "summary": "A fifty-eight-year-old patient consults a doctor regarding progressive vision difficulties that began a year ago. Initially, she experienced a gradual loss of color vision. Over the past two months, she has noticed persistent blurry vision across her entire field of view, along with a blind spot in her right eye. Her symptoms have remained relatively stable, with minor fluctuations where she occasionally feels slight improvement. The patient denies experiencing weakness, dizziness, vertigo, nausea, vomiting, double vision, headaches, or eye pain. She has no other health concerns aside from the vision problems. The doctor proceeds to examine her.",
+  "summ_sents": [
+    "A fifty-eight-year-old patient consults a doctor regarding progressive vision difficulties that began a year ago",
+    "Initially, she experienced a gradual loss of color vision",
+    "Over the past two months, she has noticed persistent blurry vision across her entire field of view, along with a blind spot in her right eye",
+    "Her symptoms have remained relatively stable, with minor fluctuations where she occasionally feels slight improvement",
+    "The patient denies experiencing weakness, dizziness, vertigo, nausea, vomiting, double vision, headaches, or eye pain",
+    "She has no other health concerns aside from the vision problems",
+    "The doctor proceeds to examine her",
+    ""
+  ]
+}

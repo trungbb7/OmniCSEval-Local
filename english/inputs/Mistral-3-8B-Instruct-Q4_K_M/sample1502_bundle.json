@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# requests a taxi to take them to the railway station. #Person2# confirms and invites #Person1# to hop in. #Person1# inquires about the travel time, to which #Person2# replies it will take about 20 minutes. #Person1# mentions the heavy traffic and #Person2# acknowledges it. #Person1# asks if it is rush hour, and #Person2# confirms it is. #Person1# states they are not in a hurry and asks #Person2# to drive slowly and carefully. #Person2# agrees to drive carefully.",
+  "summ_sents": [
+    "#Person1# requests a taxi to take them to the railway station",
+    "#Person2# confirms and invites #Person1# to hop in",
+    "#Person1# inquires about the travel time, to which #Person2# replies it will take about 20 minutes",
+    "#Person1# mentions the heavy traffic and #Person2# acknowledges it",
+    "#Person1# asks if it is rush hour, and #Person2# confirms it is",
+    "#Person1# states they are not in a hurry and asks #Person2# to drive slowly and carefully",
+    "#Person2# agrees to drive carefully",
+    ""
+  ]
+}

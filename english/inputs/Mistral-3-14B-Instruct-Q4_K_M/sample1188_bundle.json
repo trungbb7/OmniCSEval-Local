@@ -1,0 +1,18 @@
+{
+  "summary": "The team holds a conceptual design meeting for a new remote device. The Project Manager recaps the last meeting’s decisions, including incorporating the company logo and color scheme, designing a simple device with two pages of features (primary and backup), and ensuring it meets technical requirements without overwhelming customers. The Industrial Designer presents options for components, including power supply (standard battery, dynamo, kinetic, or solar cells), buttons (integrated push buttons, scroll wheel), and printed circuit boards (simple, regular, or advanced). The team decides on a kinetic power supply for ease of use and battery replacement avoidance. They opt for simple push buttons over scroll wheels due to cost and aesthetic concerns. The simple circuit board is chosen to minimize costs, with speech recognition as an optional extra feature. The User Interface Designer notes that current remotes lack sleek designs and suggests avoiding scroll buttons and focusing on a basic model with potential future upgrades. Marketing presents fashion trends, suggesting a spongy feel and fruit/vegetable themes, but the team decides against fruit-shaped buttons due to potential confusion and fashion volatility. A rubber case with a single curve is chosen for a sleek look. The standby button will be shaped like an apple to incorporate a subtle trend. The team agrees to keep button designs simple and self-explanatory. The Project Manager assigns tasks for further development and concludes the meeting.",
+  "summ_sents": [
+    "The team holds a conceptual design meeting for a new remote device",
+    "The Project Manager recaps the last meeting’s decisions, including incorporating the company logo and color scheme, designing a simple device with two pages of features (primary and backup), and ensuring it meets technical requirements without overwhelming customers",
+    "The Industrial Designer presents options for components, including power supply (standard battery, dynamo, kinetic, or solar cells), buttons (integrated push buttons, scroll wheel), and printed circuit boards (simple, regular, or advanced)",
+    "The team decides on a kinetic power supply for ease of use and battery replacement avoidance",
+    "They opt for simple push buttons over scroll wheels due to cost and aesthetic concerns",
+    "The simple circuit board is chosen to minimize costs, with speech recognition as an optional extra feature",
+    "The User Interface Designer notes that current remotes lack sleek designs and suggests avoiding scroll buttons and focusing on a basic model with potential future upgrades",
+    "Marketing presents fashion trends, suggesting a spongy feel and fruit/vegetable themes, but the team decides against fruit-shaped buttons due to potential confusion and fashion volatility",
+    "A rubber case with a single curve is chosen for a sleek look",
+    "The standby button will be shaped like an apple to incorporate a subtle trend",
+    "The team agrees to keep button designs simple and self-explanatory",
+    "The Project Manager assigns tasks for further development and concludes the meeting",
+    ""
+  ]
+}

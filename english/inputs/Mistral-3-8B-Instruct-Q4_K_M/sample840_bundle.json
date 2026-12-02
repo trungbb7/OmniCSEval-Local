@@ -1,0 +1,9 @@
+{
+  "summary": "User plans a trip from Cambridge to Leicester, booking a train (TR8080) for Thursday arriving at 13:06 for four people, with a total fare of 151.19 GBP payable at the station, reference number **3EF4MBB7**. User requests a high-end restaurant booking in Leicester city centre for 11:15 on the same day for four people, with no specific cuisine preference. User books a table at Bedouin (African cuisine) with a reservation reference **A69RQEJA**, valid for 15 minutes.",
+  "summ_sents": [
+    "User plans a trip from Cambridge to Leicester, booking a train (TR8080) for Thursday arriving at 13:06 for four people, with a total fare of 151.19 GBP payable at the station, reference number **3EF4MBB7**",
+    "User requests a high-end restaurant booking in Leicester city centre for 11:15 on the same day for four people, with no specific cuisine preference",
+    "User books a table at Bedouin (African cuisine) with a reservation reference **A69RQEJA**, valid for 15 minutes",
+    ""
+  ]
+}

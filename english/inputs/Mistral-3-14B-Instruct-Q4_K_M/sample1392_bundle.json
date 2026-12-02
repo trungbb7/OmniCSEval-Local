@@ -1,0 +1,22 @@
+{
+  "summary": "Grad A starts a short meeting with four agenda items, three requested by Jane who is absent. PhD F reports on transcription status: IBM sent out tapes for transcription a week or a half ago, and Jane is progressing with ICSI transcriptions but is running out of EDUs due to some awaiting IBM. PhD D asks if Jane’s transcribers can work on SmartKom data in parallel, and Grad A confirms they are not waiting on IBM data. Grad A plans to send participant approval forms with links to transcripts and audio for edits. Grad F mentions maintaining a web page for transcription status updates, and Grad A agrees to share it with the list. Grad A discusses DARPA demo status, noting backend progress but delays due to lack of Tcl-TK expertise, and plans to work with Don. Grad E shows an X Waves display for prosodic features, suggesting it could be useful for the demo. Discussion on disk space issues arises, with Grad E offering 12 GB from their machine, and Grad A proposing to use new SUN-Blades for scratch disk. Professor B suggests a conversation with Dave Johnson about disk space solutions. PhD D proposes a separate meeting for recognition-related topics, and the group agrees to alternate meeting focus between data and recognition. PhD D shares recognition results: PLP and Mel Cepstra front-ends yield similar performance, and combining them improves results by 1.5%. PhD D discusses the importance of read speech data in training, and the potential to use more datasets like Macrophone and Hub-4. PhD F and PhD D discuss the tandem system, with PhD F converting SRI alignments into label files for training a new MLP. PhD D suggests running a hybrid system for evaluation and discusses the potential benefits of embedded training. Professor B advises starting with a smaller net (2000 hidden units) for training, and PhD F agrees to begin with that. The meeting concludes with a light-hearted remark about the short duration and lack of substantial discussion.",
+  "summ_sents": [
+    "Grad A starts a short meeting with four agenda items, three requested by Jane who is absent",
+    "PhD F reports on transcription status: IBM sent out tapes for transcription a week or a half ago, and Jane is progressing with ICSI transcriptions but is running out of EDUs due to some awaiting IBM",
+    "PhD D asks if Jane’s transcribers can work on SmartKom data in parallel, and Grad A confirms they are not waiting on IBM data",
+    "Grad A plans to send participant approval forms with links to transcripts and audio for edits",
+    "Grad F mentions maintaining a web page for transcription status updates, and Grad A agrees to share it with the list",
+    "Grad A discusses DARPA demo status, noting backend progress but delays due to lack of Tcl-TK expertise, and plans to work with Don",
+    "Grad E shows an X Waves display for prosodic features, suggesting it could be useful for the demo",
+    "Discussion on disk space issues arises, with Grad E offering 12 GB from their machine, and Grad A proposing to use new SUN-Blades for scratch disk",
+    "Professor B suggests a conversation with Dave Johnson about disk space solutions",
+    "PhD D proposes a separate meeting for recognition-related topics, and the group agrees to alternate meeting focus between data and recognition",
+    "PhD D shares recognition results: PLP and Mel Cepstra front-ends yield similar performance, and combining them improves results by 1.5%",
+    "PhD D discusses the importance of read speech data in training, and the potential to use more datasets like Macrophone and Hub-4",
+    "PhD F and PhD D discuss the tandem system, with PhD F converting SRI alignments into label files for training a new MLP",
+    "PhD D suggests running a hybrid system for evaluation and discusses the potential benefits of embedded training",
+    "Professor B advises starting with a smaller net (2000 hidden units) for training, and PhD F agrees to begin with that",
+    "The meeting concludes with a light-hearted remark about the short duration and lack of substantial discussion",
+    ""
+  ]
+}

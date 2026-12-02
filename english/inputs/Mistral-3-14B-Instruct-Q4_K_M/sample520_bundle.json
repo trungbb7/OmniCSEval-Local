@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 complains about frequent pop-up ads appearing while working on a paper. Person2 suggests buying a $1-per-month ad-blocking app. Person1 argues it’s too expensive for a short-term need, noting it would cost $12 annually. Person2 clarifies the app is a one-time $30 purchase for lifetime use. Person1 questions the value over 4 years of school use, while Person2 insists it’s worth it.",
+  "summ_sents": [
+    "Person1 complains about frequent pop-up ads appearing while working on a paper",
+    "Person2 suggests buying a $1-per-month ad-blocking app",
+    "Person1 argues it’s too expensive for a short-term need, noting it would cost $12 annually",
+    "Person2 clarifies the app is a one-time $30 purchase for lifetime use",
+    "Person1 questions the value over 4 years of school use, while Person2 insists it’s worth it",
+    ""
+  ]
+}

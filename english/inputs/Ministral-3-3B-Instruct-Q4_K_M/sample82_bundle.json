@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# asks #Person2# about their weekend, who responds that camping was unenjoyable due to lack of phone service. #Person2# complains about missing social media engagement, unable to post photos until returning home. #Person1# dismisses the issue, suggesting #Person2# should learn to enjoy life without constant social media sharing. The exchange ends with #Person1# implying that #Person2# should appreciate experiences offline rather than documenting them online.",
+  "summ_sents": [
+    "#Person1# asks #Person2# about their weekend, who responds that camping was unenjoyable due to lack of phone service",
+    "#Person2# complains about missing social media engagement, unable to post photos until returning home",
+    "#Person1# dismisses the issue, suggesting #Person2# should learn to enjoy life without constant social media sharing",
+    "The exchange ends with #Person1# implying that #Person2# should appreciate experiences offline rather than documenting them online",
+    ""
+  ]
+}

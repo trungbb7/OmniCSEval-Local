@@ -1,0 +1,16 @@
+{
+  "summary": "Graduate students and a professor discuss a thesis proposal related to construal theory in computational linguistics and its application in a tourism domain. The group reviews a presentation by Grad C, focusing on probabilistic relational models, ontology, and discourse modeling to handle construal in language understanding. They debate examples to illustrate construal, such as metonymy and metaphor, with a focus on practical applications for a tourist information system. Grad C mentions challenges like polysemy and metonymy, and the group brainstorms examples like 'where is the castle' and 'I’m in a hurry' to demonstrate construal. Professor E emphasizes the importance of clearly explaining the scalability and orthogonality benefits of combining constructions with construal mechanisms. Grad A and Grad F suggest avoiding overly complex examples and focusing on straightforward cases. The group discusses the need for a clear example that illustrates construal in the tourism domain, with Grad C planning to refine his presentation before a meeting with Wolfgang Wahlster. They also discuss the structure of Grad C’s talk, including sections on SmartKom, data, problems with rephrasing, and future activities like FMRI studies and embodied simulation approaches. The conversation touches on the building of a DNA-shaped research facility in Leipzig and the relevance of interdisciplinary connections. Finally, they agree to provide feedback electronically and wish Grad C good luck on his upcoming trip.",
+  "summ_sents": [
+    "Graduate students and a professor discuss a thesis proposal related to construal theory in computational linguistics and its application in a tourism domain",
+    "The group reviews a presentation by Grad C, focusing on probabilistic relational models, ontology, and discourse modeling to handle construal in language understanding",
+    "They debate examples to illustrate construal, such as metonymy and metaphor, with a focus on practical applications for a tourist information system",
+    "Grad C mentions challenges like polysemy and metonymy, and the group brainstorms examples like 'where is the castle' and 'I’m in a hurry' to demonstrate construal",
+    "Professor E emphasizes the importance of clearly explaining the scalability and orthogonality benefits of combining constructions with construal mechanisms",
+    "Grad A and Grad F suggest avoiding overly complex examples and focusing on straightforward cases",
+    "The group discusses the need for a clear example that illustrates construal in the tourism domain, with Grad C planning to refine his presentation before a meeting with Wolfgang Wahlster",
+    "They also discuss the structure of Grad C’s talk, including sections on SmartKom, data, problems with rephrasing, and future activities like FMRI studies and embodied simulation approaches",
+    "The conversation touches on the building of a DNA-shaped research facility in Leipzig and the relevance of interdisciplinary connections",
+    "Finally, they agree to provide feedback electronically and wish Grad C good luck on his upcoming trip",
+    ""
+  ]
+}

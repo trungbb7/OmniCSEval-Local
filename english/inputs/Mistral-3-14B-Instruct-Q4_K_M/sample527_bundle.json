@@ -1,0 +1,15 @@
+{
+  "summary": "Person1 asks Person2 if their chicken is OK. Person2 replies it tastes great but is dry, and asks if Person1’s fish is fine. Person1 confirms their fish is also dry. Person2 suggests the food might have been left out too long. Person1 agrees. Person2 asks about the vegetables, and Person1 says they are mushy. Person2 confirms their vegetables are also mushy and suspects they were overcooked. Person1 notes the food is usually good and suggests telling the waiter. Person2 agrees and hopes they might get a free dessert or something.",
+  "summ_sents": [
+    "Person1 asks Person2 if their chicken is OK",
+    "Person2 replies it tastes great but is dry, and asks if Person1’s fish is fine",
+    "Person1 confirms their fish is also dry",
+    "Person2 suggests the food might have been left out too long",
+    "Person1 agrees",
+    "Person2 asks about the vegetables, and Person1 says they are mushy",
+    "Person2 confirms their vegetables are also mushy and suspects they were overcooked",
+    "Person1 notes the food is usually good and suggests telling the waiter",
+    "Person2 agrees and hopes they might get a free dessert or something",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer in the Dr. Phillips area reports repeated outages of cable and internet service, with the issue occurring six times in a week. The customer states that the hub is running on a generator but is frequently left without gas, requiring neighbors to refuel it. The customer expresses frustration with Spectrum’s service, mentioning that a technician recommended a visit but the customer did not respond to scheduling requests. The agent acknowledges a known area outage and states that service visits cannot be scheduled during the outage. The customer angrily criticizes Spectrum’s service, calling it unreliable and worse than Brighthouse, and strongly advises others not to use Spectrum. The conversation ends with the customer reiterating their dissatisfaction and vowing not to use Spectrum again.",
+  "summ_sents": [
+    "A customer in the Dr. Phillips area reports repeated outages of cable and internet service, with the issue occurring six times in a week",
+    "The customer states that the hub is running on a generator but is frequently left without gas, requiring neighbors to refuel it",
+    "The customer expresses frustration with Spectrum’s service, mentioning that a technician recommended a visit but the customer did not respond to scheduling requests",
+    "The agent acknowledges a known area outage and states that service visits cannot be scheduled during the outage",
+    "The customer angrily criticizes Spectrum’s service, calling it unreliable and worse than Brighthouse, and strongly advises others not to use Spectrum",
+    "The conversation ends with the customer reiterating their dissatisfaction and vowing not to use Spectrum again",
+    ""
+  ]
+}

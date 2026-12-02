@@ -1,0 +1,13 @@
+{
+  "summary": "Person1 asks Person2 if they have finished listing their study preferences. Person2 confirms and Person1 inquires about their top choice. Person2 selects medicine, citing its prestige and importance in their country. Person1 then asks about their last choice, which Person2 reveals as history. Person1 asks for reasons behind their preference. Person2 explains that they chose medicine first because doctors are vital, health is the most important thing, and they want to be important and help people. Person1 acknowledges their reasoning.",
+  "summ_sents": [
+    "Person1 asks Person2 if they have finished listing their study preferences",
+    "Person2 confirms and Person1 inquires about their top choice",
+    "Person2 selects medicine, citing its prestige and importance in their country",
+    "Person1 then asks about their last choice, which Person2 reveals as history",
+    "Person1 asks for reasons behind their preference",
+    "Person2 explains that they chose medicine first because doctors are vital, health is the most important thing, and they want to be important and help people",
+    "Person1 acknowledges their reasoning",
+    ""
+  ]
+}

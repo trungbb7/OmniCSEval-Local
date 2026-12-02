@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 compliments the red sunset, and Person2 explains it’s caused by air pollution from smog and cars. Person2 encourages using public transport or carpooling to reduce pollution. Person1 mentions they already carpool but reminds Person2 it’s their turn to drive next week. Person2 reassures Person1 to call if they can’t make it. Person1 mentions they’re getting more sleep lately due to the baby growing up a bit.",
+  "summ_sents": [
+    "Person1 compliments the red sunset, and Person2 explains it’s caused by air pollution from smog and cars",
+    "Person2 encourages using public transport or carpooling to reduce pollution",
+    "Person1 mentions they already carpool but reminds Person2 it’s their turn to drive next week",
+    "Person2 reassures Person1 to call if they can’t make it",
+    "Person1 mentions they’re getting more sleep lately due to the baby growing up a bit",
+    ""
+  ]
+}

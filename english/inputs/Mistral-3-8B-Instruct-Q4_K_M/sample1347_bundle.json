@@ -1,0 +1,12 @@
+{
+  "summary": "User requests a taxi to travel from **Saffron Brasserie** to **Leicester Train Station** with an arrival time of **03:30**. Assistant confirms booking details and proceeds. Taxi booked with a **white Ford**. Contact number provided as **07379980416**. User thanks and ends conversation. Assistant acknowledges and wishes a good day.",
+  "summ_sents": [
+    "User requests a taxi to travel from **Saffron Brasserie** to **Leicester Train Station** with an arrival time of **03:30**",
+    "Assistant confirms booking details and proceeds",
+    "Taxi booked with a **white Ford**",
+    "Contact number provided as **07379980416**",
+    "User thanks and ends conversation",
+    "Assistant acknowledges and wishes a good day",
+    ""
+  ]
+}

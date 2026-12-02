@@ -1,0 +1,18 @@
+{
+  "summary": "The patient, a 30-year-old female (referred to as 'Julie' in the conversation), discusses her long-standing history of headaches that have worsened in frequency and severity over the past few years. These headaches are primarily located on her right side, behind her eye, and are described as pulsing. Julie notes that her headaches are exacerbated by exercise, stress, and her menstrual cycle. She also reports experiencing tinnitus (ringing in her ears) and intermittent blurred vision, particularly on the side of her vision. She denies any numbness or tingling in her limbs or face. Julie is an avid runner and uses ASICS running shoes. The doctor performs a physical exam and notes papilledema (swelling behind the eye). Based on the symptoms, the doctor suspects idiopathic intracranial hypertension (IIH), a condition characterized by increased intracranial pressure without a known cause. To confirm the diagnosis, the doctor plans to order an MRI of the brain, a lumbar puncture (spinal tap), and a referral to a neuro-ophthalmologist for a detailed eye exam. Julie asks about the necessity of surgery, and the doctor clarifies that medication, lifestyle changes (including weight loss and exercise management), and other treatments are typically tried first. The doctor mentions that she will work on getting preapproval for the MRI and scheduling it promptly. Julie expresses understanding and gratitude.",
+  "summ_sents": [
+    "The patient, a 30-year-old female (referred to as 'Julie' in the conversation), discusses her long-standing history of headaches that have worsened in frequency and severity over the past few years",
+    "These headaches are primarily located on her right side, behind her eye, and are described as pulsing",
+    "Julie notes that her headaches are exacerbated by exercise, stress, and her menstrual cycle",
+    "She also reports experiencing tinnitus (ringing in her ears) and intermittent blurred vision, particularly on the side of her vision",
+    "She denies any numbness or tingling in her limbs or face",
+    "Julie is an avid runner and uses ASICS running shoes",
+    "The doctor performs a physical exam and notes papilledema (swelling behind the eye)",
+    "Based on the symptoms, the doctor suspects idiopathic intracranial hypertension (IIH), a condition characterized by increased intracranial pressure without a known cause",
+    "To confirm the diagnosis, the doctor plans to order an MRI of the brain, a lumbar puncture (spinal tap), and a referral to a neuro-ophthalmologist for a detailed eye exam",
+    "Julie asks about the necessity of surgery, and the doctor clarifies that medication, lifestyle changes (including weight loss and exercise management), and other treatments are typically tried first",
+    "The doctor mentions that she will work on getting preapproval for the MRI and scheduling it promptly",
+    "Julie expresses understanding and gratitude",
+    ""
+  ]
+}

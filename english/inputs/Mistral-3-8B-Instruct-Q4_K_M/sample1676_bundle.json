@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# inquires about #Person2# expecting family, to which #Person2# responds that their parents and brother are visiting. #Person2# mentions their brother is two years older and lives in New Zealand, so they don’t see him often. #Person2# clarifies their brother’s son is coming to visit universities in England, along with his wife and daughters. #Person2# reveals their brother has two daughters as well, but they won’t be visiting this time. #Person1# expresses excitement for #Person2#’s parents to see their grandson. #Person2# confirms their parents are already in England and their brother and nephew will arrive on Monday.",
+  "summ_sents": [
+    "#Person1# inquires about #Person2# expecting family, to which #Person2# responds that their parents and brother are visiting",
+    "#Person2# mentions their brother is two years older and lives in New Zealand, so they don’t see him often",
+    "#Person2# clarifies their brother’s son is coming to visit universities in England, along with his wife and daughters",
+    "#Person2# reveals their brother has two daughters as well, but they won’t be visiting this time",
+    "#Person1# expresses excitement for #Person2#’s parents to see their grandson",
+    "#Person2# confirms their parents are already in England and their brother and nephew will arrive on Monday",
+    ""
+  ]
+}

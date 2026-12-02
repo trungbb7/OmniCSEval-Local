@@ -1,0 +1,11 @@
+{
+  "summary": "User seeks accommodation in the north of town with Wi-Fi and at least four-star reviews. Assistant suggests Acorn Guest House, providing the phone number **01223353888**. User also requests train details from Broxbourne to Cambridge on Sunday, needing to arrive by **12:45**. Assistant finds **train TR6774**, departing at **10:32** with a **60-minute** travel time, arriving at **11:32**. User confirms the train works and ends the conversation.",
+  "summ_sents": [
+    "User seeks accommodation in the north of town with Wi-Fi and at least four-star reviews",
+    "Assistant suggests Acorn Guest House, providing the phone number **01223353888**",
+    "User also requests train details from Broxbourne to Cambridge on Sunday, needing to arrive by **12:45**",
+    "Assistant finds **train TR6774**, departing at **10:32** with a **60-minute** travel time, arriving at **11:32**",
+    "User confirms the train works and ends the conversation",
+    ""
+  ]
+}

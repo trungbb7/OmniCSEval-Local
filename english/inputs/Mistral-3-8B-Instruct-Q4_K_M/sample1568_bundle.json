@@ -1,0 +1,11 @@
+{
+  "summary": "The user initially searches for an expensive Indian restaurant and mentions **Curry Garden** on Regent Street but later changes their mind. The assistant confirms the booking for **Cocum** (an Indian restaurant) for 6 people at 13:15 on Friday, providing a reference number (**SEFVWPRB**). The user then inquires about a train from **Stansted Airport to Cambridge**, departing on Friday, arriving by 8:00 AM. The assistant suggests **TR6416**, arriving at 07:52, and provides the ticket price (**£10.10 per person**). The user declines further booking assistance and ends the conversation.",
+  "summ_sents": [
+    "The user initially searches for an expensive Indian restaurant and mentions **Curry Garden** on Regent Street but later changes their mind",
+    "The assistant confirms the booking for **Cocum** (an Indian restaurant) for 6 people at 13:15 on Friday, providing a reference number (**SEFVWPRB**)",
+    "The user then inquires about a train from **Stansted Airport to Cambridge**, departing on Friday, arriving by 8:00 AM",
+    "The assistant suggests **TR6416**, arriving at 07:52, and provides the ticket price (**£10.10 per person**)",
+    "The user declines further booking assistance and ends the conversation",
+    ""
+  ]
+}

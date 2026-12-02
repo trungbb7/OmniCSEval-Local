@@ -1,0 +1,14 @@
+{
+  "summary": "The team meets to discuss the conceptual design of a new remote control with an iPod-like wheel interface. The Industrial Designer presents the component design, including custom parts like the case (likely hard plastic) and circuit board, while standard parts include buttons, wheels, infrared LED, radio sender/receiver, and a beeper. Material options discussed are rubber, plastic, wood, and titanium, with rubber and plastic being preferred due to weight and compatibility with plastic buttons. Marketing shares current trends in electronics, emphasizing a 'fashionable' and 'technologically innovative' design, with a preference for a fruit and vegetable theme and a spongy feel. The User Interface Designer discusses the need for a touch-based graphical interface, but the team decides to use the TV screen for displaying menus and options. The team debates the physical design, considering a squishy stress-ball-like material for comfort and a detachable cover for customization with fruit/vegetable designs. Energy sources are discussed, with batteries being the preferred option over solar power, dynamo, or kinetic energy. The Project Manager assigns tasks for further design and product evaluation, with the Industrial Designer and User Interface Designer working on the look, feel, and user interface design.",
+  "summ_sents": [
+    "The team meets to discuss the conceptual design of a new remote control with an iPod-like wheel interface",
+    "The Industrial Designer presents the component design, including custom parts like the case (likely hard plastic) and circuit board, while standard parts include buttons, wheels, infrared LED, radio sender/receiver, and a beeper",
+    "Material options discussed are rubber, plastic, wood, and titanium, with rubber and plastic being preferred due to weight and compatibility with plastic buttons",
+    "Marketing shares current trends in electronics, emphasizing a 'fashionable' and 'technologically innovative' design, with a preference for a fruit and vegetable theme and a spongy feel",
+    "The User Interface Designer discusses the need for a touch-based graphical interface, but the team decides to use the TV screen for displaying menus and options",
+    "The team debates the physical design, considering a squishy stress-ball-like material for comfort and a detachable cover for customization with fruit/vegetable designs",
+    "Energy sources are discussed, with batteries being the preferred option over solar power, dynamo, or kinetic energy",
+    "The Project Manager assigns tasks for further design and product evaluation, with the Industrial Designer and User Interface Designer working on the look, feel, and user interface design",
+    ""
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "summary": "User requests train booking from Leicester to Cambridge after 10:30, and selects a train departing at 11:09 on Friday, booking seats for six people with reference number **7QAMUGHQ**. User then asks for a guesthouse with free parking and WiFi in the north, preferring a moderate price range. Acorn Guesthouse on Chesteron Road is suggested and booked for a five-night stay starting Friday, with reference number **YN5MH1ZN**. User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User requests train booking from Leicester to Cambridge after 10:30, and selects a train departing at 11:09 on Friday, booking seats for six people with reference number **7QAMUGHQ**",
+    "User then asks for a guesthouse with free parking and WiFi in the north, preferring a moderate price range",
+    "Acorn Guesthouse on Chesteron Road is suggested and booked for a five-night stay starting Friday, with reference number **YN5MH1ZN**",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

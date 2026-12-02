@@ -1,0 +1,20 @@
+{
+  "summary": "The conversation is a meeting among researchers discussing various aspects of transcription, speech recognition, and data processing for a project involving meeting recordings. Key points include the following. Grad A mentions a delay in lunch affecting the schedule. Postdoc F updates on transcription efforts, highlighting improvements in speech-nonspeech segmentation using Gaussian mixtures and handling quiet speakers. PhD C details the use of a 24-feature system for speech-nonspeech detection, including loudness and energy features. Discussion on the need for a better tool to encode overlaps, with suggestions to use Praat or another multi-channel tool. Professor G mentions potential funding changes and the need for temporary staff. Postdoc F shares positive feedback on transcribers' performance and their ability to notice speech nuances. PhD B and others discuss the importance of marking breaths and laughter in transcripts for training models. Grad A suggests using the transcribers to manually annotate overlaps for detailed analysis. Professor G proposes exploring Javier’s speech segmentation method for overlap detection. PhD D discusses the potential of using pitch tracking and Gaussian models for overlap detection. The group agrees to experiment with Javier’s segmentation method and explore different feature sets. They also discuss the need for a more detailed analysis of overlaps and the possibility of using transcribers for this task. The meeting concludes with plans to read digits for testing purposes.",
+  "summ_sents": [
+    "The conversation is a meeting among researchers discussing various aspects of transcription, speech recognition, and data processing for a project involving meeting recordings. Key points include the following",
+    "Grad A mentions a delay in lunch affecting the schedule",
+    "Postdoc F updates on transcription efforts, highlighting improvements in speech-nonspeech segmentation using Gaussian mixtures and handling quiet speakers",
+    "PhD C details the use of a 24-feature system for speech-nonspeech detection, including loudness and energy features",
+    "Discussion on the need for a better tool to encode overlaps, with suggestions to use Praat or another multi-channel tool",
+    "Professor G mentions potential funding changes and the need for temporary staff",
+    "Postdoc F shares positive feedback on transcribers' performance and their ability to notice speech nuances",
+    "PhD B and others discuss the importance of marking breaths and laughter in transcripts for training models",
+    "Grad A suggests using the transcribers to manually annotate overlaps for detailed analysis",
+    "Professor G proposes exploring Javier’s speech segmentation method for overlap detection",
+    "PhD D discusses the potential of using pitch tracking and Gaussian models for overlap detection",
+    "The group agrees to experiment with Javier’s segmentation method and explore different feature sets",
+    "They also discuss the need for a more detailed analysis of overlaps and the possibility of using transcribers for this task",
+    "The meeting concludes with plans to read digits for testing purposes",
+    ""
+  ]
+}

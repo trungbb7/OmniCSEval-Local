@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor begins the appointment by confirming the patient’s age (36) and ethnicity (Caucasian). The patient reports persistent pain in her right knee, diagnosed with chondromalacia. She has tried anti-inflammatories, rest, and activity changes with no improvement. The doctor suggests arthroscopy with lateral release and tubercle transfer to reduce knee joint stress. The patient asks about infection risks (less than 1%), which are mitigated by antibiotics. She confirms she’ll be under anesthesia during the procedure. The patient agrees to proceed with the surgery.",
+  "summ_sents": [
+    "The doctor begins the appointment by confirming the patient’s age (36) and ethnicity (Caucasian)",
+    "The patient reports persistent pain in her right knee, diagnosed with chondromalacia",
+    "She has tried anti-inflammatories, rest, and activity changes with no improvement",
+    "The doctor suggests arthroscopy with lateral release and tubercle transfer to reduce knee joint stress",
+    "The patient asks about infection risks (less than 1%), which are mitigated by antibiotics",
+    "She confirms she’ll be under anesthesia during the procedure",
+    "The patient agrees to proceed with the surgery",
+    ""
+  ]
+}

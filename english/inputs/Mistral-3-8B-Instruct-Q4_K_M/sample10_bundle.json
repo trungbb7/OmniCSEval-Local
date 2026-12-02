@@ -1,0 +1,16 @@
+{
+  "summary": "The meeting is a conceptual design session for a new remote control, focusing on three main areas: component design, user interface, and trends. The Industrial Designer (Rama) presents the component concepts, proposing a battery-powered design with titanium casing (despite manufacturing challenges with double-curved shapes) and push buttons instead of an LCD display to reduce costs. The team decides to use simple push buttons and a small LCD for informational output. The Marketing team emphasizes the importance of a 'fancy' look and feel, prioritizing aesthetics over functionality. The User Interface Designer discusses a simplified remote control concept with minimal buttons and a user-friendly design. Marketing highlights trends in design, suggesting a fruit/vegetable-inspired, spongy look and feel. The team agrees to explore both titanium and spongy designs, with the option to use rubber for a spongy texture and titanium for panels. The group decides to keep the battery as a standard option and to include an LCD for informational purposes. The meeting concludes with instructions for individual tasks: Rama focuses on look and feel, Mark on user interface design, and Sammy on product evaluation. The team will work together on a prototype using modeling clay, with a follow-up meeting in thirty minutes.",
+  "summ_sents": [
+    "The meeting is a conceptual design session for a new remote control, focusing on three main areas: component design, user interface, and trends",
+    "The Industrial Designer (Rama) presents the component concepts, proposing a battery-powered design with titanium casing (despite manufacturing challenges with double-curved shapes) and push buttons instead of an LCD display to reduce costs",
+    "The team decides to use simple push buttons and a small LCD for informational output",
+    "The Marketing team emphasizes the importance of a 'fancy' look and feel, prioritizing aesthetics over functionality",
+    "The User Interface Designer discusses a simplified remote control concept with minimal buttons and a user-friendly design",
+    "Marketing highlights trends in design, suggesting a fruit/vegetable-inspired, spongy look and feel",
+    "The team agrees to explore both titanium and spongy designs, with the option to use rubber for a spongy texture and titanium for panels",
+    "The group decides to keep the battery as a standard option and to include an LCD for informational purposes",
+    "The meeting concludes with instructions for individual tasks: Rama focuses on look and feel, Mark on user interface design, and Sammy on product evaluation",
+    "The team will work together on a prototype using modeling clay, with a follow-up meeting in thirty minutes",
+    ""
+  ]
+}

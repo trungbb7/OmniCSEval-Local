@@ -1,0 +1,12 @@
+{
+  "summary": "A customer inquires about the status of the 09:31 Birmingham to Manchester Piccadilly train, which is delayed. The agent confirms no arrival estimate at Birmingham but later updates that the service was terminated at Bromsgrove. The customer then asks about the 09:57 service, which the agent reports as expected to arrive at 09:51. The customer shares concerns about delays due to a broken-down freight train and a screenshot of a terminated service. The agent clarifies the screenshot’s service was canceled. The customer confirms they are on the delayed 09:31 train, now expected to arrive at Manchester Piccadilly at 11:32.",
+  "summ_sents": [
+    "A customer inquires about the status of the 09:31 Birmingham to Manchester Piccadilly train, which is delayed",
+    "The agent confirms no arrival estimate at Birmingham but later updates that the service was terminated at Bromsgrove",
+    "The customer then asks about the 09:57 service, which the agent reports as expected to arrive at 09:51",
+    "The customer shares concerns about delays due to a broken-down freight train and a screenshot of a terminated service",
+    "The agent clarifies the screenshot’s service was canceled",
+    "The customer confirms they are on the delayed 09:31 train, now expected to arrive at Manchester Piccadilly at 11:32",
+    ""
+  ]
+}

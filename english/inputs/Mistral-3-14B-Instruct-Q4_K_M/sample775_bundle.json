@@ -1,0 +1,14 @@
+{
+  "summary": "Dr Fisher examines Ms Hernandez, a 48-year-old female, for pain in her right elbow. She explains the injury occurred yesterday while moving boxes into her new home, feeling a popping sensation and strain during the lift. Ms Hernandez mentions she applied ice and took ibuprofen, but the pain persists, especially after removing the ice. Dr Fisher reviews her past medical history, noting anaphylaxis and a carotid surgery. During the exam, Dr Fisher identifies tenderness, swelling, and redness around the lateral epicondyle, along with pain during elbow flexion, extension, and forearm movement. X-rays show no fracture, confirming Dr Fisher’s diagnosis of lateral epicondylitis (tennis elbow). Treatment includes 800 mg Motrin every six hours, a sling for comfort, and instructions to return if symptoms worsen. Ms Hernandez has no further questions and is directed to proceed for discharge.",
+  "summ_sents": [
+    "Dr Fisher examines Ms Hernandez, a 48-year-old female, for pain in her right elbow",
+    "She explains the injury occurred yesterday while moving boxes into her new home, feeling a popping sensation and strain during the lift",
+    "Ms Hernandez mentions she applied ice and took ibuprofen, but the pain persists, especially after removing the ice",
+    "Dr Fisher reviews her past medical history, noting anaphylaxis and a carotid surgery",
+    "During the exam, Dr Fisher identifies tenderness, swelling, and redness around the lateral epicondyle, along with pain during elbow flexion, extension, and forearm movement",
+    "X-rays show no fracture, confirming Dr Fisher’s diagnosis of lateral epicondylitis (tennis elbow)",
+    "Treatment includes 800 mg Motrin every six hours, a sling for comfort, and instructions to return if symptoms worsen",
+    "Ms Hernandez has no further questions and is directed to proceed for discharge",
+    ""
+  ]
+}

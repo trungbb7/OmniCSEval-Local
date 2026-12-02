@@ -1,0 +1,14 @@
+{
+  "summary": "A customer asks if an **Echo Plus** can act as an auxiliary speaker for TV streaming content (e.g., Prime Video or other platforms) while using a **Fire TV Stick + Echo Dot**. The initial agent mistakenly refers them to Fire TV integration with Alexa, providing a link that doesn’t address the question. The customer clarifies their query, emphasizing they want to know if the **Echo Plus** can function as a TV output speaker beyond Alexa-controlled music. The agent directs them to a generic customer service page, assuring they’ll be connected to the **Echo team**. The customer expresses skepticism about the page’s relevance and asks if the **Echo team** has a Twitter presence. The agent confirms the page routes to the **Echo team** but doesn’t provide further details. The customer decides to contact support via phone the next day. The agent closes politely, wishing them a good night.",
+  "summ_sents": [
+    "A customer asks if an **Echo Plus** can act as an auxiliary speaker for TV streaming content (e.g., Prime Video or other platforms) while using a **Fire TV Stick + Echo Dot**",
+    "The initial agent mistakenly refers them to Fire TV integration with Alexa, providing a link that doesn’t address the question",
+    "The customer clarifies their query, emphasizing they want to know if the **Echo Plus** can function as a TV output speaker beyond Alexa-controlled music",
+    "The agent directs them to a generic customer service page, assuring they’ll be connected to the **Echo team**",
+    "The customer expresses skepticism about the page’s relevance and asks if the **Echo team** has a Twitter presence",
+    "The agent confirms the page routes to the **Echo team** but doesn’t provide further details",
+    "The customer decides to contact support via phone the next day",
+    "The agent closes politely, wishing them a good night",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A patient named Howard (a professional baby rocker in a children’s hospital) visits the doctor complaining of persistent pain in his right knee after falling off a tandem bike two weeks prior. The doctor examines Howard’s knee, noting tenderness on the medial joint line and possible instability, particularly when walking uphill. X-rays show no obvious fractures or severe damage, but the doctor suspects a possible posterior cruciate ligament (PCL) injury. Howard’s knee feels stable but has mild laxity, and he experiences occasional clicking during movement. The doctor recommends an MRI to confirm the diagnosis and assess for additional injuries like meniscus tears or cartilage damage. In the meantime, Howard is advised to use ice packs, continue taking ibuprofen (or try a new prescription for easier dosing), and start physical therapy. A temporary brace will be fitted, and Howard is scheduled for a follow-up in four to six weeks. The doctor also playfully teases Howard about his sports fandom, noting he’s a Dallas Rockets fan despite the team’s poor performance. Howard leaves with a plan for bracing, therapy, and further evaluation.",
+  "summ_sents": [
+    "A patient named Howard (a professional baby rocker in a children’s hospital) visits the doctor complaining of persistent pain in his right knee after falling off a tandem bike two weeks prior",
+    "The doctor examines Howard’s knee, noting tenderness on the medial joint line and possible instability, particularly when walking uphill",
+    "X-rays show no obvious fractures or severe damage, but the doctor suspects a possible posterior cruciate ligament (PCL) injury",
+    "Howard’s knee feels stable but has mild laxity, and he experiences occasional clicking during movement",
+    "The doctor recommends an MRI to confirm the diagnosis and assess for additional injuries like meniscus tears or cartilage damage",
+    "In the meantime, Howard is advised to use ice packs, continue taking ibuprofen (or try a new prescription for easier dosing), and start physical therapy",
+    "A temporary brace will be fitted, and Howard is scheduled for a follow-up in four to six weeks",
+    "The doctor also playfully teases Howard about his sports fandom, noting he’s a Dallas Rockets fan despite the team’s poor performance",
+    "Howard leaves with a plan for bracing, therapy, and further evaluation",
+    ""
+  ]
+}

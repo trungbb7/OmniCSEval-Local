@@ -1,0 +1,19 @@
+{
+  "summary": "Louis, a 58-year-old male with a history of heart failure, visits his doctor for a follow-up after an ER visit following a tennis match in hot, humid conditions. During the match, he experienced severe shortness of breath and thought he was having a heart attack, prompting his wife to take him to the ER. Initial tests in the ER were normal, but he remained concerned. Later that evening, he felt light-headed and dizzy, though he felt fine the next day. Louis reports he has been diligent with his heart medications and mostly adheres to a low-salt diet, though he occasionally indulges. He also mentions recent surgeries for cataract removal (3 months ago) and skin cancer removal (5 months ago), both of which have healed well without complications. During the physical exam, the doctor notes Louis’s blood pressure is elevated, consistent with his ER visit. The exam reveals fine crackles in his lungs and trace edema in his lower extremities, suggesting fluid retention likely due to dietary indiscretion. The ECG shows stable left ventricular hypertrophy, and the echocardiogram indicates stable but slightly reduced heart function. The doctor concludes that Louis’s shortness of breath was likely an exacerbation of his heart failure due to fluid retention from consuming salty foods. To address this, the doctor prescribes an additional daily dose of Lasix (80 mg) and initiates Carvedilol (25 mg twice daily). The doctor reassures Louis that his cataract surgery and skin cancer removal are healing well and no changes are needed for those. The nurse will follow up shortly.",
+  "summ_sents": [
+    "Louis, a 58-year-old male with a history of heart failure, visits his doctor for a follow-up after an ER visit following a tennis match in hot, humid conditions",
+    "During the match, he experienced severe shortness of breath and thought he was having a heart attack, prompting his wife to take him to the ER",
+    "Initial tests in the ER were normal, but he remained concerned",
+    "Later that evening, he felt light-headed and dizzy, though he felt fine the next day",
+    "Louis reports he has been diligent with his heart medications and mostly adheres to a low-salt diet, though he occasionally indulges",
+    "He also mentions recent surgeries for cataract removal (3 months ago) and skin cancer removal (5 months ago), both of which have healed well without complications",
+    "During the physical exam, the doctor notes Louis’s blood pressure is elevated, consistent with his ER visit",
+    "The exam reveals fine crackles in his lungs and trace edema in his lower extremities, suggesting fluid retention likely due to dietary indiscretion",
+    "The ECG shows stable left ventricular hypertrophy, and the echocardiogram indicates stable but slightly reduced heart function",
+    "The doctor concludes that Louis’s shortness of breath was likely an exacerbation of his heart failure due to fluid retention from consuming salty foods",
+    "To address this, the doctor prescribes an additional daily dose of Lasix (80 mg) and initiates Carvedilol (25 mg twice daily)",
+    "The doctor reassures Louis that his cataract surgery and skin cancer removal are healing well and no changes are needed for those",
+    "The nurse will follow up shortly",
+    ""
+  ]
+}

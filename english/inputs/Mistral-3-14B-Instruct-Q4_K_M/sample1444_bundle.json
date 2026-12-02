@@ -1,0 +1,15 @@
+{
+  "summary": "Barbara visits the doctor due to a persistent itchy scalp and dandruff problem that has worsened over the past six months. She describes the condition as embarrassing and mentions that over-the-counter treatments like Head & Shoulders and castor oil have not helped. The doctor examines her scalp and notes scaly, red patches (erythematous plaques) and confirms no other symptoms like rashes, fever, joint pain, or weight loss. Barbara mentions her sister has a mild dry scalp but no one else in the family has similar severe symptoms. The doctor diagnoses Barbara with scalp psoriasis. A treatment plan is outlined, including applying clobetasol 005% solution twice daily (morning and night) during flare-ups and using T-Gel shampoo regularly. The doctor emphasizes that there is no cure but flare-ups can be managed with these treatments. Follow-up visits are scheduled in three months or sooner if symptoms worsen. Barbara confirms understanding and agrees to the plan.",
+  "summ_sents": [
+    "Barbara visits the doctor due to a persistent itchy scalp and dandruff problem that has worsened over the past six months",
+    "She describes the condition as embarrassing and mentions that over-the-counter treatments like Head & Shoulders and castor oil have not helped",
+    "The doctor examines her scalp and notes scaly, red patches (erythematous plaques) and confirms no other symptoms like rashes, fever, joint pain, or weight loss",
+    "Barbara mentions her sister has a mild dry scalp but no one else in the family has similar severe symptoms",
+    "The doctor diagnoses Barbara with scalp psoriasis",
+    "A treatment plan is outlined, including applying clobetasol 005% solution twice daily (morning and night) during flare-ups and using T-Gel shampoo regularly",
+    "The doctor emphasizes that there is no cure but flare-ups can be managed with these treatments",
+    "Follow-up visits are scheduled in three months or sooner if symptoms worsen",
+    "Barbara confirms understanding and agrees to the plan",
+    ""
+  ]
+}

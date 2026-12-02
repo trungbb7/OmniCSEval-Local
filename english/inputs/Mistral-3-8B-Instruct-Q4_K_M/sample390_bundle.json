@@ -1,0 +1,14 @@
+{
+  "summary": "Person1# asks Person2# (Tim) to drive them to the station the next morning to catch a train to Beijing, needing to leave at 7:30 AM to arrive an hour early. Tim agrees and confirms they’ll use his smaller car since Person1# only has one large bag and two small bags. Person1# clarifies their travel plans: Beijing first, then a flight to Shenzhen three days later. Tim asks if he can enter the waiting room with Person1#, but they’re told they can only meet at the station entrance. Tim suggests calling Person1# at 7:00 AM the next morning as a reminder. Person1# confirms they’ll call at that time and mentions they’ll return from Shenzhen next Tuesday. Tim offers to pick them up upon their return. The conversation ends with both agreeing to the arrangements.",
+  "summ_sents": [
+    "Person1# asks Person2# (Tim) to drive them to the station the next morning to catch a train to Beijing, needing to leave at 7:30 AM to arrive an hour early",
+    "Tim agrees and confirms they’ll use his smaller car since Person1# only has one large bag and two small bags",
+    "Person1# clarifies their travel plans: Beijing first, then a flight to Shenzhen three days later",
+    "Tim asks if he can enter the waiting room with Person1#, but they’re told they can only meet at the station entrance",
+    "Tim suggests calling Person1# at 7:00 AM the next morning as a reminder",
+    "Person1# confirms they’ll call at that time and mentions they’ll return from Shenzhen next Tuesday",
+    "Tim offers to pick them up upon their return",
+    "The conversation ends with both agreeing to the arrangements",
+    ""
+  ]
+}

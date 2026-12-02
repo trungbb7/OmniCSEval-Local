@@ -1,0 +1,25 @@
+{
+  "summary": "Doctor examines Randy Gutierrez, a 3-year-old patient (DOB: 8/10/2020), using a **Review of Symptoms** approach. Randy’s symptoms began around supper time the previous night with a **runny nose (clear mucus)**, **stuffiness**, and a **non-barky cough**. He has been **pulling on his ears** and **rubbing his nose**. A **low-grade fever (100.3°F rectal)** was noted. Appetite has decreased (ate only ~7 oz from a bottle this morning, refused cereal). Randy is **irritable** and **fighting sleep**. No significant exposure to others with COVID-19, but his **older sister was sick**, and he had a **playdate with a nephew who had a sinus infection**. Parents tried **saline mist**, **Tylenol**, **Vicks VapoRub**, and a **humidifier**. Cradle cap has worsened, currently treated with a **soft brush** and **Aveno shampoo (non-dandruff)**. Physical exam shows **no concerning findings in ears/lungs**. Doctor diagnoses a **viral infection** with possible progression to bacterial sinusitis if untreated. No antibiotics recommended yet, but **close monitoring for a barky cough** is advised. If a barky cough develops, **half a teaspoon of his sister’s cough medicine** should be given. Prescribed **Zarbee’s (for kids under 1 year)** for cough relief. Clarified **honey is unsafe for babies under 1 year** due to botulism risk, but **agave is safe**. For cradle cap, recommended **dandruff shampoo (Head & Shoulders, Selsun Blue, or Nizoral AD, regular strength)** twice weekly, along with **brushing and baby oil**. Follow-up in **one week**. Parents instructed to **watch for worsening symptoms** and return if needed. No COVID-19 exposure, so check-out is approved.",
+  "summ_sents": [
+    "Doctor examines Randy Gutierrez, a 3-year-old patient (DOB: 8/10/2020), using a **Review of Symptoms** approach",
+    "Randy’s symptoms began around supper time the previous night with a **runny nose (clear mucus)**, **stuffiness**, and a **non-barky cough**",
+    "He has been **pulling on his ears** and **rubbing his nose**",
+    "A **low-grade fever (100.3°F rectal)** was noted",
+    "Appetite has decreased (ate only ~7 oz from a bottle this morning, refused cereal)",
+    "Randy is **irritable** and **fighting sleep**",
+    "No significant exposure to others with COVID-19, but his **older sister was sick**, and he had a **playdate with a nephew who had a sinus infection**",
+    "Parents tried **saline mist**, **Tylenol**, **Vicks VapoRub**, and a **humidifier**",
+    "Cradle cap has worsened, currently treated with a **soft brush** and **Aveno shampoo (non-dandruff)**",
+    "Physical exam shows **no concerning findings in ears/lungs**",
+    "Doctor diagnoses a **viral infection** with possible progression to bacterial sinusitis if untreated",
+    "No antibiotics recommended yet, but **close monitoring for a barky cough** is advised",
+    "If a barky cough develops, **half a teaspoon of his sister’s cough medicine** should be given",
+    "Prescribed **Zarbee’s (for kids under 1 year)** for cough relief",
+    "Clarified **honey is unsafe for babies under 1 year** due to botulism risk, but **agave is safe**",
+    "For cradle cap, recommended **dandruff shampoo (Head & Shoulders, Selsun Blue, or Nizoral AD, regular strength)** twice weekly, along with **brushing and baby oil**",
+    "Follow-up in **one week**",
+    "Parents instructed to **watch for worsening symptoms** and return if needed",
+    "No COVID-19 exposure, so check-out is approved",
+    ""
+  ]
+}

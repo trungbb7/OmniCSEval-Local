@@ -1,0 +1,12 @@
+{
+  "summary": "Customer reported poor streaming quality for **NBA on TNT** on their **Comcast Xfinity laptop**, experiencing **30-second pauses and pixelation** between commercials. The issue was inconsistent—**commercials were crisp**, but the game stream was unstable. Customer also confirmed that **CNN streams** on the same device were **crisp**, suggesting a **TNT-specific feed problem**. They mentioned previous stable streaming but noted this was worsening. Agent acknowledged the issue as a **TNT quality problem** and promised to escalate it to the correct team. Customer continued to experience **hiccups and poor quality** after the initial report.",
+  "summ_sents": [
+    "Customer reported poor streaming quality for **NBA on TNT** on their **Comcast Xfinity laptop**, experiencing **30-second pauses and pixelation** between commercials",
+    "The issue was inconsistent—**commercials were crisp**, but the game stream was unstable",
+    "Customer also confirmed that **CNN streams** on the same device were **crisp**, suggesting a **TNT-specific feed problem**",
+    "They mentioned previous stable streaming but noted this was worsening",
+    "Agent acknowledged the issue as a **TNT quality problem** and promised to escalate it to the correct team",
+    "Customer continued to experience **hiccups and poor quality** after the initial report",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A group of professors and graduate students discuss technical details and findings related to speech recognition systems, particularly focusing on digit recognition tasks. They begin by reviewing results from the Meeting Recorder digits test, comparing performance between their tandem system and the SRI system. The SRI system shows significantly better performance due to a large amount of training data and adaptation techniques. The group discusses the potential to integrate their tandem features into the SRI system for improved performance. They note that the Meeting Recorder digits are harder to recognize than the TI-digits database, likely due to more realistic recording conditions with background noise and less controlled environments. Professor A suggests that the higher error rates are due to the limited amount of training data. They also discuss the use of a new Voice Activity Detector (VAD) from OGI, which significantly improves results but poses implementation challenges due to its size and placement. PhD D presents work on voiced-unvoiced detection using FFT and mel-filter bank analysis, exploring the variance between signal spectrum and noise. Grad B shares insights from a discussion with Mike Jordan about factorial Hidden Markov Models (HMMs) and potential future work in modeling time series with feature detectors. Grad C discusses Avendano’s work on handling reverberation in speech recognition, proposing a method to adjust time-frequency resolution to better capture reverberation effects. They also discuss the ambiguity in reading digits, particularly the pronunciation of 'zero' as either 'O' or 'zero,' and decide to let participants pronounce digits naturally. Finally, they wrap up the meeting and prepare to leave.",
+  "summ_sents": [
+    "A group of professors and graduate students discuss technical details and findings related to speech recognition systems, particularly focusing on digit recognition tasks",
+    "They begin by reviewing results from the Meeting Recorder digits test, comparing performance between their tandem system and the SRI system",
+    "The SRI system shows significantly better performance due to a large amount of training data and adaptation techniques",
+    "The group discusses the potential to integrate their tandem features into the SRI system for improved performance",
+    "They note that the Meeting Recorder digits are harder to recognize than the TI-digits database, likely due to more realistic recording conditions with background noise and less controlled environments",
+    "Professor A suggests that the higher error rates are due to the limited amount of training data",
+    "They also discuss the use of a new Voice Activity Detector (VAD) from OGI, which significantly improves results but poses implementation challenges due to its size and placement",
+    "PhD D presents work on voiced-unvoiced detection using FFT and mel-filter bank analysis, exploring the variance between signal spectrum and noise",
+    "Grad B shares insights from a discussion with Mike Jordan about factorial Hidden Markov Models (HMMs) and potential future work in modeling time series with feature detectors",
+    "Grad C discusses Avendano’s work on handling reverberation in speech recognition, proposing a method to adjust time-frequency resolution to better capture reverberation effects",
+    "They also discuss the ambiguity in reading digits, particularly the pronunciation of 'zero' as either 'O' or 'zero,' and decide to let participants pronounce digits naturally",
+    "Finally, they wrap up the meeting and prepare to leave",
+    ""
+  ]
+}

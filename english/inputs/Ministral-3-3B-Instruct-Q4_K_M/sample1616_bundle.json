@@ -1,0 +1,15 @@
+{
+  "summary": "NASA initially faced challenges launching Space Shuttle Atlantis due to Tropical Storm Ernesto, which threatened strong winds. NASA initially considered postponing the launch to late October. However, the storm weakened significantly, allowing NASA to reverse its decision and return Atlantis to the launch pad. This was an unprecedented move, as NASA had never reversed a decision like this before. The mission is critical for completing the International Space Station, which has been left unfinished since the Columbia accident. NASA requires 15 more shuttle flights to finish construction before retiring the program in 2010. Delays could cascade, affecting all subsequent missions. Flight directors had previously expressed optimism about launching before the September 7 deadline. Despite earlier concerns, the team celebrated the unexpected success and return to the pad.",
+  "summ_sents": [
+    "NASA initially faced challenges launching Space Shuttle Atlantis due to Tropical Storm Ernesto, which threatened strong winds",
+    "NASA initially considered postponing the launch to late October",
+    "However, the storm weakened significantly, allowing NASA to reverse its decision and return Atlantis to the launch pad",
+    "This was an unprecedented move, as NASA had never reversed a decision like this before",
+    "The mission is critical for completing the International Space Station, which has been left unfinished since the Columbia accident",
+    "NASA requires 15 more shuttle flights to finish construction before retiring the program in 2010",
+    "Delays could cascade, affecting all subsequent missions",
+    "Flight directors had previously expressed optimism about launching before the September 7 deadline",
+    "Despite earlier concerns, the team celebrated the unexpected success and return to the pad",
+    ""
+  ]
+}

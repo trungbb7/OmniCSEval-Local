@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reports that Spotify keeps pausing after playing only one song on their mobile device for a month. The agent asks for details like the device make and model, operating system, and Spotify version. The customer confirms it’s a non-premium account on an iPhone 8. The agent requests the iOS version, Spotify app version, and the account’s email address for further assistance. The customer is directed to check these details in their phone’s settings and the Spotify app.",
+  "summ_sents": [
+    "A customer reports that Spotify keeps pausing after playing only one song on their mobile device for a month",
+    "The agent asks for details like the device make and model, operating system, and Spotify version",
+    "The customer confirms it’s a non-premium account on an iPhone 8",
+    "The agent requests the iOS version, Spotify app version, and the account’s email address for further assistance",
+    "The customer is directed to check these details in their phone’s settings and the Spotify app",
+    ""
+  ]
+}

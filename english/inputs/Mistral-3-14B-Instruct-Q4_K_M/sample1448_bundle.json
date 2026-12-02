@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 invites Person2 (Jessica) to watch a popular movie together. Person2 agrees but says she’s waiting for Paul, who is late. Person1 mentions the movie is about to start. Person2 expresses frustration, noting Paul has been unreliable before. Person1 questions Paul’s behavior, and Person2 confirms this is the final time she’ll tolerate it. Person2 decides to go into the movie with Person1 (Sandy) instead.",
+  "summ_sents": [
+    "Person1 invites Person2 (Jessica) to watch a popular movie together",
+    "Person2 agrees but says she’s waiting for Paul, who is late",
+    "Person1 mentions the movie is about to start",
+    "Person2 expresses frustration, noting Paul has been unreliable before",
+    "Person1 questions Paul’s behavior, and Person2 confirms this is the final time she’ll tolerate it",
+    "Person2 decides to go into the movie with Person1 (Sandy) instead",
+    ""
+  ]
+}

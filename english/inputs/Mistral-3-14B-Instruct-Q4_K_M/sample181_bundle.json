@@ -1,0 +1,12 @@
+{
+  "summary": "User asks for a cheap restaurant in the north, preferring Italian over Indian. Assistant books a table for 7 people at **Da Vinci Pizzeria** on **Monday at 11:00**, providing the reference number **MTHF8EE1**. User requests swimming pool info in the area, and the assistant suggests **Kings Hedges Learner Pool**. User asks for the pool’s cost, but no fee is listed, so the assistant provides the phone number (**01223353248**). User requests the postcode, and the assistant confirms it as **CB42XH**. User ends the conversation.",
+  "summ_sents": [
+    "User asks for a cheap restaurant in the north, preferring Italian over Indian",
+    "Assistant books a table for 7 people at **Da Vinci Pizzeria** on **Monday at 11:00**, providing the reference number **MTHF8EE1**",
+    "User requests swimming pool info in the area, and the assistant suggests **Kings Hedges Learner Pool**",
+    "User asks for the pool’s cost, but no fee is listed, so the assistant provides the phone number (**01223353248**)",
+    "User requests the postcode, and the assistant confirms it as **CB42XH**",
+    "User ends the conversation",
+    ""
+  ]
+}

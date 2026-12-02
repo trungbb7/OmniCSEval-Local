@@ -1,0 +1,16 @@
+{
+  "summary": "CNN STUDENT NEWS covers several key stories on its November 3 edition. First, a Virgin Galactic SpaceshipTwo breaks apart during a test flight in Mojave, California, killing one pilot and injuring another. Investigators are examining the cause of the accident, which occurred at 45,000 feet, while the company remains committed to safe space travel. This incident follows another private space travel setback in Virginia. Meanwhile, a militant Islamic group in Africa denies a deal with Nigeria’s government to release over 200 abducted schoolgirls, contradicting an earlier Nigerian government announcement. The group claims the girls have converted to Islam and been 'married off'. The segment also highlights the upcoming U.S. midterm elections, noting the prevalence of political dynasties like the Bushes, Clintons, and Kennedys. Name recognition and donor connections are cited as reasons for this trend. The Sistine Chapel receives a high-tech restoration, including LED lighting and air purification, to preserve Michelangelo’s frescoes from damage caused by crowds. Finally, a Florida International University class challenges students to design and build water shoes to walk on a 175-foot lake, blending exercise with architectural innovation.",
+  "summ_sents": [
+    "CNN STUDENT NEWS covers several key stories on its November 3 edition",
+    "First, a Virgin Galactic SpaceshipTwo breaks apart during a test flight in Mojave, California, killing one pilot and injuring another",
+    "Investigators are examining the cause of the accident, which occurred at 45,000 feet, while the company remains committed to safe space travel",
+    "This incident follows another private space travel setback in Virginia",
+    "Meanwhile, a militant Islamic group in Africa denies a deal with Nigeria’s government to release over 200 abducted schoolgirls, contradicting an earlier Nigerian government announcement",
+    "The group claims the girls have converted to Islam and been 'married off'",
+    "The segment also highlights the upcoming U.S. midterm elections, noting the prevalence of political dynasties like the Bushes, Clintons, and Kennedys",
+    "Name recognition and donor connections are cited as reasons for this trend",
+    "The Sistine Chapel receives a high-tech restoration, including LED lighting and air purification, to preserve Michelangelo’s frescoes from damage caused by crowds",
+    "Finally, a Florida International University class challenges students to design and build water shoes to walk on a 175-foot lake, blending exercise with architectural innovation",
+    ""
+  ]
+}

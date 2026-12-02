@@ -1,0 +1,14 @@
+{
+  "summary": "A 56-year-old patient visits the doctor for a consultation. The doctor notes the patient is obese, posing serious health risks, though the patient acknowledges they are trying to lose weight. The patient reports worsening degenerative arthritis in their left hip, despite a successful right hip replacement in 2020. Pain has become uncontrollable, leading to reliance on narcotics and inability to perform daily activities. The doctor recommends a left hip replacement surgery. The patient expresses concern about infection risk, which the doctor assures is historically less than 1% with antibiotic use. The patient confirms they want the procedure, which will be performed under general anesthesia. The doctor outlines other risks (scar, dislocation, further surgery, deep vein thrombosis, implant failure) but reassures the patient since they had no issues with the previous surgery.",
+  "summ_sents": [
+    "A 56-year-old patient visits the doctor for a consultation",
+    "The doctor notes the patient is obese, posing serious health risks, though the patient acknowledges they are trying to lose weight",
+    "The patient reports worsening degenerative arthritis in their left hip, despite a successful right hip replacement in 2020",
+    "Pain has become uncontrollable, leading to reliance on narcotics and inability to perform daily activities",
+    "The doctor recommends a left hip replacement surgery",
+    "The patient expresses concern about infection risk, which the doctor assures is historically less than 1% with antibiotic use",
+    "The patient confirms they want the procedure, which will be performed under general anesthesia",
+    "The doctor outlines other risks (scar, dislocation, further surgery, deep vein thrombosis, implant failure) but reassures the patient since they had no issues with the previous surgery",
+    ""
+  ]
+}

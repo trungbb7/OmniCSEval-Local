@@ -1,0 +1,11 @@
+{
+  "summary": "A customer inquires about delays on the 18:50 train from Waterloo to Reading, which arrived late and skipped stops to make up time. The agent confirms the delay was caused by earlier late-running trains. The agent explains the initial delay was due to an incorrect emergency alarm activation by a passenger on a prior service. The customer finds it surprising that such a minor incident caused significant disruption. The agent provides a link for further details.",
+  "summ_sents": [
+    "A customer inquires about delays on the 18:50 train from Waterloo to Reading, which arrived late and skipped stops to make up time",
+    "The agent confirms the delay was caused by earlier late-running trains",
+    "The agent explains the initial delay was due to an incorrect emergency alarm activation by a passenger on a prior service",
+    "The customer finds it surprising that such a minor incident caused significant disruption",
+    "The agent provides a link for further details",
+    ""
+  ]
+}

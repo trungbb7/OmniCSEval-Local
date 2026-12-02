@@ -1,0 +1,16 @@
+{
+  "summary": "A patient, aged 34, is evaluated for allergies. The patient had a previous allergic reaction treated at A B C Medical Center, requiring a follow-up due to input from ER doctors and a kidney specialist. During the follow-up, records indicated swelling around the eye on May 3, 2008, attributed to an unknown cause. The patient had a history of renal failure and required dialysis. The allergic reaction was linked to Keflex, a medication used to treat dialysis-related infections (skin cellulitis or shunt infection). Patient reported allergies to grass and pollen. No life-threatening allergic reactions or severe reactions (e.g., swelling under the skin from food or contact) were reported. Current medications include Atenolol for high blood pressure. Previous hospital treatment included corticosteroid and antihistamine therapy. No additional complications were noted during discharge.",
+  "summ_sents": [
+    "A patient, aged 34, is evaluated for allergies",
+    "The patient had a previous allergic reaction treated at A B C Medical Center, requiring a follow-up due to input from ER doctors and a kidney specialist",
+    "During the follow-up, records indicated swelling around the eye on May 3, 2008, attributed to an unknown cause",
+    "The patient had a history of renal failure and required dialysis",
+    "The allergic reaction was linked to Keflex, a medication used to treat dialysis-related infections (skin cellulitis or shunt infection)",
+    "Patient reported allergies to grass and pollen",
+    "No life-threatening allergic reactions or severe reactions (e.g., swelling under the skin from food or contact) were reported",
+    "Current medications include Atenolol for high blood pressure",
+    "Previous hospital treatment included corticosteroid and antihistamine therapy",
+    "No additional complications were noted during discharge",
+    ""
+  ]
+}

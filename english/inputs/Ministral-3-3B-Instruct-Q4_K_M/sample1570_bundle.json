@@ -1,0 +1,18 @@
+{
+  "summary": "User initially searches for a Kosher restaurant on the east side of Cambridge. No matches found. Proposes Indian restaurants as an alternative. Four Indian restaurants are identified: two moderately priced and two expensive. User selects Indian restaurants. Attempts to book for 8 people at 12:15 PM on Tuesday. No availability at that time. Requests availability at 11:15 AM. Curry Prince books at 11:15 AM with reference number G3GJE7ZP. Asks for a train arriving in Cambridge by 8 AM on the same day. Books a train departing Bishops Stortford at 05:29 AM (arriving at 06:07 AM) for 8 people with reference number Q0Y74QUR. No further assistance needed.",
+  "summ_sents": [
+    "User initially searches for a Kosher restaurant on the east side of Cambridge",
+    "No matches found",
+    "Proposes Indian restaurants as an alternative",
+    "Four Indian restaurants are identified: two moderately priced and two expensive",
+    "User selects Indian restaurants",
+    "Attempts to book for 8 people at 12:15 PM on Tuesday",
+    "No availability at that time",
+    "Requests availability at 11:15 AM",
+    "Curry Prince books at 11:15 AM with reference number G3GJE7ZP",
+    "Asks for a train arriving in Cambridge by 8 AM on the same day",
+    "Books a train departing Bishops Stortford at 05:29 AM (arriving at 06:07 AM) for 8 people with reference number Q0Y74QUR",
+    "No further assistance needed",
+    ""
+  ]
+}

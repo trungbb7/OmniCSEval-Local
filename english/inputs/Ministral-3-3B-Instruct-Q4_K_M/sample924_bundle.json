@@ -1,0 +1,17 @@
+{
+  "summary": "The American Medical Association periodically predicts a shortage of doctors, particularly in regions like the Southwest where population growth outpaces new doctor training. The report focuses on Mountain View Pediatrics in Flagstaff, Arizona, where seven pediatricians serve about 15,000 children. Despite active recruitment since January, the practice has struggled to hire additional doctors. Initial responses to job ads yielded around 45–50 resumes, but only three qualified candidates were found in the second round. Many doctors avoid Flagstaff due to high living costs, and the remaining applicants often do not meet the practice’s needs for young, long-term staff. A study by Arizona State University highlights that doctors are most likely to practice in the state where they trained. Arizona’s medical schools graduate insufficient physicians to meet demand, forcing the state to rely heavily on out-of-state graduates. This leads to concerns about overburdened doctors and long wait times. Dr. Alice Berger, a local pediatrician, notes frustration with overcrowded clinics, though such situations remain rare. To address shortages, the University of Arizona is expanding medical school enrollment, and state lawmakers have allocated funds for a new medical school campus in Phoenix and scholarships. These measures are expected to take effect over the long term, leaving short-term challenges unresolved.",
+  "summ_sents": [
+    "The American Medical Association periodically predicts a shortage of doctors, particularly in regions like the Southwest where population growth outpaces new doctor training",
+    "The report focuses on Mountain View Pediatrics in Flagstaff, Arizona, where seven pediatricians serve about 15,000 children",
+    "Despite active recruitment since January, the practice has struggled to hire additional doctors",
+    "Initial responses to job ads yielded around 45–50 resumes, but only three qualified candidates were found in the second round",
+    "Many doctors avoid Flagstaff due to high living costs, and the remaining applicants often do not meet the practice’s needs for young, long-term staff",
+    "A study by Arizona State University highlights that doctors are most likely to practice in the state where they trained",
+    "Arizona’s medical schools graduate insufficient physicians to meet demand, forcing the state to rely heavily on out-of-state graduates",
+    "This leads to concerns about overburdened doctors and long wait times",
+    "Dr. Alice Berger, a local pediatrician, notes frustration with overcrowded clinics, though such situations remain rare",
+    "To address shortages, the University of Arizona is expanding medical school enrollment, and state lawmakers have allocated funds for a new medical school campus in Phoenix and scholarships",
+    "These measures are expected to take effect over the long term, leaving short-term challenges unresolved",
+    ""
+  ]
+}

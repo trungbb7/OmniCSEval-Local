@@ -1,0 +1,13 @@
+{
+  "summary": "The patient, a 29-year-old Vietnamese woman from Vietnam, is seen for a reevaluation of hand eczema referred from ABC. She reports persistent flaring of symptoms despite previous treatments, including Aristocort cream, Cetaphil cream, increased moisturizing cream, and lotion. Her hands exhibit dryness and cracks. She uses Cetaphil cleansing lotion for hand washing but experiences burning pain upon application. She wears gloves to mitigate discomfort. She is currently single and unemployed. The doctor confirms her previous treatments and inquires about her current symptoms and lifestyle.",
+  "summ_sents": [
+    "The patient, a 29-year-old Vietnamese woman from Vietnam, is seen for a reevaluation of hand eczema referred from ABC",
+    "She reports persistent flaring of symptoms despite previous treatments, including Aristocort cream, Cetaphil cream, increased moisturizing cream, and lotion",
+    "Her hands exhibit dryness and cracks",
+    "She uses Cetaphil cleansing lotion for hand washing but experiences burning pain upon application",
+    "She wears gloves to mitigate discomfort",
+    "She is currently single and unemployed",
+    "The doctor confirms her previous treatments and inquires about her current symptoms and lifestyle",
+    ""
+  ]
+}

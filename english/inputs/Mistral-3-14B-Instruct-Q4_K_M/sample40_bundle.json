@@ -1,0 +1,10 @@
+{
+  "summary": "User seeks help finding a train from Peterborough to Cambridge arriving by 18:15 on Monday for five people. Assistant confirms availability of **TR3021**, departing at **05:19**, and successfully books five tickets for **82.5 GBP** with reference **CWLKMZER**. User then requests a sports facility in the East of England, and assistant provides **Colville Road Sports Centre** in **Cherry Hinton, Cambridge**, with address **Colville Road**, postcode **CB19 9EJ**, and phone number **01223 576412. Conversation concludes with user expressing gratitude and assistant wishing them a pleasant visit to Cambridge.",
+  "summ_sents": [
+    "User seeks help finding a train from Peterborough to Cambridge arriving by 18:15 on Monday for five people",
+    "Assistant confirms availability of **TR3021**, departing at **05:19**, and successfully books five tickets for **82.5 GBP** with reference **CWLKMZER**",
+    "User then requests a sports facility in the East of England, and assistant provides **Colville Road Sports Centre** in **Cherry Hinton, Cambridge**, with address **Colville Road**, postcode **CB19 9EJ**, and phone number **01223 576412",
+    "Conversation concludes with user expressing gratitude and assistant wishing them a pleasant visit to Cambridge",
+    ""
+  ]
+}

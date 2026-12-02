@@ -1,0 +1,12 @@
+{
+  "summary": "User asks for a cinema in the south part of town. Assistant provides Cineworld cinema details at Cambridge Leisure Park, Clifton Way, with postcode **CB1 7DY** and phone number **00872208000**. User requests restaurant **Anatolia** details, and assistant provides its location at **30 Bridge Street, City Centre**, phone number **01223362372**, and attempts to book a table for **8 people at 14:15 on Saturday**. Booking fails initially, but assistant confirms reservation with reference number **W2SFW7OR**. User requests a taxi from Cineworld to Anatolia by 14:15, and assistant arranges a **grey Toyota** with contact number **07221782589**. User thanks assistant and ends the conversation.",
+  "summ_sents": [
+    "User asks for a cinema in the south part of town",
+    "Assistant provides Cineworld cinema details at Cambridge Leisure Park, Clifton Way, with postcode **CB1 7DY** and phone number **00872208000**",
+    "User requests restaurant **Anatolia** details, and assistant provides its location at **30 Bridge Street, City Centre**, phone number **01223362372**, and attempts to book a table for **8 people at 14:15 on Saturday**",
+    "Booking fails initially, but assistant confirms reservation with reference number **W2SFW7OR**",
+    "User requests a taxi from Cineworld to Anatolia by 14:15, and assistant arranges a **grey Toyota** with contact number **07221782589**",
+    "User thanks assistant and ends the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A customer, Jo, inquired about the T491204T product recommended by Jodie in Marks & Spencer’s Tuesday service. She requested sizes 16 or 18 in camel colour. Due to online unavailability. She checked Swindon store but found no stock. The agent suggested Cribbs Causeway store as the closest with size 16 stock. Jo called ahead and the store returned the item to the warehouse the previous day. Despite the agent’s assurance that stock transfers aren’t possible. Jo was disappointed by the inconsistent stock availability and the lack of guaranteed in-store stock. The agent apologized for the inconvenience and suggested finding a similar alternative.",
+  "summ_sents": [
+    "A customer, Jo, inquired about the T491204T product recommended by Jodie in Marks & Spencer’s Tuesday service",
+    "She requested sizes 16 or 18 in camel colour",
+    "Due to online unavailability",
+    "She checked Swindon store but found no stock",
+    "The agent suggested Cribbs Causeway store as the closest with size 16 stock",
+    "Jo called ahead and the store returned the item to the warehouse the previous day",
+    "Despite the agent’s assurance that stock transfers aren’t possible",
+    "Jo was disappointed by the inconsistent stock availability and the lack of guaranteed in-store stock",
+    "The agent apologized for the inconvenience and suggested finding a similar alternative",
+    ""
+  ]
+}

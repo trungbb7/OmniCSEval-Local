@@ -1,0 +1,11 @@
+{
+  "summary": "A 41-year-old female patient, Ms. Hill, reported experiencing pain in the distal phalanx of her right middle finger, which developed five days prior after a minor motor vehicle accident (rear-end collision at a four-way stop). The patient, who was not injured otherwise, attributed the pain to hitting the car ceiling while reacting angrily to the incident. The examination revealed localized tenderness over the distal phalanx of the middle finger. The diagnosis was confirmed as a distal phalanx fracture of the middle finger. The doctor prescribed tramadol (50 mg every six hours for two doses) and instructed a finger splint with a follow-up X-ray in two weeks. The patient, who was on digoxin for atrial fibrillation (AFib), confirmed that tramadol would be safe with her medication.",
+  "summ_sents": [
+    "A 41-year-old female patient, Ms. Hill, reported experiencing pain in the distal phalanx of her right middle finger, which developed five days prior after a minor motor vehicle accident (rear-end collision at a four-way stop). The patient, who was not injured otherwise, attributed the pain to hitting the car ceiling while reacting angrily to the incident",
+    "The examination revealed localized tenderness over the distal phalanx of the middle finger",
+    "The diagnosis was confirmed as a distal phalanx fracture of the middle finger",
+    "The doctor prescribed tramadol (50 mg every six hours for two doses) and instructed a finger splint with a follow-up X-ray in two weeks",
+    "The patient, who was on digoxin for atrial fibrillation (AFib), confirmed that tramadol would be safe with her medication",
+    ""
+  ]
+}

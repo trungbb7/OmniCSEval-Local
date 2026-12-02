@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 offers to show Person2 around and explain the operations. Person2 appreciates the help. Person1 points out the office block containing administrative departments and the research and development section. Person2 asks about the annual development spending, and Person1 states it is about 3-4% of gross sales. Person2 inquires about the building opposite, and Person1 identifies it as the warehouse for stocking fast-moving items. Person2 asks about delivery time for an order, and Person1 explains it depends on the order size and items requested.",
+  "summ_sents": [
+    "Person1 offers to show Person2 around and explain the operations",
+    "Person2 appreciates the help",
+    "Person1 points out the office block containing administrative departments and the research and development section",
+    "Person2 asks about the annual development spending, and Person1 states it is about 3-4% of gross sales",
+    "Person2 inquires about the building opposite, and Person1 identifies it as the warehouse for stocking fast-moving items",
+    "Person2 asks about delivery time for an order, and Person1 explains it depends on the order size and items requested",
+    ""
+  ]
+}

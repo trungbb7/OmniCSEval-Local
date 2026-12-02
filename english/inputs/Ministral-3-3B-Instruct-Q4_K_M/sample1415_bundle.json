@@ -1,0 +1,15 @@
+{
+  "summary": "A 77-year-old African American female patient presents with a one-month history of dizziness. She experiences rotational spinning sensations primarily when sitting up or getting out of bed. The sensation lasts several minutes and forces her to remain seated until it resolves. She also reports similar spinning when rolling over in bed. The dizziness is accompanied by a sensation of potential fainting. Symptoms improve when lying down. The patient also reports tinnitus in her right ear. Current medical conditions include congestive heart failure (oxygen-dependent), atrial fibrillation, diabetes mellitus, hypothyroidism, possible stroke, multiple joint disease (including gout, arthritis, rheumatoid arthritis, and degenerative joint disease). No recent fever, chills, earache, diplopia, dysarthria, dysphagia, new headaches, or vision changes were reported.",
+  "summ_sents": [
+    "A 77-year-old African American female patient presents with a one-month history of dizziness",
+    "She experiences rotational spinning sensations primarily when sitting up or getting out of bed",
+    "The sensation lasts several minutes and forces her to remain seated until it resolves",
+    "She also reports similar spinning when rolling over in bed",
+    "The dizziness is accompanied by a sensation of potential fainting",
+    "Symptoms improve when lying down",
+    "The patient also reports tinnitus in her right ear",
+    "Current medical conditions include congestive heart failure (oxygen-dependent), atrial fibrillation, diabetes mellitus, hypothyroidism, possible stroke, multiple joint disease (including gout, arthritis, rheumatoid arthritis, and degenerative joint disease)",
+    "No recent fever, chills, earache, diplopia, dysarthria, dysphagia, new headaches, or vision changes were reported",
+    ""
+  ]
+}

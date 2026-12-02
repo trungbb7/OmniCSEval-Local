@@ -1,0 +1,16 @@
+{
+  "summary": "Sarah Smith, a 31-year-old nurse, consults Doctor Dean about persistent symptoms including a week-long fever, extreme sweating, alternating hot and cold sensations, widespread muscle aches, nausea, and fatigue. She reports no cough, cold, sore throat, ear pain, diarrhea, neck stiffness, unusual headaches, rash, joint pain, urinary issues, or recent travel outside Vietnam. Sarah traveled to Vietnam four weeks prior, engaging in adventurous activities like trekking and cycling in rural areas. She took daily malaria preventative medication but cannot recall the exact type. Sarah has a history of chronic back pain due to poor posture and screen use, managed by a physiotherapist, and a family history of heart disease. She is on Seroxat for an unspecified condition and has a pollen allergy. Doctor Dean notes the lack of a clear infection source and recent travel history, suggesting potential exotic infections like malaria. He advises immediate clinical examination and blood tests (thick/thin films for malaria, inflammatory markers). Sarah agrees to visit a central London clinic or local A&E for assessment and is advised to avoid work until further evaluation. Doctor Dean arranges an appointment and provides contact details for booking.",
+  "summ_sents": [
+    "Sarah Smith, a 31-year-old nurse, consults Doctor Dean about persistent symptoms including a week-long fever, extreme sweating, alternating hot and cold sensations, widespread muscle aches, nausea, and fatigue",
+    "She reports no cough, cold, sore throat, ear pain, diarrhea, neck stiffness, unusual headaches, rash, joint pain, urinary issues, or recent travel outside Vietnam",
+    "Sarah traveled to Vietnam four weeks prior, engaging in adventurous activities like trekking and cycling in rural areas",
+    "She took daily malaria preventative medication but cannot recall the exact type",
+    "Sarah has a history of chronic back pain due to poor posture and screen use, managed by a physiotherapist, and a family history of heart disease",
+    "She is on Seroxat for an unspecified condition and has a pollen allergy",
+    "Doctor Dean notes the lack of a clear infection source and recent travel history, suggesting potential exotic infections like malaria",
+    "He advises immediate clinical examination and blood tests (thick/thin films for malaria, inflammatory markers)",
+    "Sarah agrees to visit a central London clinic or local A&E for assessment and is advised to avoid work until further evaluation",
+    "Doctor Dean arranges an appointment and provides contact details for booking",
+    ""
+  ]
+}

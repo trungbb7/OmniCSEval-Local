@@ -1,0 +1,12 @@
+{
+  "summary": "Person2 asks Person1 if they can buy RMB at the counter. Person1 confirms it’s no problem and reassures Person2, who mentions leaving England in a hurry. Person1 asks how much they’d like to exchange. Person2 requests 500 GBP for a 3-day trip. Person1 instructs Person2 to fill out an exchange form, provide their passport, and sign for the transaction. After completing the process, Person1 returns the money and passport, offering to buy back any leftover local currency if needed.",
+  "summ_sents": [
+    "Person2 asks Person1 if they can buy RMB at the counter",
+    "Person1 confirms it’s no problem and reassures Person2, who mentions leaving England in a hurry",
+    "Person1 asks how much they’d like to exchange",
+    "Person2 requests 500 GBP for a 3-day trip",
+    "Person1 instructs Person2 to fill out an exchange form, provide their passport, and sign for the transaction",
+    "After completing the process, Person1 returns the money and passport, offering to buy back any leftover local currency if needed",
+    ""
+  ]
+}

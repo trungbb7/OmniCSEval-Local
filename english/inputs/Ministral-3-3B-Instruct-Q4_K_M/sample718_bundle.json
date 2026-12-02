@@ -1,0 +1,17 @@
+{
+  "summary": "Grace Ross, a new patient, presents for full spectrum STD testing due to symptoms of vaginal discomfort, altered discharge, and odor. She reports right-sided vaginal pain. Her boyfriend recently revealed he had been unfaithful for about three months. She has not had a Pap smear in six months, which came back normal previously. Her symptoms include abnormal vaginal discharge (different color/consistency and odor). Right-sided vaginal soreness that has persisted. She is at high risk for STDs due to her partner’s infidelity and past irregular Pap smear. Doctor performs a pelvic exam with no visible lesions or tenderness. STD testing ordered for gonorrhea, chlamydia, trichomoniasis, syphilis, HIV, and hepatitis C. Results expected in three days. Follow-up scheduled for her annual checkup.",
+  "summ_sents": [
+    "Grace Ross, a new patient, presents for full spectrum STD testing due to symptoms of vaginal discomfort, altered discharge, and odor",
+    "She reports right-sided vaginal pain",
+    "Her boyfriend recently revealed he had been unfaithful for about three months",
+    "She has not had a Pap smear in six months, which came back normal previously",
+    "Her symptoms include abnormal vaginal discharge (different color/consistency and odor)",
+    "Right-sided vaginal soreness that has persisted",
+    "She is at high risk for STDs due to her partner’s infidelity and past irregular Pap smear",
+    "Doctor performs a pelvic exam with no visible lesions or tenderness",
+    "STD testing ordered for gonorrhea, chlamydia, trichomoniasis, syphilis, HIV, and hepatitis C",
+    "Results expected in three days",
+    "Follow-up scheduled for her annual checkup",
+    ""
+  ]
+}

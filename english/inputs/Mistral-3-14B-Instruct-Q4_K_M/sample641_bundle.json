@@ -1,0 +1,11 @@
+{
+  "summary": "A traveler inquires about train options from Cambridge to London King’s Cross on Thursday after 19:45. The assistant provides the **TR0720** train, departing Cambridge at **21:00** and confirms the cost of **£23.60 per ticket**. The traveler requests **5 tickets** and receives a booking confirmation with reference number **D8JELRTU**. They also ask for a table at **La Tasca (14-16 Bridge Street)** for **5 people at 15:30 on Thursday**, which is reserved with reference number **XN08QJTD**. The traveler confirms all details and ends the conversation.",
+  "summ_sents": [
+    "A traveler inquires about train options from Cambridge to London King’s Cross on Thursday after 19:45",
+    "The assistant provides the **TR0720** train, departing Cambridge at **21:00** and confirms the cost of **£23.60 per ticket**",
+    "The traveler requests **5 tickets** and receives a booking confirmation with reference number **D8JELRTU**",
+    "They also ask for a table at **La Tasca (14-16 Bridge Street)** for **5 people at 15:30 on Thursday**, which is reserved with reference number **XN08QJTD**",
+    "The traveler confirms all details and ends the conversation",
+    ""
+  ]
+}

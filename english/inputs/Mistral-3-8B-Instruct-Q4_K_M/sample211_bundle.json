@@ -1,0 +1,15 @@
+{
+  "summary": "The kick-off meeting for a new remote control project begins with introductions and a brief technical setup involving a digital whiteboard and shared documents. The team includes a Project Manager (Nanne), an Industrial Designer (unnamed), a User Interface (UI) Designer (Matthew), and a Marketing representative (Anna). They test the digital whiteboard, drawing animals (cat, dog, horse, rat, shark/swordfish) to familiarize themselves with the tool. Key project details are outlined: the remote control should be trendy, user-friendly, and priced at 25 Euros with a production cost cap of 12.50 Euros. The target market is primarily Europe and North America, with a goal of selling at least 4 million units to achieve a profit target of 50 million Euros. The team discusses essential remote control functionalities such as channel browsing, volume control, and basic TV functions. They agree to explore additional features like internet connectivity but focus on core usability and affordability. The Project Manager assigns tasks for the next phase: the Industrial Designer focuses on functional design, while the UI and Marketing teams consider user requirements and potential features. The meeting concludes with a plan to reconvene in thirty minutes to continue discussions and assign specific tasks.",
+  "summ_sents": [
+    "The kick-off meeting for a new remote control project begins with introductions and a brief technical setup involving a digital whiteboard and shared documents",
+    "The team includes a Project Manager (Nanne), an Industrial Designer (unnamed), a User Interface (UI) Designer (Matthew), and a Marketing representative (Anna)",
+    "They test the digital whiteboard, drawing animals (cat, dog, horse, rat, shark/swordfish) to familiarize themselves with the tool",
+    "Key project details are outlined: the remote control should be trendy, user-friendly, and priced at 25 Euros with a production cost cap of 12.50 Euros",
+    "The target market is primarily Europe and North America, with a goal of selling at least 4 million units to achieve a profit target of 50 million Euros",
+    "The team discusses essential remote control functionalities such as channel browsing, volume control, and basic TV functions",
+    "They agree to explore additional features like internet connectivity but focus on core usability and affordability",
+    "The Project Manager assigns tasks for the next phase: the Industrial Designer focuses on functional design, while the UI and Marketing teams consider user requirements and potential features",
+    "The meeting concludes with a plan to reconvene in thirty minutes to continue discussions and assign specific tasks",
+    ""
+  ]
+}

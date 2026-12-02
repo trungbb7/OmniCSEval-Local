@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# mentions the place needs furniture, and #Person2# offers to bring some from their current place and their parents’ house. #Person2# confirms they have a bed from college at their parents’ house. #Person1# asks if they can take a shower, and #Person2# agrees but notes the water isn’t hot yet, as the gas will be turned on by technicians the next morning, which should also fix their phone. #Person1# suggests going out for dinner, and #Person2# agrees, mentioning they can’t cook until the next day.",
+  "summ_sents": [
+    "#Person1# mentions the place needs furniture, and #Person2# offers to bring some from their current place and their parents’ house",
+    "#Person2# confirms they have a bed from college at their parents’ house",
+    "#Person1# asks if they can take a shower, and #Person2# agrees but notes the water isn’t hot yet, as the gas will be turned on by technicians the next morning, which should also fix their phone",
+    "#Person1# suggests going out for dinner, and #Person2# agrees, mentioning they can’t cook until the next day",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "A patient named Joe Bloggs (DOB: 7th June 1974, age 53) contacts Babylon Health for chest discomfort that began suddenly while gardening. The discomfort, described as pressure like someone sitting on his chest, has persisted for a couple of hours and is rated 7/10. He also experiences shortness of breath, light-headedness, nausea, and mild pain in his left shoulder and arm. His symptoms include difficulty climbing stairs and walking uphill, along with occasional calf pain and leg swelling. He has a history of high cholesterol and hypertension but does not take medication. The doctor, concerned about potential cardiac issues, advises calling an ambulance immediately. While waiting, the doctor reassures the patient and instructs him to stay calm, avoid medications, and prepare for hospital admission. The doctor explains that paramedics will assess his heart and breathing, and a consultant will see him promptly upon arrival. The doctor also books a follow-up appointment for after his hospital visit.",
+  "summ_sents": [
+    "A patient named Joe Bloggs (DOB: 7th June 1974, age 53) contacts Babylon Health for chest discomfort that began suddenly while gardening",
+    "The discomfort, described as pressure like someone sitting on his chest, has persisted for a couple of hours and is rated 7/10",
+    "He also experiences shortness of breath, light-headedness, nausea, and mild pain in his left shoulder and arm",
+    "His symptoms include difficulty climbing stairs and walking uphill, along with occasional calf pain and leg swelling",
+    "He has a history of high cholesterol and hypertension but does not take medication",
+    "The doctor, concerned about potential cardiac issues, advises calling an ambulance immediately",
+    "While waiting, the doctor reassures the patient and instructs him to stay calm, avoid medications, and prepare for hospital admission",
+    "The doctor explains that paramedics will assess his heart and breathing, and a consultant will see him promptly upon arrival",
+    "The doctor also books a follow-up appointment for after his hospital visit",
+    ""
+  ]
+}

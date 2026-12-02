@@ -1,0 +1,16 @@
+{
+  "summary": "A 48-year-old man named Robert visits a doctor due to persistent diarrhoea and dehydration. The symptoms started three days prior with vomiting, which has since stopped. Robert reports frequent (5-6 times/day), watery stools with no blood, mild dehydration, and a lack of appetite. He denies fever, significant pain, or other symptoms, though he feels weak. Robert has no recent travel, exposure to unwell individuals, or suspicious food intake. His medical history includes asthma (managed with inhalers), his father’s past high blood pressure and bowel cancer, and his mother’s type 2 diabetes. He lives alone, works as a software engineer, and has taken time off work. The doctor diagnoses gastroenteritis (tummy bug) and advises hydration with Dioralyte, rest, and Paracetamol for discomfort. Robert is instructed to return if symptoms persist beyond a few days. He thanks the doctor and agrees to follow up if needed.",
+  "summ_sents": [
+    "A 48-year-old man named Robert visits a doctor due to persistent diarrhoea and dehydration",
+    "The symptoms started three days prior with vomiting, which has since stopped",
+    "Robert reports frequent (5-6 times/day), watery stools with no blood, mild dehydration, and a lack of appetite",
+    "He denies fever, significant pain, or other symptoms, though he feels weak",
+    "Robert has no recent travel, exposure to unwell individuals, or suspicious food intake",
+    "His medical history includes asthma (managed with inhalers), his father’s past high blood pressure and bowel cancer, and his mother’s type 2 diabetes",
+    "He lives alone, works as a software engineer, and has taken time off work",
+    "The doctor diagnoses gastroenteritis (tummy bug) and advises hydration with Dioralyte, rest, and Paracetamol for discomfort",
+    "Robert is instructed to return if symptoms persist beyond a few days",
+    "He thanks the doctor and agrees to follow up if needed",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A customer at the **Weston super Mare Morrisons branch** reported traffic congestion caused by misaligned traffic lights at the roundabout, which sync poorly with Morrisons' car park lights. The issue stems from the lights allowing three cars out simultaneously at Morrisons. This led to cars queuing up to the supermarket’s entrance. The customer blamed the **local council (35320)** for updating traffic signals without coordinating with Morrisons. Despite the customer’s frustration, Morrisons acknowledged the problem and promised to review the system. The agent (Polly) noted improvements would be explored. The customer expressed frustration at the council’s lack of communication and suggested Morrisons could pressure the council. The conversation ended with acknowledgment of the issue and a commitment to follow-up.",
+  "summ_sents": [
+    "A customer at the **Weston super Mare Morrisons branch** reported traffic congestion caused by misaligned traffic lights at the roundabout, which sync poorly with Morrisons' car park lights",
+    "The issue stems from the lights allowing three cars out simultaneously at Morrisons",
+    "This led to cars queuing up to the supermarket’s entrance",
+    "The customer blamed the **local council (35320)** for updating traffic signals without coordinating with Morrisons",
+    "Despite the customer’s frustration, Morrisons acknowledged the problem and promised to review the system",
+    "The agent (Polly) noted improvements would be explored",
+    "The customer expressed frustration at the council’s lack of communication and suggested Morrisons could pressure the council",
+    "The conversation ended with acknowledgment of the issue and a commitment to follow-up",
+    ""
+  ]
+}

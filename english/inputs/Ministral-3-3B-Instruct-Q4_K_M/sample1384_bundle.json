@@ -1,0 +1,11 @@
+{
+  "summary": "A user inquired about the Indian restaurant **Nirala**, located in the north area of a city, which is moderately priced. The phone number provided was **01223360966**. The user then asked about train travel from **Cambridge to Norwich**. On Sunday, there were **133 available trains**, and the user selected one arriving at **15:55**. This option cost **£14.08** with a travel time of **79 minutes**.",
+  "summ_sents": [
+    "A user inquired about the Indian restaurant **Nirala**, located in the north area of a city, which is moderately priced",
+    "The phone number provided was **01223360966**",
+    "The user then asked about train travel from **Cambridge to Norwich**",
+    "On Sunday, there were **133 available trains**, and the user selected one arriving at **15:55**",
+    "This option cost **£14.08** with a travel time of **79 minutes**",
+    ""
+  ]
+}

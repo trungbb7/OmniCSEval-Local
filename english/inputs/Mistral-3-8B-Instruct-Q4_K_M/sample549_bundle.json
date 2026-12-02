@@ -1,0 +1,10 @@
+{
+  "summary": "A customer purchased a Dyson fluffy cordless vacuum in-store two weeks ago but found the battery lasts only 10 minutes instead of the advertised 20 minutes. The agent suggested contacting Dyson directly for after-sales support, providing their phone number and email for assistance. The customer initially planned to return to the store but decided to try contacting Dyson first, noting that other manufacturers often fix issues even with new products. The agent reiterated that Dyson prefers handling their own after-sales care.",
+  "summ_sents": [
+    "A customer purchased a Dyson fluffy cordless vacuum in-store two weeks ago but found the battery lasts only 10 minutes instead of the advertised 20 minutes",
+    "The agent suggested contacting Dyson directly for after-sales support, providing their phone number and email for assistance",
+    "The customer initially planned to return to the store but decided to try contacting Dyson first, noting that other manufacturers often fix issues even with new products",
+    "The agent reiterated that Dyson prefers handling their own after-sales care",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "The doctor greets Beverly and introduces her to Dax, a medical assistant, before discussing her medical history with Dax present. Beverly is a 24-year-old female with type 2 diabetes and a history of high blood pressure. During the yearly exam, Beverly mentions her recent job at a bakery, which has led to increased snacking on desserts, negatively impacting her blood sugar control. She reports inconsistent blood sugar levels despite taking her prescribed metformin twice daily. Her blood pressure remains well-controlled. Beverly confirms no other health concerns and a normal sleep pattern. The doctor performs a normal physical exam, noting an unchanged grade 2 systolic ejection murmur. Lab results show an elevated hemoglobin A1c, indicating poor blood sugar control. The doctor’s plan includes dietary adjustments to reduce snacking and sweets, with follow-up blood sugar checks in two weeks and another appointment in two months to reassess. The doctor advises Beverly to continue her current blood pressure medication (lisinopril 10 mg daily). Beverly has no further questions or concerns. The doctor finalizes the medical note and prepares to discharge Beverly.",
+  "summ_sents": [
+    "The doctor greets Beverly and introduces her to Dax, a medical assistant, before discussing her medical history with Dax present",
+    "Beverly is a 24-year-old female with type 2 diabetes and a history of high blood pressure",
+    "During the yearly exam, Beverly mentions her recent job at a bakery, which has led to increased snacking on desserts, negatively impacting her blood sugar control",
+    "She reports inconsistent blood sugar levels despite taking her prescribed metformin twice daily",
+    "Her blood pressure remains well-controlled",
+    "Beverly confirms no other health concerns and a normal sleep pattern",
+    "The doctor performs a normal physical exam, noting an unchanged grade 2 systolic ejection murmur",
+    "Lab results show an elevated hemoglobin A1c, indicating poor blood sugar control",
+    "The doctor’s plan includes dietary adjustments to reduce snacking and sweets, with follow-up blood sugar checks in two weeks and another appointment in two months to reassess",
+    "The doctor advises Beverly to continue her current blood pressure medication (lisinopril 10 mg daily)",
+    "Beverly has no further questions or concerns",
+    "The doctor finalizes the medical note and prepares to discharge Beverly",
+    ""
+  ]
+}

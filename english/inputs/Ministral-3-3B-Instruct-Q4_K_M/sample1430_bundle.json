@@ -1,0 +1,13 @@
+{
+  "summary": "The patient reports experiencing shortness of breath for three days, which does not worsen with exertion. They also describe persistent cough, frequent headaches, chest congestion, and a low fever. Symptoms began simultaneously. Chest congestion is bilateral and rated at a discomfort level of three (on a scale of ten). No radiating pain, numbness, or tingling in the arms or jaw, though it worsens with coughing. This is not their first occurrence. A previous episode was recurrent but worsened over the past few days. The patient, a 69-year-old strong German man, delayed seeking medical attention until symptoms worsened significantly.",
+  "summ_sents": [
+    "The patient reports experiencing shortness of breath for three days, which does not worsen with exertion",
+    "They also describe persistent cough, frequent headaches, chest congestion, and a low fever",
+    "Symptoms began simultaneously",
+    "Chest congestion is bilateral and rated at a discomfort level of three (on a scale of ten)",
+    "No radiating pain, numbness, or tingling in the arms or jaw, though it worsens with coughing",
+    "This is not their first occurrence",
+    "A previous episode was recurrent but worsened over the past few days",
+    "The patient, a 69-year-old strong German man, delayed seeking medical attention until symptoms worsened significantly."
+  ]
+}

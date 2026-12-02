@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor initiates a follow-up visit with a 39-year-old patient who has type 1 diabetes mellitus. Patient reports generally doing well but faced challenges with their insulin pump for the past two weeks. Pump issues led to difficulties in managing blood sugar levels, though no severe hypoglycemic events like fainting, confusion, or extreme symptoms were noticed. Patient mentions some fluctuations in fasting and post-meal sugar levels but denies increased thirst, urination, or excessive eating. Patient is a working mother of twins and a young baby, leading to a busy lifestyle with limited time for structured exercise. Despite a hectic schedule, patient maintains a fixed diet and carries snacks for work. Patient is regular with annual and dental visits, and recently had a normal eye examination. Doctor shares lab results showing high cholesterol with LDL at 144.",
+  "summ_sents": [
+    "Doctor initiates a follow-up visit with a 39-year-old patient who has type 1 diabetes mellitus",
+    "Patient reports generally doing well but faced challenges with their insulin pump for the past two weeks",
+    "Pump issues led to difficulties in managing blood sugar levels, though no severe hypoglycemic events like fainting, confusion, or extreme symptoms were noticed",
+    "Patient mentions some fluctuations in fasting and post-meal sugar levels but denies increased thirst, urination, or excessive eating",
+    "Patient is a working mother of twins and a young baby, leading to a busy lifestyle with limited time for structured exercise",
+    "Despite a hectic schedule, patient maintains a fixed diet and carries snacks for work",
+    "Patient is regular with annual and dental visits, and recently had a normal eye examination",
+    "Doctor shares lab results showing high cholesterol with LDL at 144",
+    ""
+  ]
+}

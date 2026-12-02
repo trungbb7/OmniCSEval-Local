@@ -1,0 +1,14 @@
+{
+  "summary": "A patient returns for an impairment rating exam regarding a work-related right shoulder injury sustained on January 1st, 2002. While working as a CNA at the Veteran’s House, she hurt her shoulder while transferring a patient from a wheelchair to a bed. Currently unemployed due to the injury, she is a 31-year-old white female, right-hand dominant, with no prior shoulder injuries or chronic health issues. She underwent physical therapy and a subacromial decompression in November 2002, with limited relief. Doctor Lin diagnosed her with **right superficial radial neuritis** and later identified **right suprascapular neuropathy** (with possible C5 radiculopathy). Cervical spine MRI ruled out disk herniation, and she had a **suprascapular nerve decompression** in December 2003. Despite treatments, she remained in pain and received nerve blocks (front and back of the shoulder). The doctor acknowledges her prolonged and complex treatment journey.",
+  "summ_sents": [
+    "A patient returns for an impairment rating exam regarding a work-related right shoulder injury sustained on January 1st, 2002",
+    "While working as a CNA at the Veteran’s House, she hurt her shoulder while transferring a patient from a wheelchair to a bed",
+    "Currently unemployed due to the injury, she is a 31-year-old white female, right-hand dominant, with no prior shoulder injuries or chronic health issues",
+    "She underwent physical therapy and a subacromial decompression in November 2002, with limited relief",
+    "Doctor Lin diagnosed her with **right superficial radial neuritis** and later identified **right suprascapular neuropathy** (with possible C5 radiculopathy)",
+    "Cervical spine MRI ruled out disk herniation, and she had a **suprascapular nerve decompression** in December 2003",
+    "Despite treatments, she remained in pain and received nerve blocks (front and back of the shoulder)",
+    "The doctor acknowledges her prolonged and complex treatment journey",
+    ""
+  ]
+}

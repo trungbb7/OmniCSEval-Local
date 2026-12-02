@@ -1,0 +1,14 @@
+{
+  "summary": "User inquired about expensive restaurants in the North area. They suggested City Stop (European) and Saigon City (Asian). Both Hakka and The Hotpot specialize in Chinese cuisine. User booked Hakka for a reservation at 16:45 on Tuesday. Booking confirmed with a 15-minute table reservation (Reference: KWV7HGEB). User requested train schedules from Bishops Stortford to Cambridge. Booked the 11:29 train arriving at 12:07 (Cost: 10.1 GBP, Reference: AAX97X46). No further assistance needed.",
+  "summ_sents": [
+    "User inquired about expensive restaurants in the North area",
+    "They suggested City Stop (European) and Saigon City (Asian)",
+    "Both Hakka and The Hotpot specialize in Chinese cuisine",
+    "User booked Hakka for a reservation at 16:45 on Tuesday",
+    "Booking confirmed with a 15-minute table reservation (Reference: KWV7HGEB)",
+    "User requested train schedules from Bishops Stortford to Cambridge",
+    "Booked the 11:29 train arriving at 12:07 (Cost: 10.1 GBP, Reference: AAX97X46)",
+    "No further assistance needed",
+    ""
+  ]
+}

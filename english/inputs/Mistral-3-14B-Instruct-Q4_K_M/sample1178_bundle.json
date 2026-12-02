@@ -1,0 +1,12 @@
+{
+  "summary": "A customer complains to @AmericanAir about a seat change on their flight, claiming their husband was moved from the paid seats (17K/L) to a less desirable seat (27J) 20 rows back. The customer insists they verified the seats last night with an agent, who confirmed the original booking. They argue this was a last-minute change, leaving them unable to secure comparable seats together. The airline agent denies any changes in their system, attributing it to the airport team and advising direct contact with them. The customer insists they are in different seats, emphasizing it’s the airline’s flight. They demand a refund for the upgrade fee, and the agent responds that the original credit card will be refunded if they don’t occupy the purchased seats.",
+  "summ_sents": [
+    "A customer complains to @AmericanAir about a seat change on their flight, claiming their husband was moved from the paid seats (17K/L) to a less desirable seat (27J) 20 rows back",
+    "The customer insists they verified the seats last night with an agent, who confirmed the original booking",
+    "They argue this was a last-minute change, leaving them unable to secure comparable seats together",
+    "The airline agent denies any changes in their system, attributing it to the airport team and advising direct contact with them",
+    "The customer insists they are in different seats, emphasizing it’s the airline’s flight",
+    "They demand a refund for the upgrade fee, and the agent responds that the original credit card will be refunded if they don’t occupy the purchased seats",
+    ""
+  ]
+}

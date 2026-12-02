@@ -1,0 +1,10 @@
+{
+  "summary": "A user requests hotel recommendations on the north side of town, and the assistant suggests **Ashley Hotel** and **Lovell Lodge**, both rated two stars. The assistant recommends **Lovell Lodge** (postcode **CB41SR**) and offers to provide more details or book a room. The user also asks about theatres in town, and the assistant mentions **ADC Theatre** (postcode **CB58AS**, Park Street) and notes there are four others in Cambridge. The user thanks the assistant and ends the conversation.",
+  "summ_sents": [
+    "A user requests hotel recommendations on the north side of town, and the assistant suggests **Ashley Hotel** and **Lovell Lodge**, both rated two stars",
+    "The assistant recommends **Lovell Lodge** (postcode **CB41SR**) and offers to provide more details or book a room",
+    "The user also asks about theatres in town, and the assistant mentions **ADC Theatre** (postcode **CB58AS**, Park Street) and notes there are four others in Cambridge",
+    "The user thanks the assistant and ends the conversation",
+    ""
+  ]
+}

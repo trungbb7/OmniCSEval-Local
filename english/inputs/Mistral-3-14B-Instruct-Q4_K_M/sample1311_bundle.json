@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor reviews Andrea’s annual exam, a 52-year-old female with rheumatoid arthritis, atrial fibrillation (A-fib), and reflux. Andrea reports improved arthritis symptoms due to walking, exercise, and yoga, with no recent joint pain or stiffness. She continues taking methotrexate weekly without issues. Regarding A-fib, Andrea mentions persistent palpitations triggered by stress, despite attempts at meditation and running with her dog. Doctor notes controlled heart rate during the exam but finds a 2/6 systolic ejection murmur and a conversion pause on the event monitor. Andrea’s autoimmune panel shows well-controlled rheumatoid arthritis. Doctor plans to continue methotrexate 2.5 mg weekly and orders a refill. For A-fib, cardiology referral for ablation is recommended to maintain normal sinus rhythm. Reflux symptoms have improved with protonix and dietary changes (avoiding soda, coffee, and spicy foods), with no flare-ups in over five months. Doctor advises continuing protonix and dietary modifications. Physical exam reveals right elbow edema and erythema with pain on palpation, but no lower extremity edema. Andrea has no other symptoms except nasal congestion due to allergies. Doctor finalizes the note and concludes the visit.",
+  "summ_sents": [
+    "Doctor reviews Andrea’s annual exam, a 52-year-old female with rheumatoid arthritis, atrial fibrillation (A-fib), and reflux",
+    "Andrea reports improved arthritis symptoms due to walking, exercise, and yoga, with no recent joint pain or stiffness",
+    "She continues taking methotrexate weekly without issues",
+    "Regarding A-fib, Andrea mentions persistent palpitations triggered by stress, despite attempts at meditation and running with her dog",
+    "Doctor notes controlled heart rate during the exam but finds a 2/6 systolic ejection murmur and a conversion pause on the event monitor",
+    "Andrea’s autoimmune panel shows well-controlled rheumatoid arthritis",
+    "Doctor plans to continue methotrexate 2.5 mg weekly and orders a refill",
+    "For A-fib, cardiology referral for ablation is recommended to maintain normal sinus rhythm",
+    "Reflux symptoms have improved with protonix and dietary changes (avoiding soda, coffee, and spicy foods), with no flare-ups in over five months",
+    "Doctor advises continuing protonix and dietary modifications",
+    "Physical exam reveals right elbow edema and erythema with pain on palpation, but no lower extremity edema",
+    "Andrea has no other symptoms except nasal congestion due to allergies",
+    "Doctor finalizes the note and concludes the visit",
+    ""
+  ]
+}

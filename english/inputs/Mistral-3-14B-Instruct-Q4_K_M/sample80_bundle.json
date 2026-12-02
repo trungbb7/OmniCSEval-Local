@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor examines 55-year-old male patient Bryan, who reports mild back soreness after helping his wife move a refrigerator five days prior, feeling pain in the lower right side of his back. Bryan has a history of prior discectomy and is concerned about reinjury. He describes localized back pain worsened by bending, with no radiating leg pain, bladder/bowel issues, or other symptoms. Doctor performs a physical exam showing normal vitals, clear lungs and heart, but localized lumbar spine pain, paraspinal muscle tenderness, and a positive right straight leg raise. X-ray and labs appear normal. Doctor diagnoses a lumbar strain and orders an MRI for confirmation. Prescribes meloxicam 15mg daily and ultram 50mg every 4 hours as needed. Recommends stopping ibuprofen but allows Tylenol if desired. Plans to refer Bryan to physical therapy post-MRI. Bryan confirms understanding and has no further questions.",
+  "summ_sents": [
+    "Doctor examines 55-year-old male patient Bryan, who reports mild back soreness after helping his wife move a refrigerator five days prior, feeling pain in the lower right side of his back",
+    "Bryan has a history of prior discectomy and is concerned about reinjury",
+    "He describes localized back pain worsened by bending, with no radiating leg pain, bladder/bowel issues, or other symptoms",
+    "Doctor performs a physical exam showing normal vitals, clear lungs and heart, but localized lumbar spine pain, paraspinal muscle tenderness, and a positive right straight leg raise",
+    "X-ray and labs appear normal",
+    "Doctor diagnoses a lumbar strain and orders an MRI for confirmation",
+    "Prescribes meloxicam 15mg daily and ultram 50mg every 4 hours as needed",
+    "Recommends stopping ibuprofen but allows Tylenol if desired",
+    "Plans to refer Bryan to physical therapy post-MRI",
+    "Bryan confirms understanding and has no further questions",
+    ""
+  ]
+}

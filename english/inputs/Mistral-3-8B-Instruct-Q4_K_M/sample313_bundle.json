@@ -1,0 +1,14 @@
+{
+  "summary": "The conversation involves a group meeting discussing various projects and research topics, including a **PRM (Probabilistic Relational Model)** for travel planning by Grad D, which simplifies decision-making by categorizing user preferences, site availability, and travel compatibility. Grad B mentions the need for a PRM interpreter and Eva’s task to find one. Professor F discusses the potential applications and scalability of the PRM. Grad C introduces a project on creating a smart FAQ system for educational content management, focusing on context-based search and integration of domain knowledge. Grad A and Professor F suggest exploring FrameNet and other linguistic resources to enhance Grad C’s work. The group also touches on broader issues like adult literacy programs and digital divide initiatives. Grad B mentions revising a construal proposal and plans to present updates once Daphne returns. The meeting concludes with a light-hearted discussion about the state budget and CITRIS funding issues.",
+  "summ_sents": [
+    "The conversation involves a group meeting discussing various projects and research topics, including a **PRM (Probabilistic Relational Model)** for travel planning by Grad D, which simplifies decision-making by categorizing user preferences, site availability, and travel compatibility",
+    "Grad B mentions the need for a PRM interpreter and Eva’s task to find one",
+    "Professor F discusses the potential applications and scalability of the PRM",
+    "Grad C introduces a project on creating a smart FAQ system for educational content management, focusing on context-based search and integration of domain knowledge",
+    "Grad A and Professor F suggest exploring FrameNet and other linguistic resources to enhance Grad C’s work",
+    "The group also touches on broader issues like adult literacy programs and digital divide initiatives",
+    "Grad B mentions revising a construal proposal and plans to present updates once Daphne returns",
+    "The meeting concludes with a light-hearted discussion about the state budget and CITRIS funding issues",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "User initially inquires about hotels in town and requests the cheapest option, but later clarifies they want a **moderate-priced hotel with 0 stars and free parking** in the west. Since no such hotel exists, the assistant suggests searching for 2-, 3-, or 4-star hotels. User then adjusts their request to a **cheap 0-star hotel with free parking**, leading to a reservation for **3 people and 3 nights at *The El Shaddai*** starting Saturday, with reference number **SY4TL1W6**. Additionally, the user asks for a museum in the east, and the assistant recommends **Cambridge Artworks, Cambridge Museum of Tech, Gallery at Twelve, and Saint Barnabas Press Gallery**. The user selects **Cambridge Museum of Tech**, and the assistant provides its **address (Old Pumping Station, Cheddars Lane)**, **phone number (01223368650)**, and **postcode (CB5 8LD)**. The conversation concludes with the user expressing gratitude and ending the interaction.",
+  "summ_sents": [
+    "User initially inquires about hotels in town and requests the cheapest option, but later clarifies they want a **moderate-priced hotel with 0 stars and free parking** in the west",
+    "Since no such hotel exists, the assistant suggests searching for 2-, 3-, or 4-star hotels",
+    "User then adjusts their request to a **cheap 0-star hotel with free parking**, leading to a reservation for **3 people and 3 nights at *The El Shaddai*** starting Saturday, with reference number **SY4TL1W6**",
+    "Additionally, the user asks for a museum in the east, and the assistant recommends **Cambridge Artworks, Cambridge Museum of Tech, Gallery at Twelve, and Saint Barnabas Press Gallery**",
+    "The user selects **Cambridge Museum of Tech**, and the assistant provides its **address (Old Pumping Station, Cheddars Lane)**, **phone number (01223368650)**, and **postcode (CB5 8LD)**",
+    "The conversation concludes with the user expressing gratitude and ending the interaction",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "A customer complained to American Airlines about their flight tickets being altered, specifically regarding their husband’s seat being moved from a previously confirmed seat (17K/L) to a distant one (27J). The customer insisted this change was not reflected in their reservation and was made after their assurance of the original seat assignment during a prior call. American Airlines agent acknowledged the discrepancy but attributed the change to the airport team’s control of the seat map. The customer demanded a refund for the upgrade fee due to the inconvenience and loss of comparability. The agent clarified that if the seat was not purchased, the fee would be refunded to the original credit card.",
+  "summ_sents": [
+    "A customer complained to American Airlines about their flight tickets being altered, specifically regarding their husband’s seat being moved from a previously confirmed seat (17K/L) to a distant one (27J)",
+    "The customer insisted this change was not reflected in their reservation and was made after their assurance of the original seat assignment during a prior call",
+    "American Airlines agent acknowledged the discrepancy but attributed the change to the airport team’s control of the seat map",
+    "The customer demanded a refund for the upgrade fee due to the inconvenience and loss of comparability",
+    "The agent clarified that if the seat was not purchased, the fee would be refunded to the original credit card",
+    ""
+  ]
+}

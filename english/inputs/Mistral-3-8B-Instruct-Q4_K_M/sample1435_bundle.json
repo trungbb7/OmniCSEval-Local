@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor initiates a consultation with **Christina Cooper** (DOB: 07/01/1954), a **65-year-old female** referred by **Diane Nelson** for long-standing **iron deficiency anemia**. She reports persistent symptoms including **fatigue, shortness of breath, wheezing, headaches, chills, cold sensitivity, and worsening anxiety/depression**. Her anemia has been diagnosed since she was **13 years old**, with a **hysterectomy in 1996** eliminating heavy menstrual bleeding as a cause. She has been taking **25 mg ferrous sulfate twice daily** (with a **1-year gap**) and **over-the-counter vitamin B12**. The doctor performs a **normal physical exam** and outlines a diagnostic plan. Key next steps include scheduling an **upper endoscopy and colonoscopy** to rule out **GI bleeding**. If those tests are normal, a **capsule endoscopy** may follow. She is instructed to **take iron supplements with orange juice for 8–12 weeks** before reassessing bloodwork (CBC, iron, ferritin, B12, folate). A referral to a **hematologist (Dr. Flores)** is sent for further evaluation. Previous bloodwork (01/20/20) showed **low hemoglobin, stable hematocrit, and low ferritin**. The doctor emphasizes monitoring for worsening symptoms and provides bowel prep instructions for the upcoming procedures.",
+  "summ_sents": [
+    "The doctor initiates a consultation with **Christina Cooper** (DOB: 07/01/1954), a **65-year-old female** referred by **Diane Nelson** for long-standing **iron deficiency anemia**",
+    "She reports persistent symptoms including **fatigue, shortness of breath, wheezing, headaches, chills, cold sensitivity, and worsening anxiety/depression**",
+    "Her anemia has been diagnosed since she was **13 years old**, with a **hysterectomy in 1996** eliminating heavy menstrual bleeding as a cause",
+    "She has been taking **25 mg ferrous sulfate twice daily** (with a **1-year gap**) and **over-the-counter vitamin B12**",
+    "The doctor performs a **normal physical exam** and outlines a diagnostic plan",
+    "Key next steps include scheduling an **upper endoscopy and colonoscopy** to rule out **GI bleeding**",
+    "If those tests are normal, a **capsule endoscopy** may follow",
+    "She is instructed to **take iron supplements with orange juice for 8–12 weeks** before reassessing bloodwork (CBC, iron, ferritin, B12, folate)",
+    "A referral to a **hematologist (Dr. Flores)** is sent for further evaluation",
+    "Previous bloodwork (01/20/20) showed **low hemoglobin, stable hematocrit, and low ferritin**",
+    "The doctor emphasizes monitoring for worsening symptoms and provides bowel prep instructions for the upcoming procedures",
+    ""
+  ]
+}

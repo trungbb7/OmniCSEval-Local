@@ -1,0 +1,11 @@
+{
+  "summary": "A traveler requests a train from Cambridge to Kings Lynn, departing on Monday, with options at 5:11, 6:11, or 7:11. They book the 5:11 train (ID TR7964) with a travel duration of 47 minutes. The booking includes a 4-star guesthouse on the west side of town. They select **Finches Bed and Breakfast** for 2 people, 2 nights starting Saturday (reference #0XOCDLH2). Options included free internet and parking, with two being budget-friendly and one expensive.",
+  "summ_sents": [
+    "A traveler requests a train from Cambridge to Kings Lynn, departing on Monday, with options at 5:11, 6:11, or 7:11",
+    "They book the 5:11 train (ID TR7964) with a travel duration of 47 minutes",
+    "The booking includes a 4-star guesthouse on the west side of town",
+    "They select **Finches Bed and Breakfast** for 2 people, 2 nights starting Saturday (reference #0XOCDLH2)",
+    "Options included free internet and parking, with two being budget-friendly and one expensive",
+    ""
+  ]
+}

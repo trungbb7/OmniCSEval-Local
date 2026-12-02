@@ -1,0 +1,12 @@
+{
+  "summary": "User inquires about train options from Bishops Stortford to arrive by 20:45. Assistant confirms the destination as Cambridge on Saturday and suggests the TR7734 train leaving at 19:29 and arriving at 20:07. User approves the train but requests the price, which is 8.08 pounds. User then asks about St Catherine’s College, an attraction in Cambridge, and learns it is free to visit. Assistant clarifies that it is an active college with notable architecture. User confirms no further questions are needed.",
+  "summ_sents": [
+    "User inquires about train options from Bishops Stortford to arrive by 20:45",
+    "Assistant confirms the destination as Cambridge on Saturday and suggests the TR7734 train leaving at 19:29 and arriving at 20:07",
+    "User approves the train but requests the price, which is 8.08 pounds",
+    "User then asks about St Catherine’s College, an attraction in Cambridge, and learns it is free to visit",
+    "Assistant clarifies that it is an active college with notable architecture",
+    "User confirms no further questions are needed",
+    ""
+  ]
+}

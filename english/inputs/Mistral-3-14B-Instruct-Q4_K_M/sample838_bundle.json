@@ -1,0 +1,17 @@
+{
+  "summary": "A 3-year-old female patient named Karen Nelson visits the doctor with her father for evaluation of a new right eye twitch that has been occurring for several weeks. Karen reports that she sometimes feels the urge to move her face and experiences relief afterward, though it does not cause pain. The twitch happens frequently at times, sometimes several times an hour, but varies in occurrence and is more noticeable in the late afternoon. Karen’s father mentions she continues her normal activities unaffected by the twitch. The doctor conducts a physical and neurological exam, finding no focal neurologic findings and confirming normal reflexes, sensation, and gait. The doctor diagnoses Karen with a **tic**, specifically an eye tic, which is common in children and often resolves on its own within a year. The doctor explains that tics are brief, involuntary movements and advises ignoring them to prevent worsening. Karen’s father expresses concern about seizures or Tourette’s syndrome, but the doctor reassures him that the symptoms do not match those conditions. No treatment is recommended at this time, as Karen is otherwise healthy and the tic has not impacted her daily life. The doctor advises monitoring the tic and seeking further treatment only if it worsens. Karen and her father leave with instructions to avoid drawing attention to the tic.",
+  "summ_sents": [
+    "A 3-year-old female patient named Karen Nelson visits the doctor with her father for evaluation of a new right eye twitch that has been occurring for several weeks",
+    "Karen reports that she sometimes feels the urge to move her face and experiences relief afterward, though it does not cause pain",
+    "The twitch happens frequently at times, sometimes several times an hour, but varies in occurrence and is more noticeable in the late afternoon",
+    "Karen’s father mentions she continues her normal activities unaffected by the twitch",
+    "The doctor conducts a physical and neurological exam, finding no focal neurologic findings and confirming normal reflexes, sensation, and gait",
+    "The doctor diagnoses Karen with a **tic**, specifically an eye tic, which is common in children and often resolves on its own within a year",
+    "The doctor explains that tics are brief, involuntary movements and advises ignoring them to prevent worsening",
+    "Karen’s father expresses concern about seizures or Tourette’s syndrome, but the doctor reassures him that the symptoms do not match those conditions",
+    "No treatment is recommended at this time, as Karen is otherwise healthy and the tic has not impacted her daily life",
+    "The doctor advises monitoring the tic and seeking further treatment only if it worsens",
+    "Karen and her father leave with instructions to avoid drawing attention to the tic",
+    ""
+  ]
+}

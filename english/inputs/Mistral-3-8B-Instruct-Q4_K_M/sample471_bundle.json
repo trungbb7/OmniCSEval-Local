@@ -1,0 +1,10 @@
+{
+  "summary": "Person1# expresses interest in purchasing a refrigerator and asks if cash payment is required, to which Person2# responds that an easy-payment plan is available: one-third down payment upfront and the remaining balance in six monthly installments. Person1# agrees and requests Person2# to arrange the details, asking to sit down while Person2# calls the credit manager. Person2# mentions that references are typically required for hire purchase, prompting Person1# to inquire about the type of references needed. Person2# suggests an employer reference but Person1# prefers not to bother their employer, so Person2# confirms that a simple letter from their bank would suffice.",
+  "summ_sents": [
+    "Person1# expresses interest in purchasing a refrigerator and asks if cash payment is required, to which Person2# responds that an easy-payment plan is available: one-third down payment upfront and the remaining balance in six monthly installments",
+    "Person1# agrees and requests Person2# to arrange the details, asking to sit down while Person2# calls the credit manager",
+    "Person2# mentions that references are typically required for hire purchase, prompting Person1# to inquire about the type of references needed",
+    "Person2# suggests an employer reference but Person1# prefers not to bother their employer, so Person2# confirms that a simple letter from their bank would suffice",
+    ""
+  ]
+}

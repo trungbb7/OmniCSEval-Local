@@ -1,0 +1,18 @@
+{
+  "summary": "The patient, who recently turned thirty-nine, reported feeling generally well and shared that they are approaching their forties with a sense of wisdom. The doctor inquired about their diabetes management, specifically regarding their Type 1 Diabetes Mellitus. During the last four months, the patient had been managing their condition well with controlled blood sugar levels. However, their insulin pump malfunctioned for the past two weeks, leading to difficulties in setup and pump settings. This caused challenges in blood sugar control, resulting in potential fluctuations in their glucose levels. Despite these issues, the patient did not experience any hypoglycemic events, such as fainting, sweating, lightheadedness, confusion, or vision changes. They acknowledged some difficulties with both fasting and post-meal glucose levels. The patient reported no increased urination, unusual thirst, or changes in eating/drinking habits. Their physical activity was limited due to a busy schedule as a mother of twins and a young baby, along with a full-time job as a medical coder. They mentioned occasional snacking while working. Regular follow-ups and health visits were maintained, including annual exams, dental visits, and recent eye examination. The most recent lab results showed high cholesterol, with LDL at 144.",
+  "summ_sents": [
+    "The patient, who recently turned thirty-nine, reported feeling generally well and shared that they are approaching their forties with a sense of wisdom",
+    "The doctor inquired about their diabetes management, specifically regarding their Type 1 Diabetes Mellitus",
+    "During the last four months, the patient had been managing their condition well with controlled blood sugar levels",
+    "However, their insulin pump malfunctioned for the past two weeks, leading to difficulties in setup and pump settings",
+    "This caused challenges in blood sugar control, resulting in potential fluctuations in their glucose levels",
+    "Despite these issues, the patient did not experience any hypoglycemic events, such as fainting, sweating, lightheadedness, confusion, or vision changes",
+    "They acknowledged some difficulties with both fasting and post-meal glucose levels",
+    "The patient reported no increased urination, unusual thirst, or changes in eating/drinking habits",
+    "Their physical activity was limited due to a busy schedule as a mother of twins and a young baby, along with a full-time job as a medical coder",
+    "They mentioned occasional snacking while working",
+    "Regular follow-ups and health visits were maintained, including annual exams, dental visits, and recent eye examination",
+    "The most recent lab results showed high cholesterol, with LDL at 144",
+    ""
+  ]
+}

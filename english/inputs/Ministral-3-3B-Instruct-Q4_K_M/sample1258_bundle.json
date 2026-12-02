@@ -1,0 +1,14 @@
+{
+  "summary": "Customer reports a frequent error (~87% of the time) when attempting to watch OnDemand content on their Cox box. The issue does not resolve with a simple reset. Customer confirms they are using their original box. Customer experiences the error primarily during on-demand content access, though not consistently. Agent suggests disconnecting the power for 5 minutes and attempting OnDemand again. If the error persists, Cox will send a signal from the office or schedule a field technician visit to potentially replace the box. Customer agrees to test the power reset in the morning and will update them. Agent assures availability for follow-up via Twitter 24/7.",
+  "summ_sents": [
+    "Customer reports a frequent error (~87% of the time) when attempting to watch OnDemand content on their Cox box",
+    "The issue does not resolve with a simple reset",
+    "Customer confirms they are using their original box",
+    "Customer experiences the error primarily during on-demand content access, though not consistently",
+    "Agent suggests disconnecting the power for 5 minutes and attempting OnDemand again",
+    "If the error persists, Cox will send a signal from the office or schedule a field technician visit to potentially replace the box",
+    "Customer agrees to test the power reset in the morning and will update them",
+    "Agent assures availability for follow-up via Twitter 24/7",
+    ""
+  ]
+}

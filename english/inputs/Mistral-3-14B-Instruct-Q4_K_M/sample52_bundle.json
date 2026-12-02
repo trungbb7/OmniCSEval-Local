@@ -1,0 +1,9 @@
+{
+  "summary": "User requests a train to Cambridge on Friday, initially inquiring about a 05:17 departure from London Kings Cross but later specifies a need for a train leaving after 08:00. Assistant confirms a train (TR3292) from Norwich at 08:16 arriving in Cambridge at 09:35 and books it for 7 people, with a total fee of 123.2 GBP payable at the station and reference number **9F6CEFRF**. User also asks for details about a restaurant called Kohinoor, and the assistant provides its address (74 Mill Road, City Centre) and postcode (**CB12AS**).",
+  "summ_sents": [
+    "User requests a train to Cambridge on Friday, initially inquiring about a 05:17 departure from London Kings Cross but later specifies a need for a train leaving after 08:00",
+    "Assistant confirms a train (TR3292) from Norwich at 08:16 arriving in Cambridge at 09:35 and books it for 7 people, with a total fee of 123.2 GBP payable at the station and reference number **9F6CEFRF**",
+    "User also asks for details about a restaurant called Kohinoor, and the assistant provides its address (74 Mill Road, City Centre) and postcode (**CB12AS**)",
+    ""
+  ]
+}

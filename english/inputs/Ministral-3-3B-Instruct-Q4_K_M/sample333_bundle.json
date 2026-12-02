@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reports experiencing recurrent lower respiratory infections, including frequent bouts of coughing with mucus, shortness of breath, and low-grade fever, occurring roughly every month to every other month over the past six months. These episodes typically last from a few days to a week and often necessitate visits to their primary care doctor or urgent care, sometimes requiring emergency room visits. The patient is a farmer who noticed symptoms starting after unloading hay, which they do not wear a mask for. The patient’s symptoms align with a diagnosis of hypersensitivity pneumonitis (farmer’s lung), likely caused by inhaling moldy or contaminated hay. The doctor documents findings such as a slightly elevated respiratory rate, fine rales on lung exam, and round glass opacities on chest X-ray. The plan includes prescribing an oral steroid to reduce inflammation, ordering a CT scan and pulmonary function test for confirmation, and emphasizing the need to either reduce hay exposure or use a respirator. The patient acknowledges the need to involve siblings to share workload and reduce individual exposure. The doctor clarifies that treatment aims to address the root cause of recurrent infections, prevent further damage, and manage symptoms moving forward.",
+  "summ_sents": [
+    "The patient reports experiencing recurrent lower respiratory infections, including frequent bouts of coughing with mucus, shortness of breath, and low-grade fever, occurring roughly every month to every other month over the past six months",
+    "These episodes typically last from a few days to a week and often necessitate visits to their primary care doctor or urgent care, sometimes requiring emergency room visits",
+    "The patient is a farmer who noticed symptoms starting after unloading hay, which they do not wear a mask for",
+    "The patient’s symptoms align with a diagnosis of hypersensitivity pneumonitis (farmer’s lung), likely caused by inhaling moldy or contaminated hay",
+    "The doctor documents findings such as a slightly elevated respiratory rate, fine rales on lung exam, and round glass opacities on chest X-ray",
+    "The plan includes prescribing an oral steroid to reduce inflammation, ordering a CT scan and pulmonary function test for confirmation, and emphasizing the need to either reduce hay exposure or use a respirator",
+    "The patient acknowledges the need to involve siblings to share workload and reduce individual exposure",
+    "The doctor clarifies that treatment aims to address the root cause of recurrent infections, prevent further damage, and manage symptoms moving forward",
+    ""
+  ]
+}

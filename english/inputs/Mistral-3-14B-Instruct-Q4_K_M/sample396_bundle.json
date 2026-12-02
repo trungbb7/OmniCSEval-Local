@@ -1,0 +1,18 @@
+{
+  "summary": "A patient consults Doctor Smith from Babylon regarding symptoms of a cough and constant nasal congestion that started five days prior. The patient, who is generally healthy except for diabetes and hypertension, describes a dry cough occurring every twenty to thirty minutes without phlegm, chest pain, or breathing difficulties. Nasal symptoms include constant streaming with green mucus, but no blood. Additional symptoms include feeling hot and chilly, achy muscles, and a brief episode of diarrhea at the onset. The patient is otherwise eating, drinking, and passing water normally, with no rashes, headaches, or vision changes. The patient is on metformin for diabetes and lisinopril for hypertension, with stable weight and no recent changes in blood pressure or diabetes control. The patient does not smoke but occasionally drinks alcohol. They live with a partner and a dog and work as an office manager. The patient has been using lemon sips (containing paracetamol) for symptom relief, which helps soothe their throat. Doctor Smith advises monitoring temperature with a thermometer and seeking further consultation if symptoms worsen, including persistent high temperature, coughing up blood or phlegm, shortness of breath, or chest pain. The doctor emphasizes the importance of regular diabetes and blood pressure checkups. The patient is advised to avoid additional paracetamol products and use cough syrup only if needed for sleep.",
+  "summ_sents": [
+    "A patient consults Doctor Smith from Babylon regarding symptoms of a cough and constant nasal congestion that started five days prior",
+    "The patient, who is generally healthy except for diabetes and hypertension, describes a dry cough occurring every twenty to thirty minutes without phlegm, chest pain, or breathing difficulties",
+    "Nasal symptoms include constant streaming with green mucus, but no blood",
+    "Additional symptoms include feeling hot and chilly, achy muscles, and a brief episode of diarrhea at the onset",
+    "The patient is otherwise eating, drinking, and passing water normally, with no rashes, headaches, or vision changes",
+    "The patient is on metformin for diabetes and lisinopril for hypertension, with stable weight and no recent changes in blood pressure or diabetes control",
+    "The patient does not smoke but occasionally drinks alcohol",
+    "They live with a partner and a dog and work as an office manager",
+    "The patient has been using lemon sips (containing paracetamol) for symptom relief, which helps soothe their throat",
+    "Doctor Smith advises monitoring temperature with a thermometer and seeking further consultation if symptoms worsen, including persistent high temperature, coughing up blood or phlegm, shortness of breath, or chest pain",
+    "The doctor emphasizes the importance of regular diabetes and blood pressure checkups",
+    "The patient is advised to avoid additional paracetamol products and use cough syrup only if needed for sleep",
+    ""
+  ]
+}

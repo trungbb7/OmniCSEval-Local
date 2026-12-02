@@ -1,0 +1,15 @@
+{
+  "summary": "Customer Stacy initially inquired about the check-in time for a flight boarding at 7:20 AM, requesting at least 2 hours of advance time. Agent confirmed this standard recommendation. Stacy then requested rescheduling due to traffic delays. Agent offered flight DL2572 at 9:00 AM for $75. Stacy, still facing delays, asked for the next available options. Agent provided flights at 10:00 AM, 11:21 AM, and 12:27 PM. Stacy chose 11:21 AM as the safest option. Agent offered to call Stacy to finalize the booking after receiving her phone number. Stacy sent her number and thanked the agent.",
+  "summ_sents": [
+    "Customer Stacy initially inquired about the check-in time for a flight boarding at 7:20 AM, requesting at least 2 hours of advance time",
+    "Agent confirmed this standard recommendation",
+    "Stacy then requested rescheduling due to traffic delays",
+    "Agent offered flight DL2572 at 9:00 AM for $75",
+    "Stacy, still facing delays, asked for the next available options",
+    "Agent provided flights at 10:00 AM, 11:21 AM, and 12:27 PM",
+    "Stacy chose 11:21 AM as the safest option",
+    "Agent offered to call Stacy to finalize the booking after receiving her phone number",
+    "Stacy sent her number and thanked the agent",
+    ""
+  ]
+}

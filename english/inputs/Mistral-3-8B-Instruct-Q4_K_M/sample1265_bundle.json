@@ -1,0 +1,11 @@
+{
+  "summary": "A user requests assistance in finding a moderately-priced, 3-star hotel on the north end of town, and the assistant narrows down options to 11 choices. The assistant books the **Alpha-Milton Guest House** for 5 people for 2 nights starting Wednesday, providing a reference number (AVVXFL9M). The user asks for the address of **Club Salsa**, and the assistant provides the full details: **63 Milton Road, CB12JB**, with phone number **07782218745**. The user then requests a taxi to take them from the hotel to Club Salsa by 5:45 PM, and the assistant books a red Volkswagen with contact number **07746032709**. The user expresses gratitude and declines further assistance, and the assistant wishes them a pleasant visit.",
+  "summ_sents": [
+    "A user requests assistance in finding a moderately-priced, 3-star hotel on the north end of town, and the assistant narrows down options to 11 choices",
+    "The assistant books the **Alpha-Milton Guest House** for 5 people for 2 nights starting Wednesday, providing a reference number (AVVXFL9M)",
+    "The user asks for the address of **Club Salsa**, and the assistant provides the full details: **63 Milton Road, CB12JB**, with phone number **07782218745**",
+    "The user then requests a taxi to take them from the hotel to Club Salsa by 5:45 PM, and the assistant books a red Volkswagen with contact number **07746032709**",
+    "The user expresses gratitude and declines further assistance, and the assistant wishes them a pleasant visit",
+    ""
+  ]
+}

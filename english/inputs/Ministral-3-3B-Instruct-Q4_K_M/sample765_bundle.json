@@ -1,0 +1,22 @@
+{
+  "summary": "The patient reports experiencing a persistent blinding headache for three days, initially starting suddenly three days prior. The headache is primarily located over the right eye and is more severe, fluctuating between an 8/10 and occasionally dropping to a 5/10. The patient describes it as worsening with Ibuprofen but not fully resolving. The headache causes difficulty focusing, work-related absences (two full days missed), and discomfort with bright lights. Additional symptoms include occasional shooting light sensations in the vision and mild light sensitivity. No nausea, vomiting, tingling, numbness, weakness, or changes in smell/taste are reported. Past headaches were mild, pressure-like, and resolved with Ibuprofen. The patient has no significant past medical issues except for a childhood pain episode with no cause found. The patient lives alone, drinks alcohol occasionally (about three times a week), and takes the birth control pill for a year without noticeable side effects. Family history includes migraines in the patient’s mother, who experiences vomiting. Doctor’s assessment suggests a possible migraine, given the ongoing nature and visual symptoms. Recommended next steps include a neurological examination, blood pressure check, and prescription of stronger pain relief (similar to Ibuprofen) combined with Paracetamol. The patient is advised to book an appointment for a full examination. If symptoms worsen or change significantly, the patient should seek urgent A&E care. The pill may need adjustment if migraines are confirmed, particularly if associated with visual symptoms. The patient is reassured about managing symptoms until the appointment.",
+  "summ_sents": [
+    "The patient reports experiencing a persistent blinding headache for three days, initially starting suddenly three days prior",
+    "The headache is primarily located over the right eye and is more severe, fluctuating between an 8/10 and occasionally dropping to a 5/10",
+    "The patient describes it as worsening with Ibuprofen but not fully resolving",
+    "The headache causes difficulty focusing, work-related absences (two full days missed), and discomfort with bright lights",
+    "Additional symptoms include occasional shooting light sensations in the vision and mild light sensitivity",
+    "No nausea, vomiting, tingling, numbness, weakness, or changes in smell/taste are reported",
+    "Past headaches were mild, pressure-like, and resolved with Ibuprofen",
+    "The patient has no significant past medical issues except for a childhood pain episode with no cause found",
+    "The patient lives alone, drinks alcohol occasionally (about three times a week), and takes the birth control pill for a year without noticeable side effects",
+    "Family history includes migraines in the patient’s mother, who experiences vomiting",
+    "Doctor’s assessment suggests a possible migraine, given the ongoing nature and visual symptoms",
+    "Recommended next steps include a neurological examination, blood pressure check, and prescription of stronger pain relief (similar to Ibuprofen) combined with Paracetamol",
+    "The patient is advised to book an appointment for a full examination",
+    "If symptoms worsen or change significantly, the patient should seek urgent A&E care",
+    "The pill may need adjustment if migraines are confirmed, particularly if associated with visual symptoms",
+    "The patient is reassured about managing symptoms until the appointment",
+    ""
+  ]
+}

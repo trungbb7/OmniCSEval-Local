@@ -1,0 +1,21 @@
+{
+  "summary": "A five-year-old patient fell on his right arm on December 5, 2007. resulting in complete fractures of both bones. and noticeable shortening and bayonet apposition. of the arm.. His family initially considered casting the injury. but later decided on surgery for a definitive fix. after consulting with the doctor.. The doctor explained that surgery would be performed under anesthesia. ensuring the child wouldn’t feel anything.. Key risks mentioned included low infection rates (<1%). controlled with antibiotics., potential bleeding, changes in sensation/motion, hardware failure, and need for later hardware removal., though these were deemed unlikely concerns.. The family ultimately agreed to proceed with surgery. for the most reliable outcome..",
+  "summ_sents": [
+    "A five-year-old patient fell on his right arm on December 5, 2007",
+    "resulting in complete fractures of both bones",
+    "and noticeable shortening and bayonet apposition",
+    "of the arm",
+    ". His family initially considered casting the injury",
+    "but later decided on surgery for a definitive fix",
+    "after consulting with the doctor",
+    ". The doctor explained that surgery would be performed under anesthesia",
+    "ensuring the child wouldn’t feel anything",
+    ". Key risks mentioned included low infection rates (<1%)",
+    "controlled with antibiotics",
+    ", potential bleeding, changes in sensation/motion, hardware failure, and need for later hardware removal",
+    ", though these were deemed unlikely concerns",
+    ". The family ultimately agreed to proceed with surgery",
+    "for the most reliable outcome",
+    "."
+  ]
+}

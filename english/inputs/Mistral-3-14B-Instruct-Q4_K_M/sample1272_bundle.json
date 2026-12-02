@@ -1,0 +1,16 @@
+{
+  "summary": "Patient Mary Jane Grey consults Doctor Jacob via Babylon regarding persistent dizziness, vertigo, and ear buzzing that began two hours prior while making breakfast. She describes the room spinning, unsteadiness when walking, and nausea, but denies arm/leg weakness, hearing loss, fever, ear pain, or discharge. Symptoms resemble a prior episode a month ago that resolved quickly within five to ten minutes. She reports no recent viral illness, allergies, or current medications, but has a history of premature ovarian failure and hormone replacement therapy (HRT). Doctor Jacob suspects **labyrinthitis**—inflammation in the middle ear affecting balance. He prescribes **prochlorperazine (or similar anti-nausea/anti-vertigo medication)** (1 tablet, 3× daily for 10 days) to stabilize symptoms and enable her to attend an in-person appointment. Instructions include monitoring for worsening symptoms (leg/arm weakness, severe headache, violent vomiting) requiring an emergency visit. Doctor Jacob arranges a prescription at Lloyd Pharmacy and advises Mary to book an in-person appointment with Babylon’s support team. He clarifies the medication can be taken without food and emphasizes the need for follow-up. Mary confirms her address and agrees to the plan.",
+  "summ_sents": [
+    "Patient Mary Jane Grey consults Doctor Jacob via Babylon regarding persistent dizziness, vertigo, and ear buzzing that began two hours prior while making breakfast",
+    "She describes the room spinning, unsteadiness when walking, and nausea, but denies arm/leg weakness, hearing loss, fever, ear pain, or discharge",
+    "Symptoms resemble a prior episode a month ago that resolved quickly within five to ten minutes",
+    "She reports no recent viral illness, allergies, or current medications, but has a history of premature ovarian failure and hormone replacement therapy (HRT)",
+    "Doctor Jacob suspects **labyrinthitis**—inflammation in the middle ear affecting balance",
+    "He prescribes **prochlorperazine (or similar anti-nausea/anti-vertigo medication)** (1 tablet, 3× daily for 10 days) to stabilize symptoms and enable her to attend an in-person appointment",
+    "Instructions include monitoring for worsening symptoms (leg/arm weakness, severe headache, violent vomiting) requiring an emergency visit",
+    "Doctor Jacob arranges a prescription at Lloyd Pharmacy and advises Mary to book an in-person appointment with Babylon’s support team",
+    "He clarifies the medication can be taken without food and emphasizes the need for follow-up",
+    "Mary confirms her address and agrees to the plan",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A user inquires about an Indian restaurant called Nirala, located in the north area, which is moderately priced. The assistant provides the phone number (01223360966). The user then asks for train options from Cambridge to Norwich, specifying a preference to leave on Sunday and arrive by 16:45. The assistant suggests train TR1036, arriving at 15:55, with a travel time of 79 minutes and a cost of 14.08 pounds. The user requests details on travel time and price before deciding to book. The assistant confirms the information and the user ends the conversation.",
+  "summ_sents": [
+    "A user inquires about an Indian restaurant called Nirala, located in the north area, which is moderately priced",
+    "The assistant provides the phone number (01223360966)",
+    "The user then asks for train options from Cambridge to Norwich, specifying a preference to leave on Sunday and arrive by 16:45",
+    "The assistant suggests train TR1036, arriving at 15:55, with a travel time of 79 minutes and a cost of 14.08 pounds",
+    "The user requests details on travel time and price before deciding to book",
+    "The assistant confirms the information and the user ends the conversation",
+    ""
+  ]
+}

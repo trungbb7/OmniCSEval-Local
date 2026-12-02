@@ -1,0 +1,13 @@
+{
+  "summary": "A customer named Geoff reports that their iPhone 6 is still stuttering and freezing when starting up after installing two iOS updates. They mention the device feels like it’s malfunctioning like a Samsung phone. The support agent asks if they’re running iOS 11.0.3 and directs them to check in **Settings > General > About**. The customer confirms they’re on iOS 11.0.3 and describes the phone as **staggering in action** and **frozen while opening**. The agent then asks the customer to send a direct message (DM) for further assistance, providing a link. Geoff replies that they’re currently out and about but will follow up when back in the office, thanking the agent. The agent reassures them that they’re available to help.",
+  "summ_sents": [
+    "A customer named Geoff reports that their iPhone 6 is still stuttering and freezing when starting up after installing two iOS updates",
+    "They mention the device feels like it’s malfunctioning like a Samsung phone",
+    "The support agent asks if they’re running iOS 11.0.3 and directs them to check in **Settings > General > About**",
+    "The customer confirms they’re on iOS 11.0.3 and describes the phone as **staggering in action** and **frozen while opening**",
+    "The agent then asks the customer to send a direct message (DM) for further assistance, providing a link",
+    "Geoff replies that they’re currently out and about but will follow up when back in the office, thanking the agent",
+    "The agent reassures them that they’re available to help",
+    ""
+  ]
+}

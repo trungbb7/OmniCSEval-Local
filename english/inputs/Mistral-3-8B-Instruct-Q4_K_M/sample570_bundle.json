@@ -1,0 +1,23 @@
+{
+  "summary": "CNN NEWSROOM segment discusses the worsening COVID-19 pandemic in the U.S. and globally. More than 75,000 new cases reported in the U.S. in a single day, breaking a record. Texas, Florida, South Carolina report highest death tolls since the pandemic began. Several states, including Georgia, refuse to mandate face masks despite expert recommendations. President Trump’s administration faces criticism for lack of federal coordination and leadership. Dr. Anthony Fauci warns of the need for correct, consistent measures to control the surge. White House press secretary Kayleigh McEnany emphasizes reopening schools without mentioning COVID-19. Testing delays persist, with some results taking up to 10-12 days or longer. CNN medical analyst Dr. Larry Brilliant criticizes the politicization of the pandemic response and calls for a centralized, professionalized strategy under CDC leadership. He highlights the failure in testing coordination and rapid action. Florida’s case numbers continue to rise, with over 10,000 new cases weekly. Hong Kong reports 67 new cases, its highest daily total, prompting stricter measures. Hong Kong officials attribute the surge to community spread and easing of social distancing. The city is implementing stricter testing and mask mandates. Experts warn that the worst of the outbreak in Hong Kong may still be ahead. Will Ripley reports from Hong Kong, noting the city’s stringent border controls and concerns over asymptomatic spreaders. Brazil and India also face severe spikes in COVID-19 cases.",
+  "summ_sents": [
+    "CNN NEWSROOM segment discusses the worsening COVID-19 pandemic in the U.S. and globally",
+    "More than 75,000 new cases reported in the U.S. in a single day, breaking a record",
+    "Texas, Florida, South Carolina report highest death tolls since the pandemic began",
+    "Several states, including Georgia, refuse to mandate face masks despite expert recommendations",
+    "President Trump’s administration faces criticism for lack of federal coordination and leadership",
+    "Dr. Anthony Fauci warns of the need for correct, consistent measures to control the surge",
+    "White House press secretary Kayleigh McEnany emphasizes reopening schools without mentioning COVID-19",
+    "Testing delays persist, with some results taking up to 10-12 days or longer",
+    "CNN medical analyst Dr. Larry Brilliant criticizes the politicization of the pandemic response and calls for a centralized, professionalized strategy under CDC leadership",
+    "He highlights the failure in testing coordination and rapid action",
+    "Florida’s case numbers continue to rise, with over 10,000 new cases weekly",
+    "Hong Kong reports 67 new cases, its highest daily total, prompting stricter measures",
+    "Hong Kong officials attribute the surge to community spread and easing of social distancing",
+    "The city is implementing stricter testing and mask mandates",
+    "Experts warn that the worst of the outbreak in Hong Kong may still be ahead",
+    "Will Ripley reports from Hong Kong, noting the city’s stringent border controls and concerns over asymptomatic spreaders",
+    "Brazil and India also face severe spikes in COVID-19 cases",
+    ""
+  ]
+}

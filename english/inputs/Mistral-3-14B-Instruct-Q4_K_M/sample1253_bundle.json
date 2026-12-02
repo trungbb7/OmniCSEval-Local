@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor reviews Jordan Roberts’ case, a 49-year-old with hypertension and palpitations. Patient attributes his recent ER visit to a panic attack triggered by caffeine and lack of breakfast, noting no recurrence since. Doctor confirms patient’s long-standing hypertension with a strong family history. Patient reports being on Benicar HCT (hydrochlorothiazide) and amlodipine, with home blood pressure readings averaging 146-155. Doctor advises the DASH diet and regular exercise to help lower blood pressure. Physical exam reveals no abnormalities in heart, lungs, or swelling in ankles/feet. Doctor identifies resistant hypertension and suggests spironolactone to address potential aldosterone-related causes. Patient agrees to try the medication, and doctor explains risks like electrolyte imbalance, dehydration, and rare gynecomastia. Follow-up in two weeks planned to monitor potassium/sodium levels. If spironolactone fails, patient may be referred to the resistant hypertension clinic for advanced interventions like renal denervation. Doctor emphasizes the importance of controlling hypertension to prevent heart/kidney failure and strokes. Patient leaves with resources on blood pressure management and exercise benefits.",
+  "summ_sents": [
+    "Doctor reviews Jordan Roberts’ case, a 49-year-old with hypertension and palpitations",
+    "Patient attributes his recent ER visit to a panic attack triggered by caffeine and lack of breakfast, noting no recurrence since",
+    "Doctor confirms patient’s long-standing hypertension with a strong family history",
+    "Patient reports being on Benicar HCT (hydrochlorothiazide) and amlodipine, with home blood pressure readings averaging 146-155",
+    "Doctor advises the DASH diet and regular exercise to help lower blood pressure",
+    "Physical exam reveals no abnormalities in heart, lungs, or swelling in ankles/feet",
+    "Doctor identifies resistant hypertension and suggests spironolactone to address potential aldosterone-related causes",
+    "Patient agrees to try the medication, and doctor explains risks like electrolyte imbalance, dehydration, and rare gynecomastia",
+    "Follow-up in two weeks planned to monitor potassium/sodium levels",
+    "If spironolactone fails, patient may be referred to the resistant hypertension clinic for advanced interventions like renal denervation",
+    "Doctor emphasizes the importance of controlling hypertension to prevent heart/kidney failure and strokes",
+    "Patient leaves with resources on blood pressure management and exercise benefits",
+    ""
+  ]
+}

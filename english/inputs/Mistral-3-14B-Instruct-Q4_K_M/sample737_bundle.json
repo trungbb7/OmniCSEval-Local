@@ -1,0 +1,12 @@
+{
+  "summary": "User requests a train from Cambridge after 09:30 and specifies Norwich as the destination for Monday. Assistant finds the closest available train, TR8495, departing at 09:36 and arriving at 10:55, costing £17.60 per ticket. User books 6 tickets for £105.60 total, with reference number **WREO6QXS**. User then asks for a 4-star guesthouse in **north Cambridge** with free parking. Assistant suggests **Acorn Guest House** (moderately priced) at **154 Chesterton Road**, including WiFi and parking, with contact number **01223353888**. User confirms no further needs and ends the conversation.",
+  "summ_sents": [
+    "User requests a train from Cambridge after 09:30 and specifies Norwich as the destination for Monday",
+    "Assistant finds the closest available train, TR8495, departing at 09:36 and arriving at 10:55, costing £17.60 per ticket",
+    "User books 6 tickets for £105.60 total, with reference number **WREO6QXS**",
+    "User then asks for a 4-star guesthouse in **north Cambridge** with free parking",
+    "Assistant suggests **Acorn Guest House** (moderately priced) at **154 Chesterton Road**, including WiFi and parking, with contact number **01223353888**",
+    "User confirms no further needs and ends the conversation",
+    ""
+  ]
+}

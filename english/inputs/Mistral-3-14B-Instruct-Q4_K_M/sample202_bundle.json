@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about a train from Stevenage to Cambridge by 15:30 on Saturday. Assistant confirms a train (TR6607) departing at 13:54 and books 4 tickets with reference number **JUMNQW3V**. User also requests the address of **Taj Tandoori**, located at **64 Cherry Hinton Road, CB1 7AA**, in the south of Cambridge. Assistant offers a reservation but user declines. Conversation concludes with a polite farewell.",
+  "summ_sents": [
+    "User inquires about a train from Stevenage to Cambridge by 15:30 on Saturday",
+    "Assistant confirms a train (TR6607) departing at 13:54 and books 4 tickets with reference number **JUMNQW3V**",
+    "User also requests the address of **Taj Tandoori**, located at **64 Cherry Hinton Road, CB1 7AA**, in the south of Cambridge",
+    "Assistant offers a reservation but user declines",
+    "Conversation concludes with a polite farewell",
+    ""
+  ]
+}

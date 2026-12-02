@@ -1,0 +1,16 @@
+{
+  "summary": "Customer reported a Verizon Fios Wi-Fi issue where the troubleshooter was unresponsive. The router’s internet light remained red after a reboot, while TV and phone services functioned normally. Agent confirmed potential maintenance and guided the customer to locate the second BBU from the left. Customer followed instructions, holding the Alarm Silence button for 15 seconds. Despite this, the issue persisted. Customer suspected the ONT was faulty, given repeated failures. They also noted exposed coax and fiber optic wires from a nearby green telecommunication box. Agent directed the customer to initiate a secure chat with an agent. Customer asked about the meaning of the letters (JRA, TXA) at the bottom of the tweets. Agent clarified these were Verizon’s digital signatures.",
+  "summ_sents": [
+    "Customer reported a Verizon Fios Wi-Fi issue where the troubleshooter was unresponsive",
+    "The router’s internet light remained red after a reboot, while TV and phone services functioned normally",
+    "Agent confirmed potential maintenance and guided the customer to locate the second BBU from the left",
+    "Customer followed instructions, holding the Alarm Silence button for 15 seconds",
+    "Despite this, the issue persisted",
+    "Customer suspected the ONT was faulty, given repeated failures",
+    "They also noted exposed coax and fiber optic wires from a nearby green telecommunication box",
+    "Agent directed the customer to initiate a secure chat with an agent",
+    "Customer asked about the meaning of the letters (JRA, TXA) at the bottom of the tweets",
+    "Agent clarified these were Verizon’s digital signatures",
+    ""
+  ]
+}

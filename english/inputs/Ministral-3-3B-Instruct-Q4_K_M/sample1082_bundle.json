@@ -1,0 +1,15 @@
+{
+  "summary": "The patient, Betty, reports persistent left shoulder pain of several weeks' duration, exacerbated by movement, lifting, and side-sleeping. The pain is consistently present and worsens with pressure. She has taken Tylenol (extra-strength) every 6–8 hours, which reduces her pain level from a 7 to a 2–3. No specific trauma or prior shoulder pain is recalled, though she is active and engaged in renovating her basement. Physical exam reveals limited range of motion, tenderness at the greater tuberosity of the humerus, and no bony abnormalities on X-ray. Doctor diagnoses rotator cuff tendinopathy and orders an MRI and physical therapy (6–8 weeks). Conservative management with Tylenol PRN is recommended. If symptoms persist, a steroid injection may be considered. Betty is advised to follow up in about two weeks.",
+  "summ_sents": [
+    "The patient, Betty, reports persistent left shoulder pain of several weeks' duration, exacerbated by movement, lifting, and side-sleeping",
+    "The pain is consistently present and worsens with pressure",
+    "She has taken Tylenol (extra-strength) every 6–8 hours, which reduces her pain level from a 7 to a 2–3",
+    "No specific trauma or prior shoulder pain is recalled, though she is active and engaged in renovating her basement",
+    "Physical exam reveals limited range of motion, tenderness at the greater tuberosity of the humerus, and no bony abnormalities on X-ray",
+    "Doctor diagnoses rotator cuff tendinopathy and orders an MRI and physical therapy (6–8 weeks)",
+    "Conservative management with Tylenol PRN is recommended",
+    "If symptoms persist, a steroid injection may be considered",
+    "Betty is advised to follow up in about two weeks",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor inquired about the patient's father's age at death from a heart attack. The father was sixty seven. and had a history of COPD and heavy smoking. Doctor also asked about the mother's health. The mother is eighty eight and recovering from lung cancer. She had a lung resection two years prior. Doctor expressed relief that she is recovering well. Patient mentioned two younger brothers and a deceased sister from pneumonia at twenty months old. Doctor expressed sympathy for the loss.",
+  "summ_sents": [
+    "Doctor inquired about the patient's father's age at death from a heart attack",
+    "The father was sixty seven",
+    "and had a history of COPD and heavy smoking",
+    "Doctor also asked about the mother's health",
+    "The mother is eighty eight and recovering from lung cancer",
+    "She had a lung resection two years prior",
+    "Doctor expressed relief that she is recovering well",
+    "Patient mentioned two younger brothers and a deceased sister from pneumonia at twenty months old",
+    "Doctor expressed sympathy for the loss",
+    ""
+  ]
+}

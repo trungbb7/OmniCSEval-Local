@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# asks #Person2# about their post-graduation plans. #Person2# mentions they have a job in their hometown and plans to live with their parents initially. #Person1# clarifies they won’t live with their parents due to their parents' condition: they must find their own place if they return home. #Person2# explains their parents allow temporary living at home but want them to move out after a year to gain independence. #Person1# shares their parents’ concern about their older sister’s prolonged dependence, emphasizing the importance of learning self-sufficiency. #Person2# acknowledges the need for independence but lacks funds to rent an apartment immediately, preferring to save before moving out.",
+  "summ_sents": [
+    "#Person1# asks #Person2# about their post-graduation plans",
+    "#Person2# mentions they have a job in their hometown and plans to live with their parents initially",
+    "#Person1# clarifies they won’t live with their parents due to their parents' condition: they must find their own place if they return home",
+    "#Person2# explains their parents allow temporary living at home but want them to move out after a year to gain independence",
+    "#Person1# shares their parents’ concern about their older sister’s prolonged dependence, emphasizing the importance of learning self-sufficiency",
+    "#Person2# acknowledges the need for independence but lacks funds to rent an apartment immediately, preferring to save before moving out",
+    ""
+  ]
+}

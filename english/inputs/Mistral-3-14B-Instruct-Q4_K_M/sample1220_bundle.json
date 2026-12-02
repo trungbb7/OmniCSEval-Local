@@ -1,0 +1,13 @@
+{
+  "summary": "Customer reports Bluetooth connectivity issues with their car’s head unit on iOS 11.0.1. When attempting to connect, the iPhone pairs successfully but the car’s head unit freezes and restarts upon playing audio from any app. The issue did not occur in iOS 10. Apple Support suggests updating to iOS 11.0.2. After updating, the problem persists. Customer confirms the car stereo works fine with an Android phone. Support requests the customer’s country via DM for further troubleshooting.",
+  "summ_sents": [
+    "Customer reports Bluetooth connectivity issues with their car’s head unit on iOS 11.0.1",
+    "When attempting to connect, the iPhone pairs successfully but the car’s head unit freezes and restarts upon playing audio from any app",
+    "The issue did not occur in iOS 10",
+    "Apple Support suggests updating to iOS 11.0.2",
+    "After updating, the problem persists",
+    "Customer confirms the car stereo works fine with an Android phone",
+    "Support requests the customer’s country via DM for further troubleshooting",
+    ""
+  ]
+}

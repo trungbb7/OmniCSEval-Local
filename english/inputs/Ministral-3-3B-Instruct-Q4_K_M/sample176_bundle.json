@@ -1,0 +1,14 @@
+{
+  "summary": "A booking was made for a train departing Cambridge and arriving in King’s Lynn on Monday. The train, TR7430, left at 12:11 and arrived at 12:58. Six people were booked on this route. Reference number provided: 45ANXMEA. The Oak Bistro in Cambridge’s central area was recommended for British cuisine. A table for six was booked for around 10:45 on the same day. Reference number for the restaurant reservation: JZWXIUGS. No further assistance was requested.",
+  "summ_sents": [
+    "A booking was made for a train departing Cambridge and arriving in King’s Lynn on Monday",
+    "The train, TR7430, left at 12:11 and arrived at 12:58",
+    "Six people were booked on this route",
+    "Reference number provided: 45ANXMEA",
+    "The Oak Bistro in Cambridge’s central area was recommended for British cuisine",
+    "A table for six was booked for around 10:45 on the same day",
+    "Reference number for the restaurant reservation: JZWXIUGS",
+    "No further assistance was requested",
+    ""
+  ]
+}

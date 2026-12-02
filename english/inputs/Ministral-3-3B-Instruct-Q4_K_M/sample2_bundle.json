@@ -1,0 +1,20 @@
+{
+  "summary": "Michael visits the doctor due to persistent left-sided back pain, which varies in intensity (sharp or dull) and intermittently moves. His primary care physician (PCP) referred him for further evaluation. The patient reports no recent changes in energy levels, appetite, or water consumption but mentions increased nighttime urination. He rides a bike occasionally and enjoys school, though his physics teacher’s socks are questionable. He notes frequent recurrent strep throat and fibroids (likely benign fibromyalgia) over the past five months. His brother smokes, but no recent illnesses are noted at home. The doctor performs a physical exam with no notable erythema, lymphadenopathy, or abnormal heart/lungs findings. The back pain is non-tender on palpation. No abdominal pain, rebound tenderness, or guarding is detected. The doctor suspects potential glomerular nephritis from recurrent strep episodes, which could lead to chronic kidney disease. Referrals are made to an ENT for tonsillectomy consideration and labs (CBC, lipid panel, UA, CMP, vitamin D, TSH) to investigate systemic factors. Tests are mostly free due to his mother’s payment. He is advised to fast for blood draws but must reschedule due to conflicting commitments. A follow-up is scheduled in one week, with phone follow-ups possible if results are normal. The doctor humorously mentions a potential conversation about free food at his new job, emphasizing the importance of managing salt intake.",
+  "summ_sents": [
+    "Michael visits the doctor due to persistent left-sided back pain, which varies in intensity (sharp or dull) and intermittently moves. His primary care physician (PCP) referred him for further evaluation",
+    "The patient reports no recent changes in energy levels, appetite, or water consumption but mentions increased nighttime urination",
+    "He rides a bike occasionally and enjoys school, though his physics teacher’s socks are questionable",
+    "He notes frequent recurrent strep throat and fibroids (likely benign fibromyalgia) over the past five months",
+    "His brother smokes, but no recent illnesses are noted at home",
+    "The doctor performs a physical exam with no notable erythema, lymphadenopathy, or abnormal heart/lungs findings",
+    "The back pain is non-tender on palpation",
+    "No abdominal pain, rebound tenderness, or guarding is detected",
+    "The doctor suspects potential glomerular nephritis from recurrent strep episodes, which could lead to chronic kidney disease",
+    "Referrals are made to an ENT for tonsillectomy consideration and labs (CBC, lipid panel, UA, CMP, vitamin D, TSH) to investigate systemic factors",
+    "Tests are mostly free due to his mother’s payment",
+    "He is advised to fast for blood draws but must reschedule due to conflicting commitments",
+    "A follow-up is scheduled in one week, with phone follow-ups possible if results are normal",
+    "The doctor humorously mentions a potential conversation about free food at his new job, emphasizing the importance of managing salt intake",
+    ""
+  ]
+}

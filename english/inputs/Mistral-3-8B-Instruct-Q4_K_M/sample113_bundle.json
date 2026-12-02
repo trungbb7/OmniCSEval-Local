@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor greets Mrs. Lee, a 40-year-old female with a history of a lumbar fusion, who presents with back pain. She describes falling down a small staircase at a surprise birthday party, hitting her back on the railing while jumping out and twisting. The pain is primarily on the right side, worsens with twisting motions and lying flat, but does not radiate down her legs. The doctor examines her and finds no signs of nerve compression or radiculopathy, concluding it is likely a lower back strain. Mrs. Lee reports taking ibuprofen for pain and medication for anxiety. The doctor prescribes continued use of ibuprofen (800mg three times a day with food), alternating ice and heat on her back, and encourages walking. The doctor advises her to return if symptoms worsen or persist over the next week. The doctor instructs the assistant (dragon) to order medications and close the note.",
+  "summ_sents": [
+    "The doctor greets Mrs. Lee, a 40-year-old female with a history of a lumbar fusion, who presents with back pain",
+    "She describes falling down a small staircase at a surprise birthday party, hitting her back on the railing while jumping out and twisting",
+    "The pain is primarily on the right side, worsens with twisting motions and lying flat, but does not radiate down her legs",
+    "The doctor examines her and finds no signs of nerve compression or radiculopathy, concluding it is likely a lower back strain",
+    "Mrs. Lee reports taking ibuprofen for pain and medication for anxiety",
+    "The doctor prescribes continued use of ibuprofen (800mg three times a day with food), alternating ice and heat on her back, and encourages walking",
+    "The doctor advises her to return if symptoms worsen or persist over the next week",
+    "The doctor instructs the assistant (dragon) to order medications and close the note",
+    ""
+  ]
+}

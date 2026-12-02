@@ -1,0 +1,11 @@
+{
+  "summary": "User requests information about an expensive Indian restaurant in Cambridge, opts for **Cocum** in the West area and books a table for six at 12:45 on Thursday (reference: **HEBFPW6J**). Asks for a 3-star hotel with free parking and WiFi, choosing the **Gonville Hotel** in the South for five nights starting Thursday. Due to booking system issues, the Gonville Hotel booking is attempted again and finally succeeds (reference: **F5HL5G1J**). Requests a taxi to reach the restaurant by 12:45, which is booked as a red Škoda (contact: **07003213138**). User confirms all arrangements and thanks.",
+  "summ_sents": [
+    "User requests information about an expensive Indian restaurant in Cambridge, opts for **Cocum** in the West area and books a table for six at 12:45 on Thursday (reference: **HEBFPW6J**)",
+    "Asks for a 3-star hotel with free parking and WiFi, choosing the **Gonville Hotel** in the South for five nights starting Thursday",
+    "Due to booking system issues, the Gonville Hotel booking is attempted again and finally succeeds (reference: **F5HL5G1J**)",
+    "Requests a taxi to reach the restaurant by 12:45, which is booked as a red Škoda (contact: **07003213138**)",
+    "User confirms all arrangements and thanks",
+    ""
+  ]
+}

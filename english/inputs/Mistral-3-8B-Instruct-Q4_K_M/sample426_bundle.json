@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor Matthew Rogers (DOB: 5/24/2007) visits for an acne follow-up. The doctor reviews his current regimen: clindamycin lotion, tretinoin cream, and benzoyl peroxide wash (4-5% for face, 5-10% for chest/back). Patient reports improvement in acne and no irritation from the medications. Patient admits to not using benzoyl peroxide on chest/back despite recommendation. Doctor notes mild acne flare on back but overall improvement on face. Doctor recommends continuing current face treatment and initiating PanOxyl 10% foaming wash for chest/back. Prescriptions refilled: clindamycin (11 refills) and tretinoin cream (3 refills) for a year. Patient provided with samples and coupons for PanOxyl 10%. Next visit scheduled once a year. Physical exam findings: scattered inflammatory papules/pustules on upper back and shoulders, fewer than 5 inflammatory lesions on face.",
+  "summ_sents": [
+    "Doctor Matthew Rogers (DOB: 5/24/2007) visits for an acne follow-up",
+    "The doctor reviews his current regimen: clindamycin lotion, tretinoin cream, and benzoyl peroxide wash (4-5% for face, 5-10% for chest/back)",
+    "Patient reports improvement in acne and no irritation from the medications",
+    "Patient admits to not using benzoyl peroxide on chest/back despite recommendation",
+    "Doctor notes mild acne flare on back but overall improvement on face",
+    "Doctor recommends continuing current face treatment and initiating PanOxyl 10% foaming wash for chest/back",
+    "Prescriptions refilled: clindamycin (11 refills) and tretinoin cream (3 refills) for a year",
+    "Patient provided with samples and coupons for PanOxyl 10%",
+    "Next visit scheduled once a year",
+    "Physical exam findings: scattered inflammatory papules/pustules on upper back and shoulders, fewer than 5 inflammatory lesions on face",
+    ""
+  ]
+}

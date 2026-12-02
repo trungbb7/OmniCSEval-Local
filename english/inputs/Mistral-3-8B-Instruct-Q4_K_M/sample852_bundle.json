@@ -1,0 +1,12 @@
+{
+  "summary": "The meeting discusses several topics related to the ARPA demo and ongoing projects. The agenda includes IBM transcription status, SmartKom data collection, reorganization status, segmentation and recognition experiments, and digit transcription. Key points include the new beep format for IBM transcription to improve accuracy, progress on transcription and recognition experiments, and the need for more disk space. The group decides to use a separate directory for SmartKom data, despite its potential usefulness for acoustic studies. They also discuss the use of tape backups for archiving data and the potential for using Absinthe for faster processing. The meeting concludes with plans for a sub-meeting to discuss the ARPA demo, and a quick exercise in reading digit transcript numbers together.",
+  "summ_sents": [
+    "The meeting discusses several topics related to the ARPA demo and ongoing projects",
+    "The agenda includes IBM transcription status, SmartKom data collection, reorganization status, segmentation and recognition experiments, and digit transcription",
+    "Key points include the new beep format for IBM transcription to improve accuracy, progress on transcription and recognition experiments, and the need for more disk space",
+    "The group decides to use a separate directory for SmartKom data, despite its potential usefulness for acoustic studies",
+    "They also discuss the use of tape backups for archiving data and the potential for using Absinthe for faster processing",
+    "The meeting concludes with plans for a sub-meeting to discuss the ARPA demo, and a quick exercise in reading digit transcript numbers together",
+    ""
+  ]
+}

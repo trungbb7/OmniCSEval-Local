@@ -1,0 +1,17 @@
+{
+  "summary": "A patient named Brandon visits a doctor due to persistent neck pain following multiple car crashes. The doctor attempts to gather details about the crashes, noting Brandon mentions several incidents, including one in February where he sought treatment for neck and back pain. Brandon reports severe pain rated at 12/10, headaches, occasional dizziness, numbness in his left arm and right leg, muscle spasms, and limited mobility. He previously used fentanyl for pain management but hasn’t taken it recently. The doctor performs a physical exam, noting pain on palpation and restricted neck movement. An x-ray showed no fractures, but the doctor decides to order an MRI for a more detailed assessment. The doctor prescribes Robaxin (1500 mg every 6-8 hours) to help with muscle relaxation and pain. Brandon is advised to use ice, gentle exercises, and possibly heat pads or topical pain relievers. The doctor refers Brandon to physical therapy and considers local injections or pain management consultations. Brandon expresses concern about being unable to work and requests temporary leave pending MRI results. The doctor agrees to provide a note for work leave and discusses further steps based on MRI findings.",
+  "summ_sents": [
+    "A patient named Brandon visits a doctor due to persistent neck pain following multiple car crashes",
+    "The doctor attempts to gather details about the crashes, noting Brandon mentions several incidents, including one in February where he sought treatment for neck and back pain",
+    "Brandon reports severe pain rated at 12/10, headaches, occasional dizziness, numbness in his left arm and right leg, muscle spasms, and limited mobility",
+    "He previously used fentanyl for pain management but hasn’t taken it recently",
+    "The doctor performs a physical exam, noting pain on palpation and restricted neck movement",
+    "An x-ray showed no fractures, but the doctor decides to order an MRI for a more detailed assessment",
+    "The doctor prescribes Robaxin (1500 mg every 6-8 hours) to help with muscle relaxation and pain",
+    "Brandon is advised to use ice, gentle exercises, and possibly heat pads or topical pain relievers",
+    "The doctor refers Brandon to physical therapy and considers local injections or pain management consultations",
+    "Brandon expresses concern about being unable to work and requests temporary leave pending MRI results",
+    "The doctor agrees to provide a note for work leave and discusses further steps based on MRI findings",
+    ""
+  ]
+}

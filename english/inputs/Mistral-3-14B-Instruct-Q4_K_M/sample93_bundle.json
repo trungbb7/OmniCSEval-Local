@@ -1,0 +1,18 @@
+{
+  "summary": "Mrs Anderson, a 44-year-old female, visits the doctor complaining of severe left shoulder pain that started a week ago during a gymnastics class. She suspects it began after performing a move that caused her to topple into an awkward position. Mrs Anderson mentions she took Tylenol for a few days but it didn’t help. The doctor examines her shoulder and finds no broken bones or fractures on the X-ray. The doctor diagnoses a likely joint injury and prescribes 600 mg of ibuprofen three times a day for a week. Mrs Anderson also mentions a past surgery on her left arm, but the doctor assures her it’s unrelated to her current pain. She is advised to rest her left arm, avoid heavy lifting, and use her right hand for at least three to four weeks. Ice or heat pads are recommended if pain persists. The doctor suggests returning in three weeks if pain continues. Mrs Anderson asks about another X-ray if pain doesn’t improve, and the doctor says they’ll reassess then. The doctor also mentions she can try Advil or Aleve if needed. Mrs Anderson confirms she’ll follow up and thanks the doctor.",
+  "summ_sents": [
+    "Mrs Anderson, a 44-year-old female, visits the doctor complaining of severe left shoulder pain that started a week ago during a gymnastics class",
+    "She suspects it began after performing a move that caused her to topple into an awkward position",
+    "Mrs Anderson mentions she took Tylenol for a few days but it didn’t help",
+    "The doctor examines her shoulder and finds no broken bones or fractures on the X-ray",
+    "The doctor diagnoses a likely joint injury and prescribes 600 mg of ibuprofen three times a day for a week",
+    "Mrs Anderson also mentions a past surgery on her left arm, but the doctor assures her it’s unrelated to her current pain",
+    "She is advised to rest her left arm, avoid heavy lifting, and use her right hand for at least three to four weeks",
+    "Ice or heat pads are recommended if pain persists",
+    "The doctor suggests returning in three weeks if pain continues",
+    "Mrs Anderson asks about another X-ray if pain doesn’t improve, and the doctor says they’ll reassess then",
+    "The doctor also mentions she can try Advil or Aleve if needed",
+    "Mrs Anderson confirms she’ll follow up and thanks the doctor",
+    ""
+  ]
+}

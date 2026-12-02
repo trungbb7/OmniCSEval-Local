@@ -1,0 +1,21 @@
+{
+  "summary": "A 57-year-old female patient, Sophia Jackson (MRNR472348), was referred by her dermatologist for a surgical consult following a biopsy of a 0.7 mm melanoma lesion on her right inferior back. The dermatologist identified the lesion as malignant melanoma, superficial spreading type, with a Breslow thickness of 0.7 mm and Clark level 4. Sophia noticed the spot initially when her mother observed it during a visit last month. She visited her dermatologist on April 10th for evaluation. Sophia has a family history of melanoma (affecting her mother and aunt) and her maternal grandfather had pancreatic cancer. She has no prior personal history of skin cancer but has had annual mole checks by her primary care physician. Sophia owns an auto repair shop, has a history of smoking (though trying to quit), and has had prior surgeries for her gallbladder and appendix. She is allergic to Augmentin. On physical examination, the doctor found a 1 cm shave biopsy site with no residual pigmentation or suspicious moles, but noted a slightly abnormal lymph node in the right groin. The doctor recommended an ultrasound of the right groin to rule out metastasis. Sophia was informed that a wide local excision of the lesion with a 1-2 cm margin is planned, likely allowing for primary closure, though a skin graft may be needed. Follow-up with her dermatologist is crucial for monitoring recurrence and new lesions. Sophia was educated on sun protection, self-examination, and the ABCDEs of mole surveillance. She understood the procedure, risks, and follow-up plan and agreed to proceed. The doctor documented the pathology details, including the absence of ulceration, vertical growth phase, and other concerning features, confirming Stage 1 melanoma.",
+  "summ_sents": [
+    "A 57-year-old female patient, Sophia Jackson (MRNR472348), was referred by her dermatologist for a surgical consult following a biopsy of a 0.7 mm melanoma lesion on her right inferior back",
+    "The dermatologist identified the lesion as malignant melanoma, superficial spreading type, with a Breslow thickness of 0.7 mm and Clark level 4",
+    "Sophia noticed the spot initially when her mother observed it during a visit last month",
+    "She visited her dermatologist on April 10th for evaluation",
+    "Sophia has a family history of melanoma (affecting her mother and aunt) and her maternal grandfather had pancreatic cancer",
+    "She has no prior personal history of skin cancer but has had annual mole checks by her primary care physician",
+    "Sophia owns an auto repair shop, has a history of smoking (though trying to quit), and has had prior surgeries for her gallbladder and appendix",
+    "She is allergic to Augmentin",
+    "On physical examination, the doctor found a 1 cm shave biopsy site with no residual pigmentation or suspicious moles, but noted a slightly abnormal lymph node in the right groin",
+    "The doctor recommended an ultrasound of the right groin to rule out metastasis",
+    "Sophia was informed that a wide local excision of the lesion with a 1-2 cm margin is planned, likely allowing for primary closure, though a skin graft may be needed",
+    "Follow-up with her dermatologist is crucial for monitoring recurrence and new lesions",
+    "Sophia was educated on sun protection, self-examination, and the ABCDEs of mole surveillance",
+    "She understood the procedure, risks, and follow-up plan and agreed to proceed",
+    "The doctor documented the pathology details, including the absence of ulceration, vertical growth phase, and other concerning features, confirming Stage 1 melanoma",
+    ""
+  ]
+}

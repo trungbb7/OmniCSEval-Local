@@ -1,0 +1,18 @@
+{
+  "summary": "A team meeting is held to discuss the conceptual design of a new remote control product. The Project Manager starts the meeting without Matthew, who is late. Marketing presents a trend-based analysis highlighting that the product must have a unique look and feel, be technologically innovative, and be easy to use. Key design inspirations include bright colors, textured (spongy/furry) materials, and changeable covers. The team discusses the feasibility of speech recognition and LCD displays, with concerns raised about cost and complexity. The Industrial Designer explains the components and manufacturing process of remote controls, suggesting a programmable chip for advanced features. The Project Manager proposes creating two designs for the next meeting: one basic and one advanced, with cost estimates. The team agrees on a basic plastic case with customizable covers for personalization. Big, smooth keys and a non-rectangular shape are suggested for better usability and aesthetics. The meeting concludes with the assignment to develop two prototypes for evaluation in the next meeting. Marketing is tasked with researching cost inventories for advanced features like speech recognition. The Project Manager emphasizes the importance of teamwork and collaboration for finalizing the design.",
+  "summ_sents": [
+    "A team meeting is held to discuss the conceptual design of a new remote control product",
+    "The Project Manager starts the meeting without Matthew, who is late",
+    "Marketing presents a trend-based analysis highlighting that the product must have a unique look and feel, be technologically innovative, and be easy to use",
+    "Key design inspirations include bright colors, textured (spongy/furry) materials, and changeable covers",
+    "The team discusses the feasibility of speech recognition and LCD displays, with concerns raised about cost and complexity",
+    "The Industrial Designer explains the components and manufacturing process of remote controls, suggesting a programmable chip for advanced features",
+    "The Project Manager proposes creating two designs for the next meeting: one basic and one advanced, with cost estimates",
+    "The team agrees on a basic plastic case with customizable covers for personalization",
+    "Big, smooth keys and a non-rectangular shape are suggested for better usability and aesthetics",
+    "The meeting concludes with the assignment to develop two prototypes for evaluation in the next meeting",
+    "Marketing is tasked with researching cost inventories for advanced features like speech recognition",
+    "The Project Manager emphasizes the importance of teamwork and collaboration for finalizing the design",
+    ""
+  ]
+}

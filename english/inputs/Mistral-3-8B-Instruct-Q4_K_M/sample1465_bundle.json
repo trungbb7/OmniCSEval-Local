@@ -1,0 +1,13 @@
+{
+  "summary": "A customer (@marksandspencer) named Jo reaches out to Marks & Spencer (M&S) seeking assistance for item **T491204T** (camel colour, size 16 or 18), recommended by their Tuesday styling service. The item is out of stock online and unavailable in nearby Swindon store. The agent (@414546) checks and confirms that **Cribbs Causeway store** has size 16 in stock, but Jo phones ahead and discovers it was returned to the warehouse the previous day. The agent confirms they cannot retrieve it from the warehouse as it’s now allocated elsewhere. Frustrated, Jo expresses disappointment, noting the inconsistency between online stock, store availability, and the styling service’s recommendation. The agent apologizes, acknowledging stock availability limitations and hopes Jo finds a similar alternative. Jo concludes by expressing dissatisfaction with the lack of transparency and reliability in stock management.",
+  "summ_sents": [
+    "A customer (@marksandspencer) named Jo reaches out to Marks & Spencer (M&S) seeking assistance for item **T491204T** (camel colour, size 16 or 18), recommended by their Tuesday styling service",
+    "The item is out of stock online and unavailable in nearby Swindon store",
+    "The agent (@414546) checks and confirms that **Cribbs Causeway store** has size 16 in stock, but Jo phones ahead and discovers it was returned to the warehouse the previous day",
+    "The agent confirms they cannot retrieve it from the warehouse as it’s now allocated elsewhere",
+    "Frustrated, Jo expresses disappointment, noting the inconsistency between online stock, store availability, and the styling service’s recommendation",
+    "The agent apologizes, acknowledging stock availability limitations and hopes Jo finds a similar alternative",
+    "Jo concludes by expressing dissatisfaction with the lack of transparency and reliability in stock management",
+    ""
+  ]
+}

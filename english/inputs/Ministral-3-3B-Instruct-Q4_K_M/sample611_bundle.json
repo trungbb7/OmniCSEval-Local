@@ -1,0 +1,11 @@
+{
+  "summary": "User inquired about a Saturday train from Cambridge to Birmingham New Street arriving by 20:45. Found a preferred option: Train ID TR5867, departing at 18:01 with a travel time of 163 minutes. User requested a 4-star hotel in the South with free Wi-Fi. Narrowed down to 2 options, suggested Rosa's Bed and Breakfast (a guesthouse) at 53 Roseford Road with free parking. User declined booking and thanked for assistance.",
+  "summ_sents": [
+    "User inquired about a Saturday train from Cambridge to Birmingham New Street arriving by 20:45",
+    "Found a preferred option: Train ID TR5867, departing at 18:01 with a travel time of 163 minutes",
+    "User requested a 4-star hotel in the South with free Wi-Fi",
+    "Narrowed down to 2 options, suggested Rosa's Bed and Breakfast (a guesthouse) at 53 Roseford Road with free parking",
+    "User declined booking and thanked for assistance",
+    ""
+  ]
+}

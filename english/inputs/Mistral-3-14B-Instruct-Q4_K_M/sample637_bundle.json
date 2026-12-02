@@ -1,0 +1,19 @@
+{
+  "summary": "Dr Stephanie Morales evaluates a 44-year-old female patient (medical record #113322) six weeks post right medial unicompartmental knee arthroplasty. The patient reports no pain but mentions persistent numbness around the knee, which the doctor explains will improve as nerves heal. The physical exam shows a healed incision, mild swelling, and tenderness at the incision site, with a range of motion from 0 to 120 degrees. Radiographs confirm the implants are stable with no signs of loosening or complications. The patient expresses satisfaction with the surgery and recovery progress. Dr Morales advises continuing physical therapy to improve strength, range of motion, and endurance, noting occasional aches and pains are normal. She estimates full recovery may take two to three months. Regarding work, the patient asks about returning to her UPS job, which involves lifting and prolonged standing/sitting. Dr Morales restricts lifting to ≤10 lbs and limits standing/sitting to ≤30 minutes, making her current job unsuitable. A note excusing her from work for another six weeks will be provided. Dr Morales also discusses driving, stating reflexes typically return by six weeks, but return to driving depends on the patient’s comfort and safety. A follow-up telemedicine visit is scheduled in six weeks to reassess progress and discuss job readiness. The patient agrees to continue physical therapy and leaves with instructions for follow-up.",
+  "summ_sents": [
+    "Dr Stephanie Morales evaluates a 44-year-old female patient (medical record #113322) six weeks post right medial unicompartmental knee arthroplasty",
+    "The patient reports no pain but mentions persistent numbness around the knee, which the doctor explains will improve as nerves heal",
+    "The physical exam shows a healed incision, mild swelling, and tenderness at the incision site, with a range of motion from 0 to 120 degrees",
+    "Radiographs confirm the implants are stable with no signs of loosening or complications",
+    "The patient expresses satisfaction with the surgery and recovery progress",
+    "Dr Morales advises continuing physical therapy to improve strength, range of motion, and endurance, noting occasional aches and pains are normal",
+    "She estimates full recovery may take two to three months",
+    "Regarding work, the patient asks about returning to her UPS job, which involves lifting and prolonged standing/sitting",
+    "Dr Morales restricts lifting to ≤10 lbs and limits standing/sitting to ≤30 minutes, making her current job unsuitable",
+    "A note excusing her from work for another six weeks will be provided",
+    "Dr Morales also discusses driving, stating reflexes typically return by six weeks, but return to driving depends on the patient’s comfort and safety",
+    "A follow-up telemedicine visit is scheduled in six weeks to reassess progress and discuss job readiness",
+    "The patient agrees to continue physical therapy and leaves with instructions for follow-up",
+    ""
+  ]
+}

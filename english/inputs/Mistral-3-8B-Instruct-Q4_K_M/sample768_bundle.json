@@ -1,0 +1,12 @@
+{
+  "summary": "The user inquires about the **Hamilton Lodge Hotel** in the northern part of town, requesting its address (156 Chesterton Road) and phone number (01223365664). They book a stay for **7 people for 3 nights starting Friday**, receiving the reference number **ZJ7WBMYC**. The user then asks for an expensive restaurant in the west, and the assistant suggests **Graffiti** (British cuisine) at **Hotel Felix, Whitehouse Lane, Huntingdon Road, CB30 1X**. The user requests a taxi from the hotel to Graffiti at **20:15**, booking a **black Toyota** with contact number **07498631779**. The user also confirms needing a taxi between the hotel and restaurant. The assistant confirms all bookings and wishes the user a good day.",
+  "summ_sents": [
+    "The user inquires about the **Hamilton Lodge Hotel** in the northern part of town, requesting its address (156 Chesterton Road) and phone number (01223365664)",
+    "They book a stay for **7 people for 3 nights starting Friday**, receiving the reference number **ZJ7WBMYC**",
+    "The user then asks for an expensive restaurant in the west, and the assistant suggests **Graffiti** (British cuisine) at **Hotel Felix, Whitehouse Lane, Huntingdon Road, CB30 1X**",
+    "The user requests a taxi from the hotel to Graffiti at **20:15**, booking a **black Toyota** with contact number **07498631779**",
+    "The user also confirms needing a taxi between the hotel and restaurant",
+    "The assistant confirms all bookings and wishes the user a good day",
+    ""
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "summary": "A 34-year-old female patient, Cheryl, presents with back pain that began six days prior during increased walking and light lifting activities. She describes sudden back stiffness during exercise, likely due to overuse or improper technique, with no trauma or radiating symptoms (e.g., numbness, tingling, or weakness in legs). Her blood pressure is well-controlled on lisinopril, and she reports managing it through diet and home monitoring. Her physical exam reveals localized back pain on palpation and during movement, with no positive straight leg raise or neurological deficits. The doctor diagnoses a lumbar strain and prescribes meloxicam (15 mg daily) for pain management, recommends icing/heat therapy, and refers her to physical therapy for core strengthening to maintain exercise routines. Cheryl requests a lisinopril refill and is advised to monitor blood pressure readings.",
+  "summ_sents": [
+    "A 34-year-old female patient, Cheryl, presents with back pain that began six days prior during increased walking and light lifting activities. She describes sudden back stiffness during exercise, likely due to overuse or improper technique, with no trauma or radiating symptoms (e.g., numbness, tingling, or weakness in legs). Her blood pressure is well-controlled on lisinopril, and she reports managing it through diet and home monitoring",
+    "Her physical exam reveals localized back pain on palpation and during movement, with no positive straight leg raise or neurological deficits",
+    "The doctor diagnoses a lumbar strain and prescribes meloxicam (15 mg daily) for pain management, recommends icing/heat therapy, and refers her to physical therapy for core strengthening to maintain exercise routines",
+    "Cheryl requests a lisinopril refill and is advised to monitor blood pressure readings",
+    ""
+  ]
+}

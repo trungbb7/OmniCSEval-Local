@@ -1,0 +1,15 @@
+{
+  "summary": "User asks for an Italian restaurant in the town center. Assistant suggests Pizza Hut but user inquires about cheaper alternatives. Assistant recommends Pizza Express (expensive) and Zizzi Cambridge (cheap). User chooses Zizzi Cambridge and requests its address and postcode. Assistant provides the address (47-53 Regent Street) and postcode (CB2 1AB). User then asks for details about Carolina Bed and Breakfast. Assistant describes it as a 4-star guesthouse in the East with free WiFi and parking. User requests the address, and Assistant provides it (138 Perne Road). User declines booking assistance and thanks the assistant.",
+  "summ_sents": [
+    "User asks for an Italian restaurant in the town center",
+    "Assistant suggests Pizza Hut but user inquires about cheaper alternatives",
+    "Assistant recommends Pizza Express (expensive) and Zizzi Cambridge (cheap)",
+    "User chooses Zizzi Cambridge and requests its address and postcode",
+    "Assistant provides the address (47-53 Regent Street) and postcode (CB2 1AB)",
+    "User then asks for details about Carolina Bed and Breakfast",
+    "Assistant describes it as a 4-star guesthouse in the East with free WiFi and parking",
+    "User requests the address, and Assistant provides it (138 Perne Road)",
+    "User declines booking assistance and thanks the assistant",
+    ""
+  ]
+}

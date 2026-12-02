@@ -1,0 +1,22 @@
+{
+  "summary": "Professor D discusses results from Stephane and other teams regarding speech recognition systems, particularly focusing on Danish and German datasets. He mentions that while overall Danish results didn't improve, individual cases show mixed results with some improvements and one decline. PhD A highlights a discrepancy in Danish results when using features from OGI, noting a significant drop in performance, and Sunil is tasked with investigating this. They have until Sunday to resolve issues before the team leaves. Professor D emphasizes the importance of communicating findings to Hynek, who will present their work. Results show a general improvement in error rate reduction, ranging from a fourth to half of the errors, depending on the case. The best system from the development set achieved a 54% reduction in word error rate, while their system achieved around 49%. The top-performing systems were from a collaboration between French Telecom and Alcatel, using techniques like Wiener filtering and signal-dependent cepstral mean subtraction. Professor D suggests combining the best ideas from different systems while keeping resource usage in mind. PhD A proposes analyzing the speech data more closely to understand noise and degradation sources, suggesting a focus on phoneme class recognition for noisy speech. PhD E mentions revisiting articulatory features and multi-band approaches, which previously showed minor improvements but were discarded due to complexity. Professor D encourages further exploration of these ideas. PhD C expresses interest in experiments using multi-language data for neural network training, though previous attempts were unsuccessful. They discuss the realistic nature of the Aurora dataset and the challenges of achieving high accuracy in noisy, reverberant environments. The team plans to meet again two weeks later after returning from a conference in Amsterdam. They decide to focus on debugging and refining their approaches before the meeting.",
+  "summ_sents": [
+    "Professor D discusses results from Stephane and other teams regarding speech recognition systems, particularly focusing on Danish and German datasets",
+    "He mentions that while overall Danish results didn't improve, individual cases show mixed results with some improvements and one decline",
+    "PhD A highlights a discrepancy in Danish results when using features from OGI, noting a significant drop in performance, and Sunil is tasked with investigating this",
+    "They have until Sunday to resolve issues before the team leaves",
+    "Professor D emphasizes the importance of communicating findings to Hynek, who will present their work",
+    "Results show a general improvement in error rate reduction, ranging from a fourth to half of the errors, depending on the case",
+    "The best system from the development set achieved a 54% reduction in word error rate, while their system achieved around 49%",
+    "The top-performing systems were from a collaboration between French Telecom and Alcatel, using techniques like Wiener filtering and signal-dependent cepstral mean subtraction",
+    "Professor D suggests combining the best ideas from different systems while keeping resource usage in mind",
+    "PhD A proposes analyzing the speech data more closely to understand noise and degradation sources, suggesting a focus on phoneme class recognition for noisy speech",
+    "PhD E mentions revisiting articulatory features and multi-band approaches, which previously showed minor improvements but were discarded due to complexity",
+    "Professor D encourages further exploration of these ideas",
+    "PhD C expresses interest in experiments using multi-language data for neural network training, though previous attempts were unsuccessful",
+    "They discuss the realistic nature of the Aurora dataset and the challenges of achieving high accuracy in noisy, reverberant environments",
+    "The team plans to meet again two weeks later after returning from a conference in Amsterdam",
+    "They decide to focus on debugging and refining their approaches before the meeting",
+    ""
+  ]
+}

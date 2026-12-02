@@ -1,0 +1,12 @@
+{
+  "summary": "User requests help finding an Italian restaurant on the west side and is given two options: Prezzo and La Margherita. Decides against booking La Margherita and asks for its address and postcode, which is provided as 15 Magdalene Street, City Centre, CB3 0AF. User then asks for a boat-themed venue and is directed to Camboats in the east, with details including its location at The Plough, Green End, Fen Ditton and phone number 01223 902 112. User requests a taxi to travel from La Margherita to Camboats by 03:45. A taxi is booked with contact number 07041828683, described as a red Toyota. User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User requests help finding an Italian restaurant on the west side and is given two options: Prezzo and La Margherita",
+    "Decides against booking La Margherita and asks for its address and postcode, which is provided as 15 Magdalene Street, City Centre, CB3 0AF",
+    "User then asks for a boat-themed venue and is directed to Camboats in the east, with details including its location at The Plough, Green End, Fen Ditton and phone number 01223 902 112",
+    "User requests a taxi to travel from La Margherita to Camboats by 03:45",
+    "A taxi is booked with contact number 07041828683, described as a red Toyota",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

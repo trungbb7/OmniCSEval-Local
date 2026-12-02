@@ -1,0 +1,21 @@
+{
+  "summary": "Patient Michael John presents with persistent diarrhea lasting about three days. Symptoms include abdominal pain, occasional vomiting, and four to five bowel movements daily. Stool appears mostly watery with some solid consistency. No blood or mucus in stool. Mild fever reported but not concerning. No recent travel or unusual dietary intake. Patient has asthma (using Lexapro) and a family history of hypertension and bowel cancer (dad died at age 62). Doctor advises hydration and a soft diet (e.g., crackers, toast, jam). Avoid dairy, fish, meat, and eggs initially. Introduce boiled vegetables and mashed foods after 48 hours of symptom improvement. Yogurt (probiotics) recommended to restore gut flora. Monitor for worsening symptoms: persistent diarrhea beyond a week, blood in stool, or more than six to eight bowel movements. If dehydration is suspected (e.g., frequent vomiting), seek immediate medical attention. Over-the-counter Dioralyte recommended for fluid replacement. Patient instructed to review notes in the app for clarity.",
+  "summ_sents": [
+    "Patient Michael John presents with persistent diarrhea lasting about three days",
+    "Symptoms include abdominal pain, occasional vomiting, and four to five bowel movements daily",
+    "Stool appears mostly watery with some solid consistency",
+    "No blood or mucus in stool",
+    "Mild fever reported but not concerning",
+    "No recent travel or unusual dietary intake",
+    "Patient has asthma (using Lexapro) and a family history of hypertension and bowel cancer (dad died at age 62)",
+    "Doctor advises hydration and a soft diet (e.g., crackers, toast, jam)",
+    "Avoid dairy, fish, meat, and eggs initially",
+    "Introduce boiled vegetables and mashed foods after 48 hours of symptom improvement",
+    "Yogurt (probiotics) recommended to restore gut flora",
+    "Monitor for worsening symptoms: persistent diarrhea beyond a week, blood in stool, or more than six to eight bowel movements",
+    "If dehydration is suspected (e.g., frequent vomiting), seek immediate medical attention",
+    "Over-the-counter Dioralyte recommended for fluid replacement",
+    "Patient instructed to review notes in the app for clarity",
+    ""
+  ]
+}

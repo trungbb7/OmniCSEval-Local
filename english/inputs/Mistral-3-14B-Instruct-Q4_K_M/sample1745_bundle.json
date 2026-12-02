@@ -1,0 +1,20 @@
+{
+  "summary": "John Smith, a 32-year-old plastic surgery doctor living at four Park Avenue with postcode AB1 CB2, attends a GP consultation to discuss unusual symptoms he’s experienced over the past one and a half to two months. He describes episodes of fatigue, weakness, pins and needles in his right hand, and occasional weakness in his right arm and leg, which last a few days before resolving. Recently, symptoms have become more frequent, occurring a couple of times a day. He also mentions difficulty holding objects like a coffee cup and a sensation of something in his throat during episodes. His colleague noticed an abnormal gait during these episodes. John has no current issues with swallowing or speaking, and no visual problems. He wears glasses and has no history of strokes or mini-strokes but has a family history of stroke, as his father underwent neck surgery to reduce stroke risk. John’s cholesterol, blood pressure, and diabetes levels were checked and found to be normal. He takes 75mg aspirin daily, self-prescribed after reading about stroke prevention, but has never discussed this with his GP. The doctor expresses concern about transient ischemic attacks (TIAs) or mini-strokes due to the symptoms and family history. A referral to a TIA clinic is arranged for urgent evaluation, including carotid artery ultrasound and brain scans. John is advised to contact the clinic immediately to secure an appointment within the next one to two days. He is instructed to attend A&E immediately if symptoms persist or worsen. The doctor assures John he can contact the GP practice for further guidance if needed.",
+  "summ_sents": [
+    "John Smith, a 32-year-old plastic surgery doctor living at four Park Avenue with postcode AB1 CB2, attends a GP consultation to discuss unusual symptoms he’s experienced over the past one and a half to two months",
+    "He describes episodes of fatigue, weakness, pins and needles in his right hand, and occasional weakness in his right arm and leg, which last a few days before resolving",
+    "Recently, symptoms have become more frequent, occurring a couple of times a day",
+    "He also mentions difficulty holding objects like a coffee cup and a sensation of something in his throat during episodes",
+    "His colleague noticed an abnormal gait during these episodes",
+    "John has no current issues with swallowing or speaking, and no visual problems",
+    "He wears glasses and has no history of strokes or mini-strokes but has a family history of stroke, as his father underwent neck surgery to reduce stroke risk",
+    "John’s cholesterol, blood pressure, and diabetes levels were checked and found to be normal",
+    "He takes 75mg aspirin daily, self-prescribed after reading about stroke prevention, but has never discussed this with his GP",
+    "The doctor expresses concern about transient ischemic attacks (TIAs) or mini-strokes due to the symptoms and family history",
+    "A referral to a TIA clinic is arranged for urgent evaluation, including carotid artery ultrasound and brain scans",
+    "John is advised to contact the clinic immediately to secure an appointment within the next one to two days",
+    "He is instructed to attend A&E immediately if symptoms persist or worsen",
+    "The doctor assures John he can contact the GP practice for further guidance if needed",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Marisa and Luke notice that PowerPoint presentations sent by Lopez three weeks ago are missing from their group inbox. They suspect someone deleted them. Emilia mentions the test is tomorrow, emphasizing the urgency. Marisa and others confirm they can’t find the files anywhere. Emilia and Luke realize the presentations were likely deleted from a private inbox, which also removes them from the group inbox. Doug checks the trash folder and finds the emails still there. Marisa accuses someone of being careless, while Doug suggests emptying trash to save cloud storage. Emilia acknowledges the good news that the emails are still recoverable. Marisa speculates who might have deleted them, while Emilia and Doug urge caution about deleting forwarded emails. The conversation ends with frustration and a reminder to avoid deleting forwarded content",
+  "summ_sents": [
+    "Marisa and Luke notice that PowerPoint presentations sent by Lopez three weeks ago are missing from their group inbox",
+    "They suspect someone deleted them",
+    "Emilia mentions the test is tomorrow, emphasizing the urgency",
+    "Marisa and others confirm they can’t find the files anywhere",
+    "Emilia and Luke realize the presentations were likely deleted from a private inbox, which also removes them from the group inbox",
+    "Doug checks the trash folder and finds the emails still there",
+    "Marisa accuses someone of being careless, while Doug suggests emptying trash to save cloud storage",
+    "Emilia acknowledges the good news that the emails are still recoverable",
+    "Marisa speculates who might have deleted them, while Emilia and Doug urge caution about deleting forwarded emails",
+    "The conversation ends with frustration and a reminder to avoid deleting forwarded content"
+  ]
+}

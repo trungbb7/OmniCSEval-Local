@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor confirms the patient is 39 years old and inquires about the knee injury sustained on a trampoline in late August. Patient reports twisting their knee. Doctor asks about prior medical evaluations and receives an MRI report indicating an ACL tear. Patient confirms long-term instability and past dislocations. Doctor proposes ACL repair surgery. Patient inquires about infection risks, which are noted to be historically less than 1% with antibiotic prophylaxis. Patient agrees to undergo surgery under anesthesia.",
+  "summ_sents": [
+    "Doctor confirms the patient is 39 years old and inquires about the knee injury sustained on a trampoline in late August",
+    "Patient reports twisting their knee",
+    "Doctor asks about prior medical evaluations and receives an MRI report indicating an ACL tear",
+    "Patient confirms long-term instability and past dislocations",
+    "Doctor proposes ACL repair surgery",
+    "Patient inquires about infection risks, which are noted to be historically less than 1% with antibiotic prophylaxis",
+    "Patient agrees to undergo surgery under anesthesia",
+    ""
+  ]
+}

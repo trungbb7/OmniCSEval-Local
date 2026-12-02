@@ -1,0 +1,13 @@
+{
+  "summary": "The conversation is a meeting among graduate students, postdocs, and professors discussing various aspects of speech recognition and data collection for a research project. The meeting covers topics such as microphone placement and usage, specifically focusing on wireless and lapel microphones, and their optimal positioning for clear audio capture. They discuss the results of a preliminary speech recognition test using a no-frills recognizer trained on Switchboard data, achieving surprisingly good results despite the lack of adaptation. Key issues include a glitch in the audio data causing synchronization problems, and the need for further investigation into the downsampling process and its impact on recognition accuracy. The group also discusses plans for future meetings, including the acquisition of additional wireless microphones and headsets, and the potential use of a hand-held microphone for additional participants. Postdoc G mentions the progress of transcriptions, with nine hours completed out of twelve assigned. The meeting concludes with a brief introduction of Espen Eriksen, a Norwegian graduate student working on a project involving echo cancellation for overlapping speech, and plans to do digits for the meeting’s recording.",
+  "summ_sents": [
+    "The conversation is a meeting among graduate students, postdocs, and professors discussing various aspects of speech recognition and data collection for a research project",
+    "The meeting covers topics such as microphone placement and usage, specifically focusing on wireless and lapel microphones, and their optimal positioning for clear audio capture",
+    "They discuss the results of a preliminary speech recognition test using a no-frills recognizer trained on Switchboard data, achieving surprisingly good results despite the lack of adaptation",
+    "Key issues include a glitch in the audio data causing synchronization problems, and the need for further investigation into the downsampling process and its impact on recognition accuracy",
+    "The group also discusses plans for future meetings, including the acquisition of additional wireless microphones and headsets, and the potential use of a hand-held microphone for additional participants",
+    "Postdoc G mentions the progress of transcriptions, with nine hours completed out of twelve assigned",
+    "The meeting concludes with a brief introduction of Espen Eriksen, a Norwegian graduate student working on a project involving echo cancellation for overlapping speech, and plans to do digits for the meeting’s recording",
+    ""
+  ]
+}

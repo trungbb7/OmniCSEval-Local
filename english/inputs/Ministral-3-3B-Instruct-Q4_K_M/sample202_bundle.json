@@ -1,0 +1,12 @@
+{
+  "summary": "A user requests train information for a Saturday trip from Stevenage to Cambridge arriving by 15:30. They specify a departure time of 11 pm. The available train is TR6607 leaving at 13:54. The user books 4 tickets for this train with reference number JUMNQW3V. They also inquire about a restaurant, Taj Tandoori, located at 64 Cherry Hinton Road, CB17 AA. The address falls in the south area of Cambridge.",
+  "summ_sents": [
+    "A user requests train information for a Saturday trip from Stevenage to Cambridge arriving by 15:30",
+    "They specify a departure time of 11 pm",
+    "The available train is TR6607 leaving at 13:54",
+    "The user books 4 tickets for this train with reference number JUMNQW3V",
+    "They also inquire about a restaurant, Taj Tandoori, located at 64 Cherry Hinton Road, CB17 AA",
+    "The address falls in the south area of Cambridge",
+    ""
+  ]
+}

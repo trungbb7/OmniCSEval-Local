@@ -1,0 +1,14 @@
+{
+  "summary": "User initially searched for a modern American restaurant in the southern part of the city but found none. Later, they inquired about Mexican cuisine options. They were directed to **The Chiquito Restaurant Bar** in the south. Details about The Chiquito Restaurant Bar included its location at **2G Cambridge Leisure Park, Cherry Hinton Road, CB17 2DY**. Price range was described as expensive. User requested a booking for 1 person at **17:30 on Tuesday**, which was unavailable. They then requested a booking for **16:30 on Tuesday**, which was successfully booked with reference number **P62404I5**. The user also asked for details about **Express by Holiday Inn Cambridge**, including its address (**15-17 Norman Way, Coldhams Business Park**) and price range (expensive).",
+  "summ_sents": [
+    "User initially searched for a modern American restaurant in the southern part of the city but found none",
+    "Later, they inquired about Mexican cuisine options",
+    "They were directed to **The Chiquito Restaurant Bar** in the south",
+    "Details about The Chiquito Restaurant Bar included its location at **2G Cambridge Leisure Park, Cherry Hinton Road, CB17 2DY**",
+    "Price range was described as expensive",
+    "User requested a booking for 1 person at **17:30 on Tuesday**, which was unavailable",
+    "They then requested a booking for **16:30 on Tuesday**, which was successfully booked with reference number **P62404I5**",
+    "The user also asked for details about **Express by Holiday Inn Cambridge**, including its address (**15-17 Norman Way, Coldhams Business Park**) and price range (expensive)",
+    ""
+  ]
+}

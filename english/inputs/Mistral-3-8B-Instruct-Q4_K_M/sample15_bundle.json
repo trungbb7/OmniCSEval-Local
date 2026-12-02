@@ -1,0 +1,17 @@
+{
+  "summary": "A 67-year-old patient named Matthew, right-handed, presents to the doctor with a shoulder injury sustained about four days prior during a tackle football game. The injury occurred when he landed on his right shoulder awkwardly after being tackled. He reports persistent pain on the back side of his right shoulder, particularly around the acromioclavicular (AC) joint, with difficulty lifting heavier objects and performing certain movements. He avoids lifting anything heavy and has been managing pain with Tylenol, which hasn't provided significant relief. His symptoms have remained consistent since the injury. He denies any numbness, tingling, neck pain, or other joint issues. No prior shoulder injuries or surgeries are reported, except for an appendectomy several years ago. The doctor performs a physical exam and orders an X-ray, which reveals an acute acromioclavicular joint fracture. The doctor prescribes a sling for support, Meloxicam for pain, orders a CT scan for further evaluation, and refers Matthew to physical therapy. The doctor advises against playing tackle football again due to the risk of further injury and the fragility of bones with age. Matthew agrees to these recommendations and expresses gratitude.",
+  "summ_sents": [
+    "A 67-year-old patient named Matthew, right-handed, presents to the doctor with a shoulder injury sustained about four days prior during a tackle football game",
+    "The injury occurred when he landed on his right shoulder awkwardly after being tackled",
+    "He reports persistent pain on the back side of his right shoulder, particularly around the acromioclavicular (AC) joint, with difficulty lifting heavier objects and performing certain movements",
+    "He avoids lifting anything heavy and has been managing pain with Tylenol, which hasn't provided significant relief",
+    "His symptoms have remained consistent since the injury",
+    "He denies any numbness, tingling, neck pain, or other joint issues",
+    "No prior shoulder injuries or surgeries are reported, except for an appendectomy several years ago",
+    "The doctor performs a physical exam and orders an X-ray, which reveals an acute acromioclavicular joint fracture",
+    "The doctor prescribes a sling for support, Meloxicam for pain, orders a CT scan for further evaluation, and refers Matthew to physical therapy",
+    "The doctor advises against playing tackle football again due to the risk of further injury and the fragility of bones with age",
+    "Matthew agrees to these recommendations and expresses gratitude",
+    ""
+  ]
+}

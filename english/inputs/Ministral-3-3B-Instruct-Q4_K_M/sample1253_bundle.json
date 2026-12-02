@@ -1,0 +1,17 @@
+{
+  "summary": "Mr. Jordan Roberts, aged 49, presents with **resistant hypertension** despite being on three medications (Benicar HCT with hydrochlorothiazide and amlodipine) and home blood pressure readings around 146–155. His history includes a family history of hypertension and prior ER visits linked to stress (possibly panic attack) and low salt intake (coffee, no breakfast). The doctor notes his blood pressure has not reached the target of <120/80. Key findings include a recent potassium level of 4.0 (normal range) and a family history of early-onset hypertension. The doctor suspects **secondary causes**, such as **hyperaldosteronism** (overactive adrenal glands producing excess aldosterone), which drives resistant hypertension. After discussing risks, the doctor prescribes **spironolactone** (a potassium-sparing diuretic) to lower aldosterone and blood pressure. Patient agrees to the plan, with instructions to monitor for side effects: **dizziness, gynecomastia (rare breast tenderness/enlargement), potassium elevation, and sodium depletion. Follow-up in two weeks includes blood pressure checks and metabolic panel (electrolytes, sodium, potassium). If uncontrolled, the next step is referral to a **resistant hypertension clinic**, which may explore advanced treatments like **renal denervation** (nerve ablation in kidney arteries). The doctor emphasizes lifestyle changes: **DASH diet (low salt, high potassium), regular exercise (30+ minutes/day on treadmill), and weight management. Patient agrees to follow up and resources (heart.org).",
+  "summ_sents": [
+    "Mr. Jordan Roberts, aged 49, presents with **resistant hypertension** despite being on three medications (Benicar HCT with hydrochlorothiazide and amlodipine) and home blood pressure readings around 146–155",
+    "His history includes a family history of hypertension and prior ER visits linked to stress (possibly panic attack) and low salt intake (coffee, no breakfast)",
+    "The doctor notes his blood pressure has not reached the target of <120/80",
+    "Key findings include a recent potassium level of 4.0 (normal range) and a family history of early-onset hypertension",
+    "The doctor suspects **secondary causes**, such as **hyperaldosteronism** (overactive adrenal glands producing excess aldosterone), which drives resistant hypertension",
+    "After discussing risks, the doctor prescribes **spironolactone** (a potassium-sparing diuretic) to lower aldosterone and blood pressure",
+    "Patient agrees to the plan, with instructions to monitor for side effects: **dizziness, gynecomastia (rare breast tenderness/enlargement), potassium elevation, and sodium depletion",
+    "Follow-up in two weeks includes blood pressure checks and metabolic panel (electrolytes, sodium, potassium)",
+    "If uncontrolled, the next step is referral to a **resistant hypertension clinic**, which may explore advanced treatments like **renal denervation** (nerve ablation in kidney arteries)",
+    "The doctor emphasizes lifestyle changes: **DASH diet (low salt, high potassium), regular exercise (30+ minutes/day on treadmill), and weight management",
+    "Patient agrees to follow up and resources (heart.org)",
+    ""
+  ]
+}

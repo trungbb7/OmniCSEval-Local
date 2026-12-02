@@ -1,0 +1,14 @@
+{
+  "summary": "User inquired about entertainment options, mentioning Cherry Hinton Hall and grounds in the area with postal code **CB18 DW**. details on ticket prices were not specified.. They also requested train options from Stevenage to Cambridge for Thursday. arriving by 11:30 AM.. The available train **TR3330** arrived at 10:43 AM., which was accepted.. They booked tickets for 4 people with a total fee of **51.2 GBP**. and received a reference number **XX5DNFKS**..",
+  "summ_sents": [
+    "User inquired about entertainment options, mentioning Cherry Hinton Hall and grounds in the area with postal code **CB18 DW**",
+    "details on ticket prices were not specified",
+    ". They also requested train options from Stevenage to Cambridge for Thursday",
+    "arriving by 11:30 AM",
+    ". The available train **TR3330** arrived at 10:43 AM",
+    ", which was accepted",
+    ". They booked tickets for 4 people with a total fee of **51.2 GBP**",
+    "and received a reference number **XX5DNFKS**",
+    "."
+  ]
+}

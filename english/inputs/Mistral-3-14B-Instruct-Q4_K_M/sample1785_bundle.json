@@ -1,0 +1,18 @@
+{
+  "summary": "A team consisting of an Industrial Designer, Marketing, a Project Manager, and a User Interface Designer discuss the redesign of a remote control. They start with technical issues like computer malfunctions and newsflash updates that weren't shared with everyone. Marketing presents research findings on current remote control usability, highlighting dislikes for the look-and-feel, lack of user-friendly design, and the need for better R_S_I_ (presumably usability). Key functions like power, channel, and volume controls are deemed essential, while less-used features like audio settings and teletext are considered for removal. The new remote should target users below 40, incorporating advanced features like an LCD screen and speech recognition. The team debates the placement of the screen, deciding on the top for better visibility and usability. They discuss the need for a corporate logo and the integration of a microphone for speech recognition. The Industrial Designer and User Interface Designer clarify their roles: the Industrial Designer focuses on the physical design and functional aspects, while the User Interface Designer handles the layout and menu design of the LCD screen. They decide on multifunctional buttons for navigation and confirmations, with LED lights under buttons to indicate active functions. The team plans to create a menu system with layers for advanced options, ensuring ease of use for both basic and advanced functions. They agree to finalize the layout and functions during the next session, with the Project Manager organizing the gathered data. The meeting concludes with a lunch break, and the team agrees to continue working post-break.",
+  "summ_sents": [
+    "A team consisting of an Industrial Designer, Marketing, a Project Manager, and a User Interface Designer discuss the redesign of a remote control",
+    "They start with technical issues like computer malfunctions and newsflash updates that weren't shared with everyone",
+    "Marketing presents research findings on current remote control usability, highlighting dislikes for the look-and-feel, lack of user-friendly design, and the need for better R_S_I_ (presumably usability)",
+    "Key functions like power, channel, and volume controls are deemed essential, while less-used features like audio settings and teletext are considered for removal",
+    "The new remote should target users below 40, incorporating advanced features like an LCD screen and speech recognition",
+    "The team debates the placement of the screen, deciding on the top for better visibility and usability",
+    "They discuss the need for a corporate logo and the integration of a microphone for speech recognition",
+    "The Industrial Designer and User Interface Designer clarify their roles: the Industrial Designer focuses on the physical design and functional aspects, while the User Interface Designer handles the layout and menu design of the LCD screen",
+    "They decide on multifunctional buttons for navigation and confirmations, with LED lights under buttons to indicate active functions",
+    "The team plans to create a menu system with layers for advanced options, ensuring ease of use for both basic and advanced functions",
+    "They agree to finalize the layout and functions during the next session, with the Project Manager organizing the gathered data",
+    "The meeting concludes with a lunch break, and the team agrees to continue working post-break",
+    ""
+  ]
+}

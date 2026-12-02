@@ -1,0 +1,16 @@
+{
+  "summary": "The patient reports feeling unwell for approximately two weeks. Initially attributed stress and anxiety, but now concerned about a more serious issue. Symptoms include persistent palpitations, fluttering in the chest, fatigue, nervousness, and anxiety. Chest pain occurs specifically during stressful situations. No symptoms during physical exertion. History of similar symptoms around nine or ten years ago, which were investigated but found to be negative, with medication for nerves providing temporary relief. Recent gastrointestinal issues include on-and-off nausea, loose stools with greenish color, and reduced appetite. No blood in stools or abdominal pain. Patient denies smoking. Last physical examination was in early May 2008.",
+  "summ_sents": [
+    "The patient reports feeling unwell for approximately two weeks",
+    "Initially attributed stress and anxiety, but now concerned about a more serious issue",
+    "Symptoms include persistent palpitations, fluttering in the chest, fatigue, nervousness, and anxiety",
+    "Chest pain occurs specifically during stressful situations",
+    "No symptoms during physical exertion",
+    "History of similar symptoms around nine or ten years ago, which were investigated but found to be negative, with medication for nerves providing temporary relief",
+    "Recent gastrointestinal issues include on-and-off nausea, loose stools with greenish color, and reduced appetite",
+    "No blood in stools or abdominal pain",
+    "Patient denies smoking",
+    "Last physical examination was in early May 2008",
+    ""
+  ]
+}

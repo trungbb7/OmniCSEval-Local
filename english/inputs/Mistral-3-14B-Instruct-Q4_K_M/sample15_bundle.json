@@ -1,0 +1,18 @@
+{
+  "summary": "Matthew, a 67-year-old right-handed man, visits the doctor complaining of persistent right shoulder pain that started four days prior after playing tackle football with friends. He describes landing awkwardly on his right shoulder during a tackle, which initially felt okay but has since worsened, making it difficult to lift or move the arm comfortably. The pain is localized to the back of the shoulder, particularly around the acromioclavicular (AC) joint, and is aggravated by movements like lifting his shoulder to his ear or reaching for objects. He reports no numbness, tingling, or weakness in his fingers, but lifting heavier items, like a box, is painful. Matthew has taken Tylenol for pain relief, which has not significantly improved his symptoms. He denies any fever, chills, neck pain, or other joint issues, though he experienced a slight headache and a minor head bump during the incident. His vitals are stable, with no signs of trauma or bruising on the shoulder or cervical spine. The doctor performs a physical exam and finds tenderness, limited range of motion (abduction/adduction to ~90 degrees), and pain with arm rotation. An X-ray reveals an acute acromioclavicular joint fracture, which the doctor assures is not severe enough to require surgery. The doctor prescribes meloxicam (15 mg daily) for pain, orders a CT scan for further evaluation, and refers Matthew to physical therapy to strengthen his shoulder. The doctor advises avoiding tackle football in the future due to age-related bone fragility and suggests flag football as a safer alternative. Matthew expresses concern about returning to play but agrees to follow the treatment plan.",
+  "summ_sents": [
+    "Matthew, a 67-year-old right-handed man, visits the doctor complaining of persistent right shoulder pain that started four days prior after playing tackle football with friends",
+    "He describes landing awkwardly on his right shoulder during a tackle, which initially felt okay but has since worsened, making it difficult to lift or move the arm comfortably",
+    "The pain is localized to the back of the shoulder, particularly around the acromioclavicular (AC) joint, and is aggravated by movements like lifting his shoulder to his ear or reaching for objects",
+    "He reports no numbness, tingling, or weakness in his fingers, but lifting heavier items, like a box, is painful",
+    "Matthew has taken Tylenol for pain relief, which has not significantly improved his symptoms",
+    "He denies any fever, chills, neck pain, or other joint issues, though he experienced a slight headache and a minor head bump during the incident",
+    "His vitals are stable, with no signs of trauma or bruising on the shoulder or cervical spine",
+    "The doctor performs a physical exam and finds tenderness, limited range of motion (abduction/adduction to ~90 degrees), and pain with arm rotation",
+    "An X-ray reveals an acute acromioclavicular joint fracture, which the doctor assures is not severe enough to require surgery",
+    "The doctor prescribes meloxicam (15 mg daily) for pain, orders a CT scan for further evaluation, and refers Matthew to physical therapy to strengthen his shoulder",
+    "The doctor advises avoiding tackle football in the future due to age-related bone fragility and suggests flag football as a safer alternative",
+    "Matthew expresses concern about returning to play but agrees to follow the treatment plan",
+    ""
+  ]
+}

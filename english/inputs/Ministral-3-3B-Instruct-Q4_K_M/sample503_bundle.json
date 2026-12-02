@@ -1,0 +1,19 @@
+{
+  "summary": "Patient Susan, aged 46 (DOB: 20th October 1974), presents with urinary symptoms including persistent pain during urination, a foul-smelling urine, and blood spots in her urine for six days. She also reports intermittent abdominal pain in the middle of her lower tummy (rated as a 7/10). No lower back or loin pain, fever, or significant changes in bowel habits or weight. She has IBS in the past but no recent issues. She takes Mebeverine (200mg, three times daily) regularly and is allergic to Clindamycin. No other medical history, surgeries, or kidney/urine infection history. Lives with friends in Redbridge Street, SW22HZ, works as a support worker, occasionally drinks wine, and does not smoke. Doctor diagnoses a likely urinary infection. Prescribes a three-day course of antibiotics. Advises drinking 2.5–3 litres of water daily, cranberry juice, and urine acidity sachets. Emphasizes monitoring for worsening symptoms (e.g., fever, severe pain, difficulty urinating) or recurrence. Requests pickup of antibiotics at Knightsbridge Practice Pharmacy. Encourages follow-up if symptoms persist or recur.",
+  "summ_sents": [
+    "Patient Susan, aged 46 (DOB: 20th October 1974), presents with urinary symptoms including persistent pain during urination, a foul-smelling urine, and blood spots in her urine for six days",
+    "She also reports intermittent abdominal pain in the middle of her lower tummy (rated as a 7/10)",
+    "No lower back or loin pain, fever, or significant changes in bowel habits or weight",
+    "She has IBS in the past but no recent issues",
+    "She takes Mebeverine (200mg, three times daily) regularly and is allergic to Clindamycin",
+    "No other medical history, surgeries, or kidney/urine infection history",
+    "Lives with friends in Redbridge Street, SW22HZ, works as a support worker, occasionally drinks wine, and does not smoke",
+    "Doctor diagnoses a likely urinary infection",
+    "Prescribes a three-day course of antibiotics",
+    "Advises drinking 2.5–3 litres of water daily, cranberry juice, and urine acidity sachets",
+    "Emphasizes monitoring for worsening symptoms (e.g., fever, severe pain, difficulty urinating) or recurrence",
+    "Requests pickup of antibiotics at Knightsbridge Practice Pharmacy",
+    "Encourages follow-up if symptoms persist or recur",
+    ""
+  ]
+}

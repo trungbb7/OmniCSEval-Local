@@ -1,0 +1,23 @@
+{
+  "summary": "Professor A discusses issues with microphone recordings and noise interference, particularly a 5Hz noise from an air conditioner affecting data. He mentions a suggestion from Dan Ellis to use a digital filter to address this issue. The group discusses the use of high-pass filters in their software (Feacalc) and whether it’s already applied. They decide to replace the current waveform example on their webpage to better illustrate reverberation effects. PhD B suggests using a cup for reverb demonstration. Professor A proposes zooming in on spectrogram sections to highlight differences. PhD F presents results from experiments with spectral subtraction and on-line normalization, noting that spectral subtraction before normalization can degrade performance. The group discusses the use of variance normalization and its effects on speech recognition. Professor A raises concerns about latency and the need for a more efficient system. PhD B shares findings on the language model used in HTK, noting that digit sequences longer than three are rare in training data. He attempts to modify the language model to reflect this but finds it worsens performance. The group discusses the potential use of voicing information for speech recognition and the challenges of implementing it. PhD F mentions plans to test voicing detection on TIMIT data. Professor A suggests using Aurora data for testing. They also discuss the possibility of using a second stream for fine-structure-based features. The group agrees to explore source code control using CVS for better collaboration. They plan to meet again in June and discuss further experiments and integration with OGI’s work.",
+  "summ_sents": [
+    "Professor A discusses issues with microphone recordings and noise interference, particularly a 5Hz noise from an air conditioner affecting data",
+    "He mentions a suggestion from Dan Ellis to use a digital filter to address this issue",
+    "The group discusses the use of high-pass filters in their software (Feacalc) and whether it’s already applied",
+    "They decide to replace the current waveform example on their webpage to better illustrate reverberation effects",
+    "PhD B suggests using a cup for reverb demonstration",
+    "Professor A proposes zooming in on spectrogram sections to highlight differences",
+    "PhD F presents results from experiments with spectral subtraction and on-line normalization, noting that spectral subtraction before normalization can degrade performance",
+    "The group discusses the use of variance normalization and its effects on speech recognition",
+    "Professor A raises concerns about latency and the need for a more efficient system",
+    "PhD B shares findings on the language model used in HTK, noting that digit sequences longer than three are rare in training data",
+    "He attempts to modify the language model to reflect this but finds it worsens performance",
+    "The group discusses the potential use of voicing information for speech recognition and the challenges of implementing it",
+    "PhD F mentions plans to test voicing detection on TIMIT data",
+    "Professor A suggests using Aurora data for testing",
+    "They also discuss the possibility of using a second stream for fine-structure-based features",
+    "The group agrees to explore source code control using CVS for better collaboration",
+    "They plan to meet again in June and discuss further experiments and integration with OGI’s work",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer inquires about purchasing an Xfinity modem from a third party to avoid renting one. The Comcast agent confirms that buying a modem is possible and directs the customer to a link for approved devices. The customer specifies they are looking at a modem previously rented by Comcast. The agent asks if the modem was rented or purchased by Comcast. The customer mentions the seller claims it was not rented, raising suspicion. The agent suggests sending a direct message to investigate further.",
+  "summ_sents": [
+    "A customer inquires about purchasing an Xfinity modem from a third party to avoid renting one",
+    "The Comcast agent confirms that buying a modem is possible and directs the customer to a link for approved devices",
+    "The customer specifies they are looking at a modem previously rented by Comcast",
+    "The agent asks if the modem was rented or purchased by Comcast",
+    "The customer mentions the seller claims it was not rented, raising suspicion",
+    "The agent suggests sending a direct message to investigate further",
+    ""
+  ]
+}

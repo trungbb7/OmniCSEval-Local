@@ -1,0 +1,12 @@
+{
+  "summary": "The clinician initiates a medical history review with the patient, who reports having Crohn’s disease for approximately 25–30 years. The patient had a colonoscopy four years ago and inquires if another is needed. The patient also has type 2 diabetes (diagnosed four years ago), high blood pressure, high cholesterol, and heart disease (with a previously placed stent). They mention arthritis linked to Crohn’s and are currently being treated for depression. The patient had a kidney stone removed around 25 years ago and no other surgeries. The clinician notes the patient’s medications (insulin and blood pressure meds) and prepares to bring the doctor to discuss further.",
+  "summ_sents": [
+    "The clinician initiates a medical history review with the patient, who reports having Crohn’s disease for approximately 25–30 years",
+    "The patient had a colonoscopy four years ago and inquires if another is needed",
+    "The patient also has type 2 diabetes (diagnosed four years ago), high blood pressure, high cholesterol, and heart disease (with a previously placed stent)",
+    "They mention arthritis linked to Crohn’s and are currently being treated for depression",
+    "The patient had a kidney stone removed around 25 years ago and no other surgeries",
+    "The clinician notes the patient’s medications (insulin and blood pressure meds) and prepares to bring the doctor to discuss further",
+    ""
+  ]
+}

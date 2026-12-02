@@ -1,0 +1,17 @@
+{
+  "summary": "Dr. Miller conducts an examination and consultation with Donald Clark (DOB: 03/04/1937), a 76-year-old male presenting with left arm pain that started two weeks prior, particularly severe at night. The pain radiates from the hand down the entire arm and is accompanied by weakness, especially in gripping and using his fingers. Previous treatment included numbing medication, a neck pill, and gabapentin, which provided some relief. The patient has a history of VA-related neuropathy in his legs and knees. Physical examination reveals no neck or shoulder movement-related pain but does show mild strain in the neck. Reflexes and strength tests are within normal limits, though sensation in the left arm is affected. Cervical X-rays show significant disc degeneration at C5-C6, C4-C5, and C3-C4, with potential nerve root compression. Dr. Miller confirms the suspicion of cervical radicularopathy and plans to order a cervical MRI to pinpoint the exact location of nerve compression. He also plans to set up an epidural injection for anti-inflammatory treatment, contingent on MRI results. Donald agrees to proceed with the MRI and epidural, continuing his gabapentin regimen. Follow-up is scheduled to assess symptom relief.",
+  "summ_sents": [
+    "Dr. Miller conducts an examination and consultation with Donald Clark (DOB: 03/04/1937), a 76-year-old male presenting with left arm pain that started two weeks prior, particularly severe at night",
+    "The pain radiates from the hand down the entire arm and is accompanied by weakness, especially in gripping and using his fingers",
+    "Previous treatment included numbing medication, a neck pill, and gabapentin, which provided some relief",
+    "The patient has a history of VA-related neuropathy in his legs and knees",
+    "Physical examination reveals no neck or shoulder movement-related pain but does show mild strain in the neck",
+    "Reflexes and strength tests are within normal limits, though sensation in the left arm is affected",
+    "Cervical X-rays show significant disc degeneration at C5-C6, C4-C5, and C3-C4, with potential nerve root compression",
+    "Dr. Miller confirms the suspicion of cervical radicularopathy and plans to order a cervical MRI to pinpoint the exact location of nerve compression",
+    "He also plans to set up an epidural injection for anti-inflammatory treatment, contingent on MRI results",
+    "Donald agrees to proceed with the MRI and epidural, continuing his gabapentin regimen",
+    "Follow-up is scheduled to assess symptom relief",
+    ""
+  ]
+}

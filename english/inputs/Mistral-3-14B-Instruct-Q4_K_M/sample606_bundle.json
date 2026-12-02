@@ -1,0 +1,13 @@
+{
+  "summary": "User initially requests dinner reservations for five people at India House (31 Newnham Road, Newnham) on Saturday. Assistant confirms inability to book directly but proceeds with a booking for Wednesday at 14:00 for four people, providing reference **MNFWDWLV**. User then asks for a Sunday booking, which is confirmed at the same time with reference **I64XBD1R**. User later cancels the Sunday booking and requests a Monday reservation instead, which is successfully booked for 14:00 with reference **E7SLGC6T**. User then inquires about an expensive 3-star hotel with free WiFi and parking, and two options are suggested: **Gonville Hotel** (city center) and **Lensfield Hotel** (south). User confirms either is fine as long as it meets the criteria and requests postcodes. Assistant asks for the booking date and number of people for the hotel.",
+  "summ_sents": [
+    "User initially requests dinner reservations for five people at India House (31 Newnham Road, Newnham) on Saturday",
+    "Assistant confirms inability to book directly but proceeds with a booking for Wednesday at 14:00 for four people, providing reference **MNFWDWLV**",
+    "User then asks for a Sunday booking, which is confirmed at the same time with reference **I64XBD1R**",
+    "User later cancels the Sunday booking and requests a Monday reservation instead, which is successfully booked for 14:00 with reference **E7SLGC6T**",
+    "User then inquires about an expensive 3-star hotel with free WiFi and parking, and two options are suggested: **Gonville Hotel** (city center) and **Lensfield Hotel** (south)",
+    "User confirms either is fine as long as it meets the criteria and requests postcodes",
+    "Assistant asks for the booking date and number of people for the hotel",
+    ""
+  ]
+}

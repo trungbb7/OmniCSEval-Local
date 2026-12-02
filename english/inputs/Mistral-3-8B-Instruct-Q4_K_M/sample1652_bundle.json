@@ -1,0 +1,11 @@
+{
+  "summary": "A customer inquires about the status of the 6:33 train from Sheffield to York, noting that the journey planner initially showed no delay. The agent confirms the train is running to schedule. The customer expresses frustration as the train is later announced as delayed due to a signalling issue at Chesterfield, despite being on time until just before departure. The agent clarifies that the delay was only announced after the train departed Chesterfield and provides a link for further information. The customer criticizes the system for not reporting the delay sooner.",
+  "summ_sents": [
+    "A customer inquires about the status of the 6:33 train from Sheffield to York, noting that the journey planner initially showed no delay",
+    "The agent confirms the train is running to schedule",
+    "The customer expresses frustration as the train is later announced as delayed due to a signalling issue at Chesterfield, despite being on time until just before departure",
+    "The agent clarifies that the delay was only announced after the train departed Chesterfield and provides a link for further information",
+    "The customer criticizes the system for not reporting the delay sooner",
+    ""
+  ]
+}

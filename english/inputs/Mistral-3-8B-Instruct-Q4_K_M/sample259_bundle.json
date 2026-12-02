@@ -1,0 +1,11 @@
+{
+  "summary": "A forty-six-year-old patient with a history of epilepsy and past non-epileptic events visits the clinic concerned about recent symptoms resembling seizures. The patient reports waking up with body aches, confusion, and weakness in the mornings, and similar episodes occurring at work while alone. The doctor suggests a video EEG to differentiate between epileptic seizures and non-epileptic events. The patient agrees and has arranged time off to undergo the procedure today. The doctor proceeds to arrange the EEG setup with the nurse.",
+  "summ_sents": [
+    "A forty-six-year-old patient with a history of epilepsy and past non-epileptic events visits the clinic concerned about recent symptoms resembling seizures",
+    "The patient reports waking up with body aches, confusion, and weakness in the mornings, and similar episodes occurring at work while alone",
+    "The doctor suggests a video EEG to differentiate between epileptic seizures and non-epileptic events",
+    "The patient agrees and has arranged time off to undergo the procedure today",
+    "The doctor proceeds to arrange the EEG setup with the nurse",
+    ""
+  ]
+}

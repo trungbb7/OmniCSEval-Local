@@ -1,0 +1,14 @@
+{
+  "summary": "A patient visits a dermatologist after a 22-year gap, confirming details like age, marital status, and profession (plane mechanic at Alaska Airlines). The doctor notes the patient’s long-term history and asks about the current issue. The patient reports persistent, recurring pain in the right and left sides of the abdomen and the middle of the left thigh, lasting eight days with no skin changes. Initially suspected shingles but no rashes appeared. No over-the-counter treatment was taken. The patient bathes daily with minimal soap. The doctor suspects **hyperesthesia** and recommends lab tests to identify the underlying cause. The patient agrees to the plan.",
+  "summ_sents": [
+    "A patient visits a dermatologist after a 22-year gap, confirming details like age, marital status, and profession (plane mechanic at Alaska Airlines)",
+    "The doctor notes the patient’s long-term history and asks about the current issue",
+    "The patient reports persistent, recurring pain in the right and left sides of the abdomen and the middle of the left thigh, lasting eight days with no skin changes",
+    "Initially suspected shingles but no rashes appeared",
+    "No over-the-counter treatment was taken",
+    "The patient bathes daily with minimal soap",
+    "The doctor suspects **hyperesthesia** and recommends lab tests to identify the underlying cause",
+    "The patient agrees to the plan",
+    ""
+  ]
+}

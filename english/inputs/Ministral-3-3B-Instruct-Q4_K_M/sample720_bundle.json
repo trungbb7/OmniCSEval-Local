@@ -1,0 +1,12 @@
+{
+  "summary": "The patient, a 41-year-old White female, reports persistent pain localized over her navicular bone in the foot. The pain is exacerbated by wearing shoes. She has a past history of multiple osteochondromas, which were previously diagnosed as hereditary. She underwent prior surgery for one of these growths. The pain is new and has not affected her other feet or spine. She expresses a desire to undergo repeat surgery to alleviate the current discomfort.",
+  "summ_sents": [
+    "The patient, a 41-year-old White female, reports persistent pain localized over her navicular bone in the foot",
+    "The pain is exacerbated by wearing shoes",
+    "She has a past history of multiple osteochondromas, which were previously diagnosed as hereditary",
+    "She underwent prior surgery for one of these growths",
+    "The pain is new and has not affected her other feet or spine",
+    "She expresses a desire to undergo repeat surgery to alleviate the current discomfort",
+    ""
+  ]
+}

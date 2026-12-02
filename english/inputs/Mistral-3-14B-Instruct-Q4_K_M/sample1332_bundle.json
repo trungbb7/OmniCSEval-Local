@@ -1,0 +1,15 @@
+{
+  "summary": "A team meeting is held to discuss the design and development of a new remote control. The Project Manager starts by explaining the meeting’s purpose and structure, dividing the project into three phases: functional design, conceptual design, and detailed design. They use smartboards to demonstrate how to draw and interact with digital whiteboards, with each team member (Marketing, Industrial Designer, and User Interface) practicing by drawing their favorite animals. The Project Manager clarifies that the remote control should be original, trendy, user-friendly, and universal, controlling TVs, VCRs, and DVD players. The team discusses the remote control’s features, including usability for all users (including kids and elderly), durability, and size. Ideas like foldable designs, touchscreens, and rechargeable batteries are explored but ultimately dismissed due to cost or practicality concerns. The User Interface specialist suggests keeping basic functions (like volume and TV channels) easily accessible and placing less frequently used functions inside a foldable section. The Project Manager assigns tasks for the next meeting, including user requirements specifications for Marketing, market research for User Interface, and functional design considerations for the Industrial Designer. The meeting concludes with a reminder to position laptops correctly for future sessions.",
+  "summ_sents": [
+    "A team meeting is held to discuss the design and development of a new remote control",
+    "The Project Manager starts by explaining the meeting’s purpose and structure, dividing the project into three phases: functional design, conceptual design, and detailed design",
+    "They use smartboards to demonstrate how to draw and interact with digital whiteboards, with each team member (Marketing, Industrial Designer, and User Interface) practicing by drawing their favorite animals",
+    "The Project Manager clarifies that the remote control should be original, trendy, user-friendly, and universal, controlling TVs, VCRs, and DVD players",
+    "The team discusses the remote control’s features, including usability for all users (including kids and elderly), durability, and size",
+    "Ideas like foldable designs, touchscreens, and rechargeable batteries are explored but ultimately dismissed due to cost or practicality concerns",
+    "The User Interface specialist suggests keeping basic functions (like volume and TV channels) easily accessible and placing less frequently used functions inside a foldable section",
+    "The Project Manager assigns tasks for the next meeting, including user requirements specifications for Marketing, market research for User Interface, and functional design considerations for the Industrial Designer",
+    "The meeting concludes with a reminder to position laptops correctly for future sessions",
+    ""
+  ]
+}

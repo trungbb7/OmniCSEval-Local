@@ -1,0 +1,19 @@
+{
+  "summary": "A patient calls a doctor reporting a severe throbbing headache on the left side since mid-day, accompanied by nausea, vomiting twice, blurred vision with zig-zag lines, and sensitivity to bright lights. The headache worsens with movement like leaning forward or moving the head or neck. The patient expresses significant concern about brain cancer, especially after a friend’s mother died from a brain tumor. The doctor reassures the patient and takes a detailed history. The patient mentions occasional blurred vision, no fever or rashes, and a similar headache a few weeks ago that lasted a couple of days. The patient is not prone to headaches but takes the contraceptive pill (Microgynon) for three months. The patient works in a stressful job in the fashion industry and lives alone. The doctor suspects migraines due to the one-sided, throbbing nature of the headache, nausea, vomiting, and light sensitivity. The doctor rules out serious conditions like meningitis or brain cancer. The patient is prescribed strong painkillers (Paracetamol, Co-codamol) and anti-inflammatories (Ibuprofen, Naproxen). The doctor advises keeping a headache diary and considering prophylactic medication if headaches persist. The patient is instructed to return immediately if symptoms worsen, including increased pain, neck pain, weakness in arms/legs, or vision problems. The patient leaves reassured and grateful.",
+  "summ_sents": [
+    "A patient calls a doctor reporting a severe throbbing headache on the left side since mid-day, accompanied by nausea, vomiting twice, blurred vision with zig-zag lines, and sensitivity to bright lights",
+    "The headache worsens with movement like leaning forward or moving the head or neck",
+    "The patient expresses significant concern about brain cancer, especially after a friend’s mother died from a brain tumor",
+    "The doctor reassures the patient and takes a detailed history",
+    "The patient mentions occasional blurred vision, no fever or rashes, and a similar headache a few weeks ago that lasted a couple of days",
+    "The patient is not prone to headaches but takes the contraceptive pill (Microgynon) for three months",
+    "The patient works in a stressful job in the fashion industry and lives alone",
+    "The doctor suspects migraines due to the one-sided, throbbing nature of the headache, nausea, vomiting, and light sensitivity",
+    "The doctor rules out serious conditions like meningitis or brain cancer",
+    "The patient is prescribed strong painkillers (Paracetamol, Co-codamol) and anti-inflammatories (Ibuprofen, Naproxen)",
+    "The doctor advises keeping a headache diary and considering prophylactic medication if headaches persist",
+    "The patient is instructed to return immediately if symptoms worsen, including increased pain, neck pain, weakness in arms/legs, or vision problems",
+    "The patient leaves reassured and grateful",
+    ""
+  ]
+}

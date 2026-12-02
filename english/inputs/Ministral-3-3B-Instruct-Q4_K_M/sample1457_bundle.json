@@ -1,0 +1,13 @@
+{
+  "summary": "User seeks information about Royal Spice, an Indian restaurant in Cambridge. Located at Victoria Avenue, Chesterton, CB4 1EH. Phone: 01733 553355. User also inquires about a train from Birmingham New Street to Cambridge. Requests a train departing on Friday after 19:00. Earliest available train is TR9704 at 19:40. User declines booking at this time.",
+  "summ_sents": [
+    "User seeks information about Royal Spice, an Indian restaurant in Cambridge",
+    "Located at Victoria Avenue, Chesterton, CB4 1EH",
+    "Phone: 01733 553355",
+    "User also inquires about a train from Birmingham New Street to Cambridge",
+    "Requests a train departing on Friday after 19:00",
+    "Earliest available train is TR9704 at 19:40",
+    "User declines booking at this time",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# and #Person2# discuss going to the supermarket but decide against it due to sudden severe weather. They notice it’s freezing and raining heavily outside, with hail falling. #Person2# suggests checking the weather again and turning on the news. #Person1# proposes moving the car to protect it from hail and turning up the heat. They agree to wait indoors, with #Person2# preparing tea to warm up. #Person1# suggests waiting ten minutes before checking outside again. Both agree to stay inside until the hailstorm clears.",
+  "summ_sents": [
+    "#Person1# and #Person2# discuss going to the supermarket but decide against it due to sudden severe weather",
+    "They notice it’s freezing and raining heavily outside, with hail falling",
+    "#Person2# suggests checking the weather again and turning on the news",
+    "#Person1# proposes moving the car to protect it from hail and turning up the heat",
+    "They agree to wait indoors, with #Person2# preparing tea to warm up",
+    "#Person1# suggests waiting ten minutes before checking outside again",
+    "Both agree to stay inside until the hailstorm clears",
+    ""
+  ]
+}

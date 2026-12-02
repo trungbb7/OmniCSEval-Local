@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about a cheap restaurant in central Cambridge. Assistant suggests multiple options and asks about preferred cuisine. User declines preference and requests a booking for 5 people at 12:30 on Thursday. Assistant books a table at **Dojo Noodle Bar** with reference **14M7PHJH** for 15 minutes. User then asks about **Cambridge Belfry**, a 4-star hotel with free internet and parking. Assistant confirms availability and books a room for **3 people** for **3 nights** starting Thursday, with reference **MGOPZNPJ**. User confirms satisfaction and ends the conversation.",
+  "summ_sents": [
+    "User inquires about a cheap restaurant in central Cambridge",
+    "Assistant suggests multiple options and asks about preferred cuisine",
+    "User declines preference and requests a booking for 5 people at 12:30 on Thursday",
+    "Assistant books a table at **Dojo Noodle Bar** with reference **14M7PHJH** for 15 minutes",
+    "User then asks about **Cambridge Belfry**, a 4-star hotel with free internet and parking",
+    "Assistant confirms availability and books a room for **3 people** for **3 nights** starting Thursday, with reference **MGOPZNPJ**",
+    "User confirms satisfaction and ends the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "User requests help finding a moderately priced 3-star hotel on the north end of town. Assistant narrows down options and suggests the Alpha-Milton Guest House. Booking is confirmed for 5 people for 2 nights starting Wednesday with reference number AVVXFL9M. User asks for Club Salsa’s address, postcode (CB12JB), and phone number (07782218745). A taxi (red Volkswagen) is booked from the hotel to Club Salsa for a 5:45 PM departure, with driver contact 07746032709. User thanks the assistant and ends the conversation.",
+  "summ_sents": [
+    "User requests help finding a moderately priced 3-star hotel on the north end of town",
+    "Assistant narrows down options and suggests the Alpha-Milton Guest House",
+    "Booking is confirmed for 5 people for 2 nights starting Wednesday with reference number AVVXFL9M",
+    "User asks for Club Salsa’s address, postcode (CB12JB), and phone number (07782218745)",
+    "A taxi (red Volkswagen) is booked from the hotel to Club Salsa for a 5:45 PM departure, with driver contact 07746032709",
+    "User thanks the assistant and ends the conversation",
+    ""
+  ]
+}

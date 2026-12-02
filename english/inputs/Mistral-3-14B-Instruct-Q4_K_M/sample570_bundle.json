@@ -1,0 +1,17 @@
+{
+  "summary": "CNN NEWSROOM discusses the worsening COVID-19 situation in the U.S. and globally. Michael Holmes highlights record-breaking daily cases in the U.S. (over 75,000), with states like Texas, Florida, and South Carolina reporting their highest death tolls. Despite expert recommendations, several states refuse to enforce mask mandates, with Georgia Governor Brian Kemp suing Atlanta’s mayor over a citywide mask order. President Trump’s administration faces criticism for lack of federal coordination, with Dr. Anthony Fauci emphasizing the need for a structured, step-by-step approach to curb the surge. White House Press Secretary Kayleigh McEnany insists schools should reopen fully, dismissing scientific concerns. Dr. Larry Brilliant, a CNN medical analyst, criticizes the politicization of the pandemic response and calls for a professionalized, CDC-led national strategy. He highlights testing delays (up to 12 days for results) as a major flaw, allowing unchecked virus spread. Florida’s outbreak is particularly severe, with daily cases surpassing the European Union’s total, driven by early reopening and lack of lockdown measures. Hong Kong reports a record 67 cases, prompting stricter social distancing rules and mask mandates, as officials fear community spread in a densely populated city. Will Ripley explains Hong Kong’s cautious approach, citing past SARS trauma and the challenge of tracking asymptomatic carriers. Brazil and India also face rising cases, with experts warning of worsening outbreaks.",
+  "summ_sents": [
+    "CNN NEWSROOM discusses the worsening COVID-19 situation in the U.S. and globally",
+    "Michael Holmes highlights record-breaking daily cases in the U.S. (over 75,000), with states like Texas, Florida, and South Carolina reporting their highest death tolls",
+    "Despite expert recommendations, several states refuse to enforce mask mandates, with Georgia Governor Brian Kemp suing Atlanta’s mayor over a citywide mask order",
+    "President Trump’s administration faces criticism for lack of federal coordination, with Dr. Anthony Fauci emphasizing the need for a structured, step-by-step approach to curb the surge",
+    "White House Press Secretary Kayleigh McEnany insists schools should reopen fully, dismissing scientific concerns",
+    "Dr. Larry Brilliant, a CNN medical analyst, criticizes the politicization of the pandemic response and calls for a professionalized, CDC-led national strategy",
+    "He highlights testing delays (up to 12 days for results) as a major flaw, allowing unchecked virus spread",
+    "Florida’s outbreak is particularly severe, with daily cases surpassing the European Union’s total, driven by early reopening and lack of lockdown measures",
+    "Hong Kong reports a record 67 cases, prompting stricter social distancing rules and mask mandates, as officials fear community spread in a densely populated city",
+    "Will Ripley explains Hong Kong’s cautious approach, citing past SARS trauma and the challenge of tracking asymptomatic carriers",
+    "Brazil and India also face rising cases, with experts warning of worsening outbreaks",
+    ""
+  ]
+}

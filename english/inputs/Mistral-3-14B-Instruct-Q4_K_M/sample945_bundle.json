@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor is discussing a 14-year-old female patient’s medical history with her family. The patient is right-handed and recently started high school. She underwent two surgeries for lipomyomeningocele repair—one at three days old and another at three and a half years old, with the last surgery in March 1995. She recovered well after the second surgery. The patient’s current concern is persistent leg pain on the sides of her legs, lasting several months and worsening at night. She takes Advil, Motrin, and Tylenol PM for pain relief. The doctor notes patchy sensory loss in the L4 to S1 region. The patient reports no bathroom issues but has reduced sensation in her big toe and calf.",
+  "summ_sents": [
+    "A doctor is discussing a 14-year-old female patient’s medical history with her family",
+    "The patient is right-handed and recently started high school",
+    "She underwent two surgeries for lipomyomeningocele repair—one at three days old and another at three and a half years old, with the last surgery in March 1995",
+    "She recovered well after the second surgery",
+    "The patient’s current concern is persistent leg pain on the sides of her legs, lasting several months and worsening at night",
+    "She takes Advil, Motrin, and Tylenol PM for pain relief",
+    "The doctor notes patchy sensory loss in the L4 to S1 region",
+    "The patient reports no bathroom issues but has reduced sensation in her big toe and calf",
+    ""
+  ]
+}

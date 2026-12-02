@@ -1,0 +1,20 @@
+{
+  "summary": "A 58-year-old male, Louis, presented for a follow-up after an ER visit due to shortness of breath during a tennis match in hot, humid conditions. His symptoms included panic about a heart attack., followed by lightheadedness and dizziness six hours later., which resolved by Sunday.. He reported occasional dietary indiscretions with salty foods. despite generally adhering to a low-salt diet.. His recent medical history includes cataract surgery three months ago and skin cancer removal five months prior., both of which healed well.. During the physical exam, the doctor noted mild bilateral lung crackles, trace lower extremity edema, and a high blood pressure reading.. Key findings included stable ECG showing left ventricular hypertrophy. and an echocardiogram indicating stable but slightly reduced heart pumping function.. The doctor diagnosed the ER episode as an exacerbation of his heart failure due to dietary indiscretion.. Prescriptions were issued for an increased dose of Lasix (80 mg daily) and carvedilol (25 mg twice daily).. No adjustments were made to medications for cataract surgery or skin cancer removal..",
+  "summ_sents": [
+    "A 58-year-old male, Louis, presented for a follow-up after an ER visit due to shortness of breath during a tennis match in hot, humid conditions",
+    "His symptoms included panic about a heart attack",
+    ", followed by lightheadedness and dizziness six hours later",
+    ", which resolved by Sunday",
+    ". He reported occasional dietary indiscretions with salty foods",
+    "despite generally adhering to a low-salt diet",
+    ". His recent medical history includes cataract surgery three months ago and skin cancer removal five months prior",
+    ", both of which healed well",
+    ". During the physical exam, the doctor noted mild bilateral lung crackles, trace lower extremity edema, and a high blood pressure reading",
+    ". Key findings included stable ECG showing left ventricular hypertrophy",
+    "and an echocardiogram indicating stable but slightly reduced heart pumping function",
+    ". The doctor diagnosed the ER episode as an exacerbation of his heart failure due to dietary indiscretion",
+    ". Prescriptions were issued for an increased dose of Lasix (80 mg daily) and carvedilol (25 mg twice daily)",
+    ". No adjustments were made to medications for cataract surgery or skin cancer removal",
+    "."
+  ]
+}

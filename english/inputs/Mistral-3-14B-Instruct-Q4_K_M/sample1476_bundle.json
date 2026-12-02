@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# expresses a desire to eat but is unsure what to choose. #Person2# suggests options like a burger, Chinese food, or Mexican food. #Person1# decides on Chinese food. #Person2# recommends Panda Express as their go-to spot. #Person1# asks about the quality of the food at Panda Express. #Person2# responds that the food is not bad. #Person1# decides to get their food from Panda Express.",
+  "summ_sents": [
+    "#Person1# expresses a desire to eat but is unsure what to choose",
+    "#Person2# suggests options like a burger, Chinese food, or Mexican food",
+    "#Person1# decides on Chinese food",
+    "#Person2# recommends Panda Express as their go-to spot",
+    "#Person1# asks about the quality of the food at Panda Express",
+    "#Person2# responds that the food is not bad",
+    "#Person1# decides to get their food from Panda Express",
+    ""
+  ]
+}

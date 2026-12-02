@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# requests a meal consisting of a bottle of champagne, lobster tail, and filet mignon (medium rare). #Person2# informs #Person1# that filet mignon is unavailable and suggests a porterhouse instead, which #Person1# accepts. #Person2# asks if #Person1# would like chocolate-covered strawberries with the champagne, but #Person1# declines due to a strawberry allergy. #Person2# confirms the order will be charged to #Person1#’s amenities account and assures prompt delivery.",
+  "summ_sents": [
+    "#Person1# requests a meal consisting of a bottle of champagne, lobster tail, and filet mignon (medium rare)",
+    "#Person2# informs #Person1# that filet mignon is unavailable and suggests a porterhouse instead, which #Person1# accepts",
+    "#Person2# asks if #Person1# would like chocolate-covered strawberries with the champagne, but #Person1# declines due to a strawberry allergy",
+    "#Person2# confirms the order will be charged to #Person1#’s amenities account and assures prompt delivery",
+    ""
+  ]
+}

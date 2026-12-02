@@ -1,0 +1,12 @@
+{
+  "summary": "A customer contacted AppleSupport regarding an issue where syncing new music from iTunes to their iPhone resulted in incorrect album artwork appearing, despite the artwork being correct in iTunes. The problem occurred with all albums and was specific to their locally stored music library, not Apple Music. AppleSupport confirmed the artwork was the default one embedded in the MP3 files. The agent provided troubleshooting steps from a support link. The customer later discovered a solution on their own and expressed gratitude. AppleSupport offered continued assistance if the issue recurred.",
+  "summ_sents": [
+    "A customer contacted AppleSupport regarding an issue where syncing new music from iTunes to their iPhone resulted in incorrect album artwork appearing, despite the artwork being correct in iTunes",
+    "The problem occurred with all albums and was specific to their locally stored music library, not Apple Music",
+    "AppleSupport confirmed the artwork was the default one embedded in the MP3 files",
+    "The agent provided troubleshooting steps from a support link",
+    "The customer later discovered a solution on their own and expressed gratitude",
+    "AppleSupport offered continued assistance if the issue recurred",
+    ""
+  ]
+}

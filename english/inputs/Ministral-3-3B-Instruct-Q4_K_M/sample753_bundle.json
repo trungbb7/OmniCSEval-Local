@@ -1,0 +1,20 @@
+{
+  "summary": "A 57-year-old male patient, James, with a past medical history of congestive heart failure and type 2 diabetes presents with acute back pain following a golf-related injury (pop sensation during backswing, immediate fall, and subsequent strain). Four days after the incident, he reports persistent back pain, mild right leg weakness (dropped foot), and residual discomfort despite using Tylenol, ibuprofen, and ice/heat. Past back surgery (10 years ago) and current stable heart failure (on lisinopril and lasix) are noted. Current diabetes management involves metformin, regular blood sugar monitoring, and dietary adjustments (avoiding salty foods and managing sweet cravings like jelly beans). Vital signs are normal. Physical exam reveals lumbar pain on palpation, decreased range of motion, positive straight leg raise, and mild right leg weakness (4/5 strength). No bony abnormalities on lumbar x-ray. Elevated hemoglobin A1c (8%). Doctor’s assessment: Acute lumbar strain. Prescribed meloxicam 15 mg daily and physical therapy. Ordered follow-up MRI if symptoms persist. Increased metformin to 1000 mg twice daily and scheduled hemoglobin A1c retest in ~2 months. Continued lisinopril refill for heart failure. Next follow-up planned in two weeks.",
+  "summ_sents": [
+    "A 57-year-old male patient, James, with a past medical history of congestive heart failure and type 2 diabetes presents with acute back pain following a golf-related injury (pop sensation during backswing, immediate fall, and subsequent strain)",
+    "Four days after the incident, he reports persistent back pain, mild right leg weakness (dropped foot), and residual discomfort despite using Tylenol, ibuprofen, and ice/heat",
+    "Past back surgery (10 years ago) and current stable heart failure (on lisinopril and lasix) are noted",
+    "Current diabetes management involves metformin, regular blood sugar monitoring, and dietary adjustments (avoiding salty foods and managing sweet cravings like jelly beans)",
+    "Vital signs are normal",
+    "Physical exam reveals lumbar pain on palpation, decreased range of motion, positive straight leg raise, and mild right leg weakness (4/5 strength)",
+    "No bony abnormalities on lumbar x-ray",
+    "Elevated hemoglobin A1c (8%)",
+    "Doctor’s assessment: Acute lumbar strain",
+    "Prescribed meloxicam 15 mg daily and physical therapy",
+    "Ordered follow-up MRI if symptoms persist",
+    "Increased metformin to 1000 mg twice daily and scheduled hemoglobin A1c retest in ~2 months",
+    "Continued lisinopril refill for heart failure",
+    "Next follow-up planned in two weeks",
+    ""
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Patient attends follow-up for kidney stone-related infection and shares symptoms that began with back pain, burning sensation during urination, and reduced urine output. Fever led to hospitalization where kidney stones and infection were diagnosed. Patient reports feeling better now with no burning sensation or pain. Doctor confirms a ureteral stent was placed to ensure urine flow around the kidney stone. Patient lost the provided medication instructions and prescription but managed to fill antibiotics independently. Doctor emphasizes the need to follow up with Doctor F and Doctor X Y Z for further care. Patient’s husband joins the conversation to support her. Doctor explains the stent’s purpose and importance of continuing medications. Patient agrees to schedule follow-up appointments.",
+  "summ_sents": [
+    "Patient attends follow-up for kidney stone-related infection and shares symptoms that began with back pain, burning sensation during urination, and reduced urine output",
+    "Fever led to hospitalization where kidney stones and infection were diagnosed",
+    "Patient reports feeling better now with no burning sensation or pain",
+    "Doctor confirms a ureteral stent was placed to ensure urine flow around the kidney stone",
+    "Patient lost the provided medication instructions and prescription but managed to fill antibiotics independently",
+    "Doctor emphasizes the need to follow up with Doctor F and Doctor X Y Z for further care",
+    "Patient’s husband joins the conversation to support her",
+    "Doctor explains the stent’s purpose and importance of continuing medications",
+    "Patient agrees to schedule follow-up appointments",
+    ""
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "summary": "Patient Mary Richards, aged 40, reports experiencing hearing loss predominantly on her left side for about three weeks and persistent numbness on the same side, particularly around her left ear and jawline. She occasionally notices ringing in her left ear and feels dizzy when experiencing the ringing. No other systemic symptoms such as weakness, vision issues, fever, or discharge from the ear were reported. She has a history of nasal polyps and a past diagnosis of labyrinthitis (likely unrelated to current symptoms). She is a jockey but has reduced training due to symptoms. She lives alone with a partner and has no pets. Doctor confirms her symptoms are not immediately life-threatening but recommends a face-to-face clinic assessment to rule out conditions like Bell’s Palsy. Admin will book her appointment in Central London within five minutes. Patient agrees and expresses relief but insists on confirmation through physical examination. Doctor reassures her that urgent medical concern is unlikely but emphasizes the need for a clinic visit for definitive diagnosis and reassurance.",
+  "summ_sents": [
+    "Patient Mary Richards, aged 40, reports experiencing hearing loss predominantly on her left side for about three weeks and persistent numbness on the same side, particularly around her left ear and jawline",
+    "She occasionally notices ringing in her left ear and feels dizzy when experiencing the ringing",
+    "No other systemic symptoms such as weakness, vision issues, fever, or discharge from the ear were reported",
+    "She has a history of nasal polyps and a past diagnosis of labyrinthitis (likely unrelated to current symptoms)",
+    "She is a jockey but has reduced training due to symptoms",
+    "She lives alone with a partner and has no pets",
+    "Doctor confirms her symptoms are not immediately life-threatening but recommends a face-to-face clinic assessment to rule out conditions like Bell’s Palsy",
+    "Admin will book her appointment in Central London within five minutes",
+    "Patient agrees and expresses relief but insists on confirmation through physical examination",
+    "Doctor reassures her that urgent medical concern is unlikely but emphasizes the need for a clinic visit for definitive diagnosis and reassurance",
+    ""
+  ]
+}

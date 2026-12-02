@@ -1,0 +1,23 @@
+{
+  "summary": "Patient Russell reports experiencing sharp, intermittent pain in the right side of his abdomen, extending into the lower abdomen and groin for several days. The pain is severe, making it difficult to find comfort, and comes and goes. He also describes a mild burning sensation during urination. Russell mentions past kidney stones, with his father having them, and previous episodes where he passed stones on his own. His urine sometimes appears dark, but no frank blood is observed. Russell has taken Tylenol for pain relief, which has been insufficient. He feels nauseous but does not vomit or report fever or chills. During the physical exam, the doctor notes localized tenderness (CVA tenderness) over the right flank, indicating possible kidney inflammation. The CT scan reveals a 0.5 cm kidney stone in the proximal right ureter with no signs of hydronephrosis (kidney swelling), suggesting the stone is not obstructing urine flow completely. The doctor’s plan includes:. 1. Encouraging increased fluid intake to help pass the stone. 2. Prescribing oxycodone for pain management (alternating with Tylenol). 3. Providing a urine strainer to collect the stone for analysis. 4. Ordering a basic metabolic panel, urinalysis, and urine culture. 5. Scheduling a follow-up in one to two weeks. If symptoms persist or worsen, further treatment options like lithotripsy (shockwave therapy) or ureteroscopy (endoscopic removal) may be considered. Russell is advised to contact the doctor if symptoms worsen.",
+  "summ_sents": [
+    "Patient Russell reports experiencing sharp, intermittent pain in the right side of his abdomen, extending into the lower abdomen and groin for several days",
+    "The pain is severe, making it difficult to find comfort, and comes and goes",
+    "He also describes a mild burning sensation during urination",
+    "Russell mentions past kidney stones, with his father having them, and previous episodes where he passed stones on his own",
+    "His urine sometimes appears dark, but no frank blood is observed",
+    "Russell has taken Tylenol for pain relief, which has been insufficient",
+    "He feels nauseous but does not vomit or report fever or chills",
+    "During the physical exam, the doctor notes localized tenderness (CVA tenderness) over the right flank, indicating possible kidney inflammation",
+    "The CT scan reveals a 0.5 cm kidney stone in the proximal right ureter with no signs of hydronephrosis (kidney swelling), suggesting the stone is not obstructing urine flow completely",
+    "The doctor’s plan includes:",
+    "1. Encouraging increased fluid intake to help pass the stone",
+    "2. Prescribing oxycodone for pain management (alternating with Tylenol)",
+    "3. Providing a urine strainer to collect the stone for analysis",
+    "4. Ordering a basic metabolic panel, urinalysis, and urine culture",
+    "5. Scheduling a follow-up in one to two weeks",
+    "If symptoms persist or worsen, further treatment options like lithotripsy (shockwave therapy) or ureteroscopy (endoscopic removal) may be considered",
+    "Russell is advised to contact the doctor if symptoms worsen",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "The patient, a 49-year-old white married man, visits the dermatology department after a 22-year gap. He confirms his details and career update—still working as a plane mechanic at Alaska Airlines. He reports persistent pain in his abdomen (both sides) and left thigh for the past eight days, initially suspecting shingles but noting no skin changes. The pain is intermittent, worsening when touched, and started around one and a half months prior. He has not taken any over-the-counter medication. The doctor suggests hyperesthesia as a possible diagnosis and recommends lab tests for further investigation. The patient agrees to the procedure.",
+  "summ_sents": [
+    "The patient, a 49-year-old white married man, visits the dermatology department after a 22-year gap",
+    "He confirms his details and career update—still working as a plane mechanic at Alaska Airlines",
+    "He reports persistent pain in his abdomen (both sides) and left thigh for the past eight days, initially suspecting shingles but noting no skin changes",
+    "The pain is intermittent, worsening when touched, and started around one and a half months prior",
+    "He has not taken any over-the-counter medication",
+    "The doctor suggests hyperesthesia as a possible diagnosis and recommends lab tests for further investigation",
+    "The patient agrees to the procedure",
+    ""
+  ]
+}

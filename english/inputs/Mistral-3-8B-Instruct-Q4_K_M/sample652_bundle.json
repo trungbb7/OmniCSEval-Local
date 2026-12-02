@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# informs #Person2# about devastating news regarding the Stewart case. The forensic evidence crucial for conviction was destroyed in a lab fire. #Person2# is shocked and disbelieving, asking for clarification. #Person1# confirms the evidence is irretrievably lost. #Person2# expresses disbelief and frustration, questioning how this could happen. #Person1# apologizes and acknowledges the situation is now unchangeable. They agree to find a way to proceed despite the setback.",
+  "summ_sents": [
+    "#Person1# informs #Person2# about devastating news regarding the Stewart case",
+    "The forensic evidence crucial for conviction was destroyed in a lab fire",
+    "#Person2# is shocked and disbelieving, asking for clarification",
+    "#Person1# confirms the evidence is irretrievably lost",
+    "#Person2# expresses disbelief and frustration, questioning how this could happen",
+    "#Person1# apologizes and acknowledges the situation is now unchangeable",
+    "They agree to find a way to proceed despite the setback",
+    ""
+  ]
+}

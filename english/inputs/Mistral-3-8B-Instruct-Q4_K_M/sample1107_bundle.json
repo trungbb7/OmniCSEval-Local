@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about **The Cow Pizza Kitchen and Bar**, a gastropub-style restaurant with moderate pricing located in town center. The assistant confirms details and provides an address request. User books a table for one person at 19:00 on Sunday, receiving a reservation reference **OKV392YK** for a 15-minute hold. User requests travel arrangements from Peterborough to Cambridge by 15:15. The assistant books the closest train (TR7864, arriving at 15:09) and provides a ticket reference **EHCN9BOG** with a cost of £13.20 to be paid at the station. User confirms no further actions are needed and thanks. Conversation ends.",
+  "summ_sents": [
+    "User inquires about **The Cow Pizza Kitchen and Bar**, a gastropub-style restaurant with moderate pricing located in town center",
+    "The assistant confirms details and provides an address request",
+    "User books a table for one person at 19:00 on Sunday, receiving a reservation reference **OKV392YK** for a 15-minute hold",
+    "User requests travel arrangements from Peterborough to Cambridge by 15:15",
+    "The assistant books the closest train (TR7864, arriving at 15:09) and provides a ticket reference **EHCN9BOG** with a cost of £13.20 to be paid at the station",
+    "User confirms no further actions are needed and thanks",
+    "Conversation ends",
+    ""
+  ]
+}

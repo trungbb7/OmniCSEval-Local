@@ -1,0 +1,14 @@
+{
+  "summary": "Doctor greets the patient and learns that the patient's left knee is more painful than the right, with significant pain in both knees. The patient reports limited mobility, walking only about half a mile before pain intensifies and needing to take stairs one at a time. Doctor diagnoses degenerative joint disease (arthritis) in both knees. Patient confirms prior arthroscopic surgeries on both knees in the early 1990s. Patient describes managing pain with anti-inflammatory medications, injections, and narcotics. Doctor suggests bilateral knee replacements but recommends starting with the left knee due to greater discomfort. Patient mentions additional back surgeries, including spinal decompression and epidural steroid injections. Patient notes that narcotics have been prescribed by Doctor X.",
+  "summ_sents": [
+    "Doctor greets the patient and learns that the patient's left knee is more painful than the right, with significant pain in both knees",
+    "The patient reports limited mobility, walking only about half a mile before pain intensifies and needing to take stairs one at a time",
+    "Doctor diagnoses degenerative joint disease (arthritis) in both knees",
+    "Patient confirms prior arthroscopic surgeries on both knees in the early 1990s",
+    "Patient describes managing pain with anti-inflammatory medications, injections, and narcotics",
+    "Doctor suggests bilateral knee replacements but recommends starting with the left knee due to greater discomfort",
+    "Patient mentions additional back surgeries, including spinal decompression and epidural steroid injections",
+    "Patient notes that narcotics have been prescribed by Doctor X",
+    ""
+  ]
+}

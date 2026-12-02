@@ -1,0 +1,9 @@
+{
+  "summary": "A customer reported persistent issues with the @116245 Argos website and app, experiencing repeated navigation loops between store selection and checkout screens across multiple devices (tablet app, tablet website, phone, and laptop). The customer was frustrated and tried troubleshooting with different browsers. The agent suggested switching browsers and advised the customer to try again later as this issue was previously reported. Customer acknowledged the suggestion and the conversation ended.",
+  "summ_sents": [
+    "A customer reported persistent issues with the @116245 Argos website and app, experiencing repeated navigation loops between store selection and checkout screens across multiple devices (tablet app, tablet website, phone, and laptop)",
+    "The customer was frustrated and tried troubleshooting with different browsers",
+    "The agent suggested switching browsers and advised the customer to try again later as this issue was previously reported",
+    "Customer acknowledged the suggestion and the conversation ended."
+  ]
+}

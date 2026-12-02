@@ -1,0 +1,13 @@
+{
+  "summary": "The user initially searches for a hotel named **City Center North B and B** but finds no results. Upon correcting the spelling to **City Centre North B and B**, the assistant confirms the guesthouse at **328a Histon Road, Cambridge (CB43HT)** with free internet and parking. The user requests a booking for **2 people starting on Thursday for 4 nights**, and the assistant provides a reference number (**HOSVDEGA**). The user then inquires about train options from **London King’s Cross to Cambridge** for **Thursday**, specifying an arrival time by **14:15**. The assistant suggests **Train TR2512** (51-minute journey) but the user declines booking for now. The assistant confirms the travel time of **51 minutes** for the suggested train. The conversation concludes with the assistant wishing the user a pleasant stay in Cambridge.",
+  "summ_sents": [
+    "The user initially searches for a hotel named **City Center North B and B** but finds no results",
+    "Upon correcting the spelling to **City Centre North B and B**, the assistant confirms the guesthouse at **328a Histon Road, Cambridge (CB43HT)** with free internet and parking",
+    "The user requests a booking for **2 people starting on Thursday for 4 nights**, and the assistant provides a reference number (**HOSVDEGA**)",
+    "The user then inquires about train options from **London King’s Cross to Cambridge** for **Thursday**, specifying an arrival time by **14:15**",
+    "The assistant suggests **Train TR2512** (51-minute journey) but the user declines booking for now",
+    "The assistant confirms the travel time of **51 minutes** for the suggested train",
+    "The conversation concludes with the assistant wishing the user a pleasant stay in Cambridge",
+    ""
+  ]
+}

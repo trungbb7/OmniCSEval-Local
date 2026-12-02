@@ -1,0 +1,18 @@
+{
+  "summary": "A 48-year-old female patient, Rachel, visits her doctor for shortness of breath. The doctor introduces DAX, a digital assistant, to document her visit. Rachel reports experiencing shortness of breath and palpitations during mild exercise or walking, which has become more frequent recently. She mentions possible links to her chronic back pain. The doctor inquires about recent lifestyle changes, allergies, and smoking habits. Rachel reveals she has reduced her smoking from two packs a day to about one cigarette per day. She also discusses fluctuating depression symptoms, still taking Effexor, and occasional back pain managed with Neurontin. The doctor reviews pulmonary function tests and a chest X-ray, noting potential COPD and mild wheezes. Rachel is diagnosed with Chronic Obstructive Pulmonary Disease (COPD). The doctor prescribes Combivent (two puffs twice daily), albuterol (as needed), and a prednisone taper pack. Rachel’s depression and back pain management plans remain unchanged. Rachel expresses no further questions and thanks the doctor.",
+  "summ_sents": [
+    "A 48-year-old female patient, Rachel, visits her doctor for shortness of breath",
+    "The doctor introduces DAX, a digital assistant, to document her visit",
+    "Rachel reports experiencing shortness of breath and palpitations during mild exercise or walking, which has become more frequent recently",
+    "She mentions possible links to her chronic back pain",
+    "The doctor inquires about recent lifestyle changes, allergies, and smoking habits",
+    "Rachel reveals she has reduced her smoking from two packs a day to about one cigarette per day",
+    "She also discusses fluctuating depression symptoms, still taking Effexor, and occasional back pain managed with Neurontin",
+    "The doctor reviews pulmonary function tests and a chest X-ray, noting potential COPD and mild wheezes",
+    "Rachel is diagnosed with Chronic Obstructive Pulmonary Disease (COPD)",
+    "The doctor prescribes Combivent (two puffs twice daily), albuterol (as needed), and a prednisone taper pack",
+    "Rachel’s depression and back pain management plans remain unchanged",
+    "Rachel expresses no further questions and thanks the doctor",
+    ""
+  ]
+}

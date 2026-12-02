@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about trains leaving Peterborough on Friday evening. They need to depart by 20:45. Two trains leave every hour. The train TR4182 leaves Peterborough at 18:19 and arrives in Cambridge at 19:09. This option is chosen. The price for this ticket is £16.50. User confirms they are done with assistance.",
+  "summ_sents": [
+    "User inquires about trains leaving Peterborough on Friday evening",
+    "They need to depart by 20:45",
+    "Two trains leave every hour",
+    "The train TR4182 leaves Peterborough at 18:19 and arrives in Cambridge at 19:09",
+    "This option is chosen",
+    "The price for this ticket is £16.50",
+    "User confirms they are done with assistance",
+    ""
+  ]
+}

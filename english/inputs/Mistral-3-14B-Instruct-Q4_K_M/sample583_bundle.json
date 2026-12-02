@@ -1,0 +1,19 @@
+{
+  "summary": "Kyle visits the doctor complaining of severe low-back pain that started two weeks prior after lifting a box of books with improper technique. The pain is initially achy and sharp, localized to the low back, but has since started radiating down his left leg. Kyle reports no numbness, tingling, weakness, or bladder/bowel control issues. He has tried ibuprofen and Tylenol for temporary relief. Though an Olympic weightlifter, Kyle’s activity level has decreased due to pain, though it hasn’t affected his sedentary job. He has no family history of spine conditions and doesn’t smoke. His past sports include soccer as a midfielder. During the physical exam, the doctor notes midline tenderness at the L4-L5 disk space and a positive straight-leg test. An MRI reveals a herniated disk with nerve impingement at L4-L5, causing radiculopathy. The doctor recommends an in-office lumbar spinal injection with a corticosteroid and NSAID under fluoroscopy to reduce inflammation. Kyle agrees to the procedure, which the doctor offers to perform the same day. The doctor explains potential risks and assures Kyle that paperwork will detail complications and next steps. Kyle leaves with no further questions.",
+  "summ_sents": [
+    "Kyle visits the doctor complaining of severe low-back pain that started two weeks prior after lifting a box of books with improper technique",
+    "The pain is initially achy and sharp, localized to the low back, but has since started radiating down his left leg",
+    "Kyle reports no numbness, tingling, weakness, or bladder/bowel control issues",
+    "He has tried ibuprofen and Tylenol for temporary relief",
+    "Though an Olympic weightlifter, Kyle’s activity level has decreased due to pain, though it hasn’t affected his sedentary job",
+    "He has no family history of spine conditions and doesn’t smoke",
+    "His past sports include soccer as a midfielder",
+    "During the physical exam, the doctor notes midline tenderness at the L4-L5 disk space and a positive straight-leg test",
+    "An MRI reveals a herniated disk with nerve impingement at L4-L5, causing radiculopathy",
+    "The doctor recommends an in-office lumbar spinal injection with a corticosteroid and NSAID under fluoroscopy to reduce inflammation",
+    "Kyle agrees to the procedure, which the doctor offers to perform the same day",
+    "The doctor explains potential risks and assures Kyle that paperwork will detail complications and next steps",
+    "Kyle leaves with no further questions",
+    ""
+  ]
+}

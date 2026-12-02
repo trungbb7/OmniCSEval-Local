@@ -1,0 +1,18 @@
+{
+  "summary": "The project team meets to discuss the functional design of a new remote control named **‘Mando’** (chosen over alternatives like **‘Powerstick’** and **‘Mango’**), targeting a **universal or specific remote control** for **TVs only** within a **25-Euro budget**. The meeting covers three main topics: **marketing requirements, user interface (UI) design, and industrial design**. Key points include. The team decides to **avoid speech recognition technology** due to concerns over accuracy, cost, and interference from TV sound. The **LCD screen** is still under discussion, with concerns over feasibility and cost. Marketing highlights user preferences for **fashionable, ergonomic, and easy-to-lose-proof** remotes, with a focus on **younger users**. UI suggestions include a **scroll wheel** for channel navigation and **minimizing buttons** for ease of use. Industrial design proposes **multiple interaction methods** (buttons, scroll wheel, and potential speech recognition). The team agrees to explore **trends, component concepts, and user interface designs** for the next meeting. The **target market** is identified as **replacement remote buyers** looking for stylish, functional upgrades. The **project manager** emphasizes the need for **corporate branding** and **internet integration**. The team will **re-evaluate the LCD screen option** and **finalize decisions** in the next meeting.",
+  "summ_sents": [
+    "The project team meets to discuss the functional design of a new remote control named **‘Mando’** (chosen over alternatives like **‘Powerstick’** and **‘Mango’**), targeting a **universal or specific remote control** for **TVs only** within a **25-Euro budget**",
+    "The meeting covers three main topics: **marketing requirements, user interface (UI) design, and industrial design**",
+    "Key points include",
+    "The team decides to **avoid speech recognition technology** due to concerns over accuracy, cost, and interference from TV sound",
+    "The **LCD screen** is still under discussion, with concerns over feasibility and cost",
+    "Marketing highlights user preferences for **fashionable, ergonomic, and easy-to-lose-proof** remotes, with a focus on **younger users**",
+    "UI suggestions include a **scroll wheel** for channel navigation and **minimizing buttons** for ease of use",
+    "Industrial design proposes **multiple interaction methods** (buttons, scroll wheel, and potential speech recognition)",
+    "The team agrees to explore **trends, component concepts, and user interface designs** for the next meeting",
+    "The **target market** is identified as **replacement remote buyers** looking for stylish, functional upgrades",
+    "The **project manager** emphasizes the need for **corporate branding** and **internet integration**",
+    "The team will **re-evaluate the LCD screen option** and **finalize decisions** in the next meeting",
+    ""
+  ]
+}

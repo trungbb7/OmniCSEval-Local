@@ -1,0 +1,14 @@
+{
+  "summary": "During a visit to the doctor, **Scott** describes a recent right knee injury sustained during a pickup soccer game, specifically from a plank kick that resulted in a noticeable pop in his knee about three days prior. The knee has been swollen, though some swelling has reduced, and he experiences limited mobility and pain rated between six and seven (currently) on a scale of one to ten. He has been using anti-inflammatories like ibuprofen for pain relief. Upon examination, the doctor notes significant swelling, localized pain on the medial joint line, limited range of motion, and a positive Lachman test, suggesting an anterior cruciate ligament (ACL) tear. The doctor orders an MRI to confirm the diagnosis and prescribes meloxicam for pain and swelling. Scott is advised to use crutches, wear a knee immobilizer, and avoid strenuous activities, including jogging, until further evaluation. He mentions his dog is currently unable to jog with him due to the injury. The doctor schedules an MRI and plans to discuss results and next steps afterward.",
+  "summ_sents": [
+    "During a visit to the doctor, **Scott** describes a recent right knee injury sustained during a pickup soccer game, specifically from a plank kick that resulted in a noticeable pop in his knee about three days prior",
+    "The knee has been swollen, though some swelling has reduced, and he experiences limited mobility and pain rated between six and seven (currently) on a scale of one to ten",
+    "He has been using anti-inflammatories like ibuprofen for pain relief",
+    "Upon examination, the doctor notes significant swelling, localized pain on the medial joint line, limited range of motion, and a positive Lachman test, suggesting an anterior cruciate ligament (ACL) tear",
+    "The doctor orders an MRI to confirm the diagnosis and prescribes meloxicam for pain and swelling",
+    "Scott is advised to use crutches, wear a knee immobilizer, and avoid strenuous activities, including jogging, until further evaluation",
+    "He mentions his dog is currently unable to jog with him due to the injury",
+    "The doctor schedules an MRI and plans to discuss results and next steps afterward",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# expresses happiness about #Person2# visiting them. #Person2# shares they missed #Person1# greatly. #Person1# admits they’ve been missing #Person2# too but mentions being busy lately. #Person2# asks about #Person1#’s activities. #Person1# replies they’ve been working a lot. #Person2# shares they’ve also been busy with work. Both acknowledge they’re glad the visit happened despite their busy schedules.",
+  "summ_sents": [
+    "#Person1# expresses happiness about #Person2# visiting them",
+    "#Person2# shares they missed #Person1# greatly",
+    "#Person1# admits they’ve been missing #Person2# too but mentions being busy lately",
+    "#Person2# asks about #Person1#’s activities",
+    "#Person1# replies they’ve been working a lot",
+    "#Person2# shares they’ve also been busy with work",
+    "Both acknowledge they’re glad the visit happened despite their busy schedules",
+    ""
+  ]
+}

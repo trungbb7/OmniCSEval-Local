@@ -1,0 +1,14 @@
+{
+  "summary": "The user planned a train journey from Peterborough to Cambridge on Tuesday, arriving by 13:00. booked seats for 6 people on the train TR5060 departing at 11:48 and arriving at 12:38. received a booking reference (FDPK5M0M). paid a fee of 99 GBP at the station. also inquired about an upscale restaurant on the west side of Cambridge. mentioned a location with postcode **cb30lx** and phone number **01223277977**. inquired about graffiti art in the area. no further assistance needed.",
+  "summ_sents": [
+    "The user planned a train journey from Peterborough to Cambridge on Tuesday, arriving by 13:00",
+    "booked seats for 6 people on the train TR5060 departing at 11:48 and arriving at 12:38",
+    "received a booking reference (FDPK5M0M)",
+    "paid a fee of 99 GBP at the station",
+    "also inquired about an upscale restaurant on the west side of Cambridge",
+    "mentioned a location with postcode **cb30lx** and phone number **01223277977**",
+    "inquired about graffiti art in the area",
+    "no further assistance needed",
+    ""
+  ]
+}

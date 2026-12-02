@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 suggests watching a movie with Person2, who agrees enthusiastically. Person1 checks the newspaper and proposes *The Terminal* as the choice. Person2 is excited as it stars Catherine Zeta-Jones, her favorite actress, known for her beauty, elegance, and acting skills. Person1 highlights her lack of scandals and involvement in charitable activities. Person2 asks about the director, to which Person1 responds it’s Steven Spielberg, a legendary filmmaker. Person2 recalls Spielberg’s Oscar-winning films like *Jurassic Park* and *Schindler’s List*. Person1 asks for a brief story summary, and Person2 describes it as a romantic and humorous love story. Person1 finds it exciting and both agree to watch *The Terminal* together.",
+  "summ_sents": [
+    "Person1 suggests watching a movie with Person2, who agrees enthusiastically",
+    "Person1 checks the newspaper and proposes *The Terminal* as the choice",
+    "Person2 is excited as it stars Catherine Zeta-Jones, her favorite actress, known for her beauty, elegance, and acting skills",
+    "Person1 highlights her lack of scandals and involvement in charitable activities",
+    "Person2 asks about the director, to which Person1 responds it’s Steven Spielberg, a legendary filmmaker",
+    "Person2 recalls Spielberg’s Oscar-winning films like *Jurassic Park* and *Schindler’s List*",
+    "Person1 asks for a brief story summary, and Person2 describes it as a romantic and humorous love story",
+    "Person1 finds it exciting and both agree to watch *The Terminal* together",
+    ""
+  ]
+}

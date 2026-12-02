@@ -1,0 +1,14 @@
+{
+  "summary": "Patient Daniel, aged 26 (born 1992), presents with symptoms including a tight chest for about three hours, mild shortness of breath, wheezing, and a persistent cough—despite having a recent cold that has mostly resolved. Daniel reports a history of asthma, hay fever, and allergies to dust, with past exacerbations including a hospital stay at age 16 for severe asthma requiring intubation. He has asthma medications (Ventolin/Salbutamol and Clenil/Modulite) but ran out a week ago. Daniel describes his current symptoms as worsening nighttime wheezing and difficulty breathing during stair climbing. Doctor Joe prescribes additional inhalers (Ventolin and Clenil Modulite) and oral steroids for five days (two tablets daily) to manage his asthma. Instructions include using Ventolin as needed for wheezing and Clenil Modulite in the morning. A spacer is provided to improve medication delivery. Doctor advises Daniel to rest, self-certify for the first seven days off work, and seek immediate medical attention if symptoms worsen (e.g., chest pain, light-headedness).",
+  "summ_sents": [
+    "Patient Daniel, aged 26 (born 1992), presents with symptoms including a tight chest for about three hours, mild shortness of breath, wheezing, and a persistent cough—despite having a recent cold that has mostly resolved",
+    "Daniel reports a history of asthma, hay fever, and allergies to dust, with past exacerbations including a hospital stay at age 16 for severe asthma requiring intubation",
+    "He has asthma medications (Ventolin/Salbutamol and Clenil/Modulite) but ran out a week ago",
+    "Daniel describes his current symptoms as worsening nighttime wheezing and difficulty breathing during stair climbing",
+    "Doctor Joe prescribes additional inhalers (Ventolin and Clenil Modulite) and oral steroids for five days (two tablets daily) to manage his asthma",
+    "Instructions include using Ventolin as needed for wheezing and Clenil Modulite in the morning",
+    "A spacer is provided to improve medication delivery",
+    "Doctor advises Daniel to rest, self-certify for the first seven days off work, and seek immediate medical attention if symptoms worsen (e.g., chest pain, light-headedness)",
+    ""
+  ]
+}

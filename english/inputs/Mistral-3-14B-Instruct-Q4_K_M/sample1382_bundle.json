@@ -1,0 +1,15 @@
+{
+  "summary": "Doctor Green introduces himself and meets Emma, a two-year-old patient, along with her mom Diana. Emma is shy but communicates in full sentences. Diana explains Emma’s symptoms—congestion, stuffiness, and a runny nose. Doctor asks about medication, and Diana confirms she gave Emma over-the-counter **Zyrtec** (an antihistamine). Doctor inquires if anyone else in the house is sick, and Diana reveals she is also experiencing allergies. Diana raises concerns about Emma’s growth, and Doctor reassures her that Emma’s height, weight, and head circumference are at the **80th and 95th percentiles**, respectively. Doctor asks about potty training, and Diana mentions Emma shows no interest yet. Doctor checks on Emma’s developmental milestones, noting she recognizes some shapes but struggles with colors. No other concerns are raised, and Doctor concludes the visit warmly.",
+  "summ_sents": [
+    "Doctor Green introduces himself and meets Emma, a two-year-old patient, along with her mom Diana",
+    "Emma is shy but communicates in full sentences",
+    "Diana explains Emma’s symptoms—congestion, stuffiness, and a runny nose",
+    "Doctor asks about medication, and Diana confirms she gave Emma over-the-counter **Zyrtec** (an antihistamine)",
+    "Doctor inquires if anyone else in the house is sick, and Diana reveals she is also experiencing allergies",
+    "Diana raises concerns about Emma’s growth, and Doctor reassures her that Emma’s height, weight, and head circumference are at the **80th and 95th percentiles**, respectively",
+    "Doctor asks about potty training, and Diana mentions Emma shows no interest yet",
+    "Doctor checks on Emma’s developmental milestones, noting she recognizes some shapes but struggles with colors",
+    "No other concerns are raised, and Doctor concludes the visit warmly",
+    ""
+  ]
+}

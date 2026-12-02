@@ -1,0 +1,13 @@
+{
+  "summary": "A disruption between Sheffield and Derby is causing delays until approximately 07:30. The 6.33 train from Sheffield to York was initially shown as on-time by the system. However, it arrived at 6.32 and was announced as delayed. The customer expressed frustration over the delayed notice. The agent later confirmed a signalling issue at Chesterfield was causing the delay. The agent admitted they were only informed of the issue shortly after the train departed. Further details were provided via a link.",
+  "summ_sents": [
+    "A disruption between Sheffield and Derby is causing delays until approximately 07:30",
+    "The 6.33 train from Sheffield to York was initially shown as on-time by the system",
+    "However, it arrived at 6.32 and was announced as delayed",
+    "The customer expressed frustration over the delayed notice",
+    "The agent later confirmed a signalling issue at Chesterfield was causing the delay",
+    "The agent admitted they were only informed of the issue shortly after the train departed",
+    "Further details were provided via a link",
+    ""
+  ]
+}

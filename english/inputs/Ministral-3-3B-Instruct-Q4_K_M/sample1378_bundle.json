@@ -1,0 +1,15 @@
+{
+  "summary": "Two people are enjoying a meal together at a restaurant. The menu includes fish, beef, pork, chicken, vegetables, beancurd, rice, steamed bread, stuffed buns, and noodles. Person1 expresses delight in the food and decides to order fried fish, their favorite. Person2 prefers stewed cabbage with beef. They share their orders. Person1 takes fish but finds it too salty. Person2 prefers sweet and sour fish and requests beef. Person1 tries beef and requests more steamed bread. Person1 frequently mentions feeling hungry.",
+  "summ_sents": [
+    "Two people are enjoying a meal together at a restaurant",
+    "The menu includes fish, beef, pork, chicken, vegetables, beancurd, rice, steamed bread, stuffed buns, and noodles",
+    "Person1 expresses delight in the food and decides to order fried fish, their favorite",
+    "Person2 prefers stewed cabbage with beef",
+    "They share their orders",
+    "Person1 takes fish but finds it too salty",
+    "Person2 prefers sweet and sour fish and requests beef",
+    "Person1 tries beef and requests more steamed bread",
+    "Person1 frequently mentions feeling hungry",
+    ""
+  ]
+}

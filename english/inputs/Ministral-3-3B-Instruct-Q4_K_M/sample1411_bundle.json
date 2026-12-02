@@ -1,0 +1,12 @@
+{
+  "summary": "A customer, Allen, contacted Delta Airlines regarding a missing armrest on their full-fare seat. The customer expressed disappointment over the lack of two armrests. Delta’s agent acknowledged the issue and offered 4000 bonus SkyMiles. The agent assured the customer that their information was already on file and no further details were needed. The customer accepted the apology and bonus miles. The agent promised the bonus miles would post within 7 days.",
+  "summ_sents": [
+    "A customer, Allen, contacted Delta Airlines regarding a missing armrest on their full-fare seat",
+    "The customer expressed disappointment over the lack of two armrests",
+    "Delta’s agent acknowledged the issue and offered 4000 bonus SkyMiles",
+    "The agent assured the customer that their information was already on file and no further details were needed",
+    "The customer accepted the apology and bonus miles",
+    "The agent promised the bonus miles would post within 7 days",
+    ""
+  ]
+}

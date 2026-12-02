@@ -1,0 +1,11 @@
+{
+  "summary": "The patient reports experiencing persistent symptoms over the past two weeks, including frequent palpitations with a fluttering chest sensation, severe fatigue, and increased anxiety and stress-related symptoms. The heart-related symptoms worsen during stress but not with physical exertion. They mention a similar episode nine to ten years ago, which was investigated but resolved with unspecified nerve-related medication. Recently, the patient has also been experiencing nausea, loose stools with green discoloration, reduced appetite, and no abdominal pain or blood in stools. The patient denies smoking history.",
+  "summ_sents": [
+    "The patient reports experiencing persistent symptoms over the past two weeks, including frequent palpitations with a fluttering chest sensation, severe fatigue, and increased anxiety and stress-related symptoms",
+    "The heart-related symptoms worsen during stress but not with physical exertion",
+    "They mention a similar episode nine to ten years ago, which was investigated but resolved with unspecified nerve-related medication",
+    "Recently, the patient has also been experiencing nausea, loose stools with green discoloration, reduced appetite, and no abdominal pain or blood in stools",
+    "The patient denies smoking history",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "Customer reports their Idea number **9870347384** is deactivated due to non-payment and requests reactivation after paying outstanding dues. Agent confirms the number is inactive due to non-payment and advises visiting the nearest **My Idea Store** with a payment slip. Customer claims they visited the store yesterday but were told the number **cannot be activated even after payment**, demanding assurance before paying. Agent apologizes but **cannot guarantee** reactivation of the same number. Customer insists on speaking to customer care for further help. Agent directs them to dial **198/12345** for assistance.",
+  "summ_sents": [
+    "Customer reports their Idea number **9870347384** is deactivated due to non-payment and requests reactivation after paying outstanding dues",
+    "Agent confirms the number is inactive due to non-payment and advises visiting the nearest **My Idea Store** with a payment slip",
+    "Customer claims they visited the store yesterday but were told the number **cannot be activated even after payment**, demanding assurance before paying",
+    "Agent apologizes but **cannot guarantee** reactivation of the same number",
+    "Customer insists on speaking to customer care for further help",
+    "Agent directs them to dial **198/12345** for assistance",
+    ""
+  ]
+}

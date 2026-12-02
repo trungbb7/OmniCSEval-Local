@@ -1,0 +1,13 @@
+{
+  "summary": "User asks for an expensive restaurant in the north area of the city. Assistant suggests **City Stop Restaurant** (European cuisine) or **Saigon City** (Asian cuisine). User confirms preference for Chinese cuisine, and assistant recommends **Hakka** or **The Hotpot**. Booking is made for **Hakka** at **16:45 on Tuesday** for one person, with a **15-minute reservation** and reference **KWV7HGEB**. User then requests train schedules from **Bishops Stortford to Cambridge** for **Tuesday**, needing to arrive by **12:45**. Assistant books the **11:29 train** arriving at **12:07**, costing **10.1 GBP**, with reference **AAX97X46**. User confirms no further assistance is needed.",
+  "summ_sents": [
+    "User asks for an expensive restaurant in the north area of the city",
+    "Assistant suggests **City Stop Restaurant** (European cuisine) or **Saigon City** (Asian cuisine)",
+    "User confirms preference for Chinese cuisine, and assistant recommends **Hakka** or **The Hotpot**",
+    "Booking is made for **Hakka** at **16:45 on Tuesday** for one person, with a **15-minute reservation** and reference **KWV7HGEB**",
+    "User then requests train schedules from **Bishops Stortford to Cambridge** for **Tuesday**, needing to arrive by **12:45**",
+    "Assistant books the **11:29 train** arriving at **12:07**, costing **10.1 GBP**, with reference **AAX97X46**",
+    "User confirms no further assistance is needed",
+    ""
+  ]
+}

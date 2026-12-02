@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# admires a particularly vivid sunset, noting it's never been as red before. #Person2# explains that the red hue is due to air pollution from vehicle emissions. They discuss the environmental impact and suggest reducing car use, like switching to public transport or carpooling. #Person1# mentions they’ve already contributed by not driving, and #Person2# reminds them of their upcoming driving duty. #Person1# assures they’ll be on time, mentioning improved sleep due to the baby’s progress. #Person2# advises calling if there’s any last-minute change. Conversation concludes with a lighthearted reminder of the upcoming drive.",
+  "summ_sents": [
+    "#Person1# admires a particularly vivid sunset, noting it's never been as red before",
+    "#Person2# explains that the red hue is due to air pollution from vehicle emissions",
+    "They discuss the environmental impact and suggest reducing car use, like switching to public transport or carpooling",
+    "#Person1# mentions they’ve already contributed by not driving, and #Person2# reminds them of their upcoming driving duty",
+    "#Person1# assures they’ll be on time, mentioning improved sleep due to the baby’s progress",
+    "#Person2# advises calling if there’s any last-minute change",
+    "Conversation concludes with a lighthearted reminder of the upcoming drive",
+    ""
+  ]
+}

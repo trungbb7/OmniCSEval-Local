@@ -1,0 +1,16 @@
+{
+  "summary": "Dr. Flores consults with Bruce Ward, a 52-year-old male, regarding a newly discovered pituitary lesion causing worsening headaches and visual disturbances. The patient initially presented to Dr. Howard with a three-month history of progressive headaches, localized behind the eyes, rated from 3/10 to 6/10 in severity, worse in the morning. No other neurological symptoms were reported except for recent reports of bumping into door frames, indicating peripheral vision loss. Physical examination revealed bitemporal hemianopia, confirmed by visual field testing. MRI confirmed a well-defined pituitary mass compressing the optic chiasm. Labs showed a low TSH, with all other pituitary hormone levels normal. Diagnosis is a benign pituitary adenoma, necessitating surgical intervention via a transsphenoidal approach. Risks of surgery and anesthesia were discussed, including infection, stroke, seizures, and potential permanent deficits. Patient was scheduled for pre-surgery visual field testing and surgery, with follow-up care coordinated. Patient expressed relief at understanding the cause of his symptoms and eagerness for surgical resolution.",
+  "summ_sents": [
+    "Dr. Flores consults with Bruce Ward, a 52-year-old male, regarding a newly discovered pituitary lesion causing worsening headaches and visual disturbances",
+    "The patient initially presented to Dr. Howard with a three-month history of progressive headaches, localized behind the eyes, rated from 3/10 to 6/10 in severity, worse in the morning",
+    "No other neurological symptoms were reported except for recent reports of bumping into door frames, indicating peripheral vision loss",
+    "Physical examination revealed bitemporal hemianopia, confirmed by visual field testing",
+    "MRI confirmed a well-defined pituitary mass compressing the optic chiasm",
+    "Labs showed a low TSH, with all other pituitary hormone levels normal",
+    "Diagnosis is a benign pituitary adenoma, necessitating surgical intervention via a transsphenoidal approach",
+    "Risks of surgery and anesthesia were discussed, including infection, stroke, seizures, and potential permanent deficits",
+    "Patient was scheduled for pre-surgery visual field testing and surgery, with follow-up care coordinated",
+    "Patient expressed relief at understanding the cause of his symptoms and eagerness for surgical resolution",
+    ""
+  ]
+}

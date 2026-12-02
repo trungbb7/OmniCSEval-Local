@@ -1,0 +1,17 @@
+{
+  "summary": "Susan, a 26-year-old female with a history of high blood pressure and a prior kidney transplant, visits the doctor for a check-up. She reports her blood pressure has been consistently over 150 at home despite being on Norvasc (10 mg/day) and mentions experiencing occasional headaches. She denies any chest pain or shortness of breath. The doctor confirms her kidney transplant scar is healed and her kidney function (creatinine) and EKG results are normal. During the physical exam, the doctor notes an irregular heart rate and rhythm, a mild systolic ejection murmur (2/6), and no signs of distress or edema. Susan’s blood pressure remains high during the visit. The doctor prescribes Coreg (carvedilol) 25 mg twice daily to better control her blood pressure. Additional orders include a lipid panel and a complete metabolic panel. The nurse will schedule a follow-up appointment in a couple of weeks to reassess her blood pressure. Susan confirms she is taking all her immunosuppression medications post-transplant. The doctor concludes that her transplant is stable and no changes are needed to her current regimen.",
+  "summ_sents": [
+    "Susan, a 26-year-old female with a history of high blood pressure and a prior kidney transplant, visits the doctor for a check-up",
+    "She reports her blood pressure has been consistently over 150 at home despite being on Norvasc (10 mg/day) and mentions experiencing occasional headaches",
+    "She denies any chest pain or shortness of breath",
+    "The doctor confirms her kidney transplant scar is healed and her kidney function (creatinine) and EKG results are normal",
+    "During the physical exam, the doctor notes an irregular heart rate and rhythm, a mild systolic ejection murmur (2/6), and no signs of distress or edema",
+    "Susan’s blood pressure remains high during the visit",
+    "The doctor prescribes Coreg (carvedilol) 25 mg twice daily to better control her blood pressure",
+    "Additional orders include a lipid panel and a complete metabolic panel",
+    "The nurse will schedule a follow-up appointment in a couple of weeks to reassess her blood pressure",
+    "Susan confirms she is taking all her immunosuppression medications post-transplant",
+    "The doctor concludes that her transplant is stable and no changes are needed to her current regimen",
+    ""
+  ]
+}

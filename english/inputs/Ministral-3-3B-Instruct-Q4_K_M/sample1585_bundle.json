@@ -1,0 +1,14 @@
+{
+  "summary": "The patient reported experiencing persistent diarrhea (watery, loose stools, ~6–7 bowel movements daily) for three days, accompanied by left-sided lower abdominal crampy pain, mild weakness, and a low-grade fever (~three days ago). They also mentioned early vomiting (now resolved) and a loss of appetite. The patient had taken Chinese takeaway four days prior but no other notable triggers. Their asthma was well-controlled with an inhaler, and they had no other significant medical history or bowel issues. The doctor diagnosed possible gastroenteritis (likely viral or bacterial). Recommended conservative management: hydration (e.g., Dioralyte), paracetamol for fever/weakness, rest, and two to three days off work. Advised to return if symptoms persist beyond three to four days for further stool testing. The patient agreed with the plan.",
+  "summ_sents": [
+    "The patient reported experiencing persistent diarrhea (watery, loose stools, ~6–7 bowel movements daily) for three days, accompanied by left-sided lower abdominal crampy pain, mild weakness, and a low-grade fever (~three days ago)",
+    "They also mentioned early vomiting (now resolved) and a loss of appetite",
+    "The patient had taken Chinese takeaway four days prior but no other notable triggers",
+    "Their asthma was well-controlled with an inhaler, and they had no other significant medical history or bowel issues",
+    "The doctor diagnosed possible gastroenteritis (likely viral or bacterial)",
+    "Recommended conservative management: hydration (e.g., Dioralyte), paracetamol for fever/weakness, rest, and two to three days off work",
+    "Advised to return if symptoms persist beyond three to four days for further stool testing",
+    "The patient agreed with the plan",
+    ""
+  ]
+}

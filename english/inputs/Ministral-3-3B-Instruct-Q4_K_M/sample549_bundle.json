@@ -1,0 +1,14 @@
+{
+  "summary": "A customer purchased a Dyson Fluffy cordless vacuum in-store two weeks ago. The battery life was shorter than advertised (10 mins instead of 20 mins). Despite not having an order number, they planned to return it to a store for a replacement. The agent advised the customer to use the 12-month warranty period. They suggested contacting Dyson directly for after-sales support. The agent emphasized Dyson prefers handling their own repairs. The customer was unsure but indicated they might call Dyson instead of returning to a store. They noted that other brands often fix issues even on new products.",
+  "summ_sents": [
+    "A customer purchased a Dyson Fluffy cordless vacuum in-store two weeks ago",
+    "The battery life was shorter than advertised (10 mins instead of 20 mins)",
+    "Despite not having an order number, they planned to return it to a store for a replacement",
+    "The agent advised the customer to use the 12-month warranty period",
+    "They suggested contacting Dyson directly for after-sales support",
+    "The agent emphasized Dyson prefers handling their own repairs",
+    "The customer was unsure but indicated they might call Dyson instead of returning to a store",
+    "They noted that other brands often fix issues even on new products",
+    ""
+  ]
+}

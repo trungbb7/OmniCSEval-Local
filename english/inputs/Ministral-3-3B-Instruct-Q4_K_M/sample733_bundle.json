@@ -1,0 +1,17 @@
+{
+  "summary": "A thirteen-year-old patient fell off a swing at school and reported severe pain in her left elbow. The patient had previously visited an Urgent Care, where an X-ray revealed an incarcerated medial epicondyle fracture and a mildly angulated radial shaft break. The patient experienced additional symptoms like burning and tingling in the arm. The doctor noted ulnar nerve compression due to the fracture and attempted reduction. Given the severity, the doctor recommended an **ORIF (Open Reduction Internal Fixation)** procedure immediately to stabilize the fractures. The surgery would involve inserting pins in the elbow to stabilize the break. The patient would be sedated during the procedure. Post-surgery, the hardware would need removal after about a year or two. Risks included infection (historically <1%), infection controlled via prophylactic antibiotics. Other risks included bleeding, altered sensation/motion, and hardware failure. The family agreed to proceed with surgery.",
+  "summ_sents": [
+    "A thirteen-year-old patient fell off a swing at school and reported severe pain in her left elbow",
+    "The patient had previously visited an Urgent Care, where an X-ray revealed an incarcerated medial epicondyle fracture and a mildly angulated radial shaft break",
+    "The patient experienced additional symptoms like burning and tingling in the arm",
+    "The doctor noted ulnar nerve compression due to the fracture and attempted reduction",
+    "Given the severity, the doctor recommended an **ORIF (Open Reduction Internal Fixation)** procedure immediately to stabilize the fractures",
+    "The surgery would involve inserting pins in the elbow to stabilize the break",
+    "The patient would be sedated during the procedure",
+    "Post-surgery, the hardware would need removal after about a year or two",
+    "Risks included infection (historically <1%), infection controlled via prophylactic antibiotics",
+    "Other risks included bleeding, altered sensation/motion, and hardware failure",
+    "The family agreed to proceed with surgery",
+    ""
+  ]
+}

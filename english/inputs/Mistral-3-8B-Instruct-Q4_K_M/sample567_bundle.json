@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor Joe initiates the consultation with Daniel, confirming his name and date of birth (May 1992, making him 26 years old). Daniel reports experiencing a tight chest for about three hours, accompanied by mild shortness of breath and a persistent cough without phlegm. He also mentions lingering cold symptoms, including a sore throat and runny nose, which have improved slightly. Daniel has a history of asthma and allergies (including hay fever and dust allergies). He has not used his inhalers (Salbutamol/Ventolin and Clenil Modulite) for about a week due to forgetting to bring them during his time away. His family history includes his mother with eczema, his father with asthma, and Daniel himself having had eczema and a milk protein allergy as a child. Daniel had a severe asthma exacerbation requiring hospitalization and intubation at around 16-17 years old. He is not currently in severe distress but feels concerned about the intensity of his symptoms. Doctor Joe prescribes a course of oral steroids (for five days) and refills for Daniel’s inhalers, including a spacer for better medication delivery. He advises Daniel to seek medical attention if symptoms worsen or if he needs to use Ventolin more frequently than every three hours. Doctor Joe also recommends taking time off work and resting. Daniel expresses gratitude and agrees to follow the advice.",
+  "summ_sents": [
+    "Doctor Joe initiates the consultation with Daniel, confirming his name and date of birth (May 1992, making him 26 years old)",
+    "Daniel reports experiencing a tight chest for about three hours, accompanied by mild shortness of breath and a persistent cough without phlegm",
+    "He also mentions lingering cold symptoms, including a sore throat and runny nose, which have improved slightly",
+    "Daniel has a history of asthma and allergies (including hay fever and dust allergies)",
+    "He has not used his inhalers (Salbutamol/Ventolin and Clenil Modulite) for about a week due to forgetting to bring them during his time away",
+    "His family history includes his mother with eczema, his father with asthma, and Daniel himself having had eczema and a milk protein allergy as a child",
+    "Daniel had a severe asthma exacerbation requiring hospitalization and intubation at around 16-17 years old",
+    "He is not currently in severe distress but feels concerned about the intensity of his symptoms",
+    "Doctor Joe prescribes a course of oral steroids (for five days) and refills for Daniel’s inhalers, including a spacer for better medication delivery",
+    "He advises Daniel to seek medical attention if symptoms worsen or if he needs to use Ventolin more frequently than every three hours",
+    "Doctor Joe also recommends taking time off work and resting",
+    "Daniel expresses gratitude and agrees to follow the advice",
+    ""
+  ]
+}

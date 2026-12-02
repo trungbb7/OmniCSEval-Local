@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor Jacob initiates a consultation with patient John Jones via Babylon, confirming his identity and ensuring a secure, confidential conversation. John reports symptoms of a cough, runny nose, muscle aches, occasional headaches, chills, and a dry, hacking cough that started about five days prior. He mentions taking paracetamol for pain relief and lists his regular medications—metformin for diabetes and lisinopril for blood pressure. John confirms his blood sugar and blood pressure levels are stable and within normal range. Upon examining his throat, the doctor notes mild redness but no enlarged tonsils or swollen glands. The doctor diagnoses John with a viral infection, likely a cold, and reassures him there are no signs of a chest infection. Advice includes using over-the-counter remedies like Night Nurse and Day Nurse for symptom relief. The doctor advises John to seek further medical attention if symptoms worsen, such as shortness of breath, wheezing, or if symptoms persist beyond three weeks. John confirms he has no further questions and thanks the doctor. The doctor reiterates the advice and confirms no prescription is needed at this time. The consultation concludes with both parties saying goodbye.",
+  "summ_sents": [
+    "Doctor Jacob initiates a consultation with patient John Jones via Babylon, confirming his identity and ensuring a secure, confidential conversation",
+    "John reports symptoms of a cough, runny nose, muscle aches, occasional headaches, chills, and a dry, hacking cough that started about five days prior",
+    "He mentions taking paracetamol for pain relief and lists his regular medications—metformin for diabetes and lisinopril for blood pressure",
+    "John confirms his blood sugar and blood pressure levels are stable and within normal range",
+    "Upon examining his throat, the doctor notes mild redness but no enlarged tonsils or swollen glands",
+    "The doctor diagnoses John with a viral infection, likely a cold, and reassures him there are no signs of a chest infection",
+    "Advice includes using over-the-counter remedies like Night Nurse and Day Nurse for symptom relief",
+    "The doctor advises John to seek further medical attention if symptoms worsen, such as shortness of breath, wheezing, or if symptoms persist beyond three weeks",
+    "John confirms he has no further questions and thanks the doctor",
+    "The doctor reiterates the advice and confirms no prescription is needed at this time",
+    "The consultation concludes with both parties saying goodbye",
+    ""
+  ]
+}

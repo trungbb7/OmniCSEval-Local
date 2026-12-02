@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor Jacob initiates a consultation with a patient named John Doe (date of birth: **19/08/1986**), confirming his address and ensuring a secure, confidential conversation. The patient reports experiencing a severe headache for the past four days, accompanied by a fever and general body aches. The headache started first, followed by the fever, and symptoms include photophobia (sensitivity to light), general muscle aches, and a red, itchy rash all over the body that blanchs when pressed. The patient has taken Paracetamol and Ibuprofen without significant relief. No nausea, cough, earache, pins and needles, or muscle weakness is reported. The patient has no known medical conditions but recently traveled to Thailand, where he experienced mosquito bites. The doctor suspects possible viral infections like dengue fever, though no bleeding is reported. The rash and lack of non-blanching rash reduce the likelihood of meningitis. The doctor emphasizes the need for urgent medical examination at a Babylon hub or hospital for further tests and assessment. The patient agrees and is advised to seek medical attention promptly. The doctor concludes by reassuring the patient that while symptoms are concerning, they do not immediately suggest severe conditions like meningitis.",
+  "summ_sents": [
+    "Doctor Jacob initiates a consultation with a patient named John Doe (date of birth: **19/08/1986**), confirming his address and ensuring a secure, confidential conversation",
+    "The patient reports experiencing a severe headache for the past four days, accompanied by a fever and general body aches",
+    "The headache started first, followed by the fever, and symptoms include photophobia (sensitivity to light), general muscle aches, and a red, itchy rash all over the body that blanchs when pressed",
+    "The patient has taken Paracetamol and Ibuprofen without significant relief",
+    "No nausea, cough, earache, pins and needles, or muscle weakness is reported",
+    "The patient has no known medical conditions but recently traveled to Thailand, where he experienced mosquito bites",
+    "The doctor suspects possible viral infections like dengue fever, though no bleeding is reported",
+    "The rash and lack of non-blanching rash reduce the likelihood of meningitis",
+    "The doctor emphasizes the need for urgent medical examination at a Babylon hub or hospital for further tests and assessment",
+    "The patient agrees and is advised to seek medical attention promptly",
+    "The doctor concludes by reassuring the patient that while symptoms are concerning, they do not immediately suggest severe conditions like meningitis",
+    ""
+  ]
+}

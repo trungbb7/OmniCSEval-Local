@@ -1,0 +1,10 @@
+{
+  "summary": "The user requests recommendations for an international cuisine restaurant in the city centre within a moderate price range, and is provided with two options: The Varsity Restaurant (35 Sain Andrews Street) and Bloomsbury Restaurant (20 Downing Street at Crowne Plaza Hotel). The user attempts to book a table for one person at 17:15 on Tuesday but fails, and successfully books a table at The Varsity Restaurant at 16:15 instead, with reference number Z8WGAYFN. The user then inquires about a 3-star hotel with free Wi-Fi, and Gonville Hotel is suggested. After unsuccessful booking for 5 nights starting Tuesday, the user books a single night at Gonville Hotel with reference number AAWVSXC4. The conversation concludes with gratitude and well-wishes",
+  "summ_sents": [
+    "The user requests recommendations for an international cuisine restaurant in the city centre within a moderate price range, and is provided with two options: The Varsity Restaurant (35 Sain Andrews Street) and Bloomsbury Restaurant (20 Downing Street at Crowne Plaza Hotel)",
+    "The user attempts to book a table for one person at 17:15 on Tuesday but fails, and successfully books a table at The Varsity Restaurant at 16:15 instead, with reference number Z8WGAYFN",
+    "The user then inquires about a 3-star hotel with free Wi-Fi, and Gonville Hotel is suggested",
+    "After unsuccessful booking for 5 nights starting Tuesday, the user books a single night at Gonville Hotel with reference number AAWVSXC4",
+    "The conversation concludes with gratitude and well-wishes"
+  ]
+}

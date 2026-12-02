@@ -1,0 +1,15 @@
+{
+  "summary": "A patient (who works as a baby rocker in a children’s hospital) visits Dr Howard after falling off a tandem bike two weeks prior, injuring their right knee when it hit a curb. The patient describes persistent pain, especially on the medial (inner) side of the knee, with occasional clicking and instability when walking up inclines. The knee was previously pain-free, and the patient took ibuprofen for relief but stopped due to the two-week limit on the label. Dr Howard examines the knee, noting tenderness on the medial joint line, full range of motion but slight laxity, and a possible posterior cruciate ligament (PCL) sprain. X-rays show no fractures or obvious damage, but an MRI is recommended to assess internal structures like the PCL, meniscus, or cartilage. The doctor prescribes a temporary brace, physical therapy, and alternative pain medication (with a prescription for easier dosing). Ice and motion exercises are advised to reduce swelling and regain strength. The patient is scheduled for a follow-up in 4–6 weeks, with therapy frequency to be determined by progress. The conversation ends with lighthearted banter about the patient’s basketball team loyalty (Rockets vs Bulls) and a reminder to return with a better attitude.",
+  "summ_sents": [
+    "A patient (who works as a baby rocker in a children’s hospital) visits Dr Howard after falling off a tandem bike two weeks prior, injuring their right knee when it hit a curb",
+    "The patient describes persistent pain, especially on the medial (inner) side of the knee, with occasional clicking and instability when walking up inclines",
+    "The knee was previously pain-free, and the patient took ibuprofen for relief but stopped due to the two-week limit on the label",
+    "Dr Howard examines the knee, noting tenderness on the medial joint line, full range of motion but slight laxity, and a possible posterior cruciate ligament (PCL) sprain",
+    "X-rays show no fractures or obvious damage, but an MRI is recommended to assess internal structures like the PCL, meniscus, or cartilage",
+    "The doctor prescribes a temporary brace, physical therapy, and alternative pain medication (with a prescription for easier dosing)",
+    "Ice and motion exercises are advised to reduce swelling and regain strength",
+    "The patient is scheduled for a follow-up in 4–6 weeks, with therapy frequency to be determined by progress",
+    "The conversation ends with lighthearted banter about the patient’s basketball team loyalty (Rockets vs Bulls) and a reminder to return with a better attitude",
+    ""
+  ]
+}

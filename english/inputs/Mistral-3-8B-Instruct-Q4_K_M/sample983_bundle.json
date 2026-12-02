@@ -1,0 +1,10 @@
+{
+  "summary": "Person2# asks for book recommendations for their 87-year-old mother, who enjoys detective stories and prefers exciting books. Person1# inquires about the mother’s preferences and past reads, noting her forgetfulness. Person1# suggests a thrilling detective book. Person2# thanks the suggestion and requests another book recommendation.",
+  "summ_sents": [
+    "Person2# asks for book recommendations for their 87-year-old mother, who enjoys detective stories and prefers exciting books",
+    "Person1# inquires about the mother’s preferences and past reads, noting her forgetfulness",
+    "Person1# suggests a thrilling detective book",
+    "Person2# thanks the suggestion and requests another book recommendation",
+    ""
+  ]
+}

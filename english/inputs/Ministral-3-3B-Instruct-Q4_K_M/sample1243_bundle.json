@@ -1,0 +1,13 @@
+{
+  "summary": "#Person2# asks if they can exchange some RMB at the counter. #Person1# confirms it’s possible. #Person2# expresses relief, mentioning they left England hurriedly. #Person1# asks how much #Person2# wants to exchange. #Person2# requests exchanging 500 GAP (USD) for their 3-day stay. #Person1# instructs #Person2# to fill out an exchange form and show their passport, then returns the money and passport. They also mention that #Person2# can return for a refund if they don’t spend all the money.",
+  "summ_sents": [
+    "#Person2# asks if they can exchange some RMB at the counter",
+    "#Person1# confirms it’s possible",
+    "#Person2# expresses relief, mentioning they left England hurriedly",
+    "#Person1# asks how much #Person2# wants to exchange",
+    "#Person2# requests exchanging 500 GAP (USD) for their 3-day stay",
+    "#Person1# instructs #Person2# to fill out an exchange form and show their passport, then returns the money and passport",
+    "They also mention that #Person2# can return for a refund if they don’t spend all the money",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "Mr. James, Jose, is a new patient who reports persistent pain in his left shoulder and elbow for about five months, stemming from a fall five months prior while going up icy stairs. He sustained the injury on his left side, with the shoulder and elbow bearing the brunt. The pain worsens with weightlifting (max 15–20 lbs) and has led to reduced gym attendance. He continues daily walking with his wife but avoids exercise due to discomfort. No numbness or tingling is reported. Physical exam reveals tenderness in the left shoulder and elbow, positive Hawkins-Kennedy and Neer’s tests. Normal strength, sensation, and range of motion (except for abduction limited to 90°). Doctor diagnoses impingement syndrome of the left shoulder. Treatment plan includes physical therapy (2 sessions/week) as the first step. If pain persists, a cortisone injection may be considered. Patient agrees and requests a referral to Dr. Martha Rivera for PT. Instructions include icing, rest, and follow-up if symptoms worsen.",
+  "summ_sents": [
+    "Mr. James, Jose, is a new patient who reports persistent pain in his left shoulder and elbow for about five months, stemming from a fall five months prior while going up icy stairs",
+    "He sustained the injury on his left side, with the shoulder and elbow bearing the brunt",
+    "The pain worsens with weightlifting (max 15–20 lbs) and has led to reduced gym attendance",
+    "He continues daily walking with his wife but avoids exercise due to discomfort",
+    "No numbness or tingling is reported",
+    "Physical exam reveals tenderness in the left shoulder and elbow, positive Hawkins-Kennedy and Neer’s tests",
+    "Normal strength, sensation, and range of motion (except for abduction limited to 90°)",
+    "Doctor diagnoses impingement syndrome of the left shoulder",
+    "Treatment plan includes physical therapy (2 sessions/week) as the first step",
+    "If pain persists, a cortisone injection may be considered",
+    "Patient agrees and requests a referral to Dr. Martha Rivera for PT",
+    "Instructions include icing, rest, and follow-up if symptoms worsen",
+    ""
+  ]
+}

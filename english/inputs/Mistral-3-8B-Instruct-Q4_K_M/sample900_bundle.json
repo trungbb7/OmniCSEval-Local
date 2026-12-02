@@ -1,0 +1,15 @@
+{
+  "summary": "A 59-year-old male patient presents to the doctor with a three-week history of progressive symptoms in both legs. The patient reports numbness starting from the trunk area that has spread into his legs over the past month. He also describes weakness in his legs for the last week, which has worsened. He began using a cane five days ago due to difficulty walking and navigating stairs. He cannot stand without the cane. The patient denies loss of bowel or bladder control but mentions constipation for three days and reduced urination frequency (last urinated 24 hours ago). He describes a cold sensation in his legs for the last day. The patient denies back or neck pain but reports worsening chronic shortness of breath and recent lightheadedness/fainting upon standing (for about two days). The patient was previously evaluated in the ER a week ago, where he was diagnosed with progressive sensory and motor deficits in both legs.",
+  "summ_sents": [
+    "A 59-year-old male patient presents to the doctor with a three-week history of progressive symptoms in both legs",
+    "The patient reports numbness starting from the trunk area that has spread into his legs over the past month",
+    "He also describes weakness in his legs for the last week, which has worsened",
+    "He began using a cane five days ago due to difficulty walking and navigating stairs",
+    "He cannot stand without the cane",
+    "The patient denies loss of bowel or bladder control but mentions constipation for three days and reduced urination frequency (last urinated 24 hours ago)",
+    "He describes a cold sensation in his legs for the last day",
+    "The patient denies back or neck pain but reports worsening chronic shortness of breath and recent lightheadedness/fainting upon standing (for about two days)",
+    "The patient was previously evaluated in the ER a week ago, where he was diagnosed with progressive sensory and motor deficits in both legs",
+    ""
+  ]
+}

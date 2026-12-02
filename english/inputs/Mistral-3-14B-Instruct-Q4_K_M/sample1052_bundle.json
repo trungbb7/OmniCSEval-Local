@@ -1,0 +1,13 @@
+{
+  "summary": "User requests booking of a train from Cambridge to London Liverpool Street on Monday. Assistant confirms the destination and asks for preferred departure time after 14:45. User confirms the available trains (15:59, 17:59, 19:59, 21:59, 23:59) all taking 88 minutes and costing £16.60. Assistant provides arrival time for the 15:59 train as 17:27. User asks for a concert hall in the south, but none are available. User then asks for a nightclub, and assistant provides 'The Place' at 22 Sidney Street with phone number 01223324600. Assistant offers to book the 15:59 train.",
+  "summ_sents": [
+    "User requests booking of a train from Cambridge to London Liverpool Street on Monday",
+    "Assistant confirms the destination and asks for preferred departure time after 14:45",
+    "User confirms the available trains (15:59, 17:59, 19:59, 21:59, 23:59) all taking 88 minutes and costing £16.60",
+    "Assistant provides arrival time for the 15:59 train as 17:27",
+    "User asks for a concert hall in the south, but none are available",
+    "User then asks for a nightclub, and assistant provides 'The Place' at 22 Sidney Street with phone number 01223324600",
+    "Assistant offers to book the 15:59 train",
+    ""
+  ]
+}

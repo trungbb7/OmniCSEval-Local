@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor confirms the patient and her husband live together, jokingly noting their long-lasting relationship. The guest_family member agrees. The doctor asks about the patient’s mobility, to which the guest_family responds that she prefers her wheelchair but uses a walker at home. The patient confirms this. The doctor inquires about walking frequency with the walker, and the patient estimates about half the time. The guest_family mentions they assist her if she feels unstable. The doctor acknowledges their mutual support. The doctor then asks about smoking or drinking habits, to which the patient responds she has never smoked or drank.",
+  "summ_sents": [
+    "The doctor confirms the patient and her husband live together, jokingly noting their long-lasting relationship",
+    "The guest_family member agrees",
+    "The doctor asks about the patient’s mobility, to which the guest_family responds that she prefers her wheelchair but uses a walker at home",
+    "The patient confirms this",
+    "The doctor inquires about walking frequency with the walker, and the patient estimates about half the time",
+    "The guest_family mentions they assist her if she feels unstable",
+    "The doctor acknowledges their mutual support",
+    "The doctor then asks about smoking or drinking habits, to which the patient responds she has never smoked or drank",
+    ""
+  ]
+}

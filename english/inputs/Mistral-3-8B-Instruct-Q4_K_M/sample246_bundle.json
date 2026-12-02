@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# greets #Person2# (Jack) who responds that he hasn’t been well. #Person1# asks why, and #Person2# initially says nothing but eventually admits he recently broke up with his girlfriend, Jane. #Person1# expresses sympathy, noting they seemed like a perfect match. #Person2# explains he wanted commitment and a family, but Jane prioritizes her career while young. #Person1# acknowledges the difficulty of balancing career and family, encouraging Jack to stay positive and find his soul mate. #Person2# admits it’s hard to forget Jane after five years together.",
+  "summ_sents": [
+    "#Person1# greets #Person2# (Jack) who responds that he hasn’t been well",
+    "#Person1# asks why, and #Person2# initially says nothing but eventually admits he recently broke up with his girlfriend, Jane",
+    "#Person1# expresses sympathy, noting they seemed like a perfect match",
+    "#Person2# explains he wanted commitment and a family, but Jane prioritizes her career while young",
+    "#Person1# acknowledges the difficulty of balancing career and family, encouraging Jack to stay positive and find his soul mate",
+    "#Person2# admits it’s hard to forget Jane after five years together",
+    ""
+  ]
+}

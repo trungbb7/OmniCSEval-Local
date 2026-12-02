@@ -1,0 +1,14 @@
+{
+  "summary": "A customer (@sprintcare) attempts to upgrade their iPhone online but discovers a small crack on the screen. The Sprint agent (@473768) asks if the customer has insurance (TEP) for the device. The customer responds they do not. The agent informs them they can return the device to Sprint, with a damaged device fee applied after assessing the damage. The customer clarifies they purchased the device (iPhone 6s) two years ago during contract renewal, not leasing it. The agent inquires if the customer is participating in a specific promotion requiring a trade-in. The customer expresses interest in trading in their iPhone 6s for an iPhone 8+. The agent explains that Sprint’s trade-in policy prohibits devices that are broken, cracked, or missing parts, thus disqualifying the customer’s iPhone 6s.",
+  "summ_sents": [
+    "A customer (@sprintcare) attempts to upgrade their iPhone online but discovers a small crack on the screen",
+    "The Sprint agent (@473768) asks if the customer has insurance (TEP) for the device",
+    "The customer responds they do not",
+    "The agent informs them they can return the device to Sprint, with a damaged device fee applied after assessing the damage",
+    "The customer clarifies they purchased the device (iPhone 6s) two years ago during contract renewal, not leasing it",
+    "The agent inquires if the customer is participating in a specific promotion requiring a trade-in",
+    "The customer expresses interest in trading in their iPhone 6s for an iPhone 8+",
+    "The agent explains that Sprint’s trade-in policy prohibits devices that are broken, cracked, or missing parts, thus disqualifying the customer’s iPhone 6s",
+    ""
+  ]
+}

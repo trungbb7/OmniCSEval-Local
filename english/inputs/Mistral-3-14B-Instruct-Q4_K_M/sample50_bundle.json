@@ -1,0 +1,25 @@
+{
+  "summary": "Doctor and Martha discuss her annual exam results. Martha, a 50-year-old with congestive heart failure, depression, and hypertension, reports she’s doing well. She’s been traveling and hiking more, including a recent trip to the Northern Cascades. Martha mentions she’s maintained a low-sodium diet and taken her heart failure medications as prescribed. She has no recent symptoms like chest pain, shortness of breath, or leg swelling. Regarding depression, Martha shares she’s been attending weekly therapy for the past year and feels it’s helping significantly. She denies any suicidal or harmful thoughts. However, she admits to forgetting her blood pressure medication, especially during stressful work periods. Work has been demanding with long hours and fiscal responsibilities. Doctor notes elevated blood pressure in the office and reviews past readings, which are also high. Physical exam reveals a systolic ejection murmur (3/6) and mild pitting edema (1+) in her legs. Echocardiogram from last year shows reduced heart function (45%) and mitral regurgitation. Doctor plans to increase lisinopril to 40 mg/day and add lasix (20 mg/day) for fluid retention. A repeat echocardiogram is ordered. Depression management remains stable with therapy, and no medication changes are needed. For hypertension, the doctor emphasizes strict adherence to lisinopril and daily blood pressure monitoring. Martha asks if she can take all her pills at once, and the doctor confirms she can. Doctor reminds Martha she’s due for a mammogram. Conversation ends with both expressing satisfaction in seeing each other.",
+  "summ_sents": [
+    "Doctor and Martha discuss her annual exam results",
+    "Martha, a 50-year-old with congestive heart failure, depression, and hypertension, reports she’s doing well",
+    "She’s been traveling and hiking more, including a recent trip to the Northern Cascades",
+    "Martha mentions she’s maintained a low-sodium diet and taken her heart failure medications as prescribed",
+    "She has no recent symptoms like chest pain, shortness of breath, or leg swelling",
+    "Regarding depression, Martha shares she’s been attending weekly therapy for the past year and feels it’s helping significantly",
+    "She denies any suicidal or harmful thoughts",
+    "However, she admits to forgetting her blood pressure medication, especially during stressful work periods",
+    "Work has been demanding with long hours and fiscal responsibilities",
+    "Doctor notes elevated blood pressure in the office and reviews past readings, which are also high",
+    "Physical exam reveals a systolic ejection murmur (3/6) and mild pitting edema (1+) in her legs",
+    "Echocardiogram from last year shows reduced heart function (45%) and mitral regurgitation",
+    "Doctor plans to increase lisinopril to 40 mg/day and add lasix (20 mg/day) for fluid retention",
+    "A repeat echocardiogram is ordered",
+    "Depression management remains stable with therapy, and no medication changes are needed",
+    "For hypertension, the doctor emphasizes strict adherence to lisinopril and daily blood pressure monitoring",
+    "Martha asks if she can take all her pills at once, and the doctor confirms she can",
+    "Doctor reminds Martha she’s due for a mammogram",
+    "Conversation ends with both expressing satisfaction in seeing each other",
+    ""
+  ]
+}

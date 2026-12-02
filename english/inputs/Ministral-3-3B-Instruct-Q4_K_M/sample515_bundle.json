@@ -1,0 +1,23 @@
+{
+  "summary": "Patient Zachary presents with left elbow pain that radiates up to the neck and down the arm, described as achiness and heaviness. The pain began suddenly yesterday and persists intermittently. Despite taking Motrin, relief is minimal. Zachary is right-handed and denies any recent unusual activities that might have caused the pain, such as heavy lifting or incorrect sleeping position. He also reports occasional chest pain that radiates to the neck, which started yesterday and occurs a few times daily. The chest pain is not constant and was noted while mowing the lawn. Zachary has a past medical history of hypertension and diabetes. His blood pressure was 150/90 today (up from 125/72 previously). He is on 2.5 mg of Norvasc for hypertension and 500 mg of Metformin for diabetes. His last A1C was 7.2. He does not regularly monitor his blood sugar. During the exam, the doctor notes a possible heart murmur. The doctor suspects possible cardiac-related pain due to the radiating symptoms and orders an EKG, aspirin, and nitroglycerin. They also request a random glucose test to assess diabetes management. The doctor advises immediate EKG and potential emergency evaluation due to concerns about a mild heart attack. Zachary mentions his brother, a cardiologist, initially thought it might not be heart-related but agrees with the doctor’s concern. The doctor emphasizes the need for urgent testing to rule out serious cardiac issues.",
+  "summ_sents": [
+    "Patient Zachary presents with left elbow pain that radiates up to the neck and down the arm, described as achiness and heaviness",
+    "The pain began suddenly yesterday and persists intermittently",
+    "Despite taking Motrin, relief is minimal",
+    "Zachary is right-handed and denies any recent unusual activities that might have caused the pain, such as heavy lifting or incorrect sleeping position",
+    "He also reports occasional chest pain that radiates to the neck, which started yesterday and occurs a few times daily",
+    "The chest pain is not constant and was noted while mowing the lawn",
+    "Zachary has a past medical history of hypertension and diabetes",
+    "His blood pressure was 150/90 today (up from 125/72 previously)",
+    "He is on 2.5 mg of Norvasc for hypertension and 500 mg of Metformin for diabetes",
+    "His last A1C was 7.2",
+    "He does not regularly monitor his blood sugar",
+    "During the exam, the doctor notes a possible heart murmur",
+    "The doctor suspects possible cardiac-related pain due to the radiating symptoms and orders an EKG, aspirin, and nitroglycerin",
+    "They also request a random glucose test to assess diabetes management",
+    "The doctor advises immediate EKG and potential emergency evaluation due to concerns about a mild heart attack",
+    "Zachary mentions his brother, a cardiologist, initially thought it might not be heart-related but agrees with the doctor’s concern",
+    "The doctor emphasizes the need for urgent testing to rule out serious cardiac issues",
+    ""
+  ]
+}

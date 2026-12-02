@@ -1,0 +1,21 @@
+{
+  "summary": "Doctor initiates the appointment by confirming patient’s name (Adriana Katherine) and age (26). Asks about the onset of her persistent headache, which started around three days ago. Notices the headache is widespread but mainly around her right eye. Determines the pain is mostly dull but occasionally sharp, rated as an 8 on a scale of 10. Patient describes gradual worsening over the past few days. Doctor inquires about previous attempts to relieve the pain, noting that Ibuprofen (3 tablets a day) did not help. Patient mentions associated symptoms: nausea, sensitivity to light, occasional shooting lights, neck stiffness, and difficulty focusing. Doctor explores medical history, noting no recent head injuries or fevers, but a family history of migraines in her mother and sister. Patient mentions working in IT, experiencing increased stress due to a new project, and needing to reduce screen brightness. Doctor discusses potential causes, including stress, dehydration, and migraines. Patient expresses concern about the possibility of migraines. Doctor suggests stronger painkillers like Naproxen, Paracetamol, or Codeine, and recommends keeping a headache diary. Plans to prescribe medication and schedule a follow-up in one to two weeks. Advises patient to return sooner if symptoms worsen or new symptoms like vision problems or weakness appear. Patient agrees and thanks the doctor.",
+  "summ_sents": [
+    "Doctor initiates the appointment by confirming patient’s name (Adriana Katherine) and age (26)",
+    "Asks about the onset of her persistent headache, which started around three days ago",
+    "Notices the headache is widespread but mainly around her right eye",
+    "Determines the pain is mostly dull but occasionally sharp, rated as an 8 on a scale of 10",
+    "Patient describes gradual worsening over the past few days",
+    "Doctor inquires about previous attempts to relieve the pain, noting that Ibuprofen (3 tablets a day) did not help",
+    "Patient mentions associated symptoms: nausea, sensitivity to light, occasional shooting lights, neck stiffness, and difficulty focusing",
+    "Doctor explores medical history, noting no recent head injuries or fevers, but a family history of migraines in her mother and sister",
+    "Patient mentions working in IT, experiencing increased stress due to a new project, and needing to reduce screen brightness",
+    "Doctor discusses potential causes, including stress, dehydration, and migraines",
+    "Patient expresses concern about the possibility of migraines",
+    "Doctor suggests stronger painkillers like Naproxen, Paracetamol, or Codeine, and recommends keeping a headache diary",
+    "Plans to prescribe medication and schedule a follow-up in one to two weeks",
+    "Advises patient to return sooner if symptoms worsen or new symptoms like vision problems or weakness appear",
+    "Patient agrees and thanks the doctor",
+    ""
+  ]
+}

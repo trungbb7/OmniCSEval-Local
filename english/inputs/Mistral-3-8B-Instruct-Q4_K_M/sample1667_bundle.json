@@ -1,0 +1,15 @@
+{
+  "summary": "#Person1# expresses interest in teaching at #Person2#’s school. #Person2# asks if #Person1# is qualified, to which #Person1# confirms they are. #Person2# inquires about the type of teaching certificate, and #Person1# mentions having a TEFL certificate. #Person2# asks for the duration of teaching experience, and #Person1# states three years of ESL teaching and four years of teaching preschool children. #Person2# follows up on when #Person1# obtained the TEFL certificate, and #Person1# replies three years ago. #Person2# asks why #Person1# wants to teach at their school, and #Person1# responds by praising the school’s reputation and their enjoyment of teaching young children. #Person2# inquires if #Person1# can speak Chinese, and #Person1# says they can speak a little. #Person2# invites #Person1# for an interview the next day at 10:00, and #Person1# agrees. #Person2# concludes by saying they’ll see each other then.",
+  "summ_sents": [
+    "#Person1# expresses interest in teaching at #Person2#’s school",
+    "#Person2# asks if #Person1# is qualified, to which #Person1# confirms they are",
+    "#Person2# inquires about the type of teaching certificate, and #Person1# mentions having a TEFL certificate",
+    "#Person2# asks for the duration of teaching experience, and #Person1# states three years of ESL teaching and four years of teaching preschool children",
+    "#Person2# follows up on when #Person1# obtained the TEFL certificate, and #Person1# replies three years ago",
+    "#Person2# asks why #Person1# wants to teach at their school, and #Person1# responds by praising the school’s reputation and their enjoyment of teaching young children",
+    "#Person2# inquires if #Person1# can speak Chinese, and #Person1# says they can speak a little",
+    "#Person2# invites #Person1# for an interview the next day at 10:00, and #Person1# agrees",
+    "#Person2# concludes by saying they’ll see each other then",
+    ""
+  ]
+}

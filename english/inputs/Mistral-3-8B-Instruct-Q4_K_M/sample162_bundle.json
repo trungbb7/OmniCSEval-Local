@@ -1,0 +1,12 @@
+{
+  "summary": "The user initially inquires about Italian restaurants in the town center, and the assistant suggests **Pizza Hut** as an option. The user prefers a cheaper alternative and is directed to **Pizza Express** (pricier) or **Zizzi Cambridge**, which is affordable. The user decides on **Zizzi Cambridge** and requests its address (**47-53 Regent Street, CB21AB**). Later, the user asks for details about **Carolina Bed and Breakfast**, a 4-star guesthouse in the East with free Wi-Fi and parking. The assistant provides the address (**138 Perne Road**) but declines to book a room. The user thanks the assistant for the information.",
+  "summ_sents": [
+    "The user initially inquires about Italian restaurants in the town center, and the assistant suggests **Pizza Hut** as an option",
+    "The user prefers a cheaper alternative and is directed to **Pizza Express** (pricier) or **Zizzi Cambridge**, which is affordable",
+    "The user decides on **Zizzi Cambridge** and requests its address (**47-53 Regent Street, CB21AB**)",
+    "Later, the user asks for details about **Carolina Bed and Breakfast**, a 4-star guesthouse in the East with free Wi-Fi and parking",
+    "The assistant provides the address (**138 Perne Road**) but declines to book a room",
+    "The user thanks the assistant for the information",
+    ""
+  ]
+}

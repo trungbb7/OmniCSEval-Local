@@ -1,0 +1,9 @@
+{
+  "summary": "A patient discusses their family medical history with a doctor. The patient has four healthy children but lost both parents to cardiovascular issues—father at 69 due to a cerebrovascular accident (CVA) and mother at 79 from a sudden heart stop. They come from a large family of twelve siblings, having lost six of them—four to diabetes, one brother at 72 from an undetermined cause, and another sister’s cause of death was never determined.",
+  "summ_sents": [
+    "A patient discusses their family medical history with a doctor",
+    "The patient has four healthy children but lost both parents to cardiovascular issues—father at 69 due to a cerebrovascular accident (CVA) and mother at 79 from a sudden heart stop",
+    "They come from a large family of twelve siblings, having lost six of them—four to diabetes, one brother at 72 from an undetermined cause, and another sister’s cause of death was never determined",
+    ""
+  ]
+}

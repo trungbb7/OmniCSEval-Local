@@ -1,0 +1,10 @@
+{
+  "summary": "A customer reports issues with their Spotify app on an iPhone 8, where songs frequently pause unexpectedly. The agent asks for additional details including the device’s operating system (iOS) version, Spotify app version, and the customer’s account email address. The agent instructs the customer to check these details via their phone’s Settings (General > About) and the Spotify app’s Settings (About). The agent also requests the customer to DM their account email address for further assistance.",
+  "summ_sents": [
+    "A customer reports issues with their Spotify app on an iPhone 8, where songs frequently pause unexpectedly",
+    "The agent asks for additional details including the device’s operating system (iOS) version, Spotify app version, and the customer’s account email address",
+    "The agent instructs the customer to check these details via their phone’s Settings (General > About) and the Spotify app’s Settings (About)",
+    "The agent also requests the customer to DM their account email address for further assistance",
+    ""
+  ]
+}

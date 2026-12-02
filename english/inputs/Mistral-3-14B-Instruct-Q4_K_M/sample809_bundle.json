@@ -1,0 +1,17 @@
+{
+  "summary": "Anna visits the doctor due to a suspected kidney stone, having experienced right-sided back pain for about a week that has moved to her right lower side. The pain is constant, and she has noticed blood in her urine but no pain during urination. She has taken ibuprofen, which helped slightly, and has felt mild nausea but no vomiting, fever, or chills. Anna’s father has a history of kidney stones, but this is her first occurrence. During the exam, the doctor finds mild abdominal tenderness and costovertebral angle (CVA) tenderness on the right side. A CT scan reveals a 0.5 cm kidney stone in the proximal right ureter, with no signs of hydronephrosis. The doctor advises Anna to increase fluid intake to help pass the stone and prescribes 800 mg ibuprofen as needed for pain. A urine strainer is provided to catch the stone if passed. Lab tests (BMP, urinalysis, urine culture) are ordered to check for infection. If symptoms persist after 1–2 weeks, further treatment like lithotripsy may be discussed. Anna is scheduled for a follow-up in 1–2 weeks.",
+  "summ_sents": [
+    "Anna visits the doctor due to a suspected kidney stone, having experienced right-sided back pain for about a week that has moved to her right lower side",
+    "The pain is constant, and she has noticed blood in her urine but no pain during urination",
+    "She has taken ibuprofen, which helped slightly, and has felt mild nausea but no vomiting, fever, or chills",
+    "Anna’s father has a history of kidney stones, but this is her first occurrence",
+    "During the exam, the doctor finds mild abdominal tenderness and costovertebral angle (CVA) tenderness on the right side",
+    "A CT scan reveals a 0.5 cm kidney stone in the proximal right ureter, with no signs of hydronephrosis",
+    "The doctor advises Anna to increase fluid intake to help pass the stone and prescribes 800 mg ibuprofen as needed for pain",
+    "A urine strainer is provided to catch the stone if passed",
+    "Lab tests (BMP, urinalysis, urine culture) are ordered to check for infection",
+    "If symptoms persist after 1–2 weeks, further treatment like lithotripsy may be discussed",
+    "Anna is scheduled for a follow-up in 1–2 weeks",
+    ""
+  ]
+}

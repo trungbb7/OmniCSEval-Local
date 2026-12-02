@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor and nurse discuss a **77-year-old African American female patient** with a complex medical history, including **chronic heart failure (CHF) with oxygen dependence, atrial fibrillation, diabetes mellitus, hypothyroidism, possible stroke, and multiple joint diseases (gout, arthritis, rheumatoid arthritis, and degenerative joint disease)**. The patient’s primary complaint is **one-month history of dizziness**, specifically **rotational vertigo** triggered by **sitting up, getting out of bed, rolling over in bed, and looking up**. The dizziness lasts **several minutes**, forcing her to sit still until it resolves. She also reports **feeling worse when looking in any direction** and experiencing **tinnitus in her right ear**. The patient denies recent symptoms like fever, earache, vision changes, or new headaches.",
+  "summ_sents": [
+    "The doctor and nurse discuss a **77-year-old African American female patient** with a complex medical history, including **chronic heart failure (CHF) with oxygen dependence, atrial fibrillation, diabetes mellitus, hypothyroidism, possible stroke, and multiple joint diseases (gout, arthritis, rheumatoid arthritis, and degenerative joint disease)**",
+    "The patient’s primary complaint is **one-month history of dizziness**, specifically **rotational vertigo** triggered by **sitting up, getting out of bed, rolling over in bed, and looking up**",
+    "The dizziness lasts **several minutes**, forcing her to sit still until it resolves",
+    "She also reports **feeling worse when looking in any direction** and experiencing **tinnitus in her right ear**",
+    "The patient denies recent symptoms like fever, earache, vision changes, or new headaches",
+    ""
+  ]
+}

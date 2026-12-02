@@ -1,0 +1,15 @@
+{
+  "summary": "A customer expresses severe frustration with American Airlines (AA) for multiple issues during an online booking attempt. The customer was repeatedly kicked off the booking process, faced untrained agents, and was allegedly charged an excessive amount ($25+ for a 4-million-mile flyer). The customer demands better treatment for Gold members, comparing AA unfavorably to USAir’s customer service. The agent initially apologizes but offers no immediate resolution or credit. The customer repeatedly requests a credit and apology, referencing their interactions with both an agent and a supervisor. The agent eventually states that no credit can be offered. The customer feels dismissed and disappointed, concluding that the lack of credit was expected. The agent suggests the customer DM their record locator for internal review. The conversation ends with the customer feeling unheard and unsatisfied.",
+  "summ_sents": [
+    "A customer expresses severe frustration with American Airlines (AA) for multiple issues during an online booking attempt",
+    "The customer was repeatedly kicked off the booking process, faced untrained agents, and was allegedly charged an excessive amount ($25+ for a 4-million-mile flyer)",
+    "The customer demands better treatment for Gold members, comparing AA unfavorably to USAir’s customer service",
+    "The agent initially apologizes but offers no immediate resolution or credit",
+    "The customer repeatedly requests a credit and apology, referencing their interactions with both an agent and a supervisor",
+    "The agent eventually states that no credit can be offered",
+    "The customer feels dismissed and disappointed, concluding that the lack of credit was expected",
+    "The agent suggests the customer DM their record locator for internal review",
+    "The conversation ends with the customer feeling unheard and unsatisfied",
+    ""
+  ]
+}

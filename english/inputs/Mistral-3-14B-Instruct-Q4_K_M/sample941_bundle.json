@@ -1,0 +1,13 @@
+{
+  "summary": "A passenger requests to see their passport and reservation at the airport. The agent informs them the flight is cancelled due to mechanical issues. The passenger asks about alternatives. The agent offers placing them on a waiting list for an evening flight but warns it is first-come-first-served with no guarantee. The passenger is also offered a hotel stay overnight with a rescheduled flight the next morning. The passenger agrees to the latter option. The agent assures them and begins booking the new flight.",
+  "summ_sents": [
+    "A passenger requests to see their passport and reservation at the airport",
+    "The agent informs them the flight is cancelled due to mechanical issues",
+    "The passenger asks about alternatives",
+    "The agent offers placing them on a waiting list for an evening flight but warns it is first-come-first-served with no guarantee",
+    "The passenger is also offered a hotel stay overnight with a rescheduled flight the next morning",
+    "The passenger agrees to the latter option",
+    "The agent assures them and begins booking the new flight",
+    ""
+  ]
+}

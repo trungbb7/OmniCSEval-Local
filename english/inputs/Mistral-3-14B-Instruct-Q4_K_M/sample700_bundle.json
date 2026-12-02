@@ -1,0 +1,12 @@
+{
+  "summary": "A mother brings her four-year-old son for a follow-up visit after his ER treatment for a severe injury. The boy jumped off a swing at the park, fracturing his left distal humerus. The ER report, read by a clinician, confirms a closed type three supracondylar fracture with skin puckering and ecchymosis anteriorly, though his radial pulse remained palpable. The doctor performs a quick neurological exam, finding the ulnar, median, and radial nerves intact, though the exam was limited due to the child’s potential discomfort. The parents, who identify as white, were present during the son’s surgery, with the father rushing from a cultural event. The mother expresses gratitude for the doctor’s help.",
+  "summ_sents": [
+    "A mother brings her four-year-old son for a follow-up visit after his ER treatment for a severe injury",
+    "The boy jumped off a swing at the park, fracturing his left distal humerus",
+    "The ER report, read by a clinician, confirms a closed type three supracondylar fracture with skin puckering and ecchymosis anteriorly, though his radial pulse remained palpable",
+    "The doctor performs a quick neurological exam, finding the ulnar, median, and radial nerves intact, though the exam was limited due to the child’s potential discomfort",
+    "The parents, who identify as white, were present during the son’s surgery, with the father rushing from a cultural event",
+    "The mother expresses gratitude for the doctor’s help",
+    ""
+  ]
+}

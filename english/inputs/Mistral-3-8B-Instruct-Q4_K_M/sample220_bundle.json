@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor inquires about a 21-month-old boy’s motor development concerns, noting lazy eyes, jaw quivering, and left eye deviation since birth. The child’s birth was uncomplicated, with no pregnancy complications, a spontaneous labor, and a normal delivery. He weighed around 8 lbs 10 oz at birth. The family has three children, with detailed milestone records showing he sat independently at 7 months, crawled at 16 months, stood at 11 months, but walked only at 18 months. Current issues include frequent falls, difficulty walking properly, in-toeing on the left foot, and strong upper body strength. He can feed himself, throw objects, and pick things up. Speech-wise, he knows over 20 words and uses two-word phrases like ‘give me’ and ‘come here’. No seizures reported, though jaw quivering and eye deviation have been observed since birth.",
+  "summ_sents": [
+    "The doctor inquires about a 21-month-old boy’s motor development concerns, noting lazy eyes, jaw quivering, and left eye deviation since birth",
+    "The child’s birth was uncomplicated, with no pregnancy complications, a spontaneous labor, and a normal delivery",
+    "He weighed around 8 lbs 10 oz at birth",
+    "The family has three children, with detailed milestone records showing he sat independently at 7 months, crawled at 16 months, stood at 11 months, but walked only at 18 months",
+    "Current issues include frequent falls, difficulty walking properly, in-toeing on the left foot, and strong upper body strength",
+    "He can feed himself, throw objects, and pick things up",
+    "Speech-wise, he knows over 20 words and uses two-word phrases like ‘give me’ and ‘come here’",
+    "No seizures reported, though jaw quivering and eye deviation have been observed since birth",
+    ""
+  ]
+}

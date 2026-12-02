@@ -1,0 +1,22 @@
+{
+  "summary": "A patient named Alex consults a doctor about feeling unwell for the past four days. The symptoms began with a sore throat and runny nose, which have since progressed into a dry cough. The sore throat was painful to swallow initially but is now improving. Alex mentions exposure to a colleague who was frequently sneezing, possibly due to her kids catching something from kindergarten. The runny nose has cleared up but left congestion. Alex also reports fatigue, night sweats, and mild headaches that come and go. There is no pain in the chest, but Alex feels slightly winded on exertion. No ear pain, discharge, nausea, vomiting, rashes, or vision problems are reported. Alex has mild muscle and joint pain. Fever was present initially but has subsided with the help of Paracetamol and Ibuprofen. The patient has no significant medical history except for a family history of type 2 diabetes and eczema. Alex lives alone and works as an accountant, experiencing mild stress due to work demands. Alex occasionally smokes cigars and drinks socially. The doctor diagnoses a likely viral upper respiratory tract infection or early flu. Advice includes resting, staying hydrated, continuing medication, and taking a couple of days off work. The doctor advises returning if symptoms worsen, particularly if high fever, labored breathing, or chest pain occurs.",
+  "summ_sents": [
+    "A patient named Alex consults a doctor about feeling unwell for the past four days",
+    "The symptoms began with a sore throat and runny nose, which have since progressed into a dry cough",
+    "The sore throat was painful to swallow initially but is now improving",
+    "Alex mentions exposure to a colleague who was frequently sneezing, possibly due to her kids catching something from kindergarten",
+    "The runny nose has cleared up but left congestion",
+    "Alex also reports fatigue, night sweats, and mild headaches that come and go",
+    "There is no pain in the chest, but Alex feels slightly winded on exertion",
+    "No ear pain, discharge, nausea, vomiting, rashes, or vision problems are reported",
+    "Alex has mild muscle and joint pain",
+    "Fever was present initially but has subsided with the help of Paracetamol and Ibuprofen",
+    "The patient has no significant medical history except for a family history of type 2 diabetes and eczema",
+    "Alex lives alone and works as an accountant, experiencing mild stress due to work demands",
+    "Alex occasionally smokes cigars and drinks socially",
+    "The doctor diagnoses a likely viral upper respiratory tract infection or early flu",
+    "Advice includes resting, staying hydrated, continuing medication, and taking a couple of days off work",
+    "The doctor advises returning if symptoms worsen, particularly if high fever, labored breathing, or chest pain occurs",
+    ""
+  ]
+}

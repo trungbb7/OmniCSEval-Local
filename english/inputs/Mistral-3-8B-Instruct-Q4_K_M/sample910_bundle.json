@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor initiates conversation with Alan, a 61-year-old male, who presents with complaints of shortness of breath following a three-hour bike ride over the weekend. Alan reports feeling lightheaded and having difficulty catching his breath afterward, though he had no issues with similar rides previously. Doctor inquires about other symptoms, including fever, chest pain, cough, nausea, vomiting, abdominal pain, and family illness, to which Alan responds negatively. Alan mentions a past cold with a cough but no recent illness. Doctor reviews Alan’s medical history, noting controlled migraines with Imitrex, managed reflux with Protonix, and successful cataract surgery four and a half months ago. During the physical exam, Alan’s vital signs appear normal, though a slight expiratory wheeze is heard bilaterally in his lungs, along with trace lower extremity edema. Chest X-ray and pulmonary function tests (PFTs) are normal. Doctor concludes that Alan likely experienced an asthma exacerbation due to exercise and allergies. Prescription for an albuterol inhaler (two puffs every four hours as needed) is given. Pulmonary referral is ordered. Doctor advises Alan to call immediately if shortness of breath recurs. Follow-up appointment scheduled for a couple of weeks. Alan expresses no questions and agrees with the treatment plan.",
+  "summ_sents": [
+    "Doctor initiates conversation with Alan, a 61-year-old male, who presents with complaints of shortness of breath following a three-hour bike ride over the weekend",
+    "Alan reports feeling lightheaded and having difficulty catching his breath afterward, though he had no issues with similar rides previously",
+    "Doctor inquires about other symptoms, including fever, chest pain, cough, nausea, vomiting, abdominal pain, and family illness, to which Alan responds negatively",
+    "Alan mentions a past cold with a cough but no recent illness",
+    "Doctor reviews Alan’s medical history, noting controlled migraines with Imitrex, managed reflux with Protonix, and successful cataract surgery four and a half months ago",
+    "During the physical exam, Alan’s vital signs appear normal, though a slight expiratory wheeze is heard bilaterally in his lungs, along with trace lower extremity edema",
+    "Chest X-ray and pulmonary function tests (PFTs) are normal",
+    "Doctor concludes that Alan likely experienced an asthma exacerbation due to exercise and allergies",
+    "Prescription for an albuterol inhaler (two puffs every four hours as needed) is given",
+    "Pulmonary referral is ordered",
+    "Doctor advises Alan to call immediately if shortness of breath recurs",
+    "Follow-up appointment scheduled for a couple of weeks",
+    "Alan expresses no questions and agrees with the treatment plan",
+    ""
+  ]
+}

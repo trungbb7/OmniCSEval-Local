@@ -1,0 +1,12 @@
+{
+  "summary": "A customer attempted to order groceries via Tesco’s online platform but encountered issues with password reset emails not being delivered. Upon checking spam/junk folders and verifying MTA logs, no emails from Tesco reached their inbox. The customer requested an email address update to resolve the issue. While awaiting resolution, the customer considered alternatives like Sainsbury’s. After receiving a DM with their full name, address, and email details, Tesco resolved the problem. The customer successfully placed their order later. The conversation concluded with a positive resolution and a friendly farewell from the agent.",
+  "summ_sents": [
+    "A customer attempted to order groceries via Tesco’s online platform but encountered issues with password reset emails not being delivered",
+    "Upon checking spam/junk folders and verifying MTA logs, no emails from Tesco reached their inbox",
+    "The customer requested an email address update to resolve the issue",
+    "While awaiting resolution, the customer considered alternatives like Sainsbury’s",
+    "After receiving a DM with their full name, address, and email details, Tesco resolved the problem",
+    "The customer successfully placed their order later",
+    "The conversation concluded with a positive resolution and a friendly farewell from the agent."
+  ]
+}

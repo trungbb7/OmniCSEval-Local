@@ -1,0 +1,11 @@
+{
+  "summary": "A user requests a taxi to leave after 15:45. They are coming from Gandhi. and heading to ADC Theatre. The booking includes a grey Audi with contact number 07461616519. No additional assistance was needed.",
+  "summ_sents": [
+    "A user requests a taxi to leave after 15:45",
+    "They are coming from Gandhi",
+    "and heading to ADC Theatre",
+    "The booking includes a grey Audi with contact number 07461616519",
+    "No additional assistance was needed",
+    ""
+  ]
+}

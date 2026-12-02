@@ -1,0 +1,10 @@
+{
+  "summary": "The doctor inquires about the patient’s family well-being, learning that both parents have passed away, while both brothers (ages 68 and 77) and two sons (ages 54 and 57) are doing well. The patient mentions having twin siblings who died at birth, which they consider significant. The patient also reveals a family history of diabetes and heart attacks. The doctor asks for further medical details regarding hereditary conditions.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s family well-being, learning that both parents have passed away, while both brothers (ages 68 and 77) and two sons (ages 54 and 57) are doing well",
+    "The patient mentions having twin siblings who died at birth, which they consider significant",
+    "The patient also reveals a family history of diabetes and heart attacks",
+    "The doctor asks for further medical details regarding hereditary conditions",
+    ""
+  ]
+}

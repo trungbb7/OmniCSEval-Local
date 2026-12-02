@@ -1,0 +1,15 @@
+{
+  "summary": "A 50-year-old female patient presents with severe mood swings, including extreme happiness, sadness, and anger, often accompanied by uncontrollable tears over non-existent or exaggerated situations. She denies any suicidal thoughts but expresses feelings of worthlessness and instability in her emotions, which fluctuate rapidly. Her symptoms have persisted for months and are impacting her daily life and work as a dental hygienist. She experienced a significant outburst at work after her boss questioned her about potential drug use. The patient previously took Wellbutrin for obsessive-compulsive disorder (OCD) and overeating, which initially helped but caused weight gain and financial strain due to lack of insurance coverage. She has never been on antidepressants. Additional symptoms include difficulty concentrating, insomnia, and feeling like a 'zombie' due to lack of sleep. She underwent a hysterectomy (removal of uterus, tubes, and ovaries) in December 2003. The patient seeks medication to stabilize her mood and regain her previous sense of self.",
+  "summ_sents": [
+    "A 50-year-old female patient presents with severe mood swings, including extreme happiness, sadness, and anger, often accompanied by uncontrollable tears over non-existent or exaggerated situations",
+    "She denies any suicidal thoughts but expresses feelings of worthlessness and instability in her emotions, which fluctuate rapidly",
+    "Her symptoms have persisted for months and are impacting her daily life and work as a dental hygienist",
+    "She experienced a significant outburst at work after her boss questioned her about potential drug use",
+    "The patient previously took Wellbutrin for obsessive-compulsive disorder (OCD) and overeating, which initially helped but caused weight gain and financial strain due to lack of insurance coverage",
+    "She has never been on antidepressants",
+    "Additional symptoms include difficulty concentrating, insomnia, and feeling like a 'zombie' due to lack of sleep",
+    "She underwent a hysterectomy (removal of uterus, tubes, and ovaries) in December 2003",
+    "The patient seeks medication to stabilize her mood and regain her previous sense of self",
+    ""
+  ]
+}

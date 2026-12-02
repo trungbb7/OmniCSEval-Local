@@ -1,0 +1,16 @@
+{
+  "summary": "A patient visits a doctor complaining of feeling unwell for about two weeks. The patient initially thought their symptoms were due to stress and anxiety but became increasingly worried. Symptoms began with rapid heart palpitations and a fluttering sensation in the chest. The patient also reported persistent fatigue, nervousness, and anxiety, with symptoms worsening under stress. Chest pain accompanies the palpitations during stressful episodes. No symptoms occur during physical exertion. The patient has a history of similar symptoms around nine or ten years ago, which were investigated fully but found to be negative, leading to a prescription for nerve medication that helped. Recently, the patient has experienced tummy issues including intermittent nausea, loose stools with a greenish color, and reduced appetite. No blood in stools or abdominal pain was reported. The patient is a non-smoker.",
+  "summ_sents": [
+    "A patient visits a doctor complaining of feeling unwell for about two weeks",
+    "The patient initially thought their symptoms were due to stress and anxiety but became increasingly worried",
+    "Symptoms began with rapid heart palpitations and a fluttering sensation in the chest",
+    "The patient also reported persistent fatigue, nervousness, and anxiety, with symptoms worsening under stress",
+    "Chest pain accompanies the palpitations during stressful episodes",
+    "No symptoms occur during physical exertion",
+    "The patient has a history of similar symptoms around nine or ten years ago, which were investigated fully but found to be negative, leading to a prescription for nerve medication that helped",
+    "Recently, the patient has experienced tummy issues including intermittent nausea, loose stools with a greenish color, and reduced appetite",
+    "No blood in stools or abdominal pain was reported",
+    "The patient is a non-smoker",
+    ""
+  ]
+}

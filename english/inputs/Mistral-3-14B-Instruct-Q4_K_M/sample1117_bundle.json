@@ -1,0 +1,20 @@
+{
+  "summary": "The team holds the third conceptual design meeting for a new remote control project. The Project Manager welcomes everyone and outlines the agenda, which includes presentations on progress since the last meeting, key decisions on the remote control concept, materials, and user interface. Poppy (Industrial Designer) starts by discussing internal components like the circuit board, chip, diodes, transistors, and power sources. They explore options like kinetic energy, solar power, and batteries, with kinetic energy being favored for its novelty and eco-friendliness. The team decides on a rubber-coated plastic casing for ergonomics and interchangeable face plates. They also discuss button types, favoring pushbuttons over scroll buttons due to budget constraints. The User Interface Designer explains the concept of graphical and command interfaces, deciding on a command interface for simplicity and user-friendliness. They discuss button symbols and lighting effects, deciding on illuminated buttons with translucent rubber. Marketing presents trend-watching research, highlighting a 'fancy look-and-feel,' technological innovation, and ease of use. The team decides to incorporate a fruit and vegetable theme for the design, abstracted to fit the modern aesthetic. Decisions are made on energy source (kinetic), chip type (regular), and casing (plastic with rubber coating). The team agrees to focus on basic functions like power, volume, and channel buttons. The meeting concludes with plans for further design development, with Poppy and Tara working on look-and-feel and user interface design using modeling clay. The next meeting is scheduled in thirty minutes.",
+  "summ_sents": [
+    "The team holds the third conceptual design meeting for a new remote control project",
+    "The Project Manager welcomes everyone and outlines the agenda, which includes presentations on progress since the last meeting, key decisions on the remote control concept, materials, and user interface",
+    "Poppy (Industrial Designer) starts by discussing internal components like the circuit board, chip, diodes, transistors, and power sources",
+    "They explore options like kinetic energy, solar power, and batteries, with kinetic energy being favored for its novelty and eco-friendliness",
+    "The team decides on a rubber-coated plastic casing for ergonomics and interchangeable face plates",
+    "They also discuss button types, favoring pushbuttons over scroll buttons due to budget constraints",
+    "The User Interface Designer explains the concept of graphical and command interfaces, deciding on a command interface for simplicity and user-friendliness",
+    "They discuss button symbols and lighting effects, deciding on illuminated buttons with translucent rubber",
+    "Marketing presents trend-watching research, highlighting a 'fancy look-and-feel,' technological innovation, and ease of use",
+    "The team decides to incorporate a fruit and vegetable theme for the design, abstracted to fit the modern aesthetic",
+    "Decisions are made on energy source (kinetic), chip type (regular), and casing (plastic with rubber coating)",
+    "The team agrees to focus on basic functions like power, volume, and channel buttons",
+    "The meeting concludes with plans for further design development, with Poppy and Tara working on look-and-feel and user interface design using modeling clay",
+    "The next meeting is scheduled in thirty minutes",
+    ""
+  ]
+}

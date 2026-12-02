@@ -1,0 +1,9 @@
+{
+  "summary": "A customer contacts XboxSupport regarding missing notifications on their Xbox One console, despite checking settings and performing a soft factory reset while retaining games and content. The agent suggests checking if other profiles receive notifications, but the customer confirms they are the sole profile on the console. The agent then advises removing the profile, power cycling the console, and signing in again to see if notifications resume. The customer has not yet completed these steps.",
+  "summ_sents": [
+    "A customer contacts XboxSupport regarding missing notifications on their Xbox One console, despite checking settings and performing a soft factory reset while retaining games and content",
+    "The agent suggests checking if other profiles receive notifications, but the customer confirms they are the sole profile on the console",
+    "The agent then advises removing the profile, power cycling the console, and signing in again to see if notifications resume",
+    "The customer has not yet completed these steps."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "summary": "A patient, Sophia, reports experiencing persistent bilateral knee pain for about six months, characterized by deep achy discomfort behind the kneecaps and occasional creaking sounds. The pain worsens with transitions from seated to standing, stair climbing, and activities like getting up from a desk or watching TV. Rest temporarily alleviates the pain. Sophia has tried self-care measures, including ice, an ACE bandage, and occasional ibuprofen/aleve. She has reduced her running from five to six miles daily to just half a mile due to pain. Her physical activity includes treadmill running during winter and outdoor running. No prior knee injuries or swelling/redness were noted. Vital signs and musculoskeletal exam were normal. Strength was three out of five for abduction bilaterally and five out of five for other lower extremity muscles. Tenderness was noted in the retinacular region, with a positive patellar grind test. Squatting caused pain. Lachman, McMurray, patellar, and Achilles reflex tests were negative bilaterally. X-rays showed no fractures or osteoarthritis. Doctor diagnosed patellofemoral pain syndrome (PFPS), a common condition affecting knee movement. Recommended continued ibuprofen use, physical therapy for strength, mobility, and correcting running mechanics. Patient’s goal is to resume running, but advised to take it easy initially. Follow-up scheduled for assessment of progress.",
+  "summ_sents": [
+    "A patient, Sophia, reports experiencing persistent bilateral knee pain for about six months, characterized by deep achy discomfort behind the kneecaps and occasional creaking sounds",
+    "The pain worsens with transitions from seated to standing, stair climbing, and activities like getting up from a desk or watching TV",
+    "Rest temporarily alleviates the pain",
+    "Sophia has tried self-care measures, including ice, an ACE bandage, and occasional ibuprofen/aleve",
+    "She has reduced her running from five to six miles daily to just half a mile due to pain",
+    "Her physical activity includes treadmill running during winter and outdoor running",
+    "No prior knee injuries or swelling/redness were noted",
+    "Vital signs and musculoskeletal exam were normal",
+    "Strength was three out of five for abduction bilaterally and five out of five for other lower extremity muscles",
+    "Tenderness was noted in the retinacular region, with a positive patellar grind test",
+    "Squatting caused pain",
+    "Lachman, McMurray, patellar, and Achilles reflex tests were negative bilaterally",
+    "X-rays showed no fractures or osteoarthritis",
+    "Doctor diagnosed patellofemoral pain syndrome (PFPS), a common condition affecting knee movement",
+    "Recommended continued ibuprofen use, physical therapy for strength, mobility, and correcting running mechanics",
+    "Patient’s goal is to resume running, but advised to take it easy initially",
+    "Follow-up scheduled for assessment of progress",
+    ""
+  ]
+}

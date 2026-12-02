@@ -1,0 +1,13 @@
+{
+  "summary": "User inquires about the Grafton Hotel Restaurant, and the assistant provides details: it is located in the east area, serves British cuisine, and is in the expensive price range. The assistant shares the phone number (01223241387). User then requests train information from Leicester to Cambridge after 19:15 on Saturday. The assistant narrows it down to four trains with arrival times at 21:54, 22:54, 23:54, and 24:54. User selects the 21:54 train (ID: TR2292) with a travel time of 105 minutes. The assistant confirms the departure time from Leicester is 20:09 and arrival in Cambridge is 21:54. User confirms the booking and thanks the assistant. Conversation ends with a polite farewell",
+  "summ_sents": [
+    "User inquires about the Grafton Hotel Restaurant, and the assistant provides details: it is located in the east area, serves British cuisine, and is in the expensive price range",
+    "The assistant shares the phone number (01223241387)",
+    "User then requests train information from Leicester to Cambridge after 19:15 on Saturday",
+    "The assistant narrows it down to four trains with arrival times at 21:54, 22:54, 23:54, and 24:54",
+    "User selects the 21:54 train (ID: TR2292) with a travel time of 105 minutes",
+    "The assistant confirms the departure time from Leicester is 20:09 and arrival in Cambridge is 21:54",
+    "User confirms the booking and thanks the assistant",
+    "Conversation ends with a polite farewell"
+  ]
+}

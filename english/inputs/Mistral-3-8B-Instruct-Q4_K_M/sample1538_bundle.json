@@ -1,0 +1,14 @@
+{
+  "summary": "The doctor greets James and begins by discussing his medical history, which includes coronary artery disease (with a prior stent placement) and lupus. James reports experiencing increasing knee pain over the past few days, particularly after increasing his biking routine. The pain is bilateral, worse in the morning with stiffness and inflammation, and persists throughout the day. No other joint pain, swelling, fever, or injury is reported. The doctor performs a physical exam, noting bilateral knee edema, slight erythema, effusion in the right knee, and decreased range of motion. Vital signs are normal, and the EKG shows no concerning findings. The doctor orders an autoimmune panel to investigate potential lupus flare-up, a lipid panel, and an echocardiogram for further cardiac assessment. James has no questions and the nurse will follow up for further procedures.",
+  "summ_sents": [
+    "The doctor greets James and begins by discussing his medical history, which includes coronary artery disease (with a prior stent placement) and lupus",
+    "James reports experiencing increasing knee pain over the past few days, particularly after increasing his biking routine",
+    "The pain is bilateral, worse in the morning with stiffness and inflammation, and persists throughout the day",
+    "No other joint pain, swelling, fever, or injury is reported",
+    "The doctor performs a physical exam, noting bilateral knee edema, slight erythema, effusion in the right knee, and decreased range of motion",
+    "Vital signs are normal, and the EKG shows no concerning findings",
+    "The doctor orders an autoimmune panel to investigate potential lupus flare-up, a lipid panel, and an echocardiogram for further cardiac assessment",
+    "James has no questions and the nurse will follow up for further procedures",
+    ""
+  ]
+}

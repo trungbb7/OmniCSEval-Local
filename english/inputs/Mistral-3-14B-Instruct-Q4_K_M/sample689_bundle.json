@@ -1,0 +1,14 @@
+{
+  "summary": "A 49-year-old patient discusses their chronic lower back and leg pain with a doctor. The patient underwent a **lumbar disc replacement surgery in January 2005**, which provided no relief. They’ve tried multiple interventions, including **acupuncture, TENS unit therapy, chiropractic care, and medications (Elavil, Topamax, Cymbalta, Neurontin, Lexapro)**, all of which either failed or caused side effects. They’ve also received **piriformis injections and a Botox procedure in March 2006**, with minimal or no benefit. Pain is **75% in the butt/leg and 25% in the lower back**, described as **shooting, sharp, and aching**, rated **6/10 today**. Activities worsening pain include **lifting, prolonged standing, and squatting**, while **sitting, ice, and short-term medication** offer slight relief. Pain is **constant but fluctuating in intensity**, disrupting sleep and mood. The patient expresses **dissatisfaction with current treatment outcomes**.",
+  "summ_sents": [
+    "A 49-year-old patient discusses their chronic lower back and leg pain with a doctor",
+    "The patient underwent a **lumbar disc replacement surgery in January 2005**, which provided no relief",
+    "They’ve tried multiple interventions, including **acupuncture, TENS unit therapy, chiropractic care, and medications (Elavil, Topamax, Cymbalta, Neurontin, Lexapro)**, all of which either failed or caused side effects",
+    "They’ve also received **piriformis injections and a Botox procedure in March 2006**, with minimal or no benefit",
+    "Pain is **75% in the butt/leg and 25% in the lower back**, described as **shooting, sharp, and aching**, rated **6/10 today**",
+    "Activities worsening pain include **lifting, prolonged standing, and squatting**, while **sitting, ice, and short-term medication** offer slight relief",
+    "Pain is **constant but fluctuating in intensity**, disrupting sleep and mood",
+    "The patient expresses **dissatisfaction with current treatment outcomes**",
+    ""
+  ]
+}

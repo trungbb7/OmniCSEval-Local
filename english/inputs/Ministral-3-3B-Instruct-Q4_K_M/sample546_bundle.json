@@ -1,0 +1,11 @@
+{
+  "summary": "#Person1# and #Person2# (Mary) start a casual conversation. Mary invites #Person1# to her birthday party on Saturday at 7:30 PM. #Person1# declines due to prior plans. Mary accepts an alternative invitation from #Person1# for a piano concert on next Friday. #Person1# agrees to book the tickets.",
+  "summ_sents": [
+    "#Person1# and #Person2# (Mary) start a casual conversation",
+    "Mary invites #Person1# to her birthday party on Saturday at 7:30 PM",
+    "#Person1# declines due to prior plans",
+    "Mary accepts an alternative invitation from #Person1# for a piano concert on next Friday",
+    "#Person1# agrees to book the tickets",
+    ""
+  ]
+}

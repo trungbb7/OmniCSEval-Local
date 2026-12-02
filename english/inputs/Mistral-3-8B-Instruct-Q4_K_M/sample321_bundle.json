@@ -1,0 +1,12 @@
+{
+  "summary": "Doctor greets Miss Lee, who reports persistent pain in both arms and hands, particularly in the medial part of her left arm and palm, along with a tingling/numbness sensation that worsens at night after repetitive work. The doctor confirms Miss Lee is right-handed and notes no neck pain or issues with walking, bowel movements, or urination. During the neurological exam, Miss Lee tests positive for Phalen’s test, leading the doctor to diagnose her with **Carpal Tunnel Syndrome**—caused by compression of the median nerve, likely due to repetitive hand motions or wrist anatomy. Miss Lee is currently taking Lyrica for pain relief, which helps somewhat. The doctor reassures her that the rest of her neurological exam results are normal and that they will address her concerns. Miss Lee expresses worry but feels relieved by the diagnosis and the doctor’s support.",
+  "summ_sents": [
+    "Doctor greets Miss Lee, who reports persistent pain in both arms and hands, particularly in the medial part of her left arm and palm, along with a tingling/numbness sensation that worsens at night after repetitive work",
+    "The doctor confirms Miss Lee is right-handed and notes no neck pain or issues with walking, bowel movements, or urination",
+    "During the neurological exam, Miss Lee tests positive for Phalen’s test, leading the doctor to diagnose her with **Carpal Tunnel Syndrome**—caused by compression of the median nerve, likely due to repetitive hand motions or wrist anatomy",
+    "Miss Lee is currently taking Lyrica for pain relief, which helps somewhat",
+    "The doctor reassures her that the rest of her neurological exam results are normal and that they will address her concerns",
+    "Miss Lee expresses worry but feels relieved by the diagnosis and the doctor’s support",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "The team discusses the final design and financial constraints of a remote control project. They review the design details including rubber material, yellow and black color scheme, rounded shape, and buttons for teletext, favorite channels, and mute. The project manager reveals that the production cost exceeds the budget of €12.50, currently standing at €17. To meet the budget, they decide to remove speech recognition and the special yellow color, opting for a basic black and grey design. The team agrees to keep the rubber material for durability and trendiness, despite losing the curve design. They discuss the LCD display and its potential for more efficient use, but ultimately decide it’s not feasible to implement fully within the budget. The team evaluates the product based on user requirements, scoring it around 2.25 out of 5, with the main drawback being the lack of speech recognition. They agree that the product is reasonable for the price and discuss marketing strategies, including customizable covers. The team decides on a product name, ultimately choosing 'Triple R' (Real Reaction Remote). They agree to finalize the report and adjourn the meeting. The industrial designer attempts to save the final design image for the report, but faces technical issues. The team concludes with a positive outlook on the project despite the financial constraints.",
+  "summ_sents": [
+    "The team discusses the final design and financial constraints of a remote control project",
+    "They review the design details including rubber material, yellow and black color scheme, rounded shape, and buttons for teletext, favorite channels, and mute",
+    "The project manager reveals that the production cost exceeds the budget of €12.50, currently standing at €17",
+    "To meet the budget, they decide to remove speech recognition and the special yellow color, opting for a basic black and grey design",
+    "The team agrees to keep the rubber material for durability and trendiness, despite losing the curve design",
+    "They discuss the LCD display and its potential for more efficient use, but ultimately decide it’s not feasible to implement fully within the budget",
+    "The team evaluates the product based on user requirements, scoring it around 2.25 out of 5, with the main drawback being the lack of speech recognition",
+    "They agree that the product is reasonable for the price and discuss marketing strategies, including customizable covers",
+    "The team decides on a product name, ultimately choosing 'Triple R' (Real Reaction Remote)",
+    "They agree to finalize the report and adjourn the meeting",
+    "The industrial designer attempts to save the final design image for the report, but faces technical issues",
+    "The team concludes with a positive outlook on the project despite the financial constraints",
+    ""
+  ]
+}

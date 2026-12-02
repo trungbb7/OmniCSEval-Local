@@ -1,0 +1,18 @@
+{
+  "summary": "Graduate students and a professor discuss a research project involving a Wizard-of-Oz experiment to test an interactive system. They review test results from a recent trial where Litonya was the first subject, noting issues like mispronunciations, system breakdowns, and deviations from task instructions. Key problems identified include overly long reading tasks, unclear instructions, and the need for better introductions and task structuring. The group debates the use of a Bayesian network for decision-making, particularly for determining user intentions and actions like navigation or information-seeking. Grad A presents a pedagogical belief-net structure to organize concepts like Trajector, Source, Path, Goal, and Context. Professor B highlights the challenge of avoiding combinatorial complexity in the Bayesian network and suggests refining nodes to simplify decision-making. They discuss integrating the belief-net with the SmartKom system and how to extract relevant information from user input, context, and ontology. Grad D proposes a 'cognitive dispatcher' module to manage and combine information. The group plans a tiramisu tasting contest and a barbecue for Sunday, with Grad A unavailable due to a visit to his parents. They also plan a meeting with linguists to discuss dialogue tasks and system design. The conversation touches on broader goals of reusability and generalizability in their cognitive linguistics approach. Finally, they agree to continue meeting in the same location and discuss the strengths and weaknesses observed in Litonya’s performance.",
+  "summ_sents": [
+    "Graduate students and a professor discuss a research project involving a Wizard-of-Oz experiment to test an interactive system",
+    "They review test results from a recent trial where Litonya was the first subject, noting issues like mispronunciations, system breakdowns, and deviations from task instructions",
+    "Key problems identified include overly long reading tasks, unclear instructions, and the need for better introductions and task structuring",
+    "The group debates the use of a Bayesian network for decision-making, particularly for determining user intentions and actions like navigation or information-seeking",
+    "Grad A presents a pedagogical belief-net structure to organize concepts like Trajector, Source, Path, Goal, and Context",
+    "Professor B highlights the challenge of avoiding combinatorial complexity in the Bayesian network and suggests refining nodes to simplify decision-making",
+    "They discuss integrating the belief-net with the SmartKom system and how to extract relevant information from user input, context, and ontology",
+    "Grad D proposes a 'cognitive dispatcher' module to manage and combine information",
+    "The group plans a tiramisu tasting contest and a barbecue for Sunday, with Grad A unavailable due to a visit to his parents",
+    "They also plan a meeting with linguists to discuss dialogue tasks and system design",
+    "The conversation touches on broader goals of reusability and generalizability in their cognitive linguistics approach",
+    "Finally, they agree to continue meeting in the same location and discuss the strengths and weaknesses observed in Litonya’s performance",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "User initially searches for a restaurant serving American cuisine in the town center, but none is found. They then request Italian restaurants in the same area. Upon confirmation of 9 centrally located Italian restaurants, they accept one at 47-53 Regent Street (Zizzi) without specifying a price range. The user then inquires about a train from Kings Lynn to Cambridge on Monday. They find a train arriving in Cambridge by 08:58 and book it for 6 people. The booking details include reference number S080H7HT and total fee of 58.8 GBP. The conversation concludes with the user thanking the assistant for the information.",
+  "summ_sents": [
+    "User initially searches for a restaurant serving American cuisine in the town center, but none is found",
+    "They then request Italian restaurants in the same area",
+    "Upon confirmation of 9 centrally located Italian restaurants, they accept one at 47-53 Regent Street (Zizzi) without specifying a price range",
+    "The user then inquires about a train from Kings Lynn to Cambridge on Monday",
+    "They find a train arriving in Cambridge by 08:58 and book it for 6 people",
+    "The booking details include reference number S080H7HT and total fee of 58.8 GBP",
+    "The conversation concludes with the user thanking the assistant for the information",
+    ""
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "summary": "The CNN NEWSROOM discussion covered several critical aspects of the COVID-19 pandemic and its evolving situation globally and in the U.S.:. The U.S. faces rising risks of a second wave due to premature easing of lockdowns and social distancing measures. Many states are reopening businesses and services, such as restaurants, bars, and offices, with varying degrees of restrictions. Models predict a significant increase in deaths, with projections rising from 75,000 to over 130,000 by early August. The U.S. is projected to see a sharp rise in daily deaths, potentially reaching around 3,000 per day by early June. Factors contributing to the surge include increased mobility, inadequate testing, and insufficient contact tracing. Dr. Peter Hotez and Dr. Christopher Murray emphasized the importance of sustained social distancing until early June. Public health systems must be robustly scaled up to manage reopening safely. The White House’s optimism about a vaccine by the end of the year contrasts with scientific caution. Early antibody research targeting the spike protein of SARS-CoV-2 shows promise but requires further trials. European leaders committed $1 billion to accelerate vaccine and treatment development, with calls for global affordability. France’s new findings suggest earlier virus circulation in Europe. The U.S. President continues to blame China for the pandemic origins, while allies like the EU question U.S. intelligence contributions. Greece faces challenges with summer tourism resuming amid concerns of a second wave.",
+  "summ_sents": [
+    "The CNN NEWSROOM discussion covered several critical aspects of the COVID-19 pandemic and its evolving situation globally and in the U.S.:",
+    "The U.S. faces rising risks of a second wave due to premature easing of lockdowns and social distancing measures",
+    "Many states are reopening businesses and services, such as restaurants, bars, and offices, with varying degrees of restrictions",
+    "Models predict a significant increase in deaths, with projections rising from 75,000 to over 130,000 by early August",
+    "The U.S. is projected to see a sharp rise in daily deaths, potentially reaching around 3,000 per day by early June",
+    "Factors contributing to the surge include increased mobility, inadequate testing, and insufficient contact tracing",
+    "Dr. Peter Hotez and Dr. Christopher Murray emphasized the importance of sustained social distancing until early June",
+    "Public health systems must be robustly scaled up to manage reopening safely",
+    "The White House’s optimism about a vaccine by the end of the year contrasts with scientific caution",
+    "Early antibody research targeting the spike protein of SARS-CoV-2 shows promise but requires further trials",
+    "European leaders committed $1 billion to accelerate vaccine and treatment development, with calls for global affordability",
+    "France’s new findings suggest earlier virus circulation in Europe",
+    "The U.S. President continues to blame China for the pandemic origins, while allies like the EU question U.S. intelligence contributions",
+    "Greece faces challenges with summer tourism resuming amid concerns of a second wave",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "Steven reports chronic back pain lasting about two years, initially triggered by a hard fall while playing basketball. The pain is severe (7/10), sharp, and throbbing, radiating down his left leg with occasional numbness in his toes. Standing for long periods worsens the pain, while lying on his side provides relief. He has experienced occasional incontinence (once) and weakness when standing. Steven tried physical therapy and pain medications (unspecified white pills) with limited effectiveness. He has gained about 80 pounds in the past year and is now mostly sedentary. Steven has a history of smoking but quit. The doctor performs a physical exam and notes tenderness at the L4-L5 disk space, positive straight leg test, and decreased sensation in the right lateral thigh. An MRI reveals a herniated disk at L4-L5 with radiculopathy, causing nerve compression. The doctor recommends a spinal injection with corticosteroid to reduce inflammation and alleviate pain. Steven expresses fear of needles but agrees to the procedure with a sedative. The doctor suggests surgery if the injection and pain medications are ineffective. Steven schedules the injection for a follow-up visit.",
+  "summ_sents": [
+    "Steven reports chronic back pain lasting about two years, initially triggered by a hard fall while playing basketball",
+    "The pain is severe (7/10), sharp, and throbbing, radiating down his left leg with occasional numbness in his toes",
+    "Standing for long periods worsens the pain, while lying on his side provides relief",
+    "He has experienced occasional incontinence (once) and weakness when standing",
+    "Steven tried physical therapy and pain medications (unspecified white pills) with limited effectiveness",
+    "He has gained about 80 pounds in the past year and is now mostly sedentary",
+    "Steven has a history of smoking but quit",
+    "The doctor performs a physical exam and notes tenderness at the L4-L5 disk space, positive straight leg test, and decreased sensation in the right lateral thigh",
+    "An MRI reveals a herniated disk at L4-L5 with radiculopathy, causing nerve compression",
+    "The doctor recommends a spinal injection with corticosteroid to reduce inflammation and alleviate pain",
+    "Steven expresses fear of needles but agrees to the procedure with a sedative",
+    "The doctor suggests surgery if the injection and pain medications are ineffective",
+    "Steven schedules the injection for a follow-up visit",
+    ""
+  ]
+}

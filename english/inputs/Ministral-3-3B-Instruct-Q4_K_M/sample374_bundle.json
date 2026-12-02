@@ -1,0 +1,15 @@
+{
+  "summary": "A user plans to travel from Stansted Airport to Cambridge on Wednesday at 16:15. They book a single train ticket (TR1342) departing at 16:42. The ticket costs 10.1 GBP. The booking reference is 8MKSM72E. For dinner, they seek an Italian, upscale restaurant in Cambridge’s centre. The recommended option is Caffè Uno. They book a table for 1 person at 20:15. The reservation reference is LTN9KTVQ. The table is reserved for 15 minutes.",
+  "summ_sents": [
+    "A user plans to travel from Stansted Airport to Cambridge on Wednesday at 16:15",
+    "They book a single train ticket (TR1342) departing at 16:42",
+    "The ticket costs 10.1 GBP",
+    "The booking reference is 8MKSM72E",
+    "For dinner, they seek an Italian, upscale restaurant in Cambridge’s centre",
+    "The recommended option is Caffè Uno",
+    "They book a table for 1 person at 20:15",
+    "The reservation reference is LTN9KTVQ",
+    "The table is reserved for 15 minutes",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A group discusses various logistical and technical details related to speech recognition projects and data release. Topics include the use of an earplug microphone by Jeremy, which is wired and not wireless. They debate the process of obtaining consent from participants for releasing meeting recordings and transcripts, focusing on the timeline and method of communication. Adam initially set a release date of July 15th for the data, but the group discusses whether to set a specific deadline for responses or rely on the default assumption of consent if no response is received. They consider sending follow-up emails to ensure participants have received and acknowledged the information. The group also discusses the technical aspects of transcription, including the accuracy of transcripts, the handling of backchannels, and the use of specific headphones for better audio quality. They mention the need for additional disk space for experiments and the upcoming installation of new hard drives. Liz shares examples of transcription errors and corrections, highlighting the importance of double-checking transcripts. The group discusses the upcoming ISCA Workshop on Prosody in Speech Recognition and Understanding, with an accepted abstract and plans to submit a paper. They also touch on the status of automatic transcription and alignment projects, with plans to review alignments and process new data. Finally, they briefly discuss the annual report for DARPA and the need for status updates. The meeting concludes with a decision to alternate topics, with the next meeting focusing on automatic transcription status.",
+  "summ_sents": [
+    "A group discusses various logistical and technical details related to speech recognition projects and data release",
+    "Topics include the use of an earplug microphone by Jeremy, which is wired and not wireless",
+    "They debate the process of obtaining consent from participants for releasing meeting recordings and transcripts, focusing on the timeline and method of communication",
+    "Adam initially set a release date of July 15th for the data, but the group discusses whether to set a specific deadline for responses or rely on the default assumption of consent if no response is received",
+    "They consider sending follow-up emails to ensure participants have received and acknowledged the information",
+    "The group also discusses the technical aspects of transcription, including the accuracy of transcripts, the handling of backchannels, and the use of specific headphones for better audio quality",
+    "They mention the need for additional disk space for experiments and the upcoming installation of new hard drives",
+    "Liz shares examples of transcription errors and corrections, highlighting the importance of double-checking transcripts",
+    "The group discusses the upcoming ISCA Workshop on Prosody in Speech Recognition and Understanding, with an accepted abstract and plans to submit a paper",
+    "They also touch on the status of automatic transcription and alignment projects, with plans to review alignments and process new data",
+    "Finally, they briefly discuss the annual report for DARPA and the need for status updates",
+    "The meeting concludes with a decision to alternate topics, with the next meeting focusing on automatic transcription status",
+    ""
+  ]
+}

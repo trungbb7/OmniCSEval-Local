@@ -1,0 +1,10 @@
+{
+  "summary": "Person1 offers assistance and Person2 reports unauthorized charges on their debit card. Person1 asks for the card statement and Person2 provides it, highlighting the last four charges as suspicious. Person1 explains they will investigate the charges and temporarily freeze payments on them. Person2 expresses relief at the news.",
+  "summ_sents": [
+    "Person1 offers assistance and Person2 reports unauthorized charges on their debit card",
+    "Person1 asks for the card statement and Person2 provides it, highlighting the last four charges as suspicious",
+    "Person1 explains they will investigate the charges and temporarily freeze payments on them",
+    "Person2 expresses relief at the news",
+    ""
+  ]
+}

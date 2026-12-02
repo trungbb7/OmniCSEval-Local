@@ -1,0 +1,14 @@
+{
+  "summary": "A customer signed in as a subscription owner but couldn’t see their subscription or raise a support ticket. The Azure support agent (@AzureSupport) directed them to file a free subscription management support case via a provided link. The customer initially received an error stating they lacked support permissions. The agent asked for a screenshot of the error and clarified the correct steps to create a support request. The customer tried again as a global admin but still faced issues. The agent reiterated the correct process and provided the link again. The customer eventually confirmed they successfully created the support case and thanked the agent. The agent closed the conversation by expressing gratitude.",
+  "summ_sents": [
+    "A customer signed in as a subscription owner but couldn’t see their subscription or raise a support ticket",
+    "The Azure support agent (@AzureSupport) directed them to file a free subscription management support case via a provided link",
+    "The customer initially received an error stating they lacked support permissions",
+    "The agent asked for a screenshot of the error and clarified the correct steps to create a support request",
+    "The customer tried again as a global admin but still faced issues",
+    "The agent reiterated the correct process and provided the link again",
+    "The customer eventually confirmed they successfully created the support case and thanked the agent",
+    "The agent closed the conversation by expressing gratitude",
+    ""
+  ]
+}

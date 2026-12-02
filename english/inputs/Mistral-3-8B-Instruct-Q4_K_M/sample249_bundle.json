@@ -1,0 +1,23 @@
+{
+  "summary": "The doctor initiates a review of symptoms for Randy Gutierrez (DOB: 8/10/2020), a 2-year-old patient presenting with symptoms starting the previous evening. Randy has had a runny, clear nose with congestion, a non-barky cough, and ear pulling for about 24 hours. His temperature was 100.3°F rectally. Appetite was reduced but not completely lost, with varied intake (7 oz from a bottle and minimal cereal consumption). Randy appears irritable and restless, struggling to sleep. Randy’s older sister and a nephew (with a sinus infection) have also been sick. Treatments tried include saline mist, Tylenol, Baby Vick’s on feet, and a humidifier. The doctor examines Randy’s lungs and ears, finding no immediate red flags. Randy’s symptoms are consistent with a viral upper respiratory infection (URI), likely a cold. The doctor advises monitoring for a barky cough, which could indicate croup. If a barky cough develops, Randy should receive half a teaspoon of his sister’s cough medicine (for 5 days). Zarbee’s (for kids under 1 year) is recommended for nasal congestion. The doctor prescribes the same cough medicine for Randy’s caregiver to prevent sharing. For Randy’s worsening cradle cap (dandruff), the doctor recommends using Nizoral AD, Head & Shoulders, or Selsun Blue (regular strength) twice weekly, along with a soft brush and baby oil to remove scales. The caregiver should avoid getting shampoo in Randy’s eyes. Follow-up appointment is scheduled for one week later. Randy and his caregiver are cleared to leave as they do not have COVID-19.",
+  "summ_sents": [
+    "The doctor initiates a review of symptoms for Randy Gutierrez (DOB: 8/10/2020), a 2-year-old patient presenting with symptoms starting the previous evening",
+    "Randy has had a runny, clear nose with congestion, a non-barky cough, and ear pulling for about 24 hours",
+    "His temperature was 100.3°F rectally",
+    "Appetite was reduced but not completely lost, with varied intake (7 oz from a bottle and minimal cereal consumption)",
+    "Randy appears irritable and restless, struggling to sleep",
+    "Randy’s older sister and a nephew (with a sinus infection) have also been sick",
+    "Treatments tried include saline mist, Tylenol, Baby Vick’s on feet, and a humidifier",
+    "The doctor examines Randy’s lungs and ears, finding no immediate red flags",
+    "Randy’s symptoms are consistent with a viral upper respiratory infection (URI), likely a cold",
+    "The doctor advises monitoring for a barky cough, which could indicate croup",
+    "If a barky cough develops, Randy should receive half a teaspoon of his sister’s cough medicine (for 5 days)",
+    "Zarbee’s (for kids under 1 year) is recommended for nasal congestion",
+    "The doctor prescribes the same cough medicine for Randy’s caregiver to prevent sharing",
+    "For Randy’s worsening cradle cap (dandruff), the doctor recommends using Nizoral AD, Head & Shoulders, or Selsun Blue (regular strength) twice weekly, along with a soft brush and baby oil to remove scales",
+    "The caregiver should avoid getting shampoo in Randy’s eyes",
+    "Follow-up appointment is scheduled for one week later",
+    "Randy and his caregiver are cleared to leave as they do not have COVID-19",
+    ""
+  ]
+}

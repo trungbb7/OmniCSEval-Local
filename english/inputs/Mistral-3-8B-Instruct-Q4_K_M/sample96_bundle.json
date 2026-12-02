@@ -1,0 +1,15 @@
+{
+  "summary": "The doctor, Dax, begins by introducing himself to Diane, a 28-year-old female patient with a history of depression and hypertension, who presented to the ER due to severe lightheadedness and a blood pressure reading near 200. Diane describes her episode: she felt lightheaded and nearly fell while walking with her boyfriend, who took her to the ER. Diane reports frequent spikes in her blood pressure, often linked to travel and poor eating habits, and admits to not consistently monitoring her blood pressure or taking her medication (lisinopril) while traveling. She mentions ongoing therapy for depression, which has been helpful, and a strong support system. Diane also notes mild nasal congestion from seasonal allergies. During the physical exam, Dax notes a slight heart murmur, clear lungs, and trace pitting edema in her lower extremities. Diagnostic tests, including an ECG and echocardiogram, show chronic hypertension effects and a stable leaky heart valve. Dax’s assessment and plan include increasing Diane’s lisinopril dose to 40mg daily, encouraging continued blood pressure monitoring via the patient portal, and possibly adding a second medication if needed. For her depression, Dax decides to continue her current therapy approach, emphasizing she can reach out if needed. Diane has no questions and the visit concludes with a plan for follow-up.",
+  "summ_sents": [
+    "The doctor, Dax, begins by introducing himself to Diane, a 28-year-old female patient with a history of depression and hypertension, who presented to the ER due to severe lightheadedness and a blood pressure reading near 200",
+    "Diane describes her episode: she felt lightheaded and nearly fell while walking with her boyfriend, who took her to the ER",
+    "Diane reports frequent spikes in her blood pressure, often linked to travel and poor eating habits, and admits to not consistently monitoring her blood pressure or taking her medication (lisinopril) while traveling",
+    "She mentions ongoing therapy for depression, which has been helpful, and a strong support system",
+    "Diane also notes mild nasal congestion from seasonal allergies",
+    "During the physical exam, Dax notes a slight heart murmur, clear lungs, and trace pitting edema in her lower extremities",
+    "Diagnostic tests, including an ECG and echocardiogram, show chronic hypertension effects and a stable leaky heart valve",
+    "Dax’s assessment and plan include increasing Diane’s lisinopril dose to 40mg daily, encouraging continued blood pressure monitoring via the patient portal, and possibly adding a second medication if needed",
+    "For her depression, Dax decides to continue her current therapy approach, emphasizing she can reach out if needed",
+    "Diane has no questions and the visit concludes with a plan for follow-up."
+  ]
+}

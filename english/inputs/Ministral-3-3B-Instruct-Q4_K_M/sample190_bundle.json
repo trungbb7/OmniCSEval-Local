@@ -1,0 +1,13 @@
+{
+  "summary": "Doctor inquires about the patient’s post-laser surgery recovery, noting no recent fevers, chest pain, nausea, or vomiting. Patient confirms feeling generally well and has not experienced these symptoms. Doctor mentions increased follow-ups due to diabetes. Patient agrees and expresses relief about potential improvement from prostatic hypertrophy. Doctor also asks about ongoing endocrinologist visits for Graves disease. Patient confirms continued care. Doctor concludes there are no immediate significant issues. Patient reassures there are none either",
+  "summ_sents": [
+    "Doctor inquires about the patient’s post-laser surgery recovery, noting no recent fevers, chest pain, nausea, or vomiting",
+    "Patient confirms feeling generally well and has not experienced these symptoms",
+    "Doctor mentions increased follow-ups due to diabetes",
+    "Patient agrees and expresses relief about potential improvement from prostatic hypertrophy",
+    "Doctor also asks about ongoing endocrinologist visits for Graves disease",
+    "Patient confirms continued care",
+    "Doctor concludes there are no immediate significant issues",
+    "Patient reassures there are none either"
+  ]
+}

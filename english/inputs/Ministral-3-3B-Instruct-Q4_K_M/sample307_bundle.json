@@ -1,0 +1,15 @@
+{
+  "summary": "Patient Sarah Smith reports experiencing shortness of breath while sitting and watching TV for about an hour, alongside a cough that started the day before. Her symptoms include increased heart rate and chest discomfort, exacerbated by her recent C-section four weeks ago. She had a C-section four weeks prior and took Codeine for pain, though she hasn’t used it regularly in the past week. Sarah also mentions an allergy to Ibuprofen. Upon measuring her heart rate, she counted thirty beats. Doctor Gohil suspects potential post-C-section complications, such as pulmonary embolism or deep vein thrombosis. Given her symptoms and medical history, the doctor advises Sarah to seek immediate hospital care. She prefers to go herself with her baby rather than calling an ambulance. Doctor emphasizes the need for a medical evaluation to rule out clots or other serious conditions.",
+  "summ_sents": [
+    "Patient Sarah Smith reports experiencing shortness of breath while sitting and watching TV for about an hour, alongside a cough that started the day before",
+    "Her symptoms include increased heart rate and chest discomfort, exacerbated by her recent C-section four weeks ago",
+    "She had a C-section four weeks prior and took Codeine for pain, though she hasn’t used it regularly in the past week",
+    "Sarah also mentions an allergy to Ibuprofen",
+    "Upon measuring her heart rate, she counted thirty beats",
+    "Doctor Gohil suspects potential post-C-section complications, such as pulmonary embolism or deep vein thrombosis",
+    "Given her symptoms and medical history, the doctor advises Sarah to seek immediate hospital care",
+    "She prefers to go herself with her baby rather than calling an ambulance",
+    "Doctor emphasizes the need for a medical evaluation to rule out clots or other serious conditions",
+    ""
+  ]
+}

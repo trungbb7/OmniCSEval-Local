@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# invites #Person2# (Jessica) to see a movie that is a smash hit. Jessica declines as she is waiting for Paul, who is late. #Person1# mentions the movie is about to start and speculates Paul might not show up, referencing past behavior. Jessica agrees that Paul has been unreliable before and expresses frustration, calling this the last straw. #Person1# suggests Jessica should consider dating someone else. Jessica agrees and decides to go to the movie with #Person1# (Sandy) instead.",
+  "summ_sents": [
+    "#Person1# invites #Person2# (Jessica) to see a movie that is a smash hit",
+    "Jessica declines as she is waiting for Paul, who is late",
+    "#Person1# mentions the movie is about to start and speculates Paul might not show up, referencing past behavior",
+    "Jessica agrees that Paul has been unreliable before and expresses frustration, calling this the last straw",
+    "#Person1# suggests Jessica should consider dating someone else",
+    "Jessica agrees and decides to go to the movie with #Person1# (Sandy) instead",
+    ""
+  ]
+}

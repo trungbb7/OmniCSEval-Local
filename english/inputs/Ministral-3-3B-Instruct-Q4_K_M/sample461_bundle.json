@@ -1,0 +1,15 @@
+{
+  "summary": "User plans a luxurious day and requests an Italian restaurant in the town centre. They receive a recommendation for Clowns Cafe. They successfully book a table for 8 people on Wednesday at 13:15. Reference number provided: XLDDAGQJ. User also inquires about a train to Stansted Airport on Thursday arriving by 19:30. Booked train: TR5476, leaves Cambridge at 18:40, arrives at Stansted at 19:08. Travel time is 28 minutes. User confirms they’re done and expresses gratitude. Enjoying the dining experience and looking forward to future visits.",
+  "summ_sents": [
+    "User plans a luxurious day and requests an Italian restaurant in the town centre",
+    "They receive a recommendation for Clowns Cafe",
+    "They successfully book a table for 8 people on Wednesday at 13:15",
+    "Reference number provided: XLDDAGQJ",
+    "User also inquires about a train to Stansted Airport on Thursday arriving by 19:30",
+    "Booked train: TR5476, leaves Cambridge at 18:40, arrives at Stansted at 19:08",
+    "Travel time is 28 minutes",
+    "User confirms they’re done and expresses gratitude",
+    "Enjoying the dining experience and looking forward to future visits",
+    ""
+  ]
+}

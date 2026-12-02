@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# inquires about the location of Q-Duck, a famous roast-duck store, near the second intersection of the street. #Person2# clarifies that the store has relocated and no longer exists in that area. Despite the absence of Q-Duck, #Person1# notes the significant changes in the area over the past decade, including the proliferation of supermarkets, shopping malls, and department stores. #Person2# humorously admits they enjoy these changes but struggle with navigating supermarkets. #Person1# shares their own experience of getting lost multiple times ten years ago due to limited English directions. Nowadays, with more English signs and frequent spelling errors, navigation appears easier.",
+  "summ_sents": [
+    "#Person1# inquires about the location of Q-Duck, a famous roast-duck store, near the second intersection of the street",
+    "#Person2# clarifies that the store has relocated and no longer exists in that area",
+    "Despite the absence of Q-Duck, #Person1# notes the significant changes in the area over the past decade, including the proliferation of supermarkets, shopping malls, and department stores",
+    "#Person2# humorously admits they enjoy these changes but struggle with navigating supermarkets",
+    "#Person1# shares their own experience of getting lost multiple times ten years ago due to limited English directions",
+    "Nowadays, with more English signs and frequent spelling errors, navigation appears easier",
+    ""
+  ]
+}

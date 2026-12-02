@@ -1,0 +1,10 @@
+{
+  "summary": "The user initially inquires about nightclubs on the west side but is informed there are none. The assistant suggests visiting **Kettle’s Yard** in the west, which is free and has a postcode of **CB30 3AQ**. The user then requests a reservation at **Royal Spice Restaurant** for one person on **Wednesday at 18:45**, which is successfully booked with reference number **SVJX0QE7**. The user declines further assistance and thanks the assistant.",
+  "summ_sents": [
+    "The user initially inquires about nightclubs on the west side but is informed there are none",
+    "The assistant suggests visiting **Kettle’s Yard** in the west, which is free and has a postcode of **CB30 3AQ**",
+    "The user then requests a reservation at **Royal Spice Restaurant** for one person on **Wednesday at 18:45**, which is successfully booked with reference number **SVJX0QE7**",
+    "The user declines further assistance and thanks the assistant",
+    ""
+  ]
+}

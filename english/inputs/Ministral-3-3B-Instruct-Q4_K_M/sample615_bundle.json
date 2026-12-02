@@ -1,0 +1,14 @@
+{
+  "summary": "A 14-year-old patient reports persistent left knee pain since 2007. The family previously consulted an orthopedist in November 2007, who diagnosed left patellar chondromalacia and recommended physical therapy (PT) with patellar tracking exercises. Despite PT, the pain worsened significantly. The patient’s mother had already referred her to PT but found it unbearable. The doctor noted the patient’s severe pain and suggested a lateral capsular release surgery as a minimally invasive outpatient procedure to realign the kneecap. The surgery aims to address partial dislocation. The risks include low infection risk (<1%), anesthesia, bleeding, altered sensation/motion, procedure failure, rehab needs, and swelling. The family and patient agree to proceed with surgery to resume soccer.",
+  "summ_sents": [
+    "A 14-year-old patient reports persistent left knee pain since 2007",
+    "The family previously consulted an orthopedist in November 2007, who diagnosed left patellar chondromalacia and recommended physical therapy (PT) with patellar tracking exercises",
+    "Despite PT, the pain worsened significantly",
+    "The patient’s mother had already referred her to PT but found it unbearable",
+    "The doctor noted the patient’s severe pain and suggested a lateral capsular release surgery as a minimally invasive outpatient procedure to realign the kneecap",
+    "The surgery aims to address partial dislocation",
+    "The risks include low infection risk (<1%), anesthesia, bleeding, altered sensation/motion, procedure failure, rehab needs, and swelling",
+    "The family and patient agree to proceed with surgery to resume soccer",
+    ""
+  ]
+}

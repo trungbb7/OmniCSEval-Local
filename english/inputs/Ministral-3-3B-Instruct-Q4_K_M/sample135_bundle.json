@@ -1,0 +1,13 @@
+{
+  "summary": "The user initially sought an Italian restaurant on the west side, specifically mentioning **prezzo** and **la margherita**. La Margherita was identified as cheaper. The user declined booking and requested the address and postcode, which were provided as **15 Magdalene Street, City Centre, CB30 AF**. Upon further request, the user needed a boat-themed venue, and **Camboats** in the east was mentioned. Its location was given as **The Plough, Green End, Fen Ditton**, with a phone number **01223 902 112**. The user then arranged a taxi to travel from **La Margherita (03:45)** to **Camboats**. A red Toyota taxi (contact: **07041828683**) was booked for this trip.",
+  "summ_sents": [
+    "The user initially sought an Italian restaurant on the west side, specifically mentioning **prezzo** and **la margherita**",
+    "La Margherita was identified as cheaper",
+    "The user declined booking and requested the address and postcode, which were provided as **15 Magdalene Street, City Centre, CB30 AF**",
+    "Upon further request, the user needed a boat-themed venue, and **Camboats** in the east was mentioned",
+    "Its location was given as **The Plough, Green End, Fen Ditton**, with a phone number **01223 902 112**",
+    "The user then arranged a taxi to travel from **La Margherita (03:45)** to **Camboats**",
+    "A red Toyota taxi (contact: **07041828683**) was booked for this trip",
+    ""
+  ]
+}

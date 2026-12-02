@@ -1,0 +1,11 @@
+{
+  "summary": "A frustrated customer vents about being stranded on a Southwest Airlines inbound flight at MCO due to a terminal closure that was resolved over an hour earlier. The customer insists the terminal is open and accuses Southwest of unnecessarily keeping passengers on the plane. The airline agent initially denies the terminal is open and directs the customer to check another account for updates. The customer calls out the agent for providing incorrect info and threatens to bill Southwest for lost time. The agent then acknowledges the delay and promises to get passengers off the plane ASAP.",
+  "summ_sents": [
+    "A frustrated customer vents about being stranded on a Southwest Airlines inbound flight at MCO due to a terminal closure that was resolved over an hour earlier",
+    "The customer insists the terminal is open and accuses Southwest of unnecessarily keeping passengers on the plane",
+    "The airline agent initially denies the terminal is open and directs the customer to check another account for updates",
+    "The customer calls out the agent for providing incorrect info and threatens to bill Southwest for lost time",
+    "The agent then acknowledges the delay and promises to get passengers off the plane ASAP",
+    ""
+  ]
+}

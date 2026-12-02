@@ -1,0 +1,12 @@
+{
+  "summary": "Customer Neil reports that his British Airways flight (935 from Ncl to London) is delayed due to fog, causing him to miss his connecting flight to Chicago. The agent acknowledges the delay and informs Neil that rebooking options will be discussed upon his arrival at London Heathrow, but they cannot reroute him via Amsterdam or Dublin. Neil expresses frustration, stating he has been queuing for over three hours and the rebooking queue exceeds three and a half hours. He criticizes the lack of customer care and suggests more staff are needed to manage the situation. The agent apologizes for the inconvenience and assures Neil that staff are working diligently to process rebookings as quickly as possible. Neil remains dissatisfied, emphasizing the long wait and the perceived inadequacy of staffing.",
+  "summ_sents": [
+    "Customer Neil reports that his British Airways flight (935 from Ncl to London) is delayed due to fog, causing him to miss his connecting flight to Chicago",
+    "The agent acknowledges the delay and informs Neil that rebooking options will be discussed upon his arrival at London Heathrow, but they cannot reroute him via Amsterdam or Dublin",
+    "Neil expresses frustration, stating he has been queuing for over three hours and the rebooking queue exceeds three and a half hours",
+    "He criticizes the lack of customer care and suggests more staff are needed to manage the situation",
+    "The agent apologizes for the inconvenience and assures Neil that staff are working diligently to process rebookings as quickly as possible",
+    "Neil remains dissatisfied, emphasizing the long wait and the perceived inadequacy of staffing",
+    ""
+  ]
+}

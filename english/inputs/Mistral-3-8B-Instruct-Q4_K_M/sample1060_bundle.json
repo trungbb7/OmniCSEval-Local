@@ -1,0 +1,13 @@
+{
+  "summary": "A customer inquires about their 17:35 train from Swindon to Reading, discovering the line is closed between Swindon and Didcot due to engineering works. The agent confirms the train will divert via Chippenham and then take the Berks and Hants (B&H) line to Reading, arriving at 19:05. The customer notes the route is much longer but appreciates the convenience of avoiding bus transfers and road diversions, especially since the M4 is also closed between Junctions 12 and 13. The agent explains the scenic but lengthy alternative route, passing through Melksham, Hungerford, Newbury, and Aldermaston. The customer humorously acknowledges the detour but prefers the train over a bus-to-train alternative. The agent reassures the customer of a pleasant and safe journey. The customer thanks the agent for the help and information.",
+  "summ_sents": [
+    "A customer inquires about their 17:35 train from Swindon to Reading, discovering the line is closed between Swindon and Didcot due to engineering works",
+    "The agent confirms the train will divert via Chippenham and then take the Berks and Hants (B&H) line to Reading, arriving at 19:05",
+    "The customer notes the route is much longer but appreciates the convenience of avoiding bus transfers and road diversions, especially since the M4 is also closed between Junctions 12 and 13",
+    "The agent explains the scenic but lengthy alternative route, passing through Melksham, Hungerford, Newbury, and Aldermaston",
+    "The customer humorously acknowledges the detour but prefers the train over a bus-to-train alternative",
+    "The agent reassures the customer of a pleasant and safe journey",
+    "The customer thanks the agent for the help and information",
+    ""
+  ]
+}

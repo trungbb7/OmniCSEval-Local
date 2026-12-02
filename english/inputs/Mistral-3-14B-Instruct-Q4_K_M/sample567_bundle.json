@@ -1,0 +1,15 @@
+{
+  "summary": "Daniel, a 26-year-old patient with a history of asthma, hayfever, and allergies to dust, contacts Babylon Health for a consultation. He reports a tight chest, slight shortness of breath, and wheezing for about three hours, along with lingering cold symptoms including a persistent cough. Daniel mentions he has not used his Clenil (steroid inhaler) or Ventolin (Salbutamol) inhalers for about a week due to running out and forgetting to refill them. He also reveals a past severe asthma exacerbation at age 16-17, requiring intubation and hospitalization. Doctor Joe prescribes a repeat of Daniel’s inhalers and a 5-day course of oral steroids to manage his asthma symptoms. He advises Daniel to use the Clenil Modulite in the morning and Ventolin as needed, but to seek further medical attention if he needs Ventolin more than every three hours. The doctor also recommends a spacer device for better medication delivery and suggests taking time off work to rest. Daniel expresses concern about avoiding another severe asthma attack and is reassured by the doctor’s plan. The doctor emphasizes seeking immediate help if symptoms worsen or become concerning.",
+  "summ_sents": [
+    "Daniel, a 26-year-old patient with a history of asthma, hayfever, and allergies to dust, contacts Babylon Health for a consultation",
+    "He reports a tight chest, slight shortness of breath, and wheezing for about three hours, along with lingering cold symptoms including a persistent cough",
+    "Daniel mentions he has not used his Clenil (steroid inhaler) or Ventolin (Salbutamol) inhalers for about a week due to running out and forgetting to refill them",
+    "He also reveals a past severe asthma exacerbation at age 16-17, requiring intubation and hospitalization",
+    "Doctor Joe prescribes a repeat of Daniel’s inhalers and a 5-day course of oral steroids to manage his asthma symptoms",
+    "He advises Daniel to use the Clenil Modulite in the morning and Ventolin as needed, but to seek further medical attention if he needs Ventolin more than every three hours",
+    "The doctor also recommends a spacer device for better medication delivery and suggests taking time off work to rest",
+    "Daniel expresses concern about avoiding another severe asthma attack and is reassured by the doctor’s plan",
+    "The doctor emphasizes seeking immediate help if symptoms worsen or become concerning",
+    ""
+  ]
+}

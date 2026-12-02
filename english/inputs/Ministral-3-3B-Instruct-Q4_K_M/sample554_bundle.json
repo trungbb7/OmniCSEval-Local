@@ -1,0 +1,13 @@
+{
+  "summary": "During the conversation, the patient shares their family history with the doctor. The patient reports losing both parents. Their two brothers, aged sixty-eight and seventy-seven, are doing well. The patient is in the middle age group. The patient mentions a history of neonatal deaths (twins who died at birth). The patient also notes that multiple family members have diabetes and heart attacks. The patient has two sons, aged fifty-four and fifty-seven, who are doing well.",
+  "summ_sents": [
+    "During the conversation, the patient shares their family history with the doctor",
+    "The patient reports losing both parents",
+    "Their two brothers, aged sixty-eight and seventy-seven, are doing well",
+    "The patient is in the middle age group",
+    "The patient mentions a history of neonatal deaths (twins who died at birth)",
+    "The patient also notes that multiple family members have diabetes and heart attacks",
+    "The patient has two sons, aged fifty-four and fifty-seven, who are doing well",
+    ""
+  ]
+}

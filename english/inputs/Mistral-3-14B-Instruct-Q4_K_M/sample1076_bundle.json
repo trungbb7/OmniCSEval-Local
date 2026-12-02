@@ -1,0 +1,11 @@
+{
+  "summary": "User requests a moderately priced restaurant in the city center. Assistant suggests **Cotto**, a British restaurant, and books a table for **7 people at 15:45 on Monday** with reference **BNH1DKPW**. User then asks for train tickets from **Birmingham New Street to Cambridge** before 12:00 on the same day. Assistant books **7 tickets** on **TR6309** (departs **08:40**, arrives **11:23**) with reference **CGILQN2G**. User confirms and ends the conversation.",
+  "summ_sents": [
+    "User requests a moderately priced restaurant in the city center",
+    "Assistant suggests **Cotto**, a British restaurant, and books a table for **7 people at 15:45 on Monday** with reference **BNH1DKPW**",
+    "User then asks for train tickets from **Birmingham New Street to Cambridge** before 12:00 on the same day",
+    "Assistant books **7 tickets** on **TR6309** (departs **08:40**, arrives **11:23**) with reference **CGILQN2G**",
+    "User confirms and ends the conversation",
+    ""
+  ]
+}

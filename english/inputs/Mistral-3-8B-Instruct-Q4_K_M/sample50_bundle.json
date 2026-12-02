@@ -1,0 +1,19 @@
+{
+  "summary": "The doctor greets Martha and introduces her to DAX (likely a medical assistant or AI tool). Martha responds positively and shares she is doing well, having traveled recently and received her vaccine. The doctor inquires about Martha’s health, focusing on her congestive heart failure, depression, and hypertension. Martha reports she has been adhering to a low-sodium diet, taking her heart failure medications, and attending weekly therapy for depression without any suicidal ideation. She mentions occasional forgetfulness with her blood pressure medication, especially during stressful work periods. The doctor performs a physical exam and notes an elevated blood pressure, a systolic ejection murmur, and mild edema in Martha’s legs. The echocardiogram from last year shows reduced heart function (45%) and mitral regurgitation. The doctor plans to increase Martha’s lisinopril to 40mg/day and start a low-dose diuretic (Lasix). The lipid panel shows slightly elevated cholesterol, prompting a repeat test. The doctor emphasizes the importance of better blood pressure control and suggests daily blood pressure monitoring for a week. Martha asks if she can take all her medications at once, to which the doctor confirms she can. The doctor also reminds Martha she is due for a mammogram. The conversation concludes with a positive note, and the doctor finalizes Martha’s medical notes.",
+  "summ_sents": [
+    "The doctor greets Martha and introduces her to DAX (likely a medical assistant or AI tool)",
+    "Martha responds positively and shares she is doing well, having traveled recently and received her vaccine",
+    "The doctor inquires about Martha’s health, focusing on her congestive heart failure, depression, and hypertension",
+    "Martha reports she has been adhering to a low-sodium diet, taking her heart failure medications, and attending weekly therapy for depression without any suicidal ideation",
+    "She mentions occasional forgetfulness with her blood pressure medication, especially during stressful work periods",
+    "The doctor performs a physical exam and notes an elevated blood pressure, a systolic ejection murmur, and mild edema in Martha’s legs",
+    "The echocardiogram from last year shows reduced heart function (45%) and mitral regurgitation",
+    "The doctor plans to increase Martha’s lisinopril to 40mg/day and start a low-dose diuretic (Lasix)",
+    "The lipid panel shows slightly elevated cholesterol, prompting a repeat test",
+    "The doctor emphasizes the importance of better blood pressure control and suggests daily blood pressure monitoring for a week",
+    "Martha asks if she can take all her medications at once, to which the doctor confirms she can",
+    "The doctor also reminds Martha she is due for a mammogram",
+    "The conversation concludes with a positive note, and the doctor finalizes Martha’s medical notes",
+    ""
+  ]
+}

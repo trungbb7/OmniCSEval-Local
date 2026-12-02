@@ -1,0 +1,19 @@
+{
+  "summary": "During the visit, the doctor and patient discuss Emily’s sudden visual distortions and blurring. Patient mentions she has a history of macular degeneration. The technician notes decreased vision in reading, straight lines, and crooked door frames. Patient also reports difficulty adjusting to dim restaurant lights. Doctor inquires about her favorite restaurant (McDonald’s) and her eggplant parm. Patient admits to smoking a pack daily, struggling to quit. Doctor asks about blood pressure management, which Patient reports inconsistently tracking. Eye exam reveals findings consistent with advanced wet age-related macular degeneration (AMD). Key findings include drusen deposits, retinal pigment epithelium changes, subretinal fluid, exudates, and choroidal neovascularization. Fluorescein angiography confirms focal leakage in the right eye. Doctor explains wet AMD progresses with abnormal blood vessel growth beneath the retina, causing severe vision loss. Proposed treatment: monthly Lucentis injections to slow progression. Patient expresses understanding but no questions.",
+  "summ_sents": [
+    "During the visit, the doctor and patient discuss Emily’s sudden visual distortions and blurring",
+    "Patient mentions she has a history of macular degeneration",
+    "The technician notes decreased vision in reading, straight lines, and crooked door frames",
+    "Patient also reports difficulty adjusting to dim restaurant lights",
+    "Doctor inquires about her favorite restaurant (McDonald’s) and her eggplant parm",
+    "Patient admits to smoking a pack daily, struggling to quit",
+    "Doctor asks about blood pressure management, which Patient reports inconsistently tracking",
+    "Eye exam reveals findings consistent with advanced wet age-related macular degeneration (AMD)",
+    "Key findings include drusen deposits, retinal pigment epithelium changes, subretinal fluid, exudates, and choroidal neovascularization",
+    "Fluorescein angiography confirms focal leakage in the right eye",
+    "Doctor explains wet AMD progresses with abnormal blood vessel growth beneath the retina, causing severe vision loss",
+    "Proposed treatment: monthly Lucentis injections to slow progression",
+    "Patient expresses understanding but no questions",
+    ""
+  ]
+}

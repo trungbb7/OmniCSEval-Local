@@ -1,0 +1,19 @@
+{
+  "summary": "Patient Barbara, a 39-year-old graphics designer, presents with severe symptoms including persistent diarrhoea (initially watery, now loose), frequent vomiting (including liquids like water and tea), high fever, and abdominal pain centered around the navel. She reports an urge to urinate and mentions passing urine normally an hour prior. Her brother and peers in school also exhibit similar symptoms. Barbara’s symptoms began three days ago after trying to eat breakfast. She has no history of diarrhoea or constipation, no recent travel, and no recent medical issues besides occasional menstrual cramps. She tried oral rehydration salts (ORS) three times daily but reports no improvement. Doctor Smith diagnoses possible infectious gastroenteritis (likely viral or bacterial). Recommends urgent stool sample collection for bacterial infection confirmation. Emphasizes hydration with small sips of ORS, avoiding solid food until symptoms improve. Schedules an urgent appointment for clinic visit to check hydration and send stool samples. Advises calling back if symptoms worsen significantly. Encourages avoiding heavy foods like fruit, vegetables, and milk until recovery. Patient agrees to book an appointment through the support line.",
+  "summ_sents": [
+    "Patient Barbara, a 39-year-old graphics designer, presents with severe symptoms including persistent diarrhoea (initially watery, now loose), frequent vomiting (including liquids like water and tea), high fever, and abdominal pain centered around the navel",
+    "She reports an urge to urinate and mentions passing urine normally an hour prior",
+    "Her brother and peers in school also exhibit similar symptoms",
+    "Barbara’s symptoms began three days ago after trying to eat breakfast",
+    "She has no history of diarrhoea or constipation, no recent travel, and no recent medical issues besides occasional menstrual cramps",
+    "She tried oral rehydration salts (ORS) three times daily but reports no improvement",
+    "Doctor Smith diagnoses possible infectious gastroenteritis (likely viral or bacterial)",
+    "Recommends urgent stool sample collection for bacterial infection confirmation",
+    "Emphasizes hydration with small sips of ORS, avoiding solid food until symptoms improve",
+    "Schedules an urgent appointment for clinic visit to check hydration and send stool samples",
+    "Advises calling back if symptoms worsen significantly",
+    "Encourages avoiding heavy foods like fruit, vegetables, and milk until recovery",
+    "Patient agrees to book an appointment through the support line",
+    ""
+  ]
+}

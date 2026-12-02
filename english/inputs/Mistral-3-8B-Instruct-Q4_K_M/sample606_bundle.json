@@ -1,0 +1,11 @@
+{
+  "summary": "The user initially requests dinner reservations for five people at **India House** (31 Newnham Road, Newnham) on **Saturday**, but the assistant clarifies they cannot perform bookings yet. The assistant then proceeds with unrelated bookings for **Wednesday (14:00 for 4 people, ref: MNFWDWLV)** and **Saturday evening** (later cancelled) for the user, providing reference numbers (MNFWDWLV for Wednesday, then I64XBD1R for Sunday after cancellation). The user then cancels Saturday and books **Sunday at 14:00 for 4 people (ref: I64XBD1R)** before changing plans to **Monday at 14:00 for 4 people (ref: E7SLGC6T)**. Finally, the user asks for a **luxury 3-star hotel with free Wi-Fi and parking**, and the assistant suggests **Gonville Hotel** or **Lensfield Hotel**, requesting confirmation on which to book. The assistant then asks for the **booking day, time, and number of people** for the hotel.",
+  "summ_sents": [
+    "The user initially requests dinner reservations for five people at **India House** (31 Newnham Road, Newnham) on **Saturday**, but the assistant clarifies they cannot perform bookings yet",
+    "The assistant then proceeds with unrelated bookings for **Wednesday (14:00 for 4 people, ref: MNFWDWLV)** and **Saturday evening** (later cancelled) for the user, providing reference numbers (MNFWDWLV for Wednesday, then I64XBD1R for Sunday after cancellation)",
+    "The user then cancels Saturday and books **Sunday at 14:00 for 4 people (ref: I64XBD1R)** before changing plans to **Monday at 14:00 for 4 people (ref: E7SLGC6T)**",
+    "Finally, the user asks for a **luxury 3-star hotel with free Wi-Fi and parking**, and the assistant suggests **Gonville Hotel** or **Lensfield Hotel**, requesting confirmation on which to book",
+    "The assistant then asks for the **booking day, time, and number of people** for the hotel",
+    ""
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "summary": "Person1 inquires about the Fixed Asset Loan and Person2 requests more details. They discuss repayment terms, which range from 1 year to 10 years. Repayments can be made monthly or quarterly. Person2 learns that each instalment includes both principal and interest. After weighing advantages, Person2 decides to proceed with the loan.",
+  "summ_sents": [
+    "Person1 inquires about the Fixed Asset Loan and Person2 requests more details",
+    "They discuss repayment terms, which range from 1 year to 10 years",
+    "Repayments can be made monthly or quarterly",
+    "Person2 learns that each instalment includes both principal and interest",
+    "After weighing advantages, Person2 decides to proceed with the loan",
+    ""
+  ]
+}

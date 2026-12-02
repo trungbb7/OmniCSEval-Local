@@ -1,0 +1,13 @@
+{
+  "summary": "User initially searches for an American cuisine restaurant in the town center but finds none. They then request an Italian restaurant in the same area, and after a second confirmation, 9 centrally located Italian restaurants are found. The user selects **Zizzi** at **47-53 Regent Street** without specifying a price range. Next, the user asks for a train from **Kings Lynn to Cambridge** on **Monday**, but the assistant mistakenly references **Friday**. After clarification, a train arriving at **08:58** is found, and the user books **6 tickets** for **TR4758** with a total fee of **£58.80**, payable at the station. The booking reference number provided is **S080H7HT**. The user confirms no further assistance is needed.",
+  "summ_sents": [
+    "User initially searches for an American cuisine restaurant in the town center but finds none",
+    "They then request an Italian restaurant in the same area, and after a second confirmation, 9 centrally located Italian restaurants are found",
+    "The user selects **Zizzi** at **47-53 Regent Street** without specifying a price range",
+    "Next, the user asks for a train from **Kings Lynn to Cambridge** on **Monday**, but the assistant mistakenly references **Friday**",
+    "After clarification, a train arriving at **08:58** is found, and the user books **6 tickets** for **TR4758** with a total fee of **£58.80**, payable at the station",
+    "The booking reference number provided is **S080H7HT**",
+    "The user confirms no further assistance is needed",
+    ""
+  ]
+}

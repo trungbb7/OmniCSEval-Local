@@ -1,0 +1,13 @@
+{
+  "summary": "Customer Robert expresses frustration on social media about a delayed Delta flight DL 5733, which he cannot miss due to a shuttle to his family’s house. The agent initially confirms all flights are on time but asks if he was informed of a delay at the gate. Robert confirms a 15-minute delay was announced 45 minutes prior. The agent requests Robert DM his confirmation number for further assistance. After receiving the confirmation, the agent apologizes and acknowledges the delay but Robert dismisses the generic apology as unhelpful, stating he’s received the same response for 3 years. The agent acknowledges his feedback and notes the flight has landed. The agent offers further assistance if needed.",
+  "summ_sents": [
+    "Customer Robert expresses frustration on social media about a delayed Delta flight DL 5733, which he cannot miss due to a shuttle to his family’s house",
+    "The agent initially confirms all flights are on time but asks if he was informed of a delay at the gate",
+    "Robert confirms a 15-minute delay was announced 45 minutes prior",
+    "The agent requests Robert DM his confirmation number for further assistance",
+    "After receiving the confirmation, the agent apologizes and acknowledges the delay but Robert dismisses the generic apology as unhelpful, stating he’s received the same response for 3 years",
+    "The agent acknowledges his feedback and notes the flight has landed",
+    "The agent offers further assistance if needed",
+    ""
+  ]
+}

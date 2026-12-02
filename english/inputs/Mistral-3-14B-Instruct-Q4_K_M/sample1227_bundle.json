@@ -1,0 +1,13 @@
+{
+  "summary": "A customer (@115890) reached out to DellCares (@DellCares) about a computer issue caused by a Windows update that locked their desktop and affected their Dell monitor. DellCares (@481928) initially asked for a DM with details including the system service tag and registered owner name. The customer clarified it was primarily a Windows issue but involved their Dell monitor. DellCares suggested contacting Microsoft for further assistance since their support was limited to hardware functionality. The customer later informed DellCares that malicious programs were the root cause, which they were resolving. DellCares archived the case temporarily and offered further assistance if needed. The conversation concluded with the customer expressing gratitude and DellCares reiterating their availability.",
+  "summ_sents": [
+    "A customer (@115890) reached out to DellCares (@DellCares) about a computer issue caused by a Windows update that locked their desktop and affected their Dell monitor",
+    "DellCares (@481928) initially asked for a DM with details including the system service tag and registered owner name",
+    "The customer clarified it was primarily a Windows issue but involved their Dell monitor",
+    "DellCares suggested contacting Microsoft for further assistance since their support was limited to hardware functionality",
+    "The customer later informed DellCares that malicious programs were the root cause, which they were resolving",
+    "DellCares archived the case temporarily and offered further assistance if needed",
+    "The conversation concluded with the customer expressing gratitude and DellCares reiterating their availability",
+    ""
+  ]
+}

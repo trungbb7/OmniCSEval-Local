@@ -1,0 +1,19 @@
+{
+  "summary": "Doctor checks in on Betty after her recent heart attack and stent placement in the right coronary artery. Betty expresses gratitude for being alive but mentions ongoing struggles and fear from the experience. Doctor inquires about her recovery since returning home two weeks prior, and Betty reports feeling better but still limited to light activities. Betty confirms no chest pain since the procedure, though she experiences mild shortness of breath when walking up/down stairs. Doctor confirms Betty’s wrist, used for cardiac catheterization, is healing well with no signs of infection. Doctor reassures Betty about her medication regimen, including Brilinta (twice daily) and baby aspirin (once daily), emphasizing their importance to prevent stent clogging. Doctor advises moderation in salt intake and praises Betty’s efforts to eat healthier, though she occasionally enjoys pizza. Doctor performs a quick physical exam, noting a mild heart murmur (3/6 systolic ejection murmur) and mild mitral regurgitation, but otherwise finds Betty’s vitals and physical condition stable. Doctor outlines the plan for Betty’s care, including continuing aspirin and Brilinta for at least one year, adding Crestor (40 mg daily), and scheduling a follow-up echocardiogram in six months. Betty asks if she can resume swimming, and the doctor approves with the recommendation to start gradually and enroll in cardiac rehab for structured exercise and dietary guidance. Doctor also prescribes Toprol (50 mg daily) and orders liver function studies and a lipid panel for the next visit. Betty is scheduled for a follow-up in six weeks. Betty thanks the doctor and ends the conversation.",
+  "summ_sents": [
+    "Doctor checks in on Betty after her recent heart attack and stent placement in the right coronary artery",
+    "Betty expresses gratitude for being alive but mentions ongoing struggles and fear from the experience",
+    "Doctor inquires about her recovery since returning home two weeks prior, and Betty reports feeling better but still limited to light activities",
+    "Betty confirms no chest pain since the procedure, though she experiences mild shortness of breath when walking up/down stairs",
+    "Doctor confirms Betty’s wrist, used for cardiac catheterization, is healing well with no signs of infection",
+    "Doctor reassures Betty about her medication regimen, including Brilinta (twice daily) and baby aspirin (once daily), emphasizing their importance to prevent stent clogging",
+    "Doctor advises moderation in salt intake and praises Betty’s efforts to eat healthier, though she occasionally enjoys pizza",
+    "Doctor performs a quick physical exam, noting a mild heart murmur (3/6 systolic ejection murmur) and mild mitral regurgitation, but otherwise finds Betty’s vitals and physical condition stable",
+    "Doctor outlines the plan for Betty’s care, including continuing aspirin and Brilinta for at least one year, adding Crestor (40 mg daily), and scheduling a follow-up echocardiogram in six months",
+    "Betty asks if she can resume swimming, and the doctor approves with the recommendation to start gradually and enroll in cardiac rehab for structured exercise and dietary guidance",
+    "Doctor also prescribes Toprol (50 mg daily) and orders liver function studies and a lipid panel for the next visit",
+    "Betty is scheduled for a follow-up in six weeks",
+    "Betty thanks the doctor and ends the conversation",
+    ""
+  ]
+}

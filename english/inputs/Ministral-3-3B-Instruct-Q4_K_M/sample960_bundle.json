@@ -1,0 +1,13 @@
+{
+  "summary": "User plans a trip to Cambridge and books a train from Cambridge to Norwich. Departure location not specified. Plans to leave early Monday and arrive by 20:45. Requests booking for a train leaving at 1836 and arriving at 1955. Confirms travel time is 79 minutes. Seeks cinema in the south part of Cambridge. Identifies Cineworld at Cambridge Leisure Park, Clifton Way, with postcode cb17dy.",
+  "summ_sents": [
+    "User plans a trip to Cambridge and books a train from Cambridge to Norwich",
+    "Departure location not specified",
+    "Plans to leave early Monday and arrive by 20:45",
+    "Requests booking for a train leaving at 1836 and arriving at 1955",
+    "Confirms travel time is 79 minutes",
+    "Seeks cinema in the south part of Cambridge",
+    "Identifies Cineworld at Cambridge Leisure Park, Clifton Way, with postcode cb17dy",
+    ""
+  ]
+}

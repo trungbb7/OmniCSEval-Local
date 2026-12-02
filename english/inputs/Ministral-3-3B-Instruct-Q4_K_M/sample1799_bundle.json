@@ -1,0 +1,15 @@
+{
+  "summary": "A patient, aged seventy-eight, reports persistent right-hand pain, numbness, and difficulty extending the index and middle fingers. The symptoms have been ongoing for some time. The patient mentions previous diagnosis of carpal tunnel syndrome in both hands, with the right being more severe. They had an EMG test confirming the diagnosis. The patient had a temporary injection for relief but sought further treatment. The doctor recommends surgery. The patient inquires about infection risks, which are noted to be less than 1% with prophylactic antibiotics. Surgery will be performed under anesthesia, ensuring no pain during the procedure. The patient agrees to proceed with surgery.",
+  "summ_sents": [
+    "A patient, aged seventy-eight, reports persistent right-hand pain, numbness, and difficulty extending the index and middle fingers",
+    "The symptoms have been ongoing for some time",
+    "The patient mentions previous diagnosis of carpal tunnel syndrome in both hands, with the right being more severe",
+    "They had an EMG test confirming the diagnosis",
+    "The patient had a temporary injection for relief but sought further treatment",
+    "The doctor recommends surgery",
+    "The patient inquires about infection risks, which are noted to be less than 1% with prophylactic antibiotics",
+    "Surgery will be performed under anesthesia, ensuring no pain during the procedure",
+    "The patient agrees to proceed with surgery",
+    ""
+  ]
+}

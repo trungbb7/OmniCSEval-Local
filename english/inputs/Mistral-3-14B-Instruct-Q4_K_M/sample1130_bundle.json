@@ -1,0 +1,18 @@
+{
+  "summary": "A 77-year-old White patient attends a follow-up appointment with her doctor. She mentions celebrating her 77th birthday and confirms her identity as White. The doctor reviews her medical history, including previous consultations with Doctor X Y Z for conditions like low back pain, lumbar scoliosis post laminectomy syndrome, lumbar spinal stenosis, and symptomatic right L2 radiculopathy. The patient reports past right leg pain and a laminectomy surgery for spinal stenosis. Post-surgery, she experienced lower back pain and spinal arthritis, treated with injections at L2-L3 in March 2005. Symptoms persisted, and Doctor X Y Z attributed them to her right hip. Imaging from August 2004 and recent X-rays show marked degenerative changes in her hip. She received hip injections on April 7, 2005, and last saw Doctor X Y Z on April 15, 2005. Despite being advised about a hip replacement, she remains uncertain. She continues to experience significant hip pain, especially when bearing weight, and uses a cane for mobility. She has an upcoming appointment with an orthopedic specialist in Newton. Her current medication, generic Ultracet, provides no relief, and she takes it up to four times daily.",
+  "summ_sents": [
+    "A 77-year-old White patient attends a follow-up appointment with her doctor",
+    "She mentions celebrating her 77th birthday and confirms her identity as White",
+    "The doctor reviews her medical history, including previous consultations with Doctor X Y Z for conditions like low back pain, lumbar scoliosis post laminectomy syndrome, lumbar spinal stenosis, and symptomatic right L2 radiculopathy",
+    "The patient reports past right leg pain and a laminectomy surgery for spinal stenosis",
+    "Post-surgery, she experienced lower back pain and spinal arthritis, treated with injections at L2-L3 in March 2005",
+    "Symptoms persisted, and Doctor X Y Z attributed them to her right hip",
+    "Imaging from August 2004 and recent X-rays show marked degenerative changes in her hip",
+    "She received hip injections on April 7, 2005, and last saw Doctor X Y Z on April 15, 2005",
+    "Despite being advised about a hip replacement, she remains uncertain",
+    "She continues to experience significant hip pain, especially when bearing weight, and uses a cane for mobility",
+    "She has an upcoming appointment with an orthopedic specialist in Newton",
+    "Her current medication, generic Ultracet, provides no relief, and she takes it up to four times daily",
+    ""
+  ]
+}

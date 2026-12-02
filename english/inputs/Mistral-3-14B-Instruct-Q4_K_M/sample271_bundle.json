@@ -1,0 +1,13 @@
+{
+  "summary": "User requests info about an expensive Indian restaurant in Cambridge. Assistant suggests Cocum in the west area and books a table for 6 at 12:45 on Thursday with reference number **HEBFPW6J**. User then asks for a 3-star hotel for 6 people, 5 nights from Thursday. Assistant recommends Gonville Hotel in the south but faces booking system issues. After confirming the hotel type, booking is successful with reference number **F5HL5G1J**. User requests a taxi to the restaurant by 12:45. A red Škoda is booked with contact number **07003213138**.",
+  "summ_sents": [
+    "User requests info about an expensive Indian restaurant in Cambridge",
+    "Assistant suggests Cocum in the west area and books a table for 6 at 12:45 on Thursday with reference number **HEBFPW6J**",
+    "User then asks for a 3-star hotel for 6 people, 5 nights from Thursday",
+    "Assistant recommends Gonville Hotel in the south but faces booking system issues",
+    "After confirming the hotel type, booking is successful with reference number **F5HL5G1J**",
+    "User requests a taxi to the restaurant by 12:45",
+    "A red Škoda is booked with contact number **07003213138**",
+    ""
+  ]
+}

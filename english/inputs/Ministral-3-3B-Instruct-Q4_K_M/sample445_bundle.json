@@ -1,0 +1,14 @@
+{
+  "summary": "The patient, aged sixty-one, visits the doctor due to a history of polyarteritis nodosa affecting her legs. mononeuritis multiplex. and sleep apnea. She underwent an overnight sleep study with CPAP and oxygen to address difficulty sleeping. The doctor inquires about treatments, noting she uses substantial opioid doses for leg pain. She also takes Lasix for leg swelling. Her CPAP use is challenging as she frequently removes the mask due to tossing and turning. Her quality of sleep is rated as poor.",
+  "summ_sents": [
+    "The patient, aged sixty-one, visits the doctor due to a history of polyarteritis nodosa affecting her legs",
+    "mononeuritis multiplex",
+    "and sleep apnea",
+    "She underwent an overnight sleep study with CPAP and oxygen to address difficulty sleeping",
+    "The doctor inquires about treatments, noting she uses substantial opioid doses for leg pain",
+    "She also takes Lasix for leg swelling",
+    "Her CPAP use is challenging as she frequently removes the mask due to tossing and turning",
+    "Her quality of sleep is rated as poor",
+    ""
+  ]
+}

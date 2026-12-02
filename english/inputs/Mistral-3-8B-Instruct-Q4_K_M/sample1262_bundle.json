@@ -1,0 +1,12 @@
+{
+  "summary": "A customer attempts to order groceries online via Tesco but faces issues with their password reset email not arriving. They check spam/junk folders and confirm no email from Tesco reaches their mail servers. The customer requests an email address update to resolve the issue and provides their full name, address, and email via direct message (DM). Tesco agents acknowledge the DM and confirm they’ve replied. The customer eventually resolves the issue and cancels their planned order, jokingly mentioning Sainsbury’s as an alternative. The conversation concludes with Tesco agents expressing gratitude and offering further assistance if needed.",
+  "summ_sents": [
+    "A customer attempts to order groceries online via Tesco but faces issues with their password reset email not arriving",
+    "They check spam/junk folders and confirm no email from Tesco reaches their mail servers",
+    "The customer requests an email address update to resolve the issue and provides their full name, address, and email via direct message (DM)",
+    "Tesco agents acknowledge the DM and confirm they’ve replied",
+    "The customer eventually resolves the issue and cancels their planned order, jokingly mentioning Sainsbury’s as an alternative",
+    "The conversation concludes with Tesco agents expressing gratitude and offering further assistance if needed",
+    ""
+  ]
+}

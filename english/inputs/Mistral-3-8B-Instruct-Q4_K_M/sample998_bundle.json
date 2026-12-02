@@ -1,0 +1,21 @@
+{
+  "summary": "Doctor introduces himself and requests Ayrton Warren’s full name and date of birth (16th May 1982). Verifies that Ayrton is in a private setting for the consultation. Ayrton describes waking up at 5:30 AM due to a severe, one-sided headache on the left side of his head, which persists. He notes that this is more severe than his usual headaches, which typically spread across the front of his head. Ayrton mentions no neck stiffness, fever, or nausea, though he experienced mild dizziness initially. He has a history of anxiety and has been on Sertraline for two years, with occasional work-related stress. Ayrton’s headaches worsen when lying down initially but improve over time. He has taken Paracetamol without significant relief. Doctor considers two possibilities: tension headache (due to stress/anxiety) or migraine (due to one-sided pain and light sensitivity). Doctor prescribes Ibuprofen as first-line treatment for migraine and suggests Paracetamol as a secondary option. Recommends taking time off work, improving sleep (7-8 hours), increasing fluid intake (1.5-2 litres/day), and exploring counseling options. Plans a follow-up appointment in a week. Ayrton agrees and expresses gratitude. Doctor provides resources on headache warning signs and emphasizes the importance of contacting the clinic if symptoms worsen. Conversation concludes with a mutual goodbye.",
+  "summ_sents": [
+    "Doctor introduces himself and requests Ayrton Warren’s full name and date of birth (16th May 1982)",
+    "Verifies that Ayrton is in a private setting for the consultation",
+    "Ayrton describes waking up at 5:30 AM due to a severe, one-sided headache on the left side of his head, which persists",
+    "He notes that this is more severe than his usual headaches, which typically spread across the front of his head",
+    "Ayrton mentions no neck stiffness, fever, or nausea, though he experienced mild dizziness initially",
+    "He has a history of anxiety and has been on Sertraline for two years, with occasional work-related stress",
+    "Ayrton’s headaches worsen when lying down initially but improve over time",
+    "He has taken Paracetamol without significant relief",
+    "Doctor considers two possibilities: tension headache (due to stress/anxiety) or migraine (due to one-sided pain and light sensitivity)",
+    "Doctor prescribes Ibuprofen as first-line treatment for migraine and suggests Paracetamol as a secondary option",
+    "Recommends taking time off work, improving sleep (7-8 hours), increasing fluid intake (1.5-2 litres/day), and exploring counseling options",
+    "Plans a follow-up appointment in a week",
+    "Ayrton agrees and expresses gratitude",
+    "Doctor provides resources on headache warning signs and emphasizes the importance of contacting the clinic if symptoms worsen",
+    "Conversation concludes with a mutual goodbye",
+    ""
+  ]
+}

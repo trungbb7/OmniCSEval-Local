@@ -1,0 +1,12 @@
+{
+  "summary": "Person2 contacts Spend Mart’s Customer Service Desk to inquire about exchanging a sweater purchased a week ago. The sweater is labeled as size 12 but actually fits size 10. Person1 confirms it’s the Customer Service Desk and asks how they can help. Person2 explains the sizing issue and confirms they have the receipt. Person1 apologizes for the inconvenience and instructs Person2 to bring the receipt and sweater to exchange it for the correct size. Person2 thanks the representative, and Person1 responds warmly.",
+  "summ_sents": [
+    "Person2 contacts Spend Mart’s Customer Service Desk to inquire about exchanging a sweater purchased a week ago",
+    "The sweater is labeled as size 12 but actually fits size 10",
+    "Person1 confirms it’s the Customer Service Desk and asks how they can help",
+    "Person2 explains the sizing issue and confirms they have the receipt",
+    "Person1 apologizes for the inconvenience and instructs Person2 to bring the receipt and sweater to exchange it for the correct size",
+    "Person2 thanks the representative, and Person1 responds warmly",
+    ""
+  ]
+}

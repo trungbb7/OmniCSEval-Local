@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# greets the group and orders drinks (Coke and Sprite). #Person3# mentions a preference for MSG-free food and expresses excitement for Chinese cuisine, highlighting their craving for sesame chicken. #Person2# also expresses a longing for Chinese food, initially ordering crab rangoon. #Person3# decides to order sesame chicken with fried rice, spring rolls, and egg drop soup. #Person2# opts for General Tso’s chicken, hot and sour soup, fried wontons, and white rice. #Person3# teases #Person2# about their diet, which #Person2# dismisses, craving indulgent Chinese food, including broccoli beef. They decide to call the waitress to finalize their orders.",
+  "summ_sents": [
+    "#Person1# greets the group and orders drinks (Coke and Sprite)",
+    "#Person3# mentions a preference for MSG-free food and expresses excitement for Chinese cuisine, highlighting their craving for sesame chicken",
+    "#Person2# also expresses a longing for Chinese food, initially ordering crab rangoon",
+    "#Person3# decides to order sesame chicken with fried rice, spring rolls, and egg drop soup",
+    "#Person2# opts for General Tso’s chicken, hot and sour soup, fried wontons, and white rice",
+    "#Person3# teases #Person2# about their diet, which #Person2# dismisses, craving indulgent Chinese food, including broccoli beef",
+    "They decide to call the waitress to finalize their orders",
+    ""
+  ]
+}

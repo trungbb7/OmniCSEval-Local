@@ -1,0 +1,22 @@
+{
+  "summary": "John Smith, a 53-year-old patient, consults Doctor Deen Mirza about a swelling on his left elbow noticed a week prior. The swelling is slightly warm but not painful, and he feels no fluid inside. John has no history of injury to the elbow and can move it normally. He works at a desk job and has no recent physical strain. The swelling has not occurred before, though he has osteoarthritis confirmed by a GP years ago. No family history of rheumatological diseases like rheumatoid arthritis or lupus. John is otherwise healthy, runs regularly, and has no allergies to medications. He has a peanut allergy but no other significant medical history. Upon examination, the elbow is warm and slightly tender near the swelling, with dry skin on the tip. Doctor Mirza diagnoses this as likely **bursitis**, an inflammation of a fluid sac around the joint. He prescribes **400 mg Ibuprofen twice daily after meals** to reduce inflammation. Blood tests are ordered to rule out infections, inflammatory conditions, or gout. Instructions for blood tests will be sent to John’s home, with results expected in **5–6 days**. A follow-up appointment (in-person or virtual) will be arranged to review the elbow and test results. Doctor Mirza reassures John that the condition is **not dangerous or life-threatening** but advises seeking immediate care if the elbow becomes **very red, painful, or if redness spreads**. John confirms understanding and agrees to follow up after completing the blood tests.",
+  "summ_sents": [
+    "John Smith, a 53-year-old patient, consults Doctor Deen Mirza about a swelling on his left elbow noticed a week prior",
+    "The swelling is slightly warm but not painful, and he feels no fluid inside",
+    "John has no history of injury to the elbow and can move it normally",
+    "He works at a desk job and has no recent physical strain",
+    "The swelling has not occurred before, though he has osteoarthritis confirmed by a GP years ago",
+    "No family history of rheumatological diseases like rheumatoid arthritis or lupus",
+    "John is otherwise healthy, runs regularly, and has no allergies to medications",
+    "He has a peanut allergy but no other significant medical history",
+    "Upon examination, the elbow is warm and slightly tender near the swelling, with dry skin on the tip",
+    "Doctor Mirza diagnoses this as likely **bursitis**, an inflammation of a fluid sac around the joint",
+    "He prescribes **400 mg Ibuprofen twice daily after meals** to reduce inflammation",
+    "Blood tests are ordered to rule out infections, inflammatory conditions, or gout",
+    "Instructions for blood tests will be sent to John’s home, with results expected in **5–6 days**",
+    "A follow-up appointment (in-person or virtual) will be arranged to review the elbow and test results",
+    "Doctor Mirza reassures John that the condition is **not dangerous or life-threatening** but advises seeking immediate care if the elbow becomes **very red, painful, or if redness spreads**",
+    "John confirms understanding and agrees to follow up after completing the blood tests",
+    ""
+  ]
+}

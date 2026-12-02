@@ -1,0 +1,17 @@
+{
+  "summary": "Mr Tyler Nelson (DOB: 3/6/1949, MRN: 385729) visits for ongoing management of rheumatoid arthritis. His right knee, previously injected with steroids, remains swollen and painful (pain level 6 on normal days, 3 currently) for about two months, with swelling now extending to the entire leg. Compression socks provided partial relief. Stiffness and pain upon standing/sitting persist, requiring a cane for support. He is compliant with Xeljanz XR (11 mg/day) and Celebrex (200 mg/day), though swelling has worsened. Doctor examines the knee, noting diminished range of motion, heat, inflammation, and pitting edema around the knee and ankle. Plan includes another steroid injection (80 mg triamcinolone + lidocaine) with fluid aspiration, an X-ray to assess swelling, and initiation of physical therapy. Doctor advises reducing salt intake and elevating legs to manage edema. Follow-up with PCP and regular CMP monitoring for Xeljanz are recommended. Patient consents to the procedure, which is performed without complications. Post-procedure instructions provided.",
+  "summ_sents": [
+    "Mr Tyler Nelson (DOB: 3/6/1949, MRN: 385729) visits for ongoing management of rheumatoid arthritis",
+    "His right knee, previously injected with steroids, remains swollen and painful (pain level 6 on normal days, 3 currently) for about two months, with swelling now extending to the entire leg",
+    "Compression socks provided partial relief",
+    "Stiffness and pain upon standing/sitting persist, requiring a cane for support",
+    "He is compliant with Xeljanz XR (11 mg/day) and Celebrex (200 mg/day), though swelling has worsened",
+    "Doctor examines the knee, noting diminished range of motion, heat, inflammation, and pitting edema around the knee and ankle",
+    "Plan includes another steroid injection (80 mg triamcinolone + lidocaine) with fluid aspiration, an X-ray to assess swelling, and initiation of physical therapy",
+    "Doctor advises reducing salt intake and elevating legs to manage edema",
+    "Follow-up with PCP and regular CMP monitoring for Xeljanz are recommended",
+    "Patient consents to the procedure, which is performed without complications",
+    "Post-procedure instructions provided",
+    ""
+  ]
+}

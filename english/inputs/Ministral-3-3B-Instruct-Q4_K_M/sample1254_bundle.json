@@ -1,0 +1,11 @@
+{
+  "summary": "The user is interested in exploring **All Saints Church**, noting that its entrance is free. They inquire about a train to Stansted Airport departing from Cambridge on Thursday. After specifying a preferred departure time of after 19:30, they find a train leaving at 19:40. This train arrives at Stansted Airport by 20:08. The user confirms they want to book this ticket.",
+  "summ_sents": [
+    "The user is interested in exploring **All Saints Church**, noting that its entrance is free",
+    "They inquire about a train to Stansted Airport departing from Cambridge on Thursday",
+    "After specifying a preferred departure time of after 19:30, they find a train leaving at 19:40",
+    "This train arrives at Stansted Airport by 20:08",
+    "The user confirms they want to book this ticket",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A 25-year-old patient presents with a long-standing rash and persistent itching over their right arm, which has been bothering them since October 23, 1992. The rash is particularly bothersome due to its location on their dominant hand.. The patient also reports intermittent tingling sensations in both legs, initially resolving the next day without intervention.. Two days later, on October 25, they experienced temporary numbness in their legs and chest., along with pain in their right shoulder blade.. These symptoms have caused mobility issues, making standing and walking uncomfortable.. The patient denies cold/flu symptoms, fatigue, or weight loss.. No other body parts have shown signs of spreading symptoms..",
+  "summ_sents": [
+    "A 25-year-old patient presents with a long-standing rash and persistent itching over their right arm, which has been bothering them since October 23, 1992",
+    "The rash is particularly bothersome due to its location on their dominant hand",
+    ". The patient also reports intermittent tingling sensations in both legs, initially resolving the next day without intervention",
+    ". Two days later, on October 25, they experienced temporary numbness in their legs and chest",
+    ", along with pain in their right shoulder blade",
+    ". These symptoms have caused mobility issues, making standing and walking uncomfortable",
+    ". The patient denies cold/flu symptoms, fatigue, or weight loss",
+    ". No other body parts have shown signs of spreading symptoms",
+    "."
+  ]
+}

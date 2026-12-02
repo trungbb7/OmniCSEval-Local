@@ -1,0 +1,16 @@
+{
+  "summary": "The patient, a 77-year-old White woman, is at a follow-up visit for ongoing back and hip pain. She previously saw Doctor X Y Z for low back pain, lumbar scoliosis post-laminectomy syndrome, lumbar spinal stenosis, and symptomatic right L2 radiculopathy, which caused right leg pain. She underwent a laminectomy for spinal stenosis and later developed lower back pain and arthritis. Doctor X Y Z administered injections into her lower back (right side, L2-L3) in March 2005, after which her symptoms were attributed to her right hip. Imaging of the hip was done in August 2004, and injections were given on April 7, 2005. Recent X-rays show marked degenerative changes and progression since August 2004. The patient continues to experience significant pain in her right hip, especially when bearing weight, and uses a cane. She has considered but is hesitant about a hip replacement. She is currently taking generic Ultracet (up to four times daily) but finds it ineffective for her pain. She has an upcoming appointment with an orthopedist in Newton for further evaluation.",
+  "summ_sents": [
+    "The patient, a 77-year-old White woman, is at a follow-up visit for ongoing back and hip pain",
+    "She previously saw Doctor X Y Z for low back pain, lumbar scoliosis post-laminectomy syndrome, lumbar spinal stenosis, and symptomatic right L2 radiculopathy, which caused right leg pain",
+    "She underwent a laminectomy for spinal stenosis and later developed lower back pain and arthritis",
+    "Doctor X Y Z administered injections into her lower back (right side, L2-L3) in March 2005, after which her symptoms were attributed to her right hip",
+    "Imaging of the hip was done in August 2004, and injections were given on April 7, 2005",
+    "Recent X-rays show marked degenerative changes and progression since August 2004",
+    "The patient continues to experience significant pain in her right hip, especially when bearing weight, and uses a cane",
+    "She has considered but is hesitant about a hip replacement",
+    "She is currently taking generic Ultracet (up to four times daily) but finds it ineffective for her pain",
+    "She has an upcoming appointment with an orthopedist in Newton for further evaluation",
+    ""
+  ]
+}

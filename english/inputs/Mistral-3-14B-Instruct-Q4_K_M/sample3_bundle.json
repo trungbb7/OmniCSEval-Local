@@ -1,0 +1,12 @@
+{
+  "summary": "User asks for cheap hotels in the West End and is provided with two options: the Cambridge Belfry (free parking) and a guesthouse, both four-star rated. User requests the phone number and address of the Cambridge Belfry, which is given as Back Lane, Cambourne, CB23 6BW. User also inquires about Tandoori Palace, a highly recommended Indian restaurant in the West End, and is informed it is expensive. User books a table for 5 people at Tandoori Palace for Thursday at 19:15, receiving a confirmation with a reference number (8UISCCP3) and a 15-minute reservation window. User requests a taxi to the restaurant by the booked time and is provided with a taxi service number (07867620886) for a yellow Tesla. User confirms all information is received and ends the conversation.",
+  "summ_sents": [
+    "User asks for cheap hotels in the West End and is provided with two options: the Cambridge Belfry (free parking) and a guesthouse, both four-star rated",
+    "User requests the phone number and address of the Cambridge Belfry, which is given as Back Lane, Cambourne, CB23 6BW",
+    "User also inquires about Tandoori Palace, a highly recommended Indian restaurant in the West End, and is informed it is expensive",
+    "User books a table for 5 people at Tandoori Palace for Thursday at 19:15, receiving a confirmation with a reference number (8UISCCP3) and a 15-minute reservation window",
+    "User requests a taxi to the restaurant by the booked time and is provided with a taxi service number (07867620886) for a yellow Tesla",
+    "User confirms all information is received and ends the conversation",
+    ""
+  ]
+}

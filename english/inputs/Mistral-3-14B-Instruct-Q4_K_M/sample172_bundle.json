@@ -1,0 +1,14 @@
+{
+  "summary": "A customer reports an expired security certificate on Pearson’s **ActiveTeachOnline** platform on a Sunday night, expressing frustration. The agent apologizes and asks for the specific website and a screenshot of the error message. The customer shares the link and confirms it’s **ActiveTeachOnline**. The agent provides temporary steps to bypass security settings but the customer refuses due to privacy concerns. The agent suggests clicking ‘Proceed to the webpage’ and directs the customer to contact a UK-specific handle (**@55464**) for further help. The customer reiterates the issue, emphasizing the website’s expired certificate and urges resolution before UK office hours the next morning. The agent reiterates the need for a screenshot (already provided) and repeats the workaround. The conversation ends unresolved with the customer hoping for a fix by the next morning.",
+  "summ_sents": [
+    "A customer reports an expired security certificate on Pearson’s **ActiveTeachOnline** platform on a Sunday night, expressing frustration",
+    "The agent apologizes and asks for the specific website and a screenshot of the error message",
+    "The customer shares the link and confirms it’s **ActiveTeachOnline**",
+    "The agent provides temporary steps to bypass security settings but the customer refuses due to privacy concerns",
+    "The agent suggests clicking ‘Proceed to the webpage’ and directs the customer to contact a UK-specific handle (**@55464**) for further help",
+    "The customer reiterates the issue, emphasizing the website’s expired certificate and urges resolution before UK office hours the next morning",
+    "The agent reiterates the need for a screenshot (already provided) and repeats the workaround",
+    "The conversation ends unresolved with the customer hoping for a fix by the next morning",
+    ""
+  ]
+}

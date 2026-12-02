@@ -1,0 +1,11 @@
+{
+  "summary": "#Person2# apologizes for not knowing about the bus line and admits they’ve never taken the bus before. #Person1# points out that #Person2# must wait in line like everyone else and emphasizes prioritizing elderly passengers. #Person2# expresses gratitude. Upon learning #Person2# wants to visit the White House, #Person1# suggests they take a different bus (the 79A) since this one goes to Georgetown. #Person2# thanks them for the help.",
+  "summ_sents": [
+    "#Person2# apologizes for not knowing about the bus line and admits they’ve never taken the bus before",
+    "#Person1# points out that #Person2# must wait in line like everyone else and emphasizes prioritizing elderly passengers",
+    "#Person2# expresses gratitude",
+    "Upon learning #Person2# wants to visit the White House, #Person1# suggests they take a different bus (the 79A) since this one goes to Georgetown",
+    "#Person2# thanks them for the help",
+    ""
+  ]
+}

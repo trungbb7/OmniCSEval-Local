@@ -1,0 +1,16 @@
+{
+  "summary": "A patient reports persistent left shoulder pain of three weeks duration, which has not improved despite icing and occasional Tylenol use. The pain is constant, worsens with movement, and affects sleep. No history of trauma, falls, or numbness/tingling in the arm. Physical exam reveals limited range of motion and tenderness at the greater tuberosity of the humerus. X-ray is normal, ruling out fractures. Doctor diagnoses a likely rotator cuff tendinopathy. Plan includes an MRI to rule out further issues. Follow-up with physical therapy for six to eight weeks to strengthen shoulder muscles. If symptoms persist, a steroid injection may be considered. Patient is reassured that most cases improve with rehab and can return to active lifestyle.",
+  "summ_sents": [
+    "A patient reports persistent left shoulder pain of three weeks duration, which has not improved despite icing and occasional Tylenol use",
+    "The pain is constant, worsens with movement, and affects sleep",
+    "No history of trauma, falls, or numbness/tingling in the arm",
+    "Physical exam reveals limited range of motion and tenderness at the greater tuberosity of the humerus",
+    "X-ray is normal, ruling out fractures",
+    "Doctor diagnoses a likely rotator cuff tendinopathy",
+    "Plan includes an MRI to rule out further issues",
+    "Follow-up with physical therapy for six to eight weeks to strengthen shoulder muscles",
+    "If symptoms persist, a steroid injection may be considered",
+    "Patient is reassured that most cases improve with rehab and can return to active lifestyle",
+    ""
+  ]
+}

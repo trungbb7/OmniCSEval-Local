@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor Smith from Babylon initiates the consultation by requesting the patient’s name, date of birth, and home address, but the patient struggles with audio issues. The patient confirms they are in a private place and describes experiencing a persistent, severe headache for three days, which began suddenly and does not fully respond to Ibuprofen. The pain is widespread but more intense over the right eye, accompanied by light sensitivity and occasional visual disturbances like flashing lights. The patient denies nausea/vomiting, tingling, numbness, weakness, changes in smell/taste, or recent cold symptoms. Past headaches were mild and brief, relieved by Ibuprofen. The current headache ranges from an 8/10 to 5/10 severity, sometimes worsening with movement or sudden head positions. The patient works from home but has struggled to focus, taking days off. Medical history includes no significant issues except occasional headaches as a child, no allergies, and no recent travel. The patient takes oral contraceptives (type unspecified) and occasionally drinks alcohol (3 units weekly). Doctor suspects a migraine due to visual symptoms but emphasizes the need for a neurological examination to rule out other causes. Prescription for stronger pain relief (similar to Ibuprofen) and Paracetamol is offered. The patient’s mother has migraines with vomiting. Doctor advises booking an appointment for a full examination, including blood pressure check, and warns to seek emergency care if symptoms worsen. Patient confirms understanding and agrees to book the appointment.",
+  "summ_sents": [
+    "Doctor Smith from Babylon initiates the consultation by requesting the patient’s name, date of birth, and home address, but the patient struggles with audio issues",
+    "The patient confirms they are in a private place and describes experiencing a persistent, severe headache for three days, which began suddenly and does not fully respond to Ibuprofen",
+    "The pain is widespread but more intense over the right eye, accompanied by light sensitivity and occasional visual disturbances like flashing lights",
+    "The patient denies nausea/vomiting, tingling, numbness, weakness, changes in smell/taste, or recent cold symptoms",
+    "Past headaches were mild and brief, relieved by Ibuprofen",
+    "The current headache ranges from an 8/10 to 5/10 severity, sometimes worsening with movement or sudden head positions",
+    "The patient works from home but has struggled to focus, taking days off",
+    "Medical history includes no significant issues except occasional headaches as a child, no allergies, and no recent travel",
+    "The patient takes oral contraceptives (type unspecified) and occasionally drinks alcohol (3 units weekly)",
+    "Doctor suspects a migraine due to visual symptoms but emphasizes the need for a neurological examination to rule out other causes",
+    "Prescription for stronger pain relief (similar to Ibuprofen) and Paracetamol is offered",
+    "The patient’s mother has migraines with vomiting",
+    "Doctor advises booking an appointment for a full examination, including blood pressure check, and warns to seek emergency care if symptoms worsen",
+    "Patient confirms understanding and agrees to book the appointment",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "A group of graduate students and a professor discuss the design and implementation of a belief-net system to model decision-making processes, particularly focusing on whether a user wants to visit a location (Go-there) and how to approach the endpoint decision. They start by outlining the influence structure, where decisions are influenced by user models, situation models, discourse models, and ontology. Grad E introduces the idea of breaking down the endpoint decision into three sub-decisions based on user model, ontology, and discourse. Professor B suggests creating intermediate nodes for each sub-decision and combining them to influence the final decision. They discuss the potential values for nodes, such as user thriftiness, budget, and interests, and how these might influence decisions. Grad D explains the technical challenge of combining multiple inputs into a single decision node, proposing methods like weighted averages and mixtures of experts. They explore the idea of using hidden variables to determine the reliability of different expert inputs. The conversation touches on the complexity of defining conditional probability tables (CPTs) and the need for a structured approach to avoid combinatorial explosion. Professor B emphasizes the importance of organizing the belief-net to be clean, consistent, and feasible. They also discuss the need for a GUI that can handle the complexity of the belief-net and the potential for future modifications. Grad A raises concerns about the availability of data for training and learning these models, and the group discusses the practicality of manually defining some aspects. The conversation concludes with a focus on the need to define how different influences are combined mathematically and the importance of organizing the belief-net effectively.",
+  "summ_sents": [
+    "A group of graduate students and a professor discuss the design and implementation of a belief-net system to model decision-making processes, particularly focusing on whether a user wants to visit a location (Go-there) and how to approach the endpoint decision",
+    "They start by outlining the influence structure, where decisions are influenced by user models, situation models, discourse models, and ontology",
+    "Grad E introduces the idea of breaking down the endpoint decision into three sub-decisions based on user model, ontology, and discourse",
+    "Professor B suggests creating intermediate nodes for each sub-decision and combining them to influence the final decision",
+    "They discuss the potential values for nodes, such as user thriftiness, budget, and interests, and how these might influence decisions",
+    "Grad D explains the technical challenge of combining multiple inputs into a single decision node, proposing methods like weighted averages and mixtures of experts",
+    "They explore the idea of using hidden variables to determine the reliability of different expert inputs",
+    "The conversation touches on the complexity of defining conditional probability tables (CPTs) and the need for a structured approach to avoid combinatorial explosion",
+    "Professor B emphasizes the importance of organizing the belief-net to be clean, consistent, and feasible",
+    "They also discuss the need for a GUI that can handle the complexity of the belief-net and the potential for future modifications",
+    "Grad A raises concerns about the availability of data for training and learning these models, and the group discusses the practicality of manually defining some aspects",
+    "The conversation concludes with a focus on the need to define how different influences are combined mathematically and the importance of organizing the belief-net effectively",
+    ""
+  ]
+}

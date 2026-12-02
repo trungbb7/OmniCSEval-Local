@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor initiates a follow-up appointment with **Pamela Cook** (MRN: 123546), a 36-year-old female who underwent **bilateral reduction mammoplasty** on **October 10, 2020**. The patient reports feeling well and enjoying summertime, with no issues like chills, fever, nausea, or vomiting. Doctor examines her breasts and notes no signs of infection or redness, with well-healed incisions. Pamela mentions a previously noted lump under her left breast (noticed during a prior visit with PA Ruth Sanchez in March) that she no longer feels, attributing it to scar tissue. She expresses concern about widened scars, particularly one near her left breast, which she has been treating with scar gel daily. Doctor acknowledges the widened scars but confirms they are healing well and suggests continuing with **Mederma scar gel twice daily** for color improvement. Doctor advises against surgical revision at this stage, recommending a **six-month follow-up** to reassess the scars, noting that revisions for scar tissue are typically delayed until at least a year post-surgery. Pamela agrees to revisit in six months and continues using the scar gel. Doctor takes photos of the scars for monitoring. Conversation concludes with scheduling the follow-up and thanking Pamela for her visit.",
+  "summ_sents": [
+    "Doctor initiates a follow-up appointment with **Pamela Cook** (MRN: 123546), a 36-year-old female who underwent **bilateral reduction mammoplasty** on **October 10, 2020**",
+    "The patient reports feeling well and enjoying summertime, with no issues like chills, fever, nausea, or vomiting",
+    "Doctor examines her breasts and notes no signs of infection or redness, with well-healed incisions",
+    "Pamela mentions a previously noted lump under her left breast (noticed during a prior visit with PA Ruth Sanchez in March) that she no longer feels, attributing it to scar tissue",
+    "She expresses concern about widened scars, particularly one near her left breast, which she has been treating with scar gel daily",
+    "Doctor acknowledges the widened scars but confirms they are healing well and suggests continuing with **Mederma scar gel twice daily** for color improvement",
+    "Doctor advises against surgical revision at this stage, recommending a **six-month follow-up** to reassess the scars, noting that revisions for scar tissue are typically delayed until at least a year post-surgery",
+    "Pamela agrees to revisit in six months and continues using the scar gel",
+    "Doctor takes photos of the scars for monitoring",
+    "Conversation concludes with scheduling the follow-up and thanking Pamela for her visit",
+    ""
+  ]
+}

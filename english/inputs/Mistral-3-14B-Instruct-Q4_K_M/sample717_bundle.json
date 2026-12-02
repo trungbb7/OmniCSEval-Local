@@ -1,0 +1,12 @@
+{
+  "summary": "A customer named Ray reports issues with Spotify’s app on their iPhone 6s running the latest version, where skipping tracks on Kendrick Lamar’s *damn* album repeatedly kicks them out without any error messages. The agent asks for details about the device, OS, and Spotify version, and suggests troubleshooting steps like logging out, restarting the phone, and logging back in. Ray confirms the issue persists even after deleting the app, restarting the phone, and creating a new account, and mentions it affects all albums. The agent requests the album link and asks if the issue occurs with other content. Ray shares the album link and confirms the problem is universal. The agent then asks Ray to DM their account’s username or email for further backstage investigation.",
+  "summ_sents": [
+    "A customer named Ray reports issues with Spotify’s app on their iPhone 6s running the latest version, where skipping tracks on Kendrick Lamar’s *damn* album repeatedly kicks them out without any error messages",
+    "The agent asks for details about the device, OS, and Spotify version, and suggests troubleshooting steps like logging out, restarting the phone, and logging back in",
+    "Ray confirms the issue persists even after deleting the app, restarting the phone, and creating a new account, and mentions it affects all albums",
+    "The agent requests the album link and asks if the issue occurs with other content",
+    "Ray shares the album link and confirms the problem is universal",
+    "The agent then asks Ray to DM their account’s username or email for further backstage investigation",
+    ""
+  ]
+}

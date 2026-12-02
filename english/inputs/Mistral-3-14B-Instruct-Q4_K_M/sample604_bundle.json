@@ -1,0 +1,21 @@
+{
+  "summary": "Doctor meets with 48-year-old patient Rachel, who presents with shortness of breath. Rachel describes experiencing palpitations and breathlessness during mild activities like walking up her driveway, noting it has worsened recently. She wonders if her chronic back pain might be contributing. Doctor asks about recent lifestyle changes, allergies, or increased exercise, to which Rachel mentions trying to lose the 'covid 15'. Rachel reports reducing her smoking from two packs a day to about once a day. She discusses her depression, mentioning fluctuating moods but continues taking Effexor. Rachel says her gabapentin helps manage chronic back pain, though it occasionally returns. She admits she hasn’t made yoga a habit. Doctor reviews pulmonary function tests and chest X-ray, noting possible asthma or COPD, with a flattened diaphragm. Physical exam reveals mild wheezing in lung fields. Doctor diagnoses Rachel with COPD. Prescriptions include Combivent (two puffs twice daily), albuterol (as needed), and a prednisone taper pack. Depression and back pain management remain unchanged, with Effexor and gabapentin continued. Doctor encourages Rachel to start yoga. Rachel has no further questions and thanks the doctor.",
+  "summ_sents": [
+    "Doctor meets with 48-year-old patient Rachel, who presents with shortness of breath",
+    "Rachel describes experiencing palpitations and breathlessness during mild activities like walking up her driveway, noting it has worsened recently",
+    "She wonders if her chronic back pain might be contributing",
+    "Doctor asks about recent lifestyle changes, allergies, or increased exercise, to which Rachel mentions trying to lose the 'covid 15'",
+    "Rachel reports reducing her smoking from two packs a day to about once a day",
+    "She discusses her depression, mentioning fluctuating moods but continues taking Effexor",
+    "Rachel says her gabapentin helps manage chronic back pain, though it occasionally returns",
+    "She admits she hasn’t made yoga a habit",
+    "Doctor reviews pulmonary function tests and chest X-ray, noting possible asthma or COPD, with a flattened diaphragm",
+    "Physical exam reveals mild wheezing in lung fields",
+    "Doctor diagnoses Rachel with COPD",
+    "Prescriptions include Combivent (two puffs twice daily), albuterol (as needed), and a prednisone taper pack",
+    "Depression and back pain management remain unchanged, with Effexor and gabapentin continued",
+    "Doctor encourages Rachel to start yoga",
+    "Rachel has no further questions and thanks the doctor",
+    ""
+  ]
+}

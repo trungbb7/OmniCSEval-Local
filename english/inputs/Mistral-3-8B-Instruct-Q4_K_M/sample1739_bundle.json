@@ -1,0 +1,10 @@
+{
+  "summary": "#Person1# complains about the lack of buses when needed, to which #Person2# responds that there aren’t enough buses on the route. They discuss the need for improved public transportation, including more subway lines and fewer cars to reduce traffic. When #Person1# spots a bus, they find it full, leading them to decide to get coffee instead. They agree to write a letter to the paper about the transportation issues.",
+  "summ_sents": [
+    "#Person1# complains about the lack of buses when needed, to which #Person2# responds that there aren’t enough buses on the route",
+    "They discuss the need for improved public transportation, including more subway lines and fewer cars to reduce traffic",
+    "When #Person1# spots a bus, they find it full, leading them to decide to get coffee instead",
+    "They agree to write a letter to the paper about the transportation issues",
+    ""
+  ]
+}

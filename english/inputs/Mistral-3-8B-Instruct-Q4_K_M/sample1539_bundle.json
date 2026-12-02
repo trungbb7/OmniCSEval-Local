@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor initiates conversation with Sharon, noting she has right shoulder pain that started three weeks ago during a fall while painting on a ladder. Sharon confirms the incident, describing how she braced herself upon falling and initially iced the area and took Advil for pain relief. Doctor inquires about prior shoulder issues, confirming it’s the first occurrence. Sharon reports persistent pain, rated at six without medication and reducing to four with Advil, particularly when lifting her arm overhead. Sharon mentions intermittent pain and no current numbness or tingling. Doctor performs a physical exam revealing limited range of motion and tenderness at the greater tuberosity of the humerus, with no fractures or bony abnormalities on the x-ray. Doctor diagnoses rotator cuff tendinopathy and plans to order an MRI for further evaluation. Treatment plan includes referral to physical therapy for six to eight weeks, with a follow-up appointment in two weeks. Sharon expresses readiness for relief and agrees to the plan. Doctor advises continuing NSAIDs for pain and suggests trying Lowe’s for potential savings on flooring for her remodel.",
+  "summ_sents": [
+    "Doctor initiates conversation with Sharon, noting she has right shoulder pain that started three weeks ago during a fall while painting on a ladder",
+    "Sharon confirms the incident, describing how she braced herself upon falling and initially iced the area and took Advil for pain relief",
+    "Doctor inquires about prior shoulder issues, confirming it’s the first occurrence",
+    "Sharon reports persistent pain, rated at six without medication and reducing to four with Advil, particularly when lifting her arm overhead",
+    "Sharon mentions intermittent pain and no current numbness or tingling",
+    "Doctor performs a physical exam revealing limited range of motion and tenderness at the greater tuberosity of the humerus, with no fractures or bony abnormalities on the x-ray",
+    "Doctor diagnoses rotator cuff tendinopathy and plans to order an MRI for further evaluation",
+    "Treatment plan includes referral to physical therapy for six to eight weeks, with a follow-up appointment in two weeks",
+    "Sharon expresses readiness for relief and agrees to the plan",
+    "Doctor advises continuing NSAIDs for pain and suggests trying Lowe’s for potential savings on flooring for her remodel",
+    ""
+  ]
+}

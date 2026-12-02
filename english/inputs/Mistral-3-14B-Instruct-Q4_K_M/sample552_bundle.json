@@ -1,0 +1,11 @@
+{
+  "summary": "The doctor reviews the patient’s fluctuating blood sugar levels, noting recent readings of 188, 150, 120, and values in the lower teens, emphasizing the need for continued monitoring. The patient reports feeling okay overall but mentions ongoing issues including hemorrhoids (painless), constipation (treated with prune juice), and a persistent cough without associated pain or discomfort. The doctor prescribes a laxative for constipation and confirms no other symptoms like headaches, nerve pain, falls, imbalance, agitation, or breathing problems. The patient confirms they occasionally use Tylenol for pain relief. The doctor highlights that the patient’s depression is well-managed under Doctor Hudyncia’s care, with Cymbalta prescribed and no reported side effects, and the treatment plan extends for at least one year.",
+  "summ_sents": [
+    "The doctor reviews the patient’s fluctuating blood sugar levels, noting recent readings of 188, 150, 120, and values in the lower teens, emphasizing the need for continued monitoring",
+    "The patient reports feeling okay overall but mentions ongoing issues including hemorrhoids (painless), constipation (treated with prune juice), and a persistent cough without associated pain or discomfort",
+    "The doctor prescribes a laxative for constipation and confirms no other symptoms like headaches, nerve pain, falls, imbalance, agitation, or breathing problems",
+    "The patient confirms they occasionally use Tylenol for pain relief",
+    "The doctor highlights that the patient’s depression is well-managed under Doctor Hudyncia’s care, with Cymbalta prescribed and no reported side effects, and the treatment plan extends for at least one year",
+    ""
+  ]
+}

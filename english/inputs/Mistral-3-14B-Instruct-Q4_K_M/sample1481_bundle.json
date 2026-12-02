@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor greets Christine, a 63-year-old female patient, for her routine yearly exam. Christine reports she is doing well, particularly with her depression, as she has been consistently taking prescribed medication and attending weekly therapy. She mentions she is sleeping well with no suicidal thoughts. Christine discusses her blood pressure, noting it has been fluctuating lately—sometimes high, sometimes low—and hasn’t stabilized. She attributes this to stress from work, leading to an inconsistent diet with more reliance on frozen meals. She also mentions occasional headaches, which she attributes to prolonged computer use. The doctor performs a physical exam, finding no abnormalities—lungs are clear, no neck swelling or thyroid issues, heart is regular, grip strength and neurological function are intact, and pulses are good. Lab results are normal, but her blood pressure is elevated during the visit. The doctor decides to increase her lisinopril dosage to 10 mg daily and asks her to monitor her blood pressure, returning in a month for follow-up. The doctor confirms her depression management is effective and advises no changes to her current medication. Her carpal tunnel release (right wrist) two years ago is doing well with no numbness or tingling. Christine has no further questions, and the doctor finalizes her report.",
+  "summ_sents": [
+    "Doctor greets Christine, a 63-year-old female patient, for her routine yearly exam",
+    "Christine reports she is doing well, particularly with her depression, as she has been consistently taking prescribed medication and attending weekly therapy",
+    "She mentions she is sleeping well with no suicidal thoughts",
+    "Christine discusses her blood pressure, noting it has been fluctuating lately—sometimes high, sometimes low—and hasn’t stabilized",
+    "She attributes this to stress from work, leading to an inconsistent diet with more reliance on frozen meals",
+    "She also mentions occasional headaches, which she attributes to prolonged computer use",
+    "The doctor performs a physical exam, finding no abnormalities—lungs are clear, no neck swelling or thyroid issues, heart is regular, grip strength and neurological function are intact, and pulses are good",
+    "Lab results are normal, but her blood pressure is elevated during the visit",
+    "The doctor decides to increase her lisinopril dosage to 10 mg daily and asks her to monitor her blood pressure, returning in a month for follow-up",
+    "The doctor confirms her depression management is effective and advises no changes to her current medication",
+    "Her carpal tunnel release (right wrist) two years ago is doing well with no numbness or tingling",
+    "Christine has no further questions, and the doctor finalizes her report",
+    ""
+  ]
+}

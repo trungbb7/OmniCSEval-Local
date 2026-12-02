@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# praises #Person2#'s appearance. #Person2# responds by mentioning their efforts to stay fit. #Person2# shares their preference for swimming, particularly backstroke, and explains they use breaststroke due to its endurance benefits. #Person1# agrees that butterfly stroke is the hardest to learn. #Person2# admits they struggle with butterfly as well and invites #Person1# to join them for a swim on Saturday. #Person1# declines due to their inability to swim.",
+  "summ_sents": [
+    "#Person1# praises #Person2#'s appearance",
+    "#Person2# responds by mentioning their efforts to stay fit",
+    "#Person2# shares their preference for swimming, particularly backstroke, and explains they use breaststroke due to its endurance benefits",
+    "#Person1# agrees that butterfly stroke is the hardest to learn",
+    "#Person2# admits they struggle with butterfly as well and invites #Person1# to join them for a swim on Saturday",
+    "#Person1# declines due to their inability to swim",
+    ""
+  ]
+}

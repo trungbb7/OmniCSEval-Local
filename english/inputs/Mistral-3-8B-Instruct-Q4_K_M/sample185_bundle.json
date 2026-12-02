@@ -1,0 +1,14 @@
+{
+  "summary": "A customer reports their Xbox won’t turn on, with the power supply light blinking orange and white. They tried two different power supplies, both exhibiting the same issue. The support agent first suggests following a troubleshooting guide and advises against using power strips or surge protectors with the console. The agent recommends testing the console with a third power supply to confirm if the issue lies with the Xbox itself. The customer declines to purchase another power supply and asks about the likelihood of the Xbox causing the power supply failure. The agent suggests testing the console at a local game store or a friend’s house. If those steps fail, the agent provides a link to set up a repair. The customer inquires about the maximum repair cost, to which the agent responds that it depends on warranty and region, directing them to the repair link for more details.",
+  "summ_sents": [
+    "A customer reports their Xbox won’t turn on, with the power supply light blinking orange and white",
+    "They tried two different power supplies, both exhibiting the same issue",
+    "The support agent first suggests following a troubleshooting guide and advises against using power strips or surge protectors with the console",
+    "The agent recommends testing the console with a third power supply to confirm if the issue lies with the Xbox itself",
+    "The customer declines to purchase another power supply and asks about the likelihood of the Xbox causing the power supply failure",
+    "The agent suggests testing the console at a local game store or a friend’s house",
+    "If those steps fail, the agent provides a link to set up a repair",
+    "The customer inquires about the maximum repair cost, to which the agent responds that it depends on warranty and region, directing them to the repair link for more details",
+    ""
+  ]
+}

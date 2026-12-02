@@ -1,0 +1,20 @@
+{
+  "summary": "Doctor follows up with Roger, a 62-year-old male, regarding his recent ER visit for chest pain. During yard work in hot weather, Roger experienced shortness of breath and chest pain for about an hour, which was new to him. Since then, he has felt fine but sought evaluation due to concern. No other symptoms or family history of heart disease on his immediate side, though a cousin’s side has a history. Roger had knee surgery a few months ago with no issues during rehab or chest pain during PT exercises. His blood pressure was elevated at 180/95 in the ER but stabilized before discharge. Doctor performs a physical exam, noting an enlarged but non-tender thyroid, a carotid bruit on the right side, a 3/6 systolic ejection murmur, and clear lungs. Abdominal exam and knee scar are normal, with no lower extremity edema. Blood pressure remains high during the visit. EKG results are normal, but echocardiogram shows mild low pumping function of the heart. Doctor suspects chest pain may be due to severe hypertension or heart disease. Prescribes carvedilol (25 mg twice daily) to improve heart function and manage hypertension, along with continuing lisinopril (10 mg daily). Orders a cardiac catheterization to check for coronary artery blockages. Nurse will schedule the procedure and finalize the note.",
+  "summ_sents": [
+    "Doctor follows up with Roger, a 62-year-old male, regarding his recent ER visit for chest pain",
+    "During yard work in hot weather, Roger experienced shortness of breath and chest pain for about an hour, which was new to him",
+    "Since then, he has felt fine but sought evaluation due to concern",
+    "No other symptoms or family history of heart disease on his immediate side, though a cousin’s side has a history",
+    "Roger had knee surgery a few months ago with no issues during rehab or chest pain during PT exercises",
+    "His blood pressure was elevated at 180/95 in the ER but stabilized before discharge",
+    "Doctor performs a physical exam, noting an enlarged but non-tender thyroid, a carotid bruit on the right side, a 3/6 systolic ejection murmur, and clear lungs",
+    "Abdominal exam and knee scar are normal, with no lower extremity edema",
+    "Blood pressure remains high during the visit",
+    "EKG results are normal, but echocardiogram shows mild low pumping function of the heart",
+    "Doctor suspects chest pain may be due to severe hypertension or heart disease",
+    "Prescribes carvedilol (25 mg twice daily) to improve heart function and manage hypertension, along with continuing lisinopril (10 mg daily)",
+    "Orders a cardiac catheterization to check for coronary artery blockages",
+    "Nurse will schedule the procedure and finalize the note",
+    ""
+  ]
+}

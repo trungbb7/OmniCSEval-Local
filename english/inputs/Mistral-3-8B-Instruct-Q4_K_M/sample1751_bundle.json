@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor and Sean discuss Sean’s persistent left-sided lower back pain, which began after a microdiscectomy surgery in November 2020 due to a herniated disk pressing on his spinal thecal sac. The pain is intermittent, worsens with bending, and is sometimes accompanied by random discomfort. Sean previously experienced severe nerve pain and was heavily medicated with gabapentin, which he struggled to withdraw from. His significant other’s stretching helps alleviate the pain. Sean has tried ibuprofen (800 mg/day) but not icing. The doctor performs a physical exam, noting pain with weight-bearing and palpation on the left side near L5, but no nerve-related leg pain. X-rays show proper healing of the surgery site with no fractures. The doctor diagnoses a muscle pull due to spinal misalignment. Prescriptions include meloxicam (replacing ibuprofen) and a referral to physical therapy and pain management. Sean requests stronger pain medications (Vicodin and Demerol), which the doctor agrees to prescribe cautiously. The conversation concludes with a follow-up plan for physical therapy and pain management evaluation.",
+  "summ_sents": [
+    "The doctor and Sean discuss Sean’s persistent left-sided lower back pain, which began after a microdiscectomy surgery in November 2020 due to a herniated disk pressing on his spinal thecal sac",
+    "The pain is intermittent, worsens with bending, and is sometimes accompanied by random discomfort",
+    "Sean previously experienced severe nerve pain and was heavily medicated with gabapentin, which he struggled to withdraw from",
+    "His significant other’s stretching helps alleviate the pain",
+    "Sean has tried ibuprofen (800 mg/day) but not icing",
+    "The doctor performs a physical exam, noting pain with weight-bearing and palpation on the left side near L5, but no nerve-related leg pain",
+    "X-rays show proper healing of the surgery site with no fractures",
+    "The doctor diagnoses a muscle pull due to spinal misalignment",
+    "Prescriptions include meloxicam (replacing ibuprofen) and a referral to physical therapy and pain management",
+    "Sean requests stronger pain medications (Vicodin and Demerol), which the doctor agrees to prescribe cautiously",
+    "The conversation concludes with a follow-up plan for physical therapy and pain management evaluation",
+    ""
+  ]
+}

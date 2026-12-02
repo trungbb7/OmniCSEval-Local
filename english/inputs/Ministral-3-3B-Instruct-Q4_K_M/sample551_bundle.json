@@ -1,0 +1,14 @@
+{
+  "summary": "User inquired about details of the Grafton Hotel Restaurant, located in the east area, serving British cuisine at an expensive price range. Phone number provided: 01223241387. User then requested information about a train from Leicester to Cambridge departing after 19:15 on Saturday. Four trains were identified with arrival times of 21:54, 22:54, 23:54, and 24:54. Selected the train ID TR2292, departing at 20:09 with a travel time of 105 minutes. Arrival time confirmed as 21:54. User was satisfied with the selection. No further assistance needed.",
+  "summ_sents": [
+    "User inquired about details of the Grafton Hotel Restaurant, located in the east area, serving British cuisine at an expensive price range",
+    "Phone number provided: 01223241387",
+    "User then requested information about a train from Leicester to Cambridge departing after 19:15 on Saturday",
+    "Four trains were identified with arrival times of 21:54, 22:54, 23:54, and 24:54",
+    "Selected the train ID TR2292, departing at 20:09 with a travel time of 105 minutes",
+    "Arrival time confirmed as 21:54",
+    "User was satisfied with the selection",
+    "No further assistance needed",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation involves a group discussion centered around a revised semantic specification and construction formalism for a linguistic framework. The group reviews a single sheet containing these revisions, noting minor changes from previous versions. Key points include the structure of constructions, their types, and the use of semantic and formal constraints. The discussion touches on the use of 'designates' to specify semantic heads and the distinction between form and meaning. The group debates terminology, such as 'semantic constraints' versus 'semantic bindings,' and their implications for parsing strategies. Information structure, including focus and topic, is discussed, with a focus on how to represent these in the formalism. The conversation also covers mental spaces, discourse context, and how to handle elements like time, place, and speaker-hearer references. The group plans to focus on specific domains (tourist interactions and child language learning) to constrain complexity. They decide to defer more general issues until after defining the core set of constructions. The meeting concludes with a plan to meet again before Grad A leaves, to discuss a draft thesis proposal and a summary of their work. Technical updates include a new feature in JavaBayes for saving models and a proposed method for construal using Bayes-nets.",
+  "summ_sents": [
+    "The conversation involves a group discussion centered around a revised semantic specification and construction formalism for a linguistic framework",
+    "The group reviews a single sheet containing these revisions, noting minor changes from previous versions",
+    "Key points include the structure of constructions, their types, and the use of semantic and formal constraints",
+    "The discussion touches on the use of 'designates' to specify semantic heads and the distinction between form and meaning",
+    "The group debates terminology, such as 'semantic constraints' versus 'semantic bindings,' and their implications for parsing strategies",
+    "Information structure, including focus and topic, is discussed, with a focus on how to represent these in the formalism",
+    "The conversation also covers mental spaces, discourse context, and how to handle elements like time, place, and speaker-hearer references",
+    "The group plans to focus on specific domains (tourist interactions and child language learning) to constrain complexity",
+    "They decide to defer more general issues until after defining the core set of constructions",
+    "The meeting concludes with a plan to meet again before Grad A leaves, to discuss a draft thesis proposal and a summary of their work",
+    "Technical updates include a new feature in JavaBayes for saving models and a proposed method for construal using Bayes-nets",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A user seeks information and assistance for a hotel and attraction. The Lensfield Hotel is located at 53-57 Lensfield Road, Cambridge, with postal code CB21 EN. Kettle's Yard, a museum in Cambridge, is at Castle Street. The user requests a taxi from Kettle's Yard to the Lensfield Hotel around 23:45. A Grey Honda is booked with contact number 07210623485. No further requests are made after this.",
+  "summ_sents": [
+    "A user seeks information and assistance for a hotel and attraction",
+    "The Lensfield Hotel is located at 53-57 Lensfield Road, Cambridge, with postal code CB21 EN",
+    "Kettle's Yard, a museum in Cambridge, is at Castle Street",
+    "The user requests a taxi from Kettle's Yard to the Lensfield Hotel around 23:45",
+    "A Grey Honda is booked with contact number 07210623485",
+    "No further requests are made after this",
+    ""
+  ]
+}

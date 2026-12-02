@@ -1,0 +1,16 @@
+{
+  "summary": "The team holds their final meeting to review the prototype of a new remote control design. The Project Manager starts by summarizing the minutes from the previous meeting, highlighting key points like the preference for a fancy look-and-feel, fruit and vegetable-inspired designs, a spongy feel, limited buttons, and simplicity. They discuss the design inspiration from devices like the iPod and a kids' remote, and the decision to avoid speech recognition. The prototype presentation reveals a banana-shaped remote with a scroll wheel, rubber grips, and an LCD screen. The team evaluates the prototype against criteria such as aesthetics, simplicity, ease of use, and fashionability, scoring it on a seven-point scale. They discuss potential improvements like adding a proximity alarm feature to prevent loss. The budget is reviewed, and the team finds the initial cost of 15.5 Euros is over budget, so they simplify the design by removing the LCD screen, bringing the cost down to 12.5 Euros. The team reflects positively on the project process, teamwork, and creativity. The Project Manager concludes by stating that costs are within budget, the project is evaluated, and they need to complete the final questionnaire and meeting summary. The meeting ends with the Project Manager mentioning they still need to write the minutes for the last meeting and await further instructions from the main boss.",
+  "summ_sents": [
+    "The team holds their final meeting to review the prototype of a new remote control design",
+    "The Project Manager starts by summarizing the minutes from the previous meeting, highlighting key points like the preference for a fancy look-and-feel, fruit and vegetable-inspired designs, a spongy feel, limited buttons, and simplicity",
+    "They discuss the design inspiration from devices like the iPod and a kids' remote, and the decision to avoid speech recognition",
+    "The prototype presentation reveals a banana-shaped remote with a scroll wheel, rubber grips, and an LCD screen",
+    "The team evaluates the prototype against criteria such as aesthetics, simplicity, ease of use, and fashionability, scoring it on a seven-point scale",
+    "They discuss potential improvements like adding a proximity alarm feature to prevent loss",
+    "The budget is reviewed, and the team finds the initial cost of 15.5 Euros is over budget, so they simplify the design by removing the LCD screen, bringing the cost down to 12.5 Euros",
+    "The team reflects positively on the project process, teamwork, and creativity",
+    "The Project Manager concludes by stating that costs are within budget, the project is evaluated, and they need to complete the final questionnaire and meeting summary",
+    "The meeting ends with the Project Manager mentioning they still need to write the minutes for the last meeting and await further instructions from the main boss",
+    ""
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "A Verizon customer from Arlington VA reports an issue with their service where the internet and TV guide are working, but no TV channels are available on both boxes. The customer receives a 'channel unavailable' message on both devices. The agent suggests rebooting one of the boxes, but the customer finds it doesn’t come back online and remains stuck on loading. The agent then advises reseating the coax cable, but the customer dismisses this as unlikely since both boxes are affected simultaneously. The customer asks for an outage update and mentions they’ll call Verizon’s local FiOS support. The agent provides a link to check for outages but the customer remains unsatisfied with the troubleshooting steps. The conversation ends with the customer expressing frustration and deciding to call local FiOS support directly.",
+  "summ_sents": [
+    "A Verizon customer from Arlington VA reports an issue with their service where the internet and TV guide are working, but no TV channels are available on both boxes",
+    "The customer receives a 'channel unavailable' message on both devices",
+    "The agent suggests rebooting one of the boxes, but the customer finds it doesn’t come back online and remains stuck on loading",
+    "The agent then advises reseating the coax cable, but the customer dismisses this as unlikely since both boxes are affected simultaneously",
+    "The customer asks for an outage update and mentions they’ll call Verizon’s local FiOS support",
+    "The agent provides a link to check for outages but the customer remains unsatisfied with the troubleshooting steps",
+    "The conversation ends with the customer expressing frustration and deciding to call local FiOS support directly",
+    ""
+  ]
+}

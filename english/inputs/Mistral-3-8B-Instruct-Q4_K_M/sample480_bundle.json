@@ -1,0 +1,11 @@
+{
+  "summary": "A customer reports that their **PlayStation 4** does not power on when pressing the power button, but makes a whistling sound when the eject button is pressed. The agent asks for more details and suggests checking the provided troubleshooting link. The customer confirms the issue persists and wonders if the power supply is faulty. The agent instructs them to ensure the power cable is properly connected and to hold the power button for 30 seconds to attempt booting into Safe Mode. The customer then inquires about fixing the motherboard, to which the agent directs them to a service and repair guide.",
+  "summ_sents": [
+    "A customer reports that their **PlayStation 4** does not power on when pressing the power button, but makes a whistling sound when the eject button is pressed",
+    "The agent asks for more details and suggests checking the provided troubleshooting link",
+    "The customer confirms the issue persists and wonders if the power supply is faulty",
+    "The agent instructs them to ensure the power cable is properly connected and to hold the power button for 30 seconds to attempt booting into Safe Mode",
+    "The customer then inquires about fixing the motherboard, to which the agent directs them to a service and repair guide",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "A functional design meeting for a new remote control is held with the Industrial Designer, User Interface Designer, Marketing, and Project Manager. The Industrial Designer starts by explaining the technical aspects of the remote control, which uses infrared signals and standard components like diodes, batteries, and LEDs. The team discusses the need for a simple design, focusing on basic TV functions like channel selection, volume control, and power buttons. Marketing presents research showing that 75% of users find current remotes ugly and that most users only utilize 10% of the buttons. The team decides to target a younger demographic (under 40) while ensuring the design remains usable for older users. Key decisions include incorporating a teletext button, big zap buttons, and a trendy yet simple design. The Project Manager suggests adding a unique feature like a base station with a beep function to help locate the remote, and possibly rechargeable batteries. The team agrees on a larger, sturdy design with a stand-up feature and a trendy look. They also discuss the placement of buttons, with volume and program controls in the smaller part of the remote and numbers on top. The meeting concludes with a lunch break followed by individual work. The team plans to brainstorm more on the shape and additional features of the remote control.",
+  "summ_sents": [
+    "A functional design meeting for a new remote control is held with the Industrial Designer, User Interface Designer, Marketing, and Project Manager",
+    "The Industrial Designer starts by explaining the technical aspects of the remote control, which uses infrared signals and standard components like diodes, batteries, and LEDs",
+    "The team discusses the need for a simple design, focusing on basic TV functions like channel selection, volume control, and power buttons",
+    "Marketing presents research showing that 75% of users find current remotes ugly and that most users only utilize 10% of the buttons",
+    "The team decides to target a younger demographic (under 40) while ensuring the design remains usable for older users",
+    "Key decisions include incorporating a teletext button, big zap buttons, and a trendy yet simple design",
+    "The Project Manager suggests adding a unique feature like a base station with a beep function to help locate the remote, and possibly rechargeable batteries",
+    "The team agrees on a larger, sturdy design with a stand-up feature and a trendy look",
+    "They also discuss the placement of buttons, with volume and program controls in the smaller part of the remote and numbers on top",
+    "The meeting concludes with a lunch break followed by individual work",
+    "The team plans to brainstorm more on the shape and additional features of the remote control",
+    ""
+  ]
+}

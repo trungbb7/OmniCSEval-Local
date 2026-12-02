@@ -1,0 +1,8 @@
+{
+  "summary": "User seeks help with train times and books a single ticket from Stansted Airport to Cambridge on TR1342 at 16:42 on Wednesday, paying 10.1 GBP at the station with reference number **8MKSM72E**. Assistant then helps book a dinner reservation at **Caffè Uno** in Cambridge city center for one person at 20:15, with a 15-minute hold and reference number **LTN9KTVQ**.",
+  "summ_sents": [
+    "User seeks help with train times and books a single ticket from Stansted Airport to Cambridge on TR1342 at 16:42 on Wednesday, paying 10.1 GBP at the station with reference number **8MKSM72E**",
+    "Assistant then helps book a dinner reservation at **Caffè Uno** in Cambridge city center for one person at 20:15, with a 15-minute hold and reference number **LTN9KTVQ**",
+    ""
+  ]
+}

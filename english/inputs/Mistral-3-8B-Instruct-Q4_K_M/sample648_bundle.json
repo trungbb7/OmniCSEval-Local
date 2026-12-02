@@ -1,0 +1,14 @@
+{
+  "summary": "A customer with a Dell Inspiron 17 (i7 CPU, 16 GB RAM) reports that recent Windows 10 updates are causing their laptop to freeze. The agent suggests checking BIOS and driver updates, which the customer confirms were already done recently. The agent then recommends performing a clean boot to improve performance, but the customer reports no change. The agent follows up repeatedly, asking if the clean boot was attempted and if the issue persisted. The agent provides a link to Answer Desk support for further assistance. The customer insists the issue began after the Windows update and that performance has degraded. The agent keeps checking for updates but does not resolve the issue. The conversation ends without a definitive resolution or confirmation of further action taken by the customer.",
+  "summ_sents": [
+    "A customer with a Dell Inspiron 17 (i7 CPU, 16 GB RAM) reports that recent Windows 10 updates are causing their laptop to freeze",
+    "The agent suggests checking BIOS and driver updates, which the customer confirms were already done recently",
+    "The agent then recommends performing a clean boot to improve performance, but the customer reports no change",
+    "The agent follows up repeatedly, asking if the clean boot was attempted and if the issue persisted",
+    "The agent provides a link to Answer Desk support for further assistance",
+    "The customer insists the issue began after the Windows update and that performance has degraded",
+    "The agent keeps checking for updates but does not resolve the issue",
+    "The conversation ends without a definitive resolution or confirmation of further action taken by the customer",
+    ""
+  ]
+}

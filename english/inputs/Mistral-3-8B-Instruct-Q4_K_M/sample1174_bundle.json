@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Ian complains to Tesco about the Rugeley store advertising a '3 for 2 party food deal' on packaging, yet claiming no deal is available. Agent Lee acknowledges the issue and promises to investigate. Agent Rhys clarifies that the deal starts on Monday and runs until early January. Agent Andy explains that the store isn’t fully advertising the promotion until Monday, considering the items as individual party food deals. Ian questions why the deal is advertised before its start date.",
+  "summ_sents": [
+    "Customer Ian complains to Tesco about the Rugeley store advertising a '3 for 2 party food deal' on packaging, yet claiming no deal is available",
+    "Agent Lee acknowledges the issue and promises to investigate",
+    "Agent Rhys clarifies that the deal starts on Monday and runs until early January",
+    "Agent Andy explains that the store isn’t fully advertising the promotion until Monday, considering the items as individual party food deals",
+    "Ian questions why the deal is advertised before its start date",
+    ""
+  ]
+}

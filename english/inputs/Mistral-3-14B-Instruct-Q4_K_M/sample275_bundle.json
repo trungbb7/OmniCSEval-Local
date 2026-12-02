@@ -1,0 +1,17 @@
+{
+  "summary": "Betty Hill, a 54-year-old new patient with a past medical history of uterine fibroids and anemia, presents for evaluation of chest pain and difficulty swallowing that occurred three months prior (early October 2020). The pain was sharp, centered behind her breastbone, worsened with eating, and lasted four days before resolving after an ER visit. ER workup, including cardiac testing, was normal, and she was referred for GI evaluation. Betty reports no current chest pain, heartburn, abdominal pain, or bowel issues, but mentions mild upper abdominal tenderness on exam. She had a gallbladder removal in the past. Betty attributes her symptoms to a stressful job transition. Dr. Sanders discusses possible etiologies, including anxiety, esophagitis, or intense heartburn. An EGD was considered but deferred due to symptom resolution. Betty prefers self-monitoring and will call if symptoms recur. Plan includes follow-up as needed for GI complaints.",
+  "summ_sents": [
+    "Betty Hill, a 54-year-old new patient with a past medical history of uterine fibroids and anemia, presents for evaluation of chest pain and difficulty swallowing that occurred three months prior (early October 2020)",
+    "The pain was sharp, centered behind her breastbone, worsened with eating, and lasted four days before resolving after an ER visit",
+    "ER workup, including cardiac testing, was normal, and she was referred for GI evaluation",
+    "Betty reports no current chest pain, heartburn, abdominal pain, or bowel issues, but mentions mild upper abdominal tenderness on exam",
+    "She had a gallbladder removal in the past",
+    "Betty attributes her symptoms to a stressful job transition",
+    "Dr",
+    "Sanders discusses possible etiologies, including anxiety, esophagitis, or intense heartburn",
+    "An EGD was considered but deferred due to symptom resolution",
+    "Betty prefers self-monitoring and will call if symptoms recur",
+    "Plan includes follow-up as needed for GI complaints",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reported Spotify on their iPhone 8 acting erratically, pausing songs randomly for over a month. The agent requested additional details including the device model, iOS version, Spotify app version, and the customer's email address. Customer provided the iPhone 8 model. Agent guided the customer to check their iOS version via Settings > General > About. and Spotify version via Settings > About within the app. Customer was instructed to DM their account email to Spotify support.",
+  "summ_sents": [
+    "A customer reported Spotify on their iPhone 8 acting erratically, pausing songs randomly for over a month",
+    "The agent requested additional details including the device model, iOS version, Spotify app version, and the customer's email address",
+    "Customer provided the iPhone 8 model",
+    "Agent guided the customer to check their iOS version via Settings > General > About",
+    "and Spotify version via Settings > About within the app",
+    "Customer was instructed to DM their account email to Spotify support",
+    ""
+  ]
+}

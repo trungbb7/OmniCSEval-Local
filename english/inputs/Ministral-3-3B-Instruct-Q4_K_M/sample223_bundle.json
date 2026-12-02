@@ -1,0 +1,14 @@
+{
+  "summary": "A customer named Grant inquires about flying standby on the 3:15 PM flight from SEA to PHX. The agent confirms that the standby listing for this flight is available for $75. Grant asks how long the list is and if there’s a good chance of securing a spot. The agent reassures Grant that there is a chance to make it on the flight. Grant inquires if the fare can be charged at the airport upon check-in and bag drop for the 3:15 PM flight. The agent confirms that this is possible. Grant decides to attempt standby for the 3:15 PM flight. The agent sends good luck and thanks Grant for choosing Delta.",
+  "summ_sents": [
+    "A customer named Grant inquires about flying standby on the 3:15 PM flight from SEA to PHX",
+    "The agent confirms that the standby listing for this flight is available for $75",
+    "Grant asks how long the list is and if there’s a good chance of securing a spot",
+    "The agent reassures Grant that there is a chance to make it on the flight",
+    "Grant inquires if the fare can be charged at the airport upon check-in and bag drop for the 3:15 PM flight",
+    "The agent confirms that this is possible",
+    "Grant decides to attempt standby for the 3:15 PM flight",
+    "The agent sends good luck and thanks Grant for choosing Delta",
+    ""
+  ]
+}

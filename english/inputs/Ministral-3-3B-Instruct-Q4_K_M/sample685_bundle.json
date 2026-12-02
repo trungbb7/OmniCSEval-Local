@@ -1,0 +1,18 @@
+{
+  "summary": "The patient reported experiencing symptoms suggestive of a possible stroke. Doctor Frank inquired about the onset of these symptoms. Patient described feeling a strange sensation in the throat followed by dizziness. Left hand and jaw numbness, along with disorientation upon waking up. Initially thought it was nighttime. Left-sided neck and facial numbness. Dizzy episode occurred upon attempting to get out of bed. Past history revealed a previous dizzy episode three weeks prior, resulting in a fall. Patient had no other symptoms during that episode. Visited Doctor X Y Z, who prescribed Antivert. No recent colds but had an earache a day prior. Patient is seventy-five years old.",
+  "summ_sents": [
+    "The patient reported experiencing symptoms suggestive of a possible stroke",
+    "Doctor Frank inquired about the onset of these symptoms",
+    "Patient described feeling a strange sensation in the throat followed by dizziness",
+    "Left hand and jaw numbness, along with disorientation upon waking up",
+    "Initially thought it was nighttime",
+    "Left-sided neck and facial numbness",
+    "Dizzy episode occurred upon attempting to get out of bed",
+    "Past history revealed a previous dizzy episode three weeks prior, resulting in a fall",
+    "Patient had no other symptoms during that episode",
+    "Visited Doctor X Y Z, who prescribed Antivert",
+    "No recent colds but had an earache a day prior",
+    "Patient is seventy-five years old",
+    ""
+  ]
+}

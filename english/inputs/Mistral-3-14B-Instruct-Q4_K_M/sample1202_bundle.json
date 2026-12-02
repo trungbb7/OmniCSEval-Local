@@ -1,0 +1,15 @@
+{
+  "summary": "User asks for a North Indian food restaurant in the town centre. Assistant informs there are none in the centre and asks if they’d like to check a different area. User inquires about expensive options, but none are available. Assistant suggests Curry Garden, an Indian restaurant, and books a table for 2 people at 11:45 on Saturday. User requests a reference number and a 4-star guesthouse with free Wi-Fi. Assistant provides reference number **FNEQ6E1A** and suggests Finches Bed and Breakfast, a cheap 4-star guesthouse on the west side with postcode **CB30ND**. User confirms no further needs and thanks the assistant. Assistant clarifies the guesthouse is budget-friendly and ends the conversation. User confirms no further requests.",
+  "summ_sents": [
+    "User asks for a North Indian food restaurant in the town centre",
+    "Assistant informs there are none in the centre and asks if they’d like to check a different area",
+    "User inquires about expensive options, but none are available",
+    "Assistant suggests Curry Garden, an Indian restaurant, and books a table for 2 people at 11:45 on Saturday",
+    "User requests a reference number and a 4-star guesthouse with free Wi-Fi",
+    "Assistant provides reference number **FNEQ6E1A** and suggests Finches Bed and Breakfast, a cheap 4-star guesthouse on the west side with postcode **CB30ND**",
+    "User confirms no further needs and thanks the assistant",
+    "Assistant clarifies the guesthouse is budget-friendly and ends the conversation",
+    "User confirms no further requests",
+    ""
+  ]
+}

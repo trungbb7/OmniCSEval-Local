@@ -1,0 +1,17 @@
+{
+  "summary": "Betty reports persistent left shoulder pain lasting several weeks, with no specific incident or trauma triggering it. She is active and has been renovating her basement, which may have contributed to the issue. The pain is constant, worsens with movement or pressure (e.g., sleeping on her left side), and is rated a **7/10** without medication, dropping to **2-3/10** with extra-strength Tylenol. She experiences difficulty lifting her arm or reaching overhead due to pain. No numbness or tingling is reported in her arm or hand. The doctor performs a physical exam, noting tenderness at the **greater tuberosity of the humerus** but no fractures or abnormalities on X-ray. The doctor diagnoses **rotator cuff tendinopathy** and orders an **MRI** to rule out other issues. A **6-8 week physical therapy plan** is recommended, with Tylenol for pain management. If symptoms persist, a **steroid injection** may be considered. Betty expresses concern about long-term pain due to her active lifestyle, but the doctor assures her the pain is likely treatable with conservative measures. The doctor schedules a follow-up in **two weeks**.",
+  "summ_sents": [
+    "Betty reports persistent left shoulder pain lasting several weeks, with no specific incident or trauma triggering it",
+    "She is active and has been renovating her basement, which may have contributed to the issue",
+    "The pain is constant, worsens with movement or pressure (e.g., sleeping on her left side), and is rated a **7/10** without medication, dropping to **2-3/10** with extra-strength Tylenol",
+    "She experiences difficulty lifting her arm or reaching overhead due to pain",
+    "No numbness or tingling is reported in her arm or hand",
+    "The doctor performs a physical exam, noting tenderness at the **greater tuberosity of the humerus** but no fractures or abnormalities on X-ray",
+    "The doctor diagnoses **rotator cuff tendinopathy** and orders an **MRI** to rule out other issues",
+    "A **6-8 week physical therapy plan** is recommended, with Tylenol for pain management",
+    "If symptoms persist, a **steroid injection** may be considered",
+    "Betty expresses concern about long-term pain due to her active lifestyle, but the doctor assures her the pain is likely treatable with conservative measures",
+    "The doctor schedules a follow-up in **two weeks**",
+    ""
+  ]
+}

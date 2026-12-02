@@ -1,0 +1,10 @@
+{
+  "summary": "A user requests a taxi from Saffron Brasserie to Leicester train station by 03:30. The booking is confirmed for a white Ford. The contact number provided is 07379980416. The assistant confirms the details and concludes the transaction smoothly.",
+  "summ_sents": [
+    "A user requests a taxi from Saffron Brasserie to Leicester train station by 03:30",
+    "The booking is confirmed for a white Ford",
+    "The contact number provided is 07379980416",
+    "The assistant confirms the details and concludes the transaction smoothly",
+    ""
+  ]
+}

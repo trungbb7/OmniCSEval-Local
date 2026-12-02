@@ -1,0 +1,18 @@
+{
+  "summary": "Patient Paul Edwards, aged 59 and HIV positive, presents for follow-up regarding hypogonadism. He reports feeling improved in energy, vigor, and sleep since starting testosterone replacement therapy (TRT) at 1 milliliter every 10 days. His last PSA was 0.66, and his last testosterone level was above 1,500 ng/dL. He also takes finasteride (5 mg half-pill) and Cialis (adjusting dosage based on workouts). His notable health improvements include significant reductions in triglycerides (from 265 mg/dL to 145 mg/dL) and stable cholesterol. His red blood cell count and PSA remain stable and within normal ranges. He inquires about indole-3-carbinol (broccoli extract) for estrogen control, but the doctor notes his estradiol levels are fine and suggests monitoring in the fall. The doctor advises against increasing testosterone dose to 175 mg/dL due to concerns about peak levels exceeding 1,500 ng/dL, which could elevate blood thickness risk. He confirms current dose is appropriate for his current levels. The doctor emphasizes the importance of gradual dose adjustments to avoid excessive peaks. Patient requests paper prescriptions for Cialis and finasteride. Doctor confirms pharmacy is Walmart and schedules prescriptions.",
+  "summ_sents": [
+    "Patient Paul Edwards, aged 59 and HIV positive, presents for follow-up regarding hypogonadism",
+    "He reports feeling improved in energy, vigor, and sleep since starting testosterone replacement therapy (TRT) at 1 milliliter every 10 days",
+    "His last PSA was 0.66, and his last testosterone level was above 1,500 ng/dL",
+    "He also takes finasteride (5 mg half-pill) and Cialis (adjusting dosage based on workouts)",
+    "His notable health improvements include significant reductions in triglycerides (from 265 mg/dL to 145 mg/dL) and stable cholesterol",
+    "His red blood cell count and PSA remain stable and within normal ranges",
+    "He inquires about indole-3-carbinol (broccoli extract) for estrogen control, but the doctor notes his estradiol levels are fine and suggests monitoring in the fall",
+    "The doctor advises against increasing testosterone dose to 175 mg/dL due to concerns about peak levels exceeding 1,500 ng/dL, which could elevate blood thickness risk",
+    "He confirms current dose is appropriate for his current levels",
+    "The doctor emphasizes the importance of gradual dose adjustments to avoid excessive peaks",
+    "Patient requests paper prescriptions for Cialis and finasteride",
+    "Doctor confirms pharmacy is Walmart and schedules prescriptions",
+    ""
+  ]
+}

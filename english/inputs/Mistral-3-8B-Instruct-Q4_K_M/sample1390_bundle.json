@@ -1,0 +1,18 @@
+{
+  "summary": "The doctor initiates a consultation with Anna regarding her right ankle pain following a fall. Anna describes slipping on ice while taking out the trash, hearing a pop, and experiencing immediate pain and inability to walk initially, though she can now bear some weight with a limp. The pain is rated at a six on a scale of ten, constant and throbbing, with warmth and tenderness upon touch. She has used ice, elevation, and ibuprofen, but the medication hasn’t helped much. Anna has no prior history of this specific ankle injury, though she played soccer in high school and experienced other ankle-related injuries. She denies numbness or tingling. The doctor performs a physical exam, noting bruising, swelling, and tenderness but no fractures or neurovascular issues on X-ray. The doctor diagnoses a medium-grade ankle sprain. Treatment includes keeping the leg elevated, icing five times daily for twenty minutes, using an air cast, crutches, and staying off the leg for one to two days before gradually resuming weight-bearing. Anna is advised the ankle should heal within two to three weeks. She inquires about the healing timeline and whether she needs a doctor’s note for work, to which the doctor responds that she doesn’t need one since her job involves minimal physical activity. Anna is advised to return if pain persists beyond a week, possibly requiring an MRI. The consultation concludes with Anna having no further questions.",
+  "summ_sents": [
+    "The doctor initiates a consultation with Anna regarding her right ankle pain following a fall. Anna describes slipping on ice while taking out the trash, hearing a pop, and experiencing immediate pain and inability to walk initially, though she can now bear some weight with a limp",
+    "The pain is rated at a six on a scale of ten, constant and throbbing, with warmth and tenderness upon touch",
+    "She has used ice, elevation, and ibuprofen, but the medication hasn’t helped much",
+    "Anna has no prior history of this specific ankle injury, though she played soccer in high school and experienced other ankle-related injuries",
+    "She denies numbness or tingling",
+    "The doctor performs a physical exam, noting bruising, swelling, and tenderness but no fractures or neurovascular issues on X-ray",
+    "The doctor diagnoses a medium-grade ankle sprain",
+    "Treatment includes keeping the leg elevated, icing five times daily for twenty minutes, using an air cast, crutches, and staying off the leg for one to two days before gradually resuming weight-bearing",
+    "Anna is advised the ankle should heal within two to three weeks",
+    "She inquires about the healing timeline and whether she needs a doctor’s note for work, to which the doctor responds that she doesn’t need one since her job involves minimal physical activity",
+    "Anna is advised to return if pain persists beyond a week, possibly requiring an MRI",
+    "The consultation concludes with Anna having no further questions",
+    ""
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "summary": "A user inquired about a cinema in the south part of town. Cineworld at Cambridge Leisure Park, Clifton Way, with postcode **CB17 2DY** and phone **00872 208000**. was recommended. They also requested a restaurant named Anatolia at **30 Bridge Street, City Centre**, with phone **01223 362372**. A table for **8 people at 14:15 on Saturday** was initially unsuccessful. Upon retry, a reservation was confirmed with reference number **W2SFW7OR**. The user then requested a taxi from Cineworld to Anatolia by 14:15. A grey Toyota was arranged with contact number **07221782589**.",
+  "summ_sents": [
+    "A user inquired about a cinema in the south part of town",
+    "Cineworld at Cambridge Leisure Park, Clifton Way, with postcode **CB17 2DY** and phone **00872 208000**",
+    "was recommended",
+    "They also requested a restaurant named Anatolia at **30 Bridge Street, City Centre**, with phone **01223 362372**",
+    "A table for **8 people at 14:15 on Saturday** was initially unsuccessful",
+    "Upon retry, a reservation was confirmed with reference number **W2SFW7OR**",
+    "The user then requested a taxi from Cineworld to Anatolia by 14:15",
+    "A grey Toyota was arranged with contact number **07221782589**",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "Doctor Elizabeth meets with a 66-year-old female patient for her annual exam. The patient reports doing well, especially since getting vaccinated, as she has been able to see her grandkids and attend events again. The doctor inquires about her depression management, and the patient shares she has been attending weekly therapy, mostly in-person now, which helps her significantly. She mentions having a strong support system with her husband and nearby children. The doctor checks her blood pressure, which remains well-controlled with the prescribed lisinopril and self-monitoring using a home cuff. The patient denies any new symptoms like chest pain, shortness of breath, or abdominal issues. During the physical exam, the doctor notes a stable systolic ejection murmur in the heart, clear lungs, and trace lower extremity edema, suggesting a need for better dietary monitoring. The EKG results are normal. The doctor confirms the patient’s depression is well-managed with therapy and no medication is needed at this time. Blood pressure management with lisinopril is continued, and the patient is advised to monitor and report any increases. The doctor schedules a mammogram for the patient as part of her annual exam. The patient asks if she can take all her medications at once, and the doctor confirms she can, suggesting setting an alarm for reminders.",
+  "summ_sents": [
+    "Doctor Elizabeth meets with a 66-year-old female patient for her annual exam",
+    "The patient reports doing well, especially since getting vaccinated, as she has been able to see her grandkids and attend events again",
+    "The doctor inquires about her depression management, and the patient shares she has been attending weekly therapy, mostly in-person now, which helps her significantly",
+    "She mentions having a strong support system with her husband and nearby children",
+    "The doctor checks her blood pressure, which remains well-controlled with the prescribed lisinopril and self-monitoring using a home cuff",
+    "The patient denies any new symptoms like chest pain, shortness of breath, or abdominal issues",
+    "During the physical exam, the doctor notes a stable systolic ejection murmur in the heart, clear lungs, and trace lower extremity edema, suggesting a need for better dietary monitoring",
+    "The EKG results are normal",
+    "The doctor confirms the patient’s depression is well-managed with therapy and no medication is needed at this time",
+    "Blood pressure management with lisinopril is continued, and the patient is advised to monitor and report any increases",
+    "The doctor schedules a mammogram for the patient as part of her annual exam",
+    "The patient asks if she can take all her medications at once, and the doctor confirms she can, suggesting setting an alarm for reminders",
+    ""
+  ]
+}

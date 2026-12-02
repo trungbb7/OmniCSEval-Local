@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# describes a near-fatal car accident where they crashed into a fence pole at approximately forty-five miles per hour due to excessive gravel on the corner. They express relief at surviving. #Person2# offers to take them to a hospital and assist with their injuries. After applying a tourniquet to stop bleeding, #Person1# instructs #Person2# to tighten it further and wrap bandages around their wound. #Person1# requests immediate action to halt bleeding and seeks reassurance about their ability to walk. #Person2# follows the instructions, ensuring the tourniquet is tightened until #Person1# signals it should stop.",
+  "summ_sents": [
+    "#Person1# describes a near-fatal car accident where they crashed into a fence pole at approximately forty-five miles per hour due to excessive gravel on the corner",
+    "They express relief at surviving",
+    "#Person2# offers to take them to a hospital and assist with their injuries",
+    "After applying a tourniquet to stop bleeding, #Person1# instructs #Person2# to tighten it further and wrap bandages around their wound",
+    "#Person1# requests immediate action to halt bleeding and seeks reassurance about their ability to walk",
+    "#Person2# follows the instructions, ensuring the tourniquet is tightened until #Person1# signals it should stop",
+    ""
+  ]
+}

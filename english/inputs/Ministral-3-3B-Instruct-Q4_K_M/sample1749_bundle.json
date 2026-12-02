@@ -1,0 +1,17 @@
+{
+  "summary": "During the visit, Ralph, a 62-year-old male with a past medical history of depression, prior lobectomy, and hypertension, shares his recent life updates. His annual exam reveals he is managing relatively well despite recent stressors like pollen allergies and moving his daughter to college. He reports being on Prozac for depression, which he has maintained well, and managing his hypertension with Norvasc, though he occasionally forgets to take it on weekends. His recent physical symptoms include occasional shortness of breath during humid runs and mild sinus congestion from allergies. His blood pressure is stable at 120/80, with prior trends showing improvement. On exam, he has a mild systolic ejection murmur, clear lungs, and no lower extremity edema. His EKG and chest X-ray are normal. The doctor confirms his depression management with continued Prozac 20mg daily and requests a refill. For his lobectomy, no further follow-up is needed due to stable exercise tolerance and no new respiratory issues. The doctor orders an echocardiogram to investigate the murmur and routine blood work. Ralph agrees to follow up with results via the patient portal.",
+  "summ_sents": [
+    "During the visit, Ralph, a 62-year-old male with a past medical history of depression, prior lobectomy, and hypertension, shares his recent life updates",
+    "His annual exam reveals he is managing relatively well despite recent stressors like pollen allergies and moving his daughter to college",
+    "He reports being on Prozac for depression, which he has maintained well, and managing his hypertension with Norvasc, though he occasionally forgets to take it on weekends",
+    "His recent physical symptoms include occasional shortness of breath during humid runs and mild sinus congestion from allergies",
+    "His blood pressure is stable at 120/80, with prior trends showing improvement",
+    "On exam, he has a mild systolic ejection murmur, clear lungs, and no lower extremity edema",
+    "His EKG and chest X-ray are normal",
+    "The doctor confirms his depression management with continued Prozac 20mg daily and requests a refill",
+    "For his lobectomy, no further follow-up is needed due to stable exercise tolerance and no new respiratory issues",
+    "The doctor orders an echocardiogram to investigate the murmur and routine blood work",
+    "Ralph agrees to follow up with results via the patient portal",
+    ""
+  ]
+}

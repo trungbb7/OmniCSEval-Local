@@ -1,0 +1,15 @@
+{
+  "summary": "Angela visits the doctor due to left knee pain that started a week earlier after twisting her knee while running with her 5-year-old niece who was learning to ride a bike without training wheels. The patient describes a popping sensation and pain primarily on the inner side of her knee, which has worsened over time. She rates her initial pain as a 4 out of 10 but notes it has become throbbing and more intense. Angela mentions she cannot take ibuprofen due to a previous ulcer and has been using Tylenol and kinesiology tape for pain relief, with limited effectiveness. The doctor performs a physical exam and finds edema, effusion, and pain on the medial side of the knee but no signs of ligament tears or fractures on an X-ray. The doctor diagnoses a medial collateral ligament (MCL) strain. As treatment, the doctor prescribes tramadol (50 mg twice daily) and Tylenol for breakthrough pain, recommends wearing a knee immobilizer for a week, and advises icing the knee 3-4 times daily for 20-30 minutes. The doctor advises avoiding running for the next three weeks to allow the knee to heal and expects full recovery in about a month. Angela is instructed to return if her condition worsens or if she experiences increased pain.",
+  "summ_sents": [
+    "Angela visits the doctor due to left knee pain that started a week earlier after twisting her knee while running with her 5-year-old niece who was learning to ride a bike without training wheels",
+    "The patient describes a popping sensation and pain primarily on the inner side of her knee, which has worsened over time",
+    "She rates her initial pain as a 4 out of 10 but notes it has become throbbing and more intense",
+    "Angela mentions she cannot take ibuprofen due to a previous ulcer and has been using Tylenol and kinesiology tape for pain relief, with limited effectiveness",
+    "The doctor performs a physical exam and finds edema, effusion, and pain on the medial side of the knee but no signs of ligament tears or fractures on an X-ray",
+    "The doctor diagnoses a medial collateral ligament (MCL) strain",
+    "As treatment, the doctor prescribes tramadol (50 mg twice daily) and Tylenol for breakthrough pain, recommends wearing a knee immobilizer for a week, and advises icing the knee 3-4 times daily for 20-30 minutes",
+    "The doctor advises avoiding running for the next three weeks to allow the knee to heal and expects full recovery in about a month",
+    "Angela is instructed to return if her condition worsens or if she experiences increased pain",
+    ""
+  ]
+}

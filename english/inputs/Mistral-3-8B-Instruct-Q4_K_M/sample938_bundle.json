@@ -1,0 +1,11 @@
+{
+  "summary": "A customer with an iPhone 6s running iOS 11.0.3 reports an issue where they cannot delete all notifications at once from the Notification Center. The missing 'x' button at the top prevents bulk deletion, though they can still delete notifications individually by long-pressing or swiping left. The customer has restarted their phone and recently updated the iOS, but the problem persists. Apple Support suggests direct messaging (DM) to further assist and troubleshoot the issue. The customer agrees and expresses urgency for help.",
+  "summ_sents": [
+    "A customer with an iPhone 6s running iOS 11.0.3 reports an issue where they cannot delete all notifications at once from the Notification Center",
+    "The missing 'x' button at the top prevents bulk deletion, though they can still delete notifications individually by long-pressing or swiping left",
+    "The customer has restarted their phone and recently updated the iOS, but the problem persists",
+    "Apple Support suggests direct messaging (DM) to further assist and troubleshoot the issue",
+    "The customer agrees and expresses urgency for help",
+    ""
+  ]
+}

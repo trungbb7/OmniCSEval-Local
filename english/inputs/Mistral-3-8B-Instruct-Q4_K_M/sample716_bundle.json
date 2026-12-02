@@ -1,0 +1,10 @@
+{
+  "summary": "User requests a cheap Italian restaurant with availability for four people at 17:45 on Monday, mentioning no preference for location in the north, center, or west side. No reservations are available at that time, so the user asks for a check at 16:45 instead. A table is successfully booked at **La Margherita** for 16:45, with a reference number **NG7AU0Y2** and a 15-minute reservation hold. User thanks the assistant, and the conversation concludes with a farewell.",
+  "summ_sents": [
+    "User requests a cheap Italian restaurant with availability for four people at 17:45 on Monday, mentioning no preference for location in the north, center, or west side",
+    "No reservations are available at that time, so the user asks for a check at 16:45 instead",
+    "A table is successfully booked at **La Margherita** for 16:45, with a reference number **NG7AU0Y2** and a 15-minute reservation hold",
+    "User thanks the assistant, and the conversation concludes with a farewell",
+    ""
+  ]
+}

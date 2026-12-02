@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 invites Person2 to play bridge, but Person2 suggests dancing instead, as they haven’t done it in a while. Person1 declines dancing due to fatigue from a tough day. Person2 then proposes going to the movies, but Person1 finds it unoriginal and suggests bridge again. Person2 agrees but mentions they lack beer and snacks. Person1 offers to invite Janet and Tom over and fetch supplies. Person1 calls Janet to confirm if she and Tom are available, extending the invitation to play bridge at their place.",
+  "summ_sents": [
+    "Person1 invites Person2 to play bridge, but Person2 suggests dancing instead, as they haven’t done it in a while",
+    "Person1 declines dancing due to fatigue from a tough day",
+    "Person2 then proposes going to the movies, but Person1 finds it unoriginal and suggests bridge again",
+    "Person2 agrees but mentions they lack beer and snacks",
+    "Person1 offers to invite Janet and Tom over and fetch supplies",
+    "Person1 calls Janet to confirm if she and Tom are available, extending the invitation to play bridge at their place",
+    ""
+  ]
+}

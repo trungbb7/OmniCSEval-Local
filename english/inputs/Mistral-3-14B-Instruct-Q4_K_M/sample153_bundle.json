@@ -1,0 +1,12 @@
+{
+  "summary": "User plans to visit Cambridge soon and asks for train details from Stansted Airport to arrive by 17:45 on a Saturday. Assistant confirms a train departing at 16:24 and arriving at 16:52, which fits their needs. User inquires about the ticket price, and the assistant provides the cost as £8.08. User then requests information about Cherry Hinton Hall and Grounds, and the assistant shares its postcode as CB1 8DW. Assistant mentions not having details on the entrance fee. User confirms no further assistance is needed and ends the conversation.",
+  "summ_sents": [
+    "User plans to visit Cambridge soon and asks for train details from Stansted Airport to arrive by 17:45 on a Saturday",
+    "Assistant confirms a train departing at 16:24 and arriving at 16:52, which fits their needs",
+    "User inquires about the ticket price, and the assistant provides the cost as £8.08",
+    "User then requests information about Cherry Hinton Hall and Grounds, and the assistant shares its postcode as CB1 8DW",
+    "Assistant mentions not having details on the entrance fee",
+    "User confirms no further assistance is needed and ends the conversation",
+    ""
+  ]
+}

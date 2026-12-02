@@ -1,0 +1,11 @@
+{
+  "summary": "Customer Harri complains about a slow and delayed train journey on the 09:35 Paddington to Cardiff service yesterday. Agent confirms the 09:26 service was delayed due to platform alterations and a late-running preceding service. Customer clarifies they traveled Paddington to Cardiff. Agent apologizes for the inconvenience and wishes Harri a nice Sunday. Customer responds with 'Me to Rachel' before ending the conversation.",
+  "summ_sents": [
+    "Customer Harri complains about a slow and delayed train journey on the 09:35 Paddington to Cardiff service yesterday",
+    "Agent confirms the 09:26 service was delayed due to platform alterations and a late-running preceding service",
+    "Customer clarifies they traveled Paddington to Cardiff",
+    "Agent apologizes for the inconvenience and wishes Harri a nice Sunday",
+    "Customer responds with 'Me to Rachel' before ending the conversation",
+    ""
+  ]
+}

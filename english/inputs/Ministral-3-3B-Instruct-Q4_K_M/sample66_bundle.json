@@ -1,0 +1,12 @@
+{
+  "summary": "A user reported an issue where Spotify fails to resume playback after accepting a call on iOS 11.2 and Spotify version 8.4.25.906. The problem persists even after restarting the iPhone. They tried reinstalling Spotify but the issue remained. The user confirmed that the problem does not occur on an iPhone 5s. They specifically asked if Spotify had tested this scenario on an iPhone X. The user requested their account details to be checked internally.",
+  "summ_sents": [
+    "A user reported an issue where Spotify fails to resume playback after accepting a call on iOS 11.2 and Spotify version 8.4.25.906",
+    "The problem persists even after restarting the iPhone",
+    "They tried reinstalling Spotify but the issue remained",
+    "The user confirmed that the problem does not occur on an iPhone 5s",
+    "They specifically asked if Spotify had tested this scenario on an iPhone X",
+    "The user requested their account details to be checked internally",
+    ""
+  ]
+}

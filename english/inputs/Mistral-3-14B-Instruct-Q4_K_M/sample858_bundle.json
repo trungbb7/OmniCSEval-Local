@@ -1,0 +1,14 @@
+{
+  "summary": "A doctor meets with a 13-year-old patient and her mother to discuss long-term foot problems. The patient has had bilateral feet corrections at age one and now suffers from **calcaneal valgus deformity** (misaligned heels) causing significant pain. The doctor recommends a **calcaneal osteotomy and Achilles lengthening procedure** to realign her feet. The mother asks about risks, and the doctor explains infection risk is **<1%** due to antibiotics, while other rare risks include bleeding, sensation changes, hardware failure, nonunion, or need for additional surgery. The patient will be under anesthesia during the procedure. Post-surgery, she must remain **nonweightbearing for six weeks** and wear a brace for **six months**. The family agrees to proceed, motivated by the patient’s desire to return to sports. The doctor confirms the decision is correct, noting a collapsed spinal arch in her radiographs.",
+  "summ_sents": [
+    "A doctor meets with a 13-year-old patient and her mother to discuss long-term foot problems",
+    "The patient has had bilateral feet corrections at age one and now suffers from **calcaneal valgus deformity** (misaligned heels) causing significant pain",
+    "The doctor recommends a **calcaneal osteotomy and Achilles lengthening procedure** to realign her feet",
+    "The mother asks about risks, and the doctor explains infection risk is **<1%** due to antibiotics, while other rare risks include bleeding, sensation changes, hardware failure, nonunion, or need for additional surgery",
+    "The patient will be under anesthesia during the procedure",
+    "Post-surgery, she must remain **nonweightbearing for six weeks** and wear a brace for **six months**",
+    "The family agrees to proceed, motivated by the patient’s desire to return to sports",
+    "The doctor confirms the decision is correct, noting a collapsed spinal arch in her radiographs",
+    ""
+  ]
+}

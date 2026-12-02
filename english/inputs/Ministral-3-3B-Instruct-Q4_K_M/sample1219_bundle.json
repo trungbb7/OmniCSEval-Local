@@ -1,0 +1,14 @@
+{
+  "summary": "Alexis reports persistent numbness and tingling in her right hand, primarily affecting the thumb, index, and middle fingers, accompanied by pain mostly during typing and mouse use. The discomfort is relieved by resting and ibuprofen. She experiences pain during wrist flexion and extension. Doctor notes pain on the inside of the forearm and confirms a positive Tinel’s sign. Alexis suspects carpal tunnel syndrome due to repetitive keyboard and mouse use. Doctor recommends a wrist splint at night, increased ibuprofen (up to 600 mg four times daily), and an outpatient EMG nerve conduction study. If the test confirms nerve compression, conservative treatment (splinting, therapy) will be tried first before considering surgery. Alexis agrees with the plan, expressing hope for relief through therapy rather than surgery.",
+  "summ_sents": [
+    "Alexis reports persistent numbness and tingling in her right hand, primarily affecting the thumb, index, and middle fingers, accompanied by pain mostly during typing and mouse use",
+    "The discomfort is relieved by resting and ibuprofen",
+    "She experiences pain during wrist flexion and extension",
+    "Doctor notes pain on the inside of the forearm and confirms a positive Tinel’s sign",
+    "Alexis suspects carpal tunnel syndrome due to repetitive keyboard and mouse use",
+    "Doctor recommends a wrist splint at night, increased ibuprofen (up to 600 mg four times daily), and an outpatient EMG nerve conduction study",
+    "If the test confirms nerve compression, conservative treatment (splinting, therapy) will be tried first before considering surgery",
+    "Alexis agrees with the plan, expressing hope for relief through therapy rather than surgery",
+    ""
+  ]
+}

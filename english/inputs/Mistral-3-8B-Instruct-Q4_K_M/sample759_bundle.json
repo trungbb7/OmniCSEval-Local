@@ -1,0 +1,13 @@
+{
+  "summary": "The doctor inquires about the patient’s current condition, noting he feels weak but otherwise stable. The patient explains he was recently moved to a nursing home after being hospitalized for multiple seizures, with resulting partial weakness on one side of his body, making it difficult to stand or care for himself. The patient mentions having an intestinal infection (C diff) after hospital discharge, treated with unfamiliar antibiotics and a probiotic. The doctor confirms the patient had two surgeries on July sixth and radiation treatment on August seventh, possibly contributing to the C diff due to antibiotic overuse or surgical complications. The patient asks what C diff is, and the doctor explains it is an infection in the large intestine often caused by prolonged antibiotic use or surgery. The patient acknowledges the explanation makes sense. The doctor expresses intent to help the patient regain independence.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s current condition, noting he feels weak but otherwise stable",
+    "The patient explains he was recently moved to a nursing home after being hospitalized for multiple seizures, with resulting partial weakness on one side of his body, making it difficult to stand or care for himself",
+    "The patient mentions having an intestinal infection (C diff) after hospital discharge, treated with unfamiliar antibiotics and a probiotic",
+    "The doctor confirms the patient had two surgeries on July sixth and radiation treatment on August seventh, possibly contributing to the C diff due to antibiotic overuse or surgical complications",
+    "The patient asks what C diff is, and the doctor explains it is an infection in the large intestine often caused by prolonged antibiotic use or surgery",
+    "The patient acknowledges the explanation makes sense",
+    "The doctor expresses intent to help the patient regain independence",
+    ""
+  ]
+}

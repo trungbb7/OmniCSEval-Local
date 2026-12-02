@@ -1,0 +1,13 @@
+{
+  "summary": "#Person1# greets and assists #Person2# in purchasing a dress. #Person2# expresses interest in buying the dress and requests payment via credit card. #Person1# confirms they accept MasterCard or Visa but not Discover. #Person2# switches to their Visa card, which is rejected. Upon trying the MasterCard, the transaction succeeds. The total amount is $199.00, and #Person2# signs the receipt. #Person1# provides the receipt and wishes them a nice day.",
+  "summ_sents": [
+    "#Person1# greets and assists #Person2# in purchasing a dress",
+    "#Person2# expresses interest in buying the dress and requests payment via credit card",
+    "#Person1# confirms they accept MasterCard or Visa but not Discover",
+    "#Person2# switches to their Visa card, which is rejected",
+    "Upon trying the MasterCard, the transaction succeeds",
+    "The total amount is $199.00, and #Person2# signs the receipt",
+    "#Person1# provides the receipt and wishes them a nice day",
+    ""
+  ]
+}

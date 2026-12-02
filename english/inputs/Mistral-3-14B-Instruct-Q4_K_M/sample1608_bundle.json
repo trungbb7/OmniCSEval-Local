@@ -1,0 +1,12 @@
+{
+  "summary": "A customer using Microsoft Family Safe on Windows 10 reports that their two child accounts still require permission to access websites that have been previously approved up to four times. The customer explains that even after granting access, the websites—likely due to modern data collection practices—still trigger permission requests. The issue persists across both child accounts and browsers. The customer mentions they could access these websites before setting up Microsoft Family. The Microsoft agent suggests reviewing and adjusting limits via a provided link but does not resolve the core issue. The agent also asks if the problem is resolved, but no confirmation is given.",
+  "summ_sents": [
+    "A customer using Microsoft Family Safe on Windows 10 reports that their two child accounts still require permission to access websites that have been previously approved up to four times",
+    "The customer explains that even after granting access, the websites—likely due to modern data collection practices—still trigger permission requests",
+    "The issue persists across both child accounts and browsers",
+    "The customer mentions they could access these websites before setting up Microsoft Family",
+    "The Microsoft agent suggests reviewing and adjusting limits via a provided link but does not resolve the core issue",
+    "The agent also asks if the problem is resolved, but no confirmation is given",
+    ""
+  ]
+}

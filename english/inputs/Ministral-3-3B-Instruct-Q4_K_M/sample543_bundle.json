@@ -1,0 +1,18 @@
+{
+  "summary": "A patient, Virginia, reported a knee injury sustained during a basketball game where she fell and landed on her side, causing pain on the inside of her right knee. The injury occurred seven days prior, with initial treatment including ice and an ACE wrap. Virginia is diabetic, taking metformin and monitoring her blood sugar daily. During the exam, the doctor noted swelling, effusion (fluid accumulation), and pain on palpation of the medial aspect of the knee. The patient experienced decreased range of motion and tenderness, with no audible pop. The doctor suspected a medial collateral ligament (MCL) strain due to the twisting injury. Recommendations included continuing the ACE wrap, using a knee brace for a few days, and transitioning to physical therapy. The patient was advised to discontinue NSAIDs (like Motrin) and start taking meloxicam for pain and swelling. Light walking was encouraged, with a follow-up appointment in seven days to assess swelling and potential further imaging (CAT scan or MRI). Basketball play was temporarily prohibited until further evaluation. The doctor suggested checking with Virginia’s family-owned sports store for potential knee support or bike gear. Virginia was discharged with these instructions.",
+  "summ_sents": [
+    "A patient, Virginia, reported a knee injury sustained during a basketball game where she fell and landed on her side, causing pain on the inside of her right knee",
+    "The injury occurred seven days prior, with initial treatment including ice and an ACE wrap",
+    "Virginia is diabetic, taking metformin and monitoring her blood sugar daily",
+    "During the exam, the doctor noted swelling, effusion (fluid accumulation), and pain on palpation of the medial aspect of the knee",
+    "The patient experienced decreased range of motion and tenderness, with no audible pop",
+    "The doctor suspected a medial collateral ligament (MCL) strain due to the twisting injury",
+    "Recommendations included continuing the ACE wrap, using a knee brace for a few days, and transitioning to physical therapy",
+    "The patient was advised to discontinue NSAIDs (like Motrin) and start taking meloxicam for pain and swelling",
+    "Light walking was encouraged, with a follow-up appointment in seven days to assess swelling and potential further imaging (CAT scan or MRI)",
+    "Basketball play was temporarily prohibited until further evaluation",
+    "The doctor suggested checking with Virginia’s family-owned sports store for potential knee support or bike gear",
+    "Virginia was discharged with these instructions",
+    ""
+  ]
+}

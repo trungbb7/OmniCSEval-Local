@@ -1,0 +1,23 @@
+{
+  "summary": "Doctor Smith from Babylon initiates the consultation by confirming the patient’s identity and ensuring privacy. The patient, located in Italy, describes experiencing lower abdominal pain for two days along with feelings of being hot and sweaty. The patient reports no prior similar pain but mentions mild nausea without vomiting. The pain is localized to the lower middle tummy, with no associated vomiting, though slight nausea persists. The patient had constipation a week ago but normal bowel movements recently. There is slight pinkish blood in urine, increased frequency of urination, and increased thirst. Temperature measured at around 37°C, with no significant temperature spikes previously recorded. No pain higher in the stomach, acid reflux, or unusual discharge. No recent travel or similar past issues. No significant medical history except for a cured breast cancer case in the mother. The patient lives with parents, drinks alcohol (about four beers per week) but does not smoke. Doctor suspects a urinary tract infection (UTI) and recommends a three-day course of antibiotics. Patient agrees to take the antibiotics if prescribed. Instructions to seek further medical attention if symptoms worsen, temperature rises, or new symptoms appear. Patient confirms having allocated a pharmacy with Babylon. Patient has no further questions. Consultation concludes with thanks from both sides.",
+  "summ_sents": [
+    "Doctor Smith from Babylon initiates the consultation by confirming the patient’s identity and ensuring privacy",
+    "The patient, located in Italy, describes experiencing lower abdominal pain for two days along with feelings of being hot and sweaty",
+    "The patient reports no prior similar pain but mentions mild nausea without vomiting",
+    "The pain is localized to the lower middle tummy, with no associated vomiting, though slight nausea persists",
+    "The patient had constipation a week ago but normal bowel movements recently",
+    "There is slight pinkish blood in urine, increased frequency of urination, and increased thirst",
+    "Temperature measured at around 37°C, with no significant temperature spikes previously recorded",
+    "No pain higher in the stomach, acid reflux, or unusual discharge",
+    "No recent travel or similar past issues",
+    "No significant medical history except for a cured breast cancer case in the mother",
+    "The patient lives with parents, drinks alcohol (about four beers per week) but does not smoke",
+    "Doctor suspects a urinary tract infection (UTI) and recommends a three-day course of antibiotics",
+    "Patient agrees to take the antibiotics if prescribed",
+    "Instructions to seek further medical attention if symptoms worsen, temperature rises, or new symptoms appear",
+    "Patient confirms having allocated a pharmacy with Babylon",
+    "Patient has no further questions",
+    "Consultation concludes with thanks from both sides",
+    ""
+  ]
+}

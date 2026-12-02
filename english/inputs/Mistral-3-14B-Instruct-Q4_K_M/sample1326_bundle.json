@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about accommodation in Cambridge and specifies preference for an expensive place with free Wi-Fi in the center. Assistant suggests the Gonville Hotel and books it for 7 guests for 4 nights starting Sunday with confirmation number LGM2U4IY. User requests museum recommendations and is directed to the People’s Portraits Exhibition at Girton College, which is free. Assistant provides the address (Girton College, Huntingdon Road) and phone number (0122338901). User then requests a taxi from the museum to Gonville Hotel at 15:15, and assistant arranges a blue Toyota with contact number 07287670200.",
+  "summ_sents": [
+    "User inquires about accommodation in Cambridge and specifies preference for an expensive place with free Wi-Fi in the center",
+    "Assistant suggests the Gonville Hotel and books it for 7 guests for 4 nights starting Sunday with confirmation number LGM2U4IY",
+    "User requests museum recommendations and is directed to the People’s Portraits Exhibition at Girton College, which is free",
+    "Assistant provides the address (Girton College, Huntingdon Road) and phone number (0122338901)",
+    "User then requests a taxi from the museum to Gonville Hotel at 15:15, and assistant arranges a blue Toyota with contact number 07287670200",
+    ""
+  ]
+}

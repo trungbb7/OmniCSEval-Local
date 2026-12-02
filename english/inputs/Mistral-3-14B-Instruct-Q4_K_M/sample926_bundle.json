@@ -1,0 +1,19 @@
+{
+  "summary": "Jack visits the doctor complaining of neck pain resulting from a car accident about a week ago. The pain, rated as a seven on a scale of one to ten, is primarily located at the back of his neck and worsens with movement. It is not constant but flares up when he moves his head, and he experiences occasional headaches early on but not recently. The pain does not radiate to his upper back or shoulders. Jack has no hearing or visual disturbances. He tried ibuprofen, which provided minimal relief (about five out of ten). The doctor performs a physical exam and finds positive pain upon palpation of the neck, flexion, extension, rotation, and lateral bending. X-rays show no fractures or bony abnormalities. The doctor diagnoses Jack with neck strain, likely due to whiplash from the accident. Treatment includes anti-inflammatory medication (Motrin, 600 mg every six to eight hours) and a muscle relaxant (Flexeril, 10 mg every twelve hours as needed). The doctor advises Jack to avoid straining his neck and orders an MRI to rule out concussion or nerve impingement. The doctor suggests physical rehab or chiropractic care post-MRI, acknowledging Jack’s concern about chiropractors. Jack has no further questions.",
+  "summ_sents": [
+    "Jack visits the doctor complaining of neck pain resulting from a car accident about a week ago",
+    "The pain, rated as a seven on a scale of one to ten, is primarily located at the back of his neck and worsens with movement",
+    "It is not constant but flares up when he moves his head, and he experiences occasional headaches early on but not recently",
+    "The pain does not radiate to his upper back or shoulders",
+    "Jack has no hearing or visual disturbances",
+    "He tried ibuprofen, which provided minimal relief (about five out of ten)",
+    "The doctor performs a physical exam and finds positive pain upon palpation of the neck, flexion, extension, rotation, and lateral bending",
+    "X-rays show no fractures or bony abnormalities",
+    "The doctor diagnoses Jack with neck strain, likely due to whiplash from the accident",
+    "Treatment includes anti-inflammatory medication (Motrin, 600 mg every six to eight hours) and a muscle relaxant (Flexeril, 10 mg every twelve hours as needed)",
+    "The doctor advises Jack to avoid straining his neck and orders an MRI to rule out concussion or nerve impingement",
+    "The doctor suggests physical rehab or chiropractic care post-MRI, acknowledging Jack’s concern about chiropractors",
+    "Jack has no further questions",
+    ""
+  ]
+}

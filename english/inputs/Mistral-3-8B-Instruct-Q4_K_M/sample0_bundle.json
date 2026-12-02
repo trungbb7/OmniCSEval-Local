@@ -1,0 +1,9 @@
+{
+  "summary": "The user requests a French restaurant reservation for two people at **Restaurant Two Two** on Friday at **12:45** (table available at **12:60**), with reference number **6BD74VBB**. The user then inquires about train tickets from King Lynn to Cambridge arriving by **08:15** on Friday, and successfully books two tickets for the **07:58** train, with a total cost of **19.6 GBP** payable at the station and reference number **SKG9JJLB**. The user concludes the conversation, expressing gratitude.",
+  "summ_sents": [
+    "The user requests a French restaurant reservation for two people at **Restaurant Two Two** on Friday at **12:45** (table available at **12:60**), with reference number **6BD74VBB**",
+    "The user then inquires about train tickets from King Lynn to Cambridge arriving by **08:15** on Friday, and successfully books two tickets for the **07:58** train, with a total cost of **19.6 GBP** payable at the station and reference number **SKG9JJLB**",
+    "The user concludes the conversation, expressing gratitude",
+    ""
+  ]
+}

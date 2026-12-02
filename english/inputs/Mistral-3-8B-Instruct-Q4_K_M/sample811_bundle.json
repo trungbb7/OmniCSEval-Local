@@ -1,0 +1,17 @@
+{
+  "summary": "A CNN segment discusses the devastating impact of Hurricane Maria on Puerto Rico, highlighting discrepancies in the reported death toll. The Puerto Rico Department of Health recently updated the death toll to at least 1,494 (including 1,400 additional deaths after the hurricane), significantly higher than the previously reported 64. A memorial with over 1,600 pairs of shoes, each representing a victim, was organized at the San Juan capitol by families to honor their loved ones. Gloribel Delgado, the organizer, describes the memorial as a sacred place for families to grieve and say goodbye in dignity. CNN correspondent Leyla Santiago reports that families express frustration and sorrow over the underreported deaths and ongoing struggles. The island remains vulnerable to another hurricane, with many areas still without power (over 10,000 people) and infrastructure in disrepair. FEMA has committed $2.4 billion in aid, but critics argue it was insufficient for the scale of the disaster. FEMA claims improved preparedness for the upcoming hurricane season, though locals like Samuel Vazquez in Utuado are still taking matters into their own hands to restore power. Mayor Ernesto Irizarry of Utuado states his municipality is unprepared for another storm. Walt Higgins, CEO of Puerto Rico’s Power Authority, admits the power grid is weak and fragile. The segment also touches on President Trump’s response, with Press Secretary Sarah Sanders claiming FEMA’s response to Hurricane Maria was its largest ever, which Leyla Santiago questions given ongoing recovery efforts.",
+  "summ_sents": [
+    "A CNN segment discusses the devastating impact of Hurricane Maria on Puerto Rico, highlighting discrepancies in the reported death toll",
+    "The Puerto Rico Department of Health recently updated the death toll to at least 1,494 (including 1,400 additional deaths after the hurricane), significantly higher than the previously reported 64",
+    "A memorial with over 1,600 pairs of shoes, each representing a victim, was organized at the San Juan capitol by families to honor their loved ones",
+    "Gloribel Delgado, the organizer, describes the memorial as a sacred place for families to grieve and say goodbye in dignity",
+    "CNN correspondent Leyla Santiago reports that families express frustration and sorrow over the underreported deaths and ongoing struggles",
+    "The island remains vulnerable to another hurricane, with many areas still without power (over 10,000 people) and infrastructure in disrepair",
+    "FEMA has committed $2.4 billion in aid, but critics argue it was insufficient for the scale of the disaster",
+    "FEMA claims improved preparedness for the upcoming hurricane season, though locals like Samuel Vazquez in Utuado are still taking matters into their own hands to restore power",
+    "Mayor Ernesto Irizarry of Utuado states his municipality is unprepared for another storm",
+    "Walt Higgins, CEO of Puerto Rico’s Power Authority, admits the power grid is weak and fragile",
+    "The segment also touches on President Trump’s response, with Press Secretary Sarah Sanders claiming FEMA’s response to Hurricane Maria was its largest ever, which Leyla Santiago questions given ongoing recovery efforts",
+    ""
+  ]
+}

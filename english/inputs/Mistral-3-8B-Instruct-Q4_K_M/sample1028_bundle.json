@@ -1,0 +1,15 @@
+{
+  "summary": "Dr. Cooper greets Ms. James and inquires about her reason for the visit. She reports hurting her right index finger while skiing on a double black diamond trail, jamming it five days ago. She rates her pain as a seven out of ten and mentions taking ibuprofen without significant relief. Dr. Cooper examines her finger, noting tenderness and pain upon pressure and movement. An X-ray reveals no fractures, confirming a sprain of the distal interphalangeal (DIP) joint. Dr. Cooper prescribes a splint for the finger, a 14-day supply of Mobic (15 mg once daily), and schedules a follow-up in two weeks. Ms. James mentions chronic constipation managed with Miralax and a prior appendectomy at age seven. She has no further questions and agrees to follow-up care. Dragon is instructed to order medications and finalize the report.",
+  "summ_sents": [
+    "Dr. Cooper greets Ms. James and inquires about her reason for the visit",
+    "She reports hurting her right index finger while skiing on a double black diamond trail, jamming it five days ago",
+    "She rates her pain as a seven out of ten and mentions taking ibuprofen without significant relief",
+    "Dr. Cooper examines her finger, noting tenderness and pain upon pressure and movement",
+    "An X-ray reveals no fractures, confirming a sprain of the distal interphalangeal (DIP) joint",
+    "Dr. Cooper prescribes a splint for the finger, a 14-day supply of Mobic (15 mg once daily), and schedules a follow-up in two weeks",
+    "Ms. James mentions chronic constipation managed with Miralax and a prior appendectomy at age seven",
+    "She has no further questions and agrees to follow-up care",
+    "Dragon is instructed to order medications and finalize the report",
+    ""
+  ]
+}

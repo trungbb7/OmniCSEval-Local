@@ -1,0 +1,11 @@
+{
+  "summary": "User inquired about **Kirkwood House**, seeking details on its **type** (a guesthouse), **location** (specifically the **Tenpin attraction** at **Cambridge Leisure Park, Clifton Way, south side of town**), and **attraction type** (a tenpin bowling facility). User confirmed they already had the Tenpin’s address and attraction type. They clarified they wanted to know if Kirkwood House offers internet and confirmed it does. User declined a reservation request and only needed general info. No further details or bookings were requested afterward.",
+  "summ_sents": [
+    "User inquired about **Kirkwood House**, seeking details on its **type** (a guesthouse), **location** (specifically the **Tenpin attraction** at **Cambridge Leisure Park, Clifton Way, south side of town**), and **attraction type** (a tenpin bowling facility)",
+    "User confirmed they already had the Tenpin’s address and attraction type",
+    "They clarified they wanted to know if Kirkwood House offers internet and confirmed it does",
+    "User declined a reservation request and only needed general info",
+    "No further details or bookings were requested afterward",
+    ""
+  ]
+}

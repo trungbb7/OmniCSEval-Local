@@ -1,0 +1,20 @@
+{
+  "summary": "The doctor inquires about the patient’s medical history related to a genetic condition involving an imperforate anus and penile curvature, starting with whether the patient had surgery soon after birth. The patient confirms they had surgery shortly after birth but does not recall all procedures, though they have a list. The doctor asks for details of surgeries related to the condition. The patient lists the following surgeries related to their condition. In 1970, they were hospitalized for a severe UTI, which led to complications. In 1988, they underwent surgery to remove tissue from the anus due to a blockage and another procedure on the shaft of the penis. In January 1991, they had a cystoscopy to remove another blockage. In 2001, they had a normal colonoscopy followed by a prostate biopsy that revealed severe inflammation without a specified cause. The patient had the initial surgery again at ages 27 and 28. At age 70, they had a correction surgery on the shaft of the penis. The doctor then asks about unrelated surgeries. The patient mentions a left rotator cuff repair with acromioplasty and distal clavicle resection in 2001, and a left inguinal hernia repair with mesh (MESH) in 2003. The doctor inquires about any surgical complications. The patient reports experiencing a pulmonary embolism, a serious blood clot in the lungs.",
+  "summ_sents": [
+    "The doctor inquires about the patient’s medical history related to a genetic condition involving an imperforate anus and penile curvature, starting with whether the patient had surgery soon after birth",
+    "The patient confirms they had surgery shortly after birth but does not recall all procedures, though they have a list",
+    "The doctor asks for details of surgeries related to the condition",
+    "The patient lists the following surgeries related to their condition",
+    "In 1970, they were hospitalized for a severe UTI, which led to complications",
+    "In 1988, they underwent surgery to remove tissue from the anus due to a blockage and another procedure on the shaft of the penis",
+    "In January 1991, they had a cystoscopy to remove another blockage",
+    "In 2001, they had a normal colonoscopy followed by a prostate biopsy that revealed severe inflammation without a specified cause",
+    "The patient had the initial surgery again at ages 27 and 28",
+    "At age 70, they had a correction surgery on the shaft of the penis",
+    "The doctor then asks about unrelated surgeries",
+    "The patient mentions a left rotator cuff repair with acromioplasty and distal clavicle resection in 2001, and a left inguinal hernia repair with mesh (MESH) in 2003",
+    "The doctor inquires about any surgical complications",
+    "The patient reports experiencing a pulmonary embolism, a serious blood clot in the lungs",
+    ""
+  ]
+}

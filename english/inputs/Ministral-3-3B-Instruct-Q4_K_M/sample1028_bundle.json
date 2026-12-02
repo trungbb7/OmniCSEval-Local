@@ -1,0 +1,14 @@
+{
+  "summary": "A 42-year-old female patient, Ms. James, and her patient, a 42-year-old male skier (referred as 'dragon'), presented with an injury to the skier’s right index finger. The skier sustained the injury while skiing double black diamonds on Saturday. The pain, rated at a 7/10, persisted for about five days despite taking ibuprofen. No other injuries were noted during the skiing incident. The skier has chronic constipation managed with miralax and had a prior surgery for appendectomy at age seven. Upon examination, the skier’s x-ray showed no fractures, but physical tests indicated a sprain of the distal interphalangeal (DIP) joint of the right index finger. The doctor prescribed a splint for the finger and an anti-inflammatory medication (mobic 15 mg/day). The skier was instructed to return in two weeks for follow-up and potential hand therapy if needed.",
+  "summ_sents": [
+    "A 42-year-old female patient, Ms. James, and her patient, a 42-year-old male skier (referred as 'dragon'), presented with an injury to the skier’s right index finger",
+    "The skier sustained the injury while skiing double black diamonds on Saturday",
+    "The pain, rated at a 7/10, persisted for about five days despite taking ibuprofen",
+    "No other injuries were noted during the skiing incident",
+    "The skier has chronic constipation managed with miralax and had a prior surgery for appendectomy at age seven",
+    "Upon examination, the skier’s x-ray showed no fractures, but physical tests indicated a sprain of the distal interphalangeal (DIP) joint of the right index finger",
+    "The doctor prescribed a splint for the finger and an anti-inflammatory medication (mobic 15 mg/day)",
+    "The skier was instructed to return in two weeks for follow-up and potential hand therapy if needed",
+    ""
+  ]
+}

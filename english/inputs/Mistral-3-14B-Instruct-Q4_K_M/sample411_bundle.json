@@ -1,0 +1,12 @@
+{
+  "summary": "A patient visits the doctor for a follow-up on their heart rhythm issue, suspecting atrial fibrillation. The doctor notes the patient is not currently taking Cardizem and has a slightly elevated heart rate, as the patient misplaced their medication. The patient reports feeling dizzy, experiencing vertigo, and lightheadedness. The doctor confirms the patient is on Coumadin therapy for blood thinning but the patient requests stopping it due to inconvenience from regular blood draws. The doctor agrees to investigate alternatives. The patient denies chest pain or shortness of breath but mentions improved mobility and reduced arm and back pain.",
+  "summ_sents": [
+    "A patient visits the doctor for a follow-up on their heart rhythm issue, suspecting atrial fibrillation",
+    "The doctor notes the patient is not currently taking Cardizem and has a slightly elevated heart rate, as the patient misplaced their medication",
+    "The patient reports feeling dizzy, experiencing vertigo, and lightheadedness",
+    "The doctor confirms the patient is on Coumadin therapy for blood thinning but the patient requests stopping it due to inconvenience from regular blood draws",
+    "The doctor agrees to investigate alternatives",
+    "The patient denies chest pain or shortness of breath but mentions improved mobility and reduced arm and back pain",
+    ""
+  ]
+}

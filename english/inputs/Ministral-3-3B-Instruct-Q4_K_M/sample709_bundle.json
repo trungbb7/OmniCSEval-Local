@@ -1,0 +1,17 @@
+{
+  "summary": "Vincent, a 56-year-old male, presents with abnormal lab findings, specifically low hemoglobin (8.2), which caused him significant lightheadedness. His recent ER visit revealed gastritis and a minor stomach polyp (biopsy results pending). No active bleeding was detected, though he had a minor kitchen injury (knife cut from onions). Symptoms included mild nausea (triggered by car rides). No abdominal pain, fever, chills, weight loss, or cough. Past medical history includes a prior benign lung biopsy and a successful knee replacement. Doctor’s assessment: Gastritis likely contributed to his anemia. Prescribed **Protonix 40mg daily** to manage gastritis. Advised to reduce caffeine, avoid ibuprofen, and limit alcohol. Ordered another CBC for follow-up. Follow-up appointment scheduled in two weeks.",
+  "summ_sents": [
+    "Vincent, a 56-year-old male, presents with abnormal lab findings, specifically low hemoglobin (8.2), which caused him significant lightheadedness",
+    "His recent ER visit revealed gastritis and a minor stomach polyp (biopsy results pending)",
+    "No active bleeding was detected, though he had a minor kitchen injury (knife cut from onions)",
+    "Symptoms included mild nausea (triggered by car rides)",
+    "No abdominal pain, fever, chills, weight loss, or cough",
+    "Past medical history includes a prior benign lung biopsy and a successful knee replacement",
+    "Doctor’s assessment: Gastritis likely contributed to his anemia",
+    "Prescribed **Protonix 40mg daily** to manage gastritis",
+    "Advised to reduce caffeine, avoid ibuprofen, and limit alcohol",
+    "Ordered another CBC for follow-up",
+    "Follow-up appointment scheduled in two weeks",
+    ""
+  ]
+}

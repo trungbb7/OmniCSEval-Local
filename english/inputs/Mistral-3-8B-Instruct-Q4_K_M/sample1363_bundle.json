@@ -1,0 +1,14 @@
+{
+  "summary": "A forty-nine-year-old white male patient visits the doctor for follow-up regarding persistent issues following recent injuries and surgeries. The doctor begins by verifying the patient’s age and ethnicity. The patient explains he hurt the back of his left thigh and kneecap in separate incidents: one during an unspecified event (ABCD) and the other while fishing, which required helicopter transport to XYZ Hospital and surgery for a large defect in his left posterior thigh, including grafting and skin grafting. The patient presents with an external fixation device on his knee for a fracture. The doctor reviews the patient’s medical records, noting a healed full-thickness skin graft in the gluteal fold area of the left thigh. Upon examination, the doctor observes hypergranulation tissues around the graft site and lower in the leg. The patient denies any fever or infection symptoms. The doctor concludes there are no signs of infection at this time.",
+  "summ_sents": [
+    "A forty-nine-year-old white male patient visits the doctor for follow-up regarding persistent issues following recent injuries and surgeries",
+    "The doctor begins by verifying the patient’s age and ethnicity",
+    "The patient explains he hurt the back of his left thigh and kneecap in separate incidents: one during an unspecified event (ABCD) and the other while fishing, which required helicopter transport to XYZ Hospital and surgery for a large defect in his left posterior thigh, including grafting and skin grafting",
+    "The patient presents with an external fixation device on his knee for a fracture",
+    "The doctor reviews the patient’s medical records, noting a healed full-thickness skin graft in the gluteal fold area of the left thigh",
+    "Upon examination, the doctor observes hypergranulation tissues around the graft site and lower in the leg",
+    "The patient denies any fever or infection symptoms",
+    "The doctor concludes there are no signs of infection at this time",
+    ""
+  ]
+}

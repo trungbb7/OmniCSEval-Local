@@ -1,0 +1,10 @@
+{
+  "summary": "The user requests a train ticket from Norwich to Cambridge for Friday, preferring a departure after 08:00. The assistant suggests Train TR3292 leaving Norwich at 08:16 and arriving in Cambridge at 09:35, confirming a booking for 7 people with a total fee of 123.2 GBP payable at the station and a reference number of 9F6CEFRF. The user then asks for details about Kohinoor restaurant, which is located at 74 Mill Road, City Centre, Cambridge (postcode CB12AS). The user confirms no further assistance is needed.",
+  "summ_sents": [
+    "The user requests a train ticket from Norwich to Cambridge for Friday, preferring a departure after 08:00",
+    "The assistant suggests Train TR3292 leaving Norwich at 08:16 and arriving in Cambridge at 09:35, confirming a booking for 7 people with a total fee of 123.2 GBP payable at the station and a reference number of 9F6CEFRF",
+    "The user then asks for details about Kohinoor restaurant, which is located at 74 Mill Road, City Centre, Cambridge (postcode CB12AS)",
+    "The user confirms no further assistance is needed",
+    ""
+  ]
+}

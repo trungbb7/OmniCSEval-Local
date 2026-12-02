@@ -1,0 +1,14 @@
+{
+  "summary": "Person1 welcomes Person2 to Lincoln Bank and asks how they can assist them. Person2 introduces themselves as a new credit card user and inquires if they are maximizing its benefits. Person1 explains the various perks of the credit card. Person2 mentions they prefer using the card over cash and always pay the full balance monthly. Person1 clarifies that paying the full balance isn’t mandatory and highlights the minimum payment option on the monthly statement. Person2 asks if they can pay the minimum during a tight month. Person1 confirms this but notes the credit limit will reduce based on the remaining balance. Person2 understands and appreciates the flexibility, though they plan to pay more than the minimum.",
+  "summ_sents": [
+    "Person1 welcomes Person2 to Lincoln Bank and asks how they can assist them",
+    "Person2 introduces themselves as a new credit card user and inquires if they are maximizing its benefits",
+    "Person1 explains the various perks of the credit card",
+    "Person2 mentions they prefer using the card over cash and always pay the full balance monthly",
+    "Person1 clarifies that paying the full balance isn’t mandatory and highlights the minimum payment option on the monthly statement",
+    "Person2 asks if they can pay the minimum during a tight month",
+    "Person1 confirms this but notes the credit limit will reduce based on the remaining balance",
+    "Person2 understands and appreciates the flexibility, though they plan to pay more than the minimum",
+    ""
+  ]
+}

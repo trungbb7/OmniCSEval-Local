@@ -1,0 +1,19 @@
+{
+  "summary": "A group of researchers and graduate students discuss database formats for linking word transcripts, annotations, and time-marked prosodic features in speech data analysis. They explore the use of XML-based formats and the ATLAS framework by NIST, weighing the pros and cons of each. Grad C presents an XML format he developed, which supports time-lines, IDs, and hierarchical relationships between utterances, words, and annotations. PhD F seeks a flexible format that can handle word-level prosodic features, phone-level alignments, and frame-level data efficiently. Concerns are raised about the verbosity of XML for frame-level data, and alternatives like P-files are discussed. Grad C suggests using P-files for frame-level data due to their compactness and existing tool support. The group debates the advantages of using ATLAS, including its potential for future database integration and standardized tools. PhD A highlights the need for efficient querying and merging of annotations, especially when dealing with different versions of transcripts. Postdoc E proposes using time-marked annotations for overlaps and other discourse features. Grad C emphasizes the difficulty in defining 'merge' for annotations, especially when word sequences differ. The group agrees to explore ATLAS further and to use Grad C’s XML format as a starting point. They also discuss the importance of maintaining flexibility in annotations and ensuring compatibility with future tools. The meeting concludes with plans for further collaboration and exploration of these formats.",
+  "summ_sents": [
+    "A group of researchers and graduate students discuss database formats for linking word transcripts, annotations, and time-marked prosodic features in speech data analysis",
+    "They explore the use of XML-based formats and the ATLAS framework by NIST, weighing the pros and cons of each",
+    "Grad C presents an XML format he developed, which supports time-lines, IDs, and hierarchical relationships between utterances, words, and annotations",
+    "PhD F seeks a flexible format that can handle word-level prosodic features, phone-level alignments, and frame-level data efficiently",
+    "Concerns are raised about the verbosity of XML for frame-level data, and alternatives like P-files are discussed",
+    "Grad C suggests using P-files for frame-level data due to their compactness and existing tool support",
+    "The group debates the advantages of using ATLAS, including its potential for future database integration and standardized tools",
+    "PhD A highlights the need for efficient querying and merging of annotations, especially when dealing with different versions of transcripts",
+    "Postdoc E proposes using time-marked annotations for overlaps and other discourse features",
+    "Grad C emphasizes the difficulty in defining 'merge' for annotations, especially when word sequences differ",
+    "The group agrees to explore ATLAS further and to use Grad C’s XML format as a starting point",
+    "They also discuss the importance of maintaining flexibility in annotations and ensuring compatibility with future tools",
+    "The meeting concludes with plans for further collaboration and exploration of these formats",
+    ""
+  ]
+}

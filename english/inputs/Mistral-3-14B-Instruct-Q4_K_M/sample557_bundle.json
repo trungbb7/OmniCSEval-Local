@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor greets Cheryl and introduces her to Dax, explaining she is a 34-year-old female with hypertension who presents with back pain. Cheryl describes experiencing a sudden back spasm during a walk six days prior, possibly triggered by increased activity like deadlifts and walking. She reports taking ibuprofen and applying heat, but stiffness persists. No trauma, leg numbness, tingling, or weakness is reported. Cheryl’s blood pressure is well-controlled with home monitoring and diet, and she is compliant with lisinopril. Doctor performs a physical exam, noting a systolic ejection murmur (stable), localized lumbar pain, and positive flexion/extension but negative straight leg raise. X-ray and labs show no fractures, infection, or abnormalities. Doctor diagnoses lumbar strain and prescribes meloxicam 15 mg daily, advises icing/heat, and refers Cheryl to physical therapy for back strengthening. Lisinopril refill is ordered for hypertension management. Nurse will assist with discharge and finalize notes.",
+  "summ_sents": [
+    "Doctor greets Cheryl and introduces her to Dax, explaining she is a 34-year-old female with hypertension who presents with back pain",
+    "Cheryl describes experiencing a sudden back spasm during a walk six days prior, possibly triggered by increased activity like deadlifts and walking",
+    "She reports taking ibuprofen and applying heat, but stiffness persists",
+    "No trauma, leg numbness, tingling, or weakness is reported",
+    "Cheryl’s blood pressure is well-controlled with home monitoring and diet, and she is compliant with lisinopril",
+    "Doctor performs a physical exam, noting a systolic ejection murmur (stable), localized lumbar pain, and positive flexion/extension but negative straight leg raise",
+    "X-ray and labs show no fractures, infection, or abnormalities",
+    "Doctor diagnoses lumbar strain and prescribes meloxicam 15 mg daily, advises icing/heat, and refers Cheryl to physical therapy for back strengthening",
+    "Lisinopril refill is ordered for hypertension management",
+    "Nurse will assist with discharge and finalize notes",
+    ""
+  ]
+}

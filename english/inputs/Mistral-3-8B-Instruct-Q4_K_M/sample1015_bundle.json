@@ -1,0 +1,16 @@
+{
+  "summary": "Jacqueline visits her doctor concerned about a recent positive **HCV antibody test** for hepatitis C, despite feeling generally well. The doctor confirms her initial diagnosis and explains that hepatitis C is a viral liver infection, likely acquired years ago, given her past history of intravenous drug use (though she has been clean for over 15 years). Jacqueline mentions a history of heavy alcohol use and smoking, though she has significantly reduced both. She also reports fatigue at the end of the day, possibly linked to work stress, but no other symptoms. Her family history includes hypertension, diabetes, and depression. The doctor notes her vitals and physical exam are normal, with no signs of jaundice, hepatomegaly, or splenomegaly. The doctor orders further tests, including **HCV RNA and genotype testing** to confirm the diagnosis and assess liver fibrosis via ultrasound. Jacqueline asks if her wife and children should be tested, to which the doctor confirms they should undergo the same screening. The doctor schedules follow-up in three weeks and refers Jacqueline to the nurse for further testing and appointments. Jacqueline expresses gratitude and leaves with a plan for additional testing and family screening.",
+  "summ_sents": [
+    "Jacqueline visits her doctor concerned about a recent positive **HCV antibody test** for hepatitis C, despite feeling generally well",
+    "The doctor confirms her initial diagnosis and explains that hepatitis C is a viral liver infection, likely acquired years ago, given her past history of intravenous drug use (though she has been clean for over 15 years)",
+    "Jacqueline mentions a history of heavy alcohol use and smoking, though she has significantly reduced both",
+    "She also reports fatigue at the end of the day, possibly linked to work stress, but no other symptoms",
+    "Her family history includes hypertension, diabetes, and depression",
+    "The doctor notes her vitals and physical exam are normal, with no signs of jaundice, hepatomegaly, or splenomegaly",
+    "The doctor orders further tests, including **HCV RNA and genotype testing** to confirm the diagnosis and assess liver fibrosis via ultrasound",
+    "Jacqueline asks if her wife and children should be tested, to which the doctor confirms they should undergo the same screening",
+    "The doctor schedules follow-up in three weeks and refers Jacqueline to the nurse for further testing and appointments",
+    "Jacqueline expresses gratitude and leaves with a plan for additional testing and family screening",
+    ""
+  ]
+}

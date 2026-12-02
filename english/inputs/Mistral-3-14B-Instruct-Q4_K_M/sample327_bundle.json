@@ -1,0 +1,12 @@
+{
+  "summary": "Person1 offers help to the next person in line. Person2 asks for assistance mailing a package to Saint Louis, Missouri, for their mother’s birthday present due the next day. Person1 confirms overnight delivery for $32.50 and asks for payment method. Person2 pays in cash and requests the box be marked as fragile. Person1 confirms the package contains chocolates and a cup, ensuring no liquids or chemicals are inside. Person1 finalizes the delivery route (Atlanta to Saint Louis via Memphis) and provides a receipt.",
+  "summ_sents": [
+    "Person1 offers help to the next person in line",
+    "Person2 asks for assistance mailing a package to Saint Louis, Missouri, for their mother’s birthday present due the next day",
+    "Person1 confirms overnight delivery for $32.50 and asks for payment method",
+    "Person2 pays in cash and requests the box be marked as fragile",
+    "Person1 confirms the package contains chocolates and a cup, ensuring no liquids or chemicals are inside",
+    "Person1 finalizes the delivery route (Atlanta to Saint Louis via Memphis) and provides a receipt",
+    ""
+  ]
+}

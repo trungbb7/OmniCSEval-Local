@@ -1,0 +1,14 @@
+{
+  "summary": "A customer (@Talie) contacts British Airways (@British_Airways) regarding a flight booking made online, operated by American Airlines, while currently abroad and six hours behind in time. The customer is concerned about transfers and assistance. The agent (@206194) initially suggests contacting the Holidays team for support, providing a link with phone numbers for international contact. The customer clarifies they booked flights only and cannot make international calls. The agent confirms the booking is flight-only and requests direct messages (DM) with the customer’s full name, booking reference, email, and contact number for further assistance. The customer asks for an online contact option for transfers. The agent directs the customer to call 0208 707 4480, emphasizing that changes must be discussed over the phone. The conversation ends without resolution for the customer’s immediate query.",
+  "summ_sents": [
+    "A customer (@Talie) contacts British Airways (@British_Airways) regarding a flight booking made online, operated by American Airlines, while currently abroad and six hours behind in time",
+    "The customer is concerned about transfers and assistance",
+    "The agent (@206194) initially suggests contacting the Holidays team for support, providing a link with phone numbers for international contact",
+    "The customer clarifies they booked flights only and cannot make international calls",
+    "The agent confirms the booking is flight-only and requests direct messages (DM) with the customer’s full name, booking reference, email, and contact number for further assistance",
+    "The customer asks for an online contact option for transfers",
+    "The agent directs the customer to call 0208 707 4480, emphasizing that changes must be discussed over the phone",
+    "The conversation ends without resolution for the customer’s immediate query",
+    ""
+  ]
+}

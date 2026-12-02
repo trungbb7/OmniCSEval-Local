@@ -1,0 +1,13 @@
+{
+  "summary": "The patient reports experiencing persistent mouth soreness since last week. and mild, unspecified eye discomfort without vision issues.. Symptoms of diarrhea, abdominal pain, and nausea have resolved., with bowel movements and bladder function appearing normal.. Eating habits have improved, with restored appetite.. The patient also mentions persistent back pain, shoulder (right), and neck pain that began last week., though they do not recall any recent injury..",
+  "summ_sents": [
+    "The patient reports experiencing persistent mouth soreness since last week",
+    "and mild, unspecified eye discomfort without vision issues",
+    ". Symptoms of diarrhea, abdominal pain, and nausea have resolved",
+    ", with bowel movements and bladder function appearing normal",
+    ". Eating habits have improved, with restored appetite",
+    ". The patient also mentions persistent back pain, shoulder (right), and neck pain that began last week",
+    ", though they do not recall any recent injury",
+    "."
+  ]
+}

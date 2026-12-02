@@ -1,0 +1,14 @@
+{
+  "summary": "User inquires about a train from Cambridge to Kings Lynn after 19:30 on Friday. Assistant confirms four available trains but clarifies the user’s actual destination is Ely by 18:00. Suggests the closest train to Ely arrives at 16:07 and books it for two people. Provides reference number **KGRZSK8S** with a total cost of **8.8 GBP** payable at the station. User then asks for recommendations for a sporting event in the north, but assistant lacks relevant data. User shifts request to finding a park in the north. Assistant suggests **Milton Country Park** in Milton, confirming it is **free of charge**. User confirms no further needs and ends the conversation.",
+  "summ_sents": [
+    "User inquires about a train from Cambridge to Kings Lynn after 19:30 on Friday",
+    "Assistant confirms four available trains but clarifies the user’s actual destination is Ely by 18:00",
+    "Suggests the closest train to Ely arrives at 16:07 and books it for two people",
+    "Provides reference number **KGRZSK8S** with a total cost of **8.8 GBP** payable at the station",
+    "User then asks for recommendations for a sporting event in the north, but assistant lacks relevant data",
+    "User shifts request to finding a park in the north",
+    "Assistant suggests **Milton Country Park** in Milton, confirming it is **free of charge**",
+    "User confirms no further needs and ends the conversation",
+    ""
+  ]
+}

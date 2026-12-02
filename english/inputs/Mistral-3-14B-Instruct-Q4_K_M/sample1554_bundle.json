@@ -1,0 +1,13 @@
+{
+  "summary": "A concerned family member describes their two-month-old infant’s severe symptoms to the doctor. The baby has had persistent congestion, excessive coughing, irregular breathing with rapid and retracting breaths, and a high fever ranging between 102°F and 104°F. Feeding and wet diapers have significantly decreased. The family member notes that the baby vomits or spits up suddenly during coughing episodes and after feedings. There is no diarrhea reported. The family member also mentions that their older son had an upper respiratory infection a day or two before the baby’s symptoms began. The doctor expresses concern and assures the family they will address the infant’s condition.",
+  "summ_sents": [
+    "A concerned family member describes their two-month-old infant’s severe symptoms to the doctor",
+    "The baby has had persistent congestion, excessive coughing, irregular breathing with rapid and retracting breaths, and a high fever ranging between 102°F and 104°F",
+    "Feeding and wet diapers have significantly decreased",
+    "The family member notes that the baby vomits or spits up suddenly during coughing episodes and after feedings",
+    "There is no diarrhea reported",
+    "The family member also mentions that their older son had an upper respiratory infection a day or two before the baby’s symptoms began",
+    "The doctor expresses concern and assures the family they will address the infant’s condition",
+    ""
+  ]
+}

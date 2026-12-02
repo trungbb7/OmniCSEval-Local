@@ -1,0 +1,15 @@
+{
+  "summary": "A 58-year-old male patient named Keith presents to the doctor with uncontrolled high blood sugar levels, consistently in the 300s. The doctor inquires about recent dietary changes, and Keith reports no significant changes, attributing his sugar intake mainly to fruit. Keith mentions slight joint pain in his right knee and past nausea, attributing the latter to motion sickness. The doctor notes Keith’s history of reflux, congestive heart failure, and a previous rotator cuff issue, all of which seem stable. During the physical exam, the doctor observes an enlarged thyroid, erythema and fluctuants on Keith’s right knee (likely an insect bite), and right-sided lower extremity edema. Labs reveal an elevated Lyme titer and a positive rapid strep test. The doctor prescribes amoxicillin (500 mg three times daily for 10 days) to treat strep and orders further Lyme disease testing (Western blot and PCR). Keith expresses concern about alpha-gal syndrome but is reassured that he hasn’t shown symptoms. The doctor advises Keith to call if any issues arise and finalizes the medical note.",
+  "summ_sents": [
+    "A 58-year-old male patient named Keith presents to the doctor with uncontrolled high blood sugar levels, consistently in the 300s",
+    "The doctor inquires about recent dietary changes, and Keith reports no significant changes, attributing his sugar intake mainly to fruit",
+    "Keith mentions slight joint pain in his right knee and past nausea, attributing the latter to motion sickness",
+    "The doctor notes Keith’s history of reflux, congestive heart failure, and a previous rotator cuff issue, all of which seem stable",
+    "During the physical exam, the doctor observes an enlarged thyroid, erythema and fluctuants on Keith’s right knee (likely an insect bite), and right-sided lower extremity edema",
+    "Labs reveal an elevated Lyme titer and a positive rapid strep test",
+    "The doctor prescribes amoxicillin (500 mg three times daily for 10 days) to treat strep and orders further Lyme disease testing (Western blot and PCR)",
+    "Keith expresses concern about alpha-gal syndrome but is reassured that he hasn’t shown symptoms",
+    "The doctor advises Keith to call if any issues arise and finalizes the medical note",
+    ""
+  ]
+}

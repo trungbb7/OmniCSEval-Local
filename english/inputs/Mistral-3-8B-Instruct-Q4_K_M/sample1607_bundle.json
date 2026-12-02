@@ -1,0 +1,12 @@
+{
+  "summary": "A doctor examines Jacqueline, who injured her right ankle during a mountain biking lesson three years ago. She fell, twisting her ankle outward and experiencing pain, swelling, bruising, and limited mobility. The ankle exam reveals edema, erythema, and tenderness on the lateral malleolus, with decreased range of motion but no fracture on X-ray. Jacqueline reports some numbness in her ankle and heart, though the doctor clarifies they can't address cardiac symptoms. The doctor diagnoses Jacqueline with an acute right ankle sprain. The treatment plan includes an air cast, crutches, a prescription for meloxicam (15 mg daily), icing the ankle for 20 minutes five times a day, and weight-bearing as tolerated. Jacqueline is advised to return if symptoms worsen or persist, with expectations of improvement within a few weeks.",
+  "summ_sents": [
+    "A doctor examines Jacqueline, who injured her right ankle during a mountain biking lesson three years ago. She fell, twisting her ankle outward and experiencing pain, swelling, bruising, and limited mobility",
+    "The ankle exam reveals edema, erythema, and tenderness on the lateral malleolus, with decreased range of motion but no fracture on X-ray",
+    "Jacqueline reports some numbness in her ankle and heart, though the doctor clarifies they can't address cardiac symptoms",
+    "The doctor diagnoses Jacqueline with an acute right ankle sprain",
+    "The treatment plan includes an air cast, crutches, a prescription for meloxicam (15 mg daily), icing the ankle for 20 minutes five times a day, and weight-bearing as tolerated",
+    "Jacqueline is advised to return if symptoms worsen or persist, with expectations of improvement within a few weeks",
+    ""
+  ]
+}

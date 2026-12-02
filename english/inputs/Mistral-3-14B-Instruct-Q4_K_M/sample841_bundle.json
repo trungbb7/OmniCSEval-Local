@@ -1,0 +1,11 @@
+{
+  "summary": "User requests an expensive restaurant in the city center serving North American food. Assistant suggests **Gourmet Burger Kitchen** but fails to book a table for 7 people at 19:15 on Wednesday. User confirms no preference among alternative options (3 British, 1 African, 1 Asian). Assistant books a table at **Kymmoy**, an Asian restaurant, with reference number **TQVKVLNH**. User confirms satisfaction and ends the conversation.",
+  "summ_sents": [
+    "User requests an expensive restaurant in the city center serving North American food",
+    "Assistant suggests **Gourmet Burger Kitchen** but fails to book a table for 7 people at 19:15 on Wednesday",
+    "User confirms no preference among alternative options (3 British, 1 African, 1 Asian)",
+    "Assistant books a table at **Kymmoy**, an Asian restaurant, with reference number **TQVKVLNH**",
+    "User confirms satisfaction and ends the conversation",
+    ""
+  ]
+}

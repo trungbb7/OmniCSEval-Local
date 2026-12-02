@@ -1,0 +1,12 @@
+{
+  "summary": "The user needs to travel from Stansted Airport to Cambridge on Sunday afternoon, departing after 14:00. The proposed train, TR4227, leaves at 14:24 with a travel duration of 28 minutes. The user inquired about an expensive restaurant serving Afghan cuisine, but none were available in Cambridge. Six expensive restaurants in Cambridge serve Indian food. Curry Queen, located at Curry King’s postcode (CB21UG) at Jordans Yard, Bridge Street, City Centre. The user declined booking a table for now, seeking only information.",
+  "summ_sents": [
+    "The user needs to travel from Stansted Airport to Cambridge on Sunday afternoon, departing after 14:00",
+    "The proposed train, TR4227, leaves at 14:24 with a travel duration of 28 minutes",
+    "The user inquired about an expensive restaurant serving Afghan cuisine, but none were available in Cambridge",
+    "Six expensive restaurants in Cambridge serve Indian food",
+    "Curry Queen, located at Curry King’s postcode (CB21UG) at Jordans Yard, Bridge Street, City Centre",
+    "The user declined booking a table for now, seeking only information",
+    ""
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "A customer tweets about a persistent paper jam error on their HP DeskJet 3515 All-in-One printer. The support agent (@173898) initially asks for the printer model and suggests power cycling it, then directs the customer to send a private message for further assistance. The customer confirms it’s an HP DeskJet 3515 and mentions trying a hard reboot without success. The agent (@173898 and later @Roopa) instructs the customer to check for obstructions in the input/output trays, cartridge area, and underneath the printer, providing a link for instructions. The customer reports the issue persists after these steps. The customer requests a technician visit, to which the agent (@Maya) directs them to send a private message for further investigation. The conversation ends without resolution or follow-up from the customer",
+  "summ_sents": [
+    "A customer tweets about a persistent paper jam error on their HP DeskJet 3515 All-in-One printer",
+    "The support agent (@173898) initially asks for the printer model and suggests power cycling it, then directs the customer to send a private message for further assistance",
+    "The customer confirms it’s an HP DeskJet 3515 and mentions trying a hard reboot without success",
+    "The agent (@173898 and later @Roopa) instructs the customer to check for obstructions in the input/output trays, cartridge area, and underneath the printer, providing a link for instructions",
+    "The customer reports the issue persists after these steps",
+    "The customer requests a technician visit, to which the agent (@Maya) directs them to send a private message for further investigation",
+    "The conversation ends without resolution or follow-up from the customer"
+  ]
+}

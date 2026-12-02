@@ -1,0 +1,11 @@
+{
+  "summary": "A customer complains about wasting an hour on Sprint’s customer service and criticizes their service title as horrible. The customer (@732937) tries to cancel a lost iPhone line but is told it can’t be canceled because an app on the phone is still active. Sprint asks if the phone is an iPhone, and the customer confirms it was lost years ago. Sprint requests the customer’s iTunes/iCloud login to turn off the phone’s features, but the customer says they don’t have access since it was their child’s phone. Sprint advises calling Apple for help with login or disabling the feature.",
+  "summ_sents": [
+    "A customer complains about wasting an hour on Sprint’s customer service and criticizes their service title as horrible",
+    "The customer (@732937) tries to cancel a lost iPhone line but is told it can’t be canceled because an app on the phone is still active",
+    "Sprint asks if the phone is an iPhone, and the customer confirms it was lost years ago",
+    "Sprint requests the customer’s iTunes/iCloud login to turn off the phone’s features, but the customer says they don’t have access since it was their child’s phone",
+    "Sprint advises calling Apple for help with login or disabling the feature",
+    ""
+  ]
+}

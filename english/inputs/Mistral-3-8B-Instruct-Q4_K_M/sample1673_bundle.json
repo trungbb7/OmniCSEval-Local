@@ -1,0 +1,11 @@
+{
+  "summary": "User requests train information from Kings Lynn to Cambridge for a Tuesday departure after 11:30 AM. Suggested train TR8699 (departs 12:11, arrives 12:58) is confirmed. User asks for details on Scudamore Punting Co (location: Quayside Punting Station, Magdalene St, Cambridge CB5 8AB) but no pricing is available. User later confirms train details (47-minute journey, £9.80) and thanks. Conversation concludes with no further requests.",
+  "summ_sents": [
+    "User requests train information from Kings Lynn to Cambridge for a Tuesday departure after 11:30 AM",
+    "Suggested train TR8699 (departs 12:11, arrives 12:58) is confirmed",
+    "User asks for details on Scudamore Punting Co (location: Quayside Punting Station, Magdalene St, Cambridge CB5 8AB) but no pricing is available",
+    "User later confirms train details (47-minute journey, £9.80) and thanks",
+    "Conversation concludes with no further requests",
+    ""
+  ]
+}

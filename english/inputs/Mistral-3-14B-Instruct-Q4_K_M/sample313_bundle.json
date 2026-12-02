@@ -1,0 +1,22 @@
+{
+  "summary": "A group of graduate students and a professor discuss updates on various research projects. Grad D presents a simplified Probabilistic Relational Model (PRM) for a travel planning system, explaining its structure with user, site, time, route, and query classes. The model aims to improve efficiency by reusing user information and reducing computational nodes compared to flat Bayesian networks. The output includes ratings for site desirability and visit mode decisions. The group discusses the need for an interpreter for the PRM, with Eva tasked to find one. Professor F highlights the potential benefits of PRMs in expressing complex dependencies and instantiating elements from ontologies. Grad B and Grad D discuss the instantiation of values and the handling of structural uncertainty in PRMs. Grad C introduces his work on a smart FAQ system for educational content management, focusing on context-based search and semantic integration. He mentions challenges with scalability and the need for shared interpretations of keywords and ontologies. Grad A connects Grad C’s work to the Heidelberg project’s context-based factors. Professor F suggests exploring FrameNet for keyword and frame-based document retrieval. The group discusses the potential for integrating probabilistic and symbolic approaches. Grad B mentions a past project involving FrameNet and the lack of follow-through with another student from the International University. Professor F shares a story about a CITRIS-related meeting and discusses potential projects like adult literacy programs and tutoring for non-native English speakers. Grad B offers to revise and combine his notes on construal and daily meetings for a future presentation. The meeting concludes with a light-hearted discussion about funding issues for CITRIS.",
+  "summ_sents": [
+    "A group of graduate students and a professor discuss updates on various research projects",
+    "Grad D presents a simplified Probabilistic Relational Model (PRM) for a travel planning system, explaining its structure with user, site, time, route, and query classes",
+    "The model aims to improve efficiency by reusing user information and reducing computational nodes compared to flat Bayesian networks",
+    "The output includes ratings for site desirability and visit mode decisions",
+    "The group discusses the need for an interpreter for the PRM, with Eva tasked to find one",
+    "Professor F highlights the potential benefits of PRMs in expressing complex dependencies and instantiating elements from ontologies",
+    "Grad B and Grad D discuss the instantiation of values and the handling of structural uncertainty in PRMs",
+    "Grad C introduces his work on a smart FAQ system for educational content management, focusing on context-based search and semantic integration",
+    "He mentions challenges with scalability and the need for shared interpretations of keywords and ontologies",
+    "Grad A connects Grad C’s work to the Heidelberg project’s context-based factors",
+    "Professor F suggests exploring FrameNet for keyword and frame-based document retrieval",
+    "The group discusses the potential for integrating probabilistic and symbolic approaches",
+    "Grad B mentions a past project involving FrameNet and the lack of follow-through with another student from the International University",
+    "Professor F shares a story about a CITRIS-related meeting and discusses potential projects like adult literacy programs and tutoring for non-native English speakers",
+    "Grad B offers to revise and combine his notes on construal and daily meetings for a future presentation",
+    "The meeting concludes with a light-hearted discussion about funding issues for CITRIS",
+    ""
+  ]
+}

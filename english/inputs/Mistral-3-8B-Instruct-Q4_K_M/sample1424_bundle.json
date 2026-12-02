@@ -1,0 +1,12 @@
+{
+  "summary": "User requests a train ticket from Cambridge to Birmingham New Street, initially considering Monday but later changing to Tuesday after 20:00. The assistant recommends and books a train (TR6319) departing Cambridge at 20:01 for 3 seats, with a total fee of 225.3 GBP payable at the station and a reference number (VMZ1Y1EA). User then asks for a 2-star hotel with free WiFi in Birmingham. The assistant lists three options: two moderately priced hotels in the north and one expensive hotel (Express by Holiday Inn Cambridge) in the east. User declines booking and only requests hotel information. Conversation ends with thanks and a note to enjoy the stay.",
+  "summ_sents": [
+    "User requests a train ticket from Cambridge to Birmingham New Street, initially considering Monday but later changing to Tuesday after 20:00",
+    "The assistant recommends and books a train (TR6319) departing Cambridge at 20:01 for 3 seats, with a total fee of 225.3 GBP payable at the station and a reference number (VMZ1Y1EA)",
+    "User then asks for a 2-star hotel with free WiFi in Birmingham",
+    "The assistant lists three options: two moderately priced hotels in the north and one expensive hotel (Express by Holiday Inn Cambridge) in the east",
+    "User declines booking and only requests hotel information",
+    "Conversation ends with thanks and a note to enjoy the stay",
+    ""
+  ]
+}

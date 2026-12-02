@@ -1,0 +1,13 @@
+{
+  "summary": "An 18-year-old patient visits the doctor with her family to address a recent knee injury. She hurt her right knee three days prior while playing tennis, taking an awkward step during a shot. The knee is painful and feels unstable, making it difficult to stand on. She previously tore her ACL in 2008 and underwent an ACL reconstruction with Doctor X. Recovery was poor, and her knee never regained full tightness. She had an ACL revision surgery by Doctor Y at the end of 2008. This time, she followed all post-surgery instructions strictly and remained stable until the latest injury.",
+  "summ_sents": [
+    "An 18-year-old patient visits the doctor with her family to address a recent knee injury",
+    "She hurt her right knee three days prior while playing tennis, taking an awkward step during a shot",
+    "The knee is painful and feels unstable, making it difficult to stand on",
+    "She previously tore her ACL in 2008 and underwent an ACL reconstruction with Doctor X",
+    "Recovery was poor, and her knee never regained full tightness",
+    "She had an ACL revision surgery by Doctor Y at the end of 2008",
+    "This time, she followed all post-surgery instructions strictly and remained stable until the latest injury",
+    ""
+  ]
+}

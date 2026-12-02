@@ -1,0 +1,17 @@
+{
+  "summary": "A team meeting discusses the design and features of a new remote control for Real Reaction. Key points include the following issues and decisions made during the conversation. The team troubleshoots a malfunctioning device, identifying that it was turned off. Marketing emphasizes the importance of a 'fancy look-and-feel' and technological innovation based on market research, prioritizing these over usability and basic functionality. The Industrial Designer and UI discuss material options, favoring soft, spongy materials and primary colors, but ultimately decide on a hard plastic case with rounded edges. The team decides on a modern design inspired by iPods and MP3 players, incorporating a scroll wheel for volume control and LED backlights. They agree to use a transparent case with a scroll wheel for volume and channel buttons, with a focus on a sleek, modern look. Speech recognition is considered but ultimately not prioritized due to cost and complexity concerns. The team decides to use a regular chip and batteries for power. The design includes a docking station for recharging, and they discuss the possibility of changeable fronts for a more customizable look. The final design aims to be visually distinct from traditional remote controls, targeting a younger, trend-conscious audience. The meeting ends with a decision to draw the design on a smart board in the next session.",
+  "summ_sents": [
+    "A team meeting discusses the design and features of a new remote control for Real Reaction. Key points include the following issues and decisions made during the conversation",
+    "The team troubleshoots a malfunctioning device, identifying that it was turned off",
+    "Marketing emphasizes the importance of a 'fancy look-and-feel' and technological innovation based on market research, prioritizing these over usability and basic functionality",
+    "The Industrial Designer and UI discuss material options, favoring soft, spongy materials and primary colors, but ultimately decide on a hard plastic case with rounded edges",
+    "The team decides on a modern design inspired by iPods and MP3 players, incorporating a scroll wheel for volume control and LED backlights",
+    "They agree to use a transparent case with a scroll wheel for volume and channel buttons, with a focus on a sleek, modern look",
+    "Speech recognition is considered but ultimately not prioritized due to cost and complexity concerns",
+    "The team decides to use a regular chip and batteries for power",
+    "The design includes a docking station for recharging, and they discuss the possibility of changeable fronts for a more customizable look",
+    "The final design aims to be visually distinct from traditional remote controls, targeting a younger, trend-conscious audience",
+    "The meeting ends with a decision to draw the design on a smart board in the next session",
+    ""
+  ]
+}

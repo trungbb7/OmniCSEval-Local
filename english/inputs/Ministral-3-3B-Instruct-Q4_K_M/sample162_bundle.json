@@ -1,0 +1,15 @@
+{
+  "summary": "User inquired about Italian restaurants in the center of town. They initially considered Pizza Hut. Later suggested options included Pizza Express (expensive) and Zizzi Cambridge (cheaper). User decided to try Zizzi Cambridge. Provided address and postcode: 47-53 Regent Street, CB2 1AB. Asked for information on a hotel called Carolina Bed and Breakfast. Confirmed it’s a 4-star guesthouse in the East with free Wi-Fi and parking at a moderate price. Provided address: 138 Perne Road. User declined booking assistance. Ended with thanks for the service.",
+  "summ_sents": [
+    "User inquired about Italian restaurants in the center of town",
+    "They initially considered Pizza Hut",
+    "Later suggested options included Pizza Express (expensive) and Zizzi Cambridge (cheaper)",
+    "User decided to try Zizzi Cambridge",
+    "Provided address and postcode: 47-53 Regent Street, CB2 1AB",
+    "Asked for information on a hotel called Carolina Bed and Breakfast",
+    "Confirmed it’s a 4-star guesthouse in the East with free Wi-Fi and parking at a moderate price",
+    "Provided address: 138 Perne Road",
+    "User declined booking assistance",
+    "Ended with thanks for the service."
+  ]
+}

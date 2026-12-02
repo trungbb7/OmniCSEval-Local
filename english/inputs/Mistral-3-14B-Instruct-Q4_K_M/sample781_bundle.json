@@ -1,0 +1,16 @@
+{
+  "summary": "Doctor and Doctor_2 review the medical report of a 76-year-old patient from A S D F, confirming her diagnoses of hyperlipidemia, hypertension, and atherosclerotic cerebrovascular disease. They confirm she underwent L3-L4 decompression surgery by Doctor Stanley Gertzbein, who also operated on her lower legs. The patient reports persistent right L4 distribution pain post-surgery. Doctor_2 shares findings from an MRI and lumbar CT myelogram, noting grade two L4 anterior spondylolisthesis, facet joint disease, dorsal postoperative changes, right foraminal disc protrusion, and severe degeneration at L3-L4. The patient describes current pain in the front of her lower leg and right hip, characterized as burning, shooting, aching, and constant, worsening with walking and standing. She can walk around a block before weakness sets in, with pain improving during rest, sitting, sleeping, or massage. Her pain averages a 9/10 daily, with the lowest being 5/10. She denies bowel or bladder dysfunction, saddle area numbness, or weakness. The patient confirms she has been taking Tylenol for pain. Doctor Reitman’s notes mention a planned L4 selective nerve root block to evaluate her for a potential TLIF at L4-L5.",
+  "summ_sents": [
+    "Doctor and Doctor_2 review the medical report of a 76-year-old patient from A S D F, confirming her diagnoses of hyperlipidemia, hypertension, and atherosclerotic cerebrovascular disease",
+    "They confirm she underwent L3-L4 decompression surgery by Doctor Stanley Gertzbein, who also operated on her lower legs",
+    "The patient reports persistent right L4 distribution pain post-surgery",
+    "Doctor_2 shares findings from an MRI and lumbar CT myelogram, noting grade two L4 anterior spondylolisthesis, facet joint disease, dorsal postoperative changes, right foraminal disc protrusion, and severe degeneration at L3-L4",
+    "The patient describes current pain in the front of her lower leg and right hip, characterized as burning, shooting, aching, and constant, worsening with walking and standing",
+    "She can walk around a block before weakness sets in, with pain improving during rest, sitting, sleeping, or massage",
+    "Her pain averages a 9/10 daily, with the lowest being 5/10",
+    "She denies bowel or bladder dysfunction, saddle area numbness, or weakness",
+    "The patient confirms she has been taking Tylenol for pain",
+    "Doctor Reitman’s notes mention a planned L4 selective nerve root block to evaluate her for a potential TLIF at L4-L5",
+    ""
+  ]
+}

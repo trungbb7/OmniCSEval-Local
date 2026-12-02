@@ -1,0 +1,17 @@
+{
+  "summary": "Doctor reviews John’s medical history, including kidney stones, migraines, and reflux. John reports recurring back pain similar to his previous kidney stone episode, now shifting from the right to the left side, constant for the last 48 hours, and unresponsive to Tylenol. He also mentions blood in his urine, dizziness/lightheadedness with exertion, and mild abdominal pain. Migraines are well-controlled with Imitrex, but his reflux management has been compromised due to take-out food consumption. Doctor notes elevated blood pressure (likely pain-related), CVA tenderness on the right side, and mild abdominal tenderness. Lab results show slightly elevated creatinine, suggesting possible kidney stone obstruction. Abdominal X-rays suggest a possible kidney stone. Doctor orders a CT scan without contrast for the abdomen/pelvis, prescribes Ultram 50mg every 6 hours for pain, and advises increased fluid intake and urine straining. Migraine treatment (Imitrex) and reflux medication (Protonix) are continued, with a refill ordered. Nurse will schedule the CT scan, and doctor will follow up in a day or so. John is instructed to call if symptoms worsen.",
+  "summ_sents": [
+    "Doctor reviews John’s medical history, including kidney stones, migraines, and reflux",
+    "John reports recurring back pain similar to his previous kidney stone episode, now shifting from the right to the left side, constant for the last 48 hours, and unresponsive to Tylenol",
+    "He also mentions blood in his urine, dizziness/lightheadedness with exertion, and mild abdominal pain",
+    "Migraines are well-controlled with Imitrex, but his reflux management has been compromised due to take-out food consumption",
+    "Doctor notes elevated blood pressure (likely pain-related), CVA tenderness on the right side, and mild abdominal tenderness",
+    "Lab results show slightly elevated creatinine, suggesting possible kidney stone obstruction",
+    "Abdominal X-rays suggest a possible kidney stone",
+    "Doctor orders a CT scan without contrast for the abdomen/pelvis, prescribes Ultram 50mg every 6 hours for pain, and advises increased fluid intake and urine straining",
+    "Migraine treatment (Imitrex) and reflux medication (Protonix) are continued, with a refill ordered",
+    "Nurse will schedule the CT scan, and doctor will follow up in a day or so",
+    "John is instructed to call if symptoms worsen",
+    ""
+  ]
+}

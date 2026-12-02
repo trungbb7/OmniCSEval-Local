@@ -1,0 +1,12 @@
+{
+  "summary": "A fifty-year-old male patient visits the emergency department after falling ten feet and landing on his left foot, injuring his ankle. The doctor examines the patient and notes no dislocation but identifies a **grade I-V Hawkins fracture of the talus** (heel bone) on X-ray. The patient asks about the fracture and learns it involves poor blood flow to the bone, risking **avascular necrosis** (bone death). The doctor recommends surgery to repair the ankle to mitigate this risk. The patient inquires about surgical risks, specifically infection, and is informed the risk is less than one percent with antibiotic use. The patient consents to surgery under anesthesia.",
+  "summ_sents": [
+    "A fifty-year-old male patient visits the emergency department after falling ten feet and landing on his left foot, injuring his ankle",
+    "The doctor examines the patient and notes no dislocation but identifies a **grade I-V Hawkins fracture of the talus** (heel bone) on X-ray",
+    "The patient asks about the fracture and learns it involves poor blood flow to the bone, risking **avascular necrosis** (bone death)",
+    "The doctor recommends surgery to repair the ankle to mitigate this risk",
+    "The patient inquires about surgical risks, specifically infection, and is informed the risk is less than one percent with antibiotic use",
+    "The patient consents to surgery under anesthesia",
+    ""
+  ]
+}

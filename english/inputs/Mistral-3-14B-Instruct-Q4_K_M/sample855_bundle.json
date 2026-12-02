@@ -1,0 +1,12 @@
+{
+  "summary": "User is planning a trip to Cambridge and seeks accommodation advice. No specific price range is mentioned, but they prefer a central location. The assistant suggests **Alexander Bed and Breakfast**, a **4-star guest house** in the center with **Wi-Fi and parking**. User books for **7 people and 2 nights** (Thursday–Saturday) and receives the reference number **WW2TM0V8**. Later, the user inquires about a **train from Cambridge to Ely** for a **business meeting**, needing to arrive by **19:45**. The latest available train (**TR1469**) arrives at **18:07**, but the user declines booking and only asks for the cost, which is **£3.52**.",
+  "summ_sents": [
+    "User is planning a trip to Cambridge and seeks accommodation advice",
+    "No specific price range is mentioned, but they prefer a central location",
+    "The assistant suggests **Alexander Bed and Breakfast**, a **4-star guest house** in the center with **Wi-Fi and parking**",
+    "User books for **7 people and 2 nights** (Thursday–Saturday) and receives the reference number **WW2TM0V8**",
+    "Later, the user inquires about a **train from Cambridge to Ely** for a **business meeting**, needing to arrive by **19:45**",
+    "The latest available train (**TR1469**) arrives at **18:07**, but the user declines booking and only asks for the cost, which is **£3.52**",
+    ""
+  ]
+}

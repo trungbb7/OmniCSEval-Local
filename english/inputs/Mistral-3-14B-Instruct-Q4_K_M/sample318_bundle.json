@@ -1,0 +1,13 @@
+{
+  "summary": "User initiates a train booking inquiry for a trip from Cambridge to London Kings Cross on Friday. Assistant asks for preferred departure or arrival time. User specifies a desired arrival time of 10:15. Two train options are provided: TR8026 (arrives at 7:51) and TR2000 (arrives at 9:51). User requests travel time and price for TR2000. Assistant provides details: travel time of 51 minutes and a ticket cost of 23.60 pounds. User confirms no further assistance is needed and ends the conversation.",
+  "summ_sents": [
+    "User initiates a train booking inquiry for a trip from Cambridge to London Kings Cross on Friday",
+    "Assistant asks for preferred departure or arrival time",
+    "User specifies a desired arrival time of 10:15",
+    "Two train options are provided: TR8026 (arrives at 7:51) and TR2000 (arrives at 9:51)",
+    "User requests travel time and price for TR2000",
+    "Assistant provides details: travel time of 51 minutes and a ticket cost of 23.60 pounds",
+    "User confirms no further assistance is needed and ends the conversation",
+    ""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "summary": "Professor E starts a meeting with Hynek arriving next week, and discusses the agenda for the current meeting. PhD F reports on progress with the Meeting Recorder and experiments with scaling and insertion penalties in HTK, noting that adjustments didn’t significantly improve performance. Professor E suggests exploring the impact of adjusting back-end parameters like insertion penalties, especially for noisy conditions. PhD F agrees to investigate further and gather data on substitutions, insertions, and deletions for different conditions. PhD B and PhD C discuss their work on a voicing detector and report writing, with PhD C needing to train neural networks for Aurora results. Professor E advises focusing on organizing existing results rather than finalizing the report yet. PhD B mentions extracting noises from SpeechDat-Car for training neural networks, and Professor E clarifies the rules regarding data usage for Aurora. PhD F inquires about speaker information for potential gender-specific models, but Professor E dismisses vocal tract normalization as impractical for real-time systems. PhD B raises concerns about MSG features performing worse in noisy conditions compared to PLP, and Professor E suggests examining insertion/deletion ratios to diagnose the issue. Grad D shares progress on taxes and upcoming coding work, and Professor E encourages meeting with Hynek. Grad A discusses phonetic event detection for speech recognition, proposing experiments with SRI systems and robust event detectors. Professor E mentions upcoming visitors with expertise in auditory signal processing who could contribute to the discussion. The meeting concludes with a brief digit-reading exercise.",
+  "summ_sents": [
+    "Professor E starts a meeting with Hynek arriving next week, and discusses the agenda for the current meeting",
+    "PhD F reports on progress with the Meeting Recorder and experiments with scaling and insertion penalties in HTK, noting that adjustments didn’t significantly improve performance",
+    "Professor E suggests exploring the impact of adjusting back-end parameters like insertion penalties, especially for noisy conditions",
+    "PhD F agrees to investigate further and gather data on substitutions, insertions, and deletions for different conditions",
+    "PhD B and PhD C discuss their work on a voicing detector and report writing, with PhD C needing to train neural networks for Aurora results",
+    "Professor E advises focusing on organizing existing results rather than finalizing the report yet",
+    "PhD B mentions extracting noises from SpeechDat-Car for training neural networks, and Professor E clarifies the rules regarding data usage for Aurora",
+    "PhD F inquires about speaker information for potential gender-specific models, but Professor E dismisses vocal tract normalization as impractical for real-time systems",
+    "PhD B raises concerns about MSG features performing worse in noisy conditions compared to PLP, and Professor E suggests examining insertion/deletion ratios to diagnose the issue",
+    "Grad D shares progress on taxes and upcoming coding work, and Professor E encourages meeting with Hynek",
+    "Grad A discusses phonetic event detection for speech recognition, proposing experiments with SRI systems and robust event detectors",
+    "Professor E mentions upcoming visitors with expertise in auditory signal processing who could contribute to the discussion",
+    "The meeting concludes with a brief digit-reading exercise",
+    ""
+  ]
+}

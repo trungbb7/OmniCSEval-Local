@@ -1,0 +1,17 @@
+{
+  "summary": "Patient reports experiencing shortness of breath, wheezing, and coughing for the past two to three days, initially triggered by running but also present during brisk walking. They use their blue Salbutamol inhaler intermittently and daily for prevention. Patient also mentions using Cetraben and Hydrocortisone for eczema, which they suspect they have due to family history (brother with asthma, sister with eczema). No history of severe asthma attacks or hospital admissions. Last asthma review was two years ago, with no recent exacerbations. Peak flow reading is approximately 380 (normal baseline). Patient has hay fever but no known medication allergies. Doctor advises increasing brown Clenil (beclomethasone) to four puffs twice daily and using Salbutamol every two to four hours as needed. Urges immediate A&E visit if breathing worsens. Plans to schedule an in-person appointment with a GP for further evaluation. Patient agrees and leaves with clear instructions.",
+  "summ_sents": [
+    "Patient reports experiencing shortness of breath, wheezing, and coughing for the past two to three days, initially triggered by running but also present during brisk walking",
+    "They use their blue Salbutamol inhaler intermittently and daily for prevention",
+    "Patient also mentions using Cetraben and Hydrocortisone for eczema, which they suspect they have due to family history (brother with asthma, sister with eczema)",
+    "No history of severe asthma attacks or hospital admissions",
+    "Last asthma review was two years ago, with no recent exacerbations",
+    "Peak flow reading is approximately 380 (normal baseline)",
+    "Patient has hay fever but no known medication allergies",
+    "Doctor advises increasing brown Clenil (beclomethasone) to four puffs twice daily and using Salbutamol every two to four hours as needed",
+    "Urges immediate A&E visit if breathing worsens",
+    "Plans to schedule an in-person appointment with a GP for further evaluation",
+    "Patient agrees and leaves with clear instructions",
+    ""
+  ]
+}

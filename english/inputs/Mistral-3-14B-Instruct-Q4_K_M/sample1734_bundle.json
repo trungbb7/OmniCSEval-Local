@@ -1,0 +1,11 @@
+{
+  "summary": "User inquires about the Cow Pizza Kitchen and Bar from their childhood and confirms it is still open at Corn Exchange Street. Assistant books a table for 5 at 16:45 on Wednesday, providing a reference number (JGNHU2IV) with a 15-minute reservation. User then asks for help finding a train to London King’s Cross, specifying a Monday departure and an arrival by 08:00. Assistant suggests the TR2289 train, departing Cambridge at 07:00 and arriving at London King’s Cross at 07:51, with a fare of £23.60. User confirms the details and thanks the assistant.",
+  "summ_sents": [
+    "User inquires about the Cow Pizza Kitchen and Bar from their childhood and confirms it is still open at Corn Exchange Street",
+    "Assistant books a table for 5 at 16:45 on Wednesday, providing a reference number (JGNHU2IV) with a 15-minute reservation",
+    "User then asks for help finding a train to London King’s Cross, specifying a Monday departure and an arrival by 08:00",
+    "Assistant suggests the TR2289 train, departing Cambridge at 07:00 and arriving at London King’s Cross at 07:51, with a fare of £23.60",
+    "User confirms the details and thanks the assistant",
+    ""
+  ]
+}

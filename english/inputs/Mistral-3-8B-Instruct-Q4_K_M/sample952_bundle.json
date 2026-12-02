@@ -1,0 +1,13 @@
+{
+  "summary": "A customer spent over an hour attempting to book a room through IHG, initially seeing an advertised rate on IHG’s official website at 11 AM CST. The customer contacted IHG’s main reservations line and the hotel directly, but neither could honor the advertised rate. The agent acknowledged the inconvenience and checked the hotel’s records, confirming the rate was not available on IHG’s site or any third-party platform. The hotel’s lowest available rate was $314.67 per night plus tax. The customer insisted the rate was visible on IHG’s website (not a third-party site) and accused IHG of false advertising. Despite repeated attempts to resolve the issue, the hotel and IHG’s reservations team refused to honor the advertised rate. The customer expressed frustration, calling it false advertising and demanding the rate be honored. The conversation ended without resolution.",
+  "summ_sents": [
+    "A customer spent over an hour attempting to book a room through IHG, initially seeing an advertised rate on IHG’s official website at 11 AM CST",
+    "The customer contacted IHG’s main reservations line and the hotel directly, but neither could honor the advertised rate",
+    "The agent acknowledged the inconvenience and checked the hotel’s records, confirming the rate was not available on IHG’s site or any third-party platform",
+    "The hotel’s lowest available rate was $314.67 per night plus tax",
+    "The customer insisted the rate was visible on IHG’s website (not a third-party site) and accused IHG of false advertising",
+    "Despite repeated attempts to resolve the issue, the hotel and IHG’s reservations team refused to honor the advertised rate",
+    "The customer expressed frustration, calling it false advertising and demanding the rate be honored",
+    "The conversation ended without resolution."
+  ]
+}

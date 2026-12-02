@@ -1,0 +1,11 @@
+{
+  "summary": "A customer contacts **Safaricom_Care** to reverse a payment made to the wrong till number using transaction ID **LKUCFY05K8.** The agent responds that the ID is incorrect and requests the correct one. The customer provides **LKUCFYO5K8**, which is also deemed incorrect, and is asked to share a screenshot. The customer then shares **LKU6FY05K8**, but the agent insists it’s still wrong and asks for additional details (name, amount, phone number, and ID) via DM for reversal assistance. Finally, the customer shares a link to a screenshot (presumably containing the correct transaction ID).",
+  "summ_sents": [
+    "A customer contacts **Safaricom_Care** to reverse a payment made to the wrong till number using transaction ID **LKUCFY05K8",
+    "** The agent responds that the ID is incorrect and requests the correct one",
+    "The customer provides **LKUCFYO5K8**, which is also deemed incorrect, and is asked to share a screenshot",
+    "The customer then shares **LKU6FY05K8**, but the agent insists it’s still wrong and asks for additional details (name, amount, phone number, and ID) via DM for reversal assistance",
+    "Finally, the customer shares a link to a screenshot (presumably containing the correct transaction ID)",
+    ""
+  ]
+}

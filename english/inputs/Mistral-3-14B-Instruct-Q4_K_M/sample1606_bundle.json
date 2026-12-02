@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reports being unable to cast from the Spectrum app to their TV despite having Spectrum Live TV and Spectrum Internet. The agent confirms casting should work if both devices are on the same home network. The customer finds no casting option in the app’s Settings, even after checking Display and Cast sections. The agent provides AirPlay instructions but the customer confirms no Display option exists. The agent suggests rebooting the modem and logging out/in again, but the issue persists. The agent offers to escalate the issue and requests the customer to DM their service address and phone number.",
+  "summ_sents": [
+    "A customer reports being unable to cast from the Spectrum app to their TV despite having Spectrum Live TV and Spectrum Internet",
+    "The agent confirms casting should work if both devices are on the same home network",
+    "The customer finds no casting option in the app’s Settings, even after checking Display and Cast sections",
+    "The agent provides AirPlay instructions but the customer confirms no Display option exists",
+    "The agent suggests rebooting the modem and logging out/in again, but the issue persists",
+    "The agent offers to escalate the issue and requests the customer to DM their service address and phone number",
+    ""
+  ]
+}

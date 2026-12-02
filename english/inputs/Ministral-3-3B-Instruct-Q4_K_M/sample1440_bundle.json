@@ -1,0 +1,17 @@
+{
+  "summary": "#Person1# inquires about the motivation behind applying to the company. #Person2# expresses a desire to utilize strengths and improve, emphasizing alignment with the company’s requirements. #Person2# confirms thorough preparation by researching the company beforehand. #Person1# asks if #Person2# has considered other job opportunities. #Person2# admits applying to multiple companies but highlights satisfaction with this one. #Person1# questions willingness to take a role outside of #Person2#’s major. #Person2# acknowledges preference for specialty-aligned work but commits to excelling in any assigned task. #Person1# inquires about the expected duration of employment. #Person2# states readiness to stay as long as the role remains suitable. #Person1# asks if salary is a priority. #Person2# clarifies that salary is not the most important factor in their decision.",
+  "summ_sents": [
+    "#Person1# inquires about the motivation behind applying to the company",
+    "#Person2# expresses a desire to utilize strengths and improve, emphasizing alignment with the company’s requirements",
+    "#Person2# confirms thorough preparation by researching the company beforehand",
+    "#Person1# asks if #Person2# has considered other job opportunities",
+    "#Person2# admits applying to multiple companies but highlights satisfaction with this one",
+    "#Person1# questions willingness to take a role outside of #Person2#’s major",
+    "#Person2# acknowledges preference for specialty-aligned work but commits to excelling in any assigned task",
+    "#Person1# inquires about the expected duration of employment",
+    "#Person2# states readiness to stay as long as the role remains suitable",
+    "#Person1# asks if salary is a priority",
+    "#Person2# clarifies that salary is not the most important factor in their decision",
+    ""
+  ]
+}

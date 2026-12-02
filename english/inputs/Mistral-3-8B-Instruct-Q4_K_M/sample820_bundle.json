@@ -1,0 +1,16 @@
+{
+  "summary": "The conversation is a meeting among researchers discussing the Aurora speech recognition project, its progress, and technical challenges. Professor B starts by summarizing the Amsterdam meeting where French Telecom and their team were found to be competitors rather than collaborators, particularly over the use of voice activity detection (VAD). They discuss the potential changes in evaluation criteria, with a shift from requiring a 50% improvement to a tiered system (50% for well-matched conditions and 25% for mismatched conditions), which has sparked debate among participants. Nokia and Qualcomm are pushing back against this change, arguing for maintaining the 50% requirement. Professor B mentions internal work at OGI on noise separation and exploring alternative techniques like spectral subtraction and adding noise to training data. They also discuss TRAPS (Temporal Recognition of Acoustic Patterns), a new approach to speech recognition using time trajectories of energy in frequency bands. The team explores modifying the importance of cepstral coefficients by adjusting variances in the Gaussian models, without retraining, to understand their relative importance. Communication issues are highlighted, with a suggestion to set up a mailing list for better collaboration. Lucash’s software for Aurora-2 is mentioned, which is being considered for its potential to facilitate collaboration. The meeting concludes with a plan to read digits for a test, with Hynek starting the exercise.",
+  "summ_sents": [
+    "The conversation is a meeting among researchers discussing the Aurora speech recognition project, its progress, and technical challenges",
+    "Professor B starts by summarizing the Amsterdam meeting where French Telecom and their team were found to be competitors rather than collaborators, particularly over the use of voice activity detection (VAD)",
+    "They discuss the potential changes in evaluation criteria, with a shift from requiring a 50% improvement to a tiered system (50% for well-matched conditions and 25% for mismatched conditions), which has sparked debate among participants",
+    "Nokia and Qualcomm are pushing back against this change, arguing for maintaining the 50% requirement",
+    "Professor B mentions internal work at OGI on noise separation and exploring alternative techniques like spectral subtraction and adding noise to training data",
+    "They also discuss TRAPS (Temporal Recognition of Acoustic Patterns), a new approach to speech recognition using time trajectories of energy in frequency bands",
+    "The team explores modifying the importance of cepstral coefficients by adjusting variances in the Gaussian models, without retraining, to understand their relative importance",
+    "Communication issues are highlighted, with a suggestion to set up a mailing list for better collaboration",
+    "Lucash’s software for Aurora-2 is mentioned, which is being considered for its potential to facilitate collaboration",
+    "The meeting concludes with a plan to read digits for a test, with Hynek starting the exercise",
+    ""
+  ]
+}

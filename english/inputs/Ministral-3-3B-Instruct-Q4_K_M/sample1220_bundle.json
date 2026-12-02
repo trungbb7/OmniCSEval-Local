@@ -1,0 +1,12 @@
+{
+  "summary": "A customer reported that their iPhone (upgraded to iOS 11.0.2) successfully connects to their car’s Bluetooth head unit but experiences freezing and restarts when playing audio through any audio-playing app. The issue did not occur in iOS 10. The customer confirmed that the iPhone works fine with other Bluetooth devices. The car stereo worked flawlessly with an Android phone. The customer was previously advised to update to iOS 11.0.2 but the problem persisted. The agent requested the customer to DM their location for further troubleshooting.",
+  "summ_sents": [
+    "A customer reported that their iPhone (upgraded to iOS 11.0.2) successfully connects to their car’s Bluetooth head unit but experiences freezing and restarts when playing audio through any audio-playing app",
+    "The issue did not occur in iOS 10",
+    "The customer confirmed that the iPhone works fine with other Bluetooth devices",
+    "The car stereo worked flawlessly with an Android phone",
+    "The customer was previously advised to update to iOS 11.0.2 but the problem persisted",
+    "The agent requested the customer to DM their location for further troubleshooting",
+    ""
+  ]
+}

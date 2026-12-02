@@ -1,0 +1,17 @@
+{
+  "summary": "The doctor greets the patient who just turned 39 and mentions feeling 'older the wiser'. The patient is a 39-year-old female with type 1 diabetes mellitus, attending her follow-up visit almost four months after her last appointment. She reports generally good health with blood sugar levels within range but mentions recent issues with her insulin pump over the past two weeks. The pump malfunctioned, and she struggled to set up a new one due to age-related difficulties. This led to some uncontrolled blood sugar fluctuations, though she did not experience symptoms like fainting, sweating, confusion, or changes in vision. She denies any episodes of hypoglycemia or hyperglycemia, though she suspects some irregularities in fasting and post-meal blood sugar levels. She does not report increased urination, thirst, or changes in appetite. The patient is a busy mother of twins and a young baby, working full-time as a medical coder, and finds it challenging to exercise regularly. She maintains a fixed diet but often eats snacks while working. The patient is regular with her medical visits, including annual physicals, dental check-ups every six months, and a recent eye examination. The doctor mentions her recent lab results, noting that her LDL cholesterol remains high at 144.",
+  "summ_sents": [
+    "The doctor greets the patient who just turned 39 and mentions feeling 'older the wiser'",
+    "The patient is a 39-year-old female with type 1 diabetes mellitus, attending her follow-up visit almost four months after her last appointment",
+    "She reports generally good health with blood sugar levels within range but mentions recent issues with her insulin pump over the past two weeks",
+    "The pump malfunctioned, and she struggled to set up a new one due to age-related difficulties",
+    "This led to some uncontrolled blood sugar fluctuations, though she did not experience symptoms like fainting, sweating, confusion, or changes in vision",
+    "She denies any episodes of hypoglycemia or hyperglycemia, though she suspects some irregularities in fasting and post-meal blood sugar levels",
+    "She does not report increased urination, thirst, or changes in appetite",
+    "The patient is a busy mother of twins and a young baby, working full-time as a medical coder, and finds it challenging to exercise regularly",
+    "She maintains a fixed diet but often eats snacks while working",
+    "The patient is regular with her medical visits, including annual physicals, dental check-ups every six months, and a recent eye examination",
+    "The doctor mentions her recent lab results, noting that her LDL cholesterol remains high at 144",
+    ""
+  ]
+}

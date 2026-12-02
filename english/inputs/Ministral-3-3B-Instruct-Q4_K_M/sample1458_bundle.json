@@ -1,0 +1,16 @@
+{
+  "summary": "During the follow-up visit for asthma, the patient reports worsening symptoms over the last three months, including recurring allergies exacerbated by increased exposure to corn dust from her husband’s work. She mentions using her inhaler daily for asthma but only taking Allegra for allergies intermittently. Flonase was previously used but not currently. Advair was discontinued due to side effects affecting her private area. She also describes premenstrual mood changes, increased irritability, and reduced menstrual bleeding. Symptoms improve shortly after the start of her period. No hot flashes or night sweats are reported. A prior urine test showed a UTI, but no follow-up test has been conducted. Recent lab work for a life insurance application included cholesterol and other metrics. The doctor orders additional urine and lab tests for the physical examination.",
+  "summ_sents": [
+    "During the follow-up visit for asthma, the patient reports worsening symptoms over the last three months, including recurring allergies exacerbated by increased exposure to corn dust from her husband’s work",
+    "She mentions using her inhaler daily for asthma but only taking Allegra for allergies intermittently",
+    "Flonase was previously used but not currently",
+    "Advair was discontinued due to side effects affecting her private area",
+    "She also describes premenstrual mood changes, increased irritability, and reduced menstrual bleeding",
+    "Symptoms improve shortly after the start of her period",
+    "No hot flashes or night sweats are reported",
+    "A prior urine test showed a UTI, but no follow-up test has been conducted",
+    "Recent lab work for a life insurance application included cholesterol and other metrics",
+    "The doctor orders additional urine and lab tests for the physical examination",
+    ""
+  ]
+}

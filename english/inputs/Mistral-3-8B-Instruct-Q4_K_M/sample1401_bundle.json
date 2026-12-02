@@ -1,0 +1,18 @@
+{
+  "summary": "A patient (referred to as 'Joseph') visits a healthcare provider complaining of persistent pain, throbbing, and redness in their big toe for about two weeks. The pain worsens with movement, walking, and pressure, causing difficulty in daily activities, including attending a trade show. Joseph describes the pain as a combination of throbbing and sharp stabbing sensations, especially when bending or moving the toe. They avoid riding bikes due to the pain but pedal with the back of their feet to minimize discomfort. Joseph has tried ibuprofen but found it ineffective. Upon examination, the provider notes limited range of motion, grinding sensations, and a bone spur in the big toe joint. An X-ray reveals hallux rigidus (arthritis in the big toe joint) with significant cartilage loss. The provider prescribes an orthotic insert for shoes and meloxicam (an anti-inflammatory medication). Joseph is advised to continue working and regular activities to assess improvement. If symptoms persist after two weeks, more invasive treatments like joint injections or surgery may be considered. Joseph expresses concern about being unable to work and fish during treatment, but the provider insists on continuing regular activities to evaluate the treatment’s effectiveness. Joseph agrees to follow up in two weeks.",
+  "summ_sents": [
+    "A patient (referred to as 'Joseph') visits a healthcare provider complaining of persistent pain, throbbing, and redness in their big toe for about two weeks",
+    "The pain worsens with movement, walking, and pressure, causing difficulty in daily activities, including attending a trade show",
+    "Joseph describes the pain as a combination of throbbing and sharp stabbing sensations, especially when bending or moving the toe",
+    "They avoid riding bikes due to the pain but pedal with the back of their feet to minimize discomfort",
+    "Joseph has tried ibuprofen but found it ineffective",
+    "Upon examination, the provider notes limited range of motion, grinding sensations, and a bone spur in the big toe joint",
+    "An X-ray reveals hallux rigidus (arthritis in the big toe joint) with significant cartilage loss",
+    "The provider prescribes an orthotic insert for shoes and meloxicam (an anti-inflammatory medication)",
+    "Joseph is advised to continue working and regular activities to assess improvement",
+    "If symptoms persist after two weeks, more invasive treatments like joint injections or surgery may be considered",
+    "Joseph expresses concern about being unable to work and fish during treatment, but the provider insists on continuing regular activities to evaluate the treatment’s effectiveness",
+    "Joseph agrees to follow up in two weeks",
+    ""
+  ]
+}

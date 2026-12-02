@@ -1,0 +1,16 @@
+{
+  "summary": "CNN’s Wolf Blitzer reports on two major international stories. First, Russia’s Kremlin cracks down on anti-government protests, with hundreds arrested, including opposition leader **Alexei Navalny**, who was sentenced to **15 days in jail** for defying police orders and fined **$350** for organizing an unsanctioned protest. Despite the crackdown, protests erupted across Russia—from **Moscow and St. Petersburg** to smaller cities—showing widespread discontent over corruption. CNN’s **Matthew Chance** in Moscow notes the protests unite diverse groups, from truck drivers to intellectuals, raising questions about the Kremlin’s next move. Second, the **U.S. military investigates a controversial anti-ISIS airstrike in Mosul, Iraq**, where **over 100 bodies** were reportedly recovered, with civilians allegedly killed in the strike. Pentagon correspondent **Barbara Starr** explains the strike targeted a suspected ISIS suicide bomber, but civilians may have been used as **human shields**. Defense Secretary **James Mattis** insists the U.S. prioritizes civilian safety, though critics argue airstrikes in densely populated areas risk unintended casualties. The Pentagon is also reviewing other alleged civilian deaths and faces criticism for potential understaffing in investigations. Meanwhile, **250 U.S. troops** from the **82nd Airborne** are deploying to Mosul to advise Iraqi forces, with self-defense rights to call airstrikes. Blitzer highlights ISIS’s use of **booby traps and tunnels**, worsening civilian risks.",
+  "summ_sents": [
+    "CNN’s Wolf Blitzer reports on two major international stories",
+    "First, Russia’s Kremlin cracks down on anti-government protests, with hundreds arrested, including opposition leader **Alexei Navalny**, who was sentenced to **15 days in jail** for defying police orders and fined **$350** for organizing an unsanctioned protest",
+    "Despite the crackdown, protests erupted across Russia—from **Moscow and St. Petersburg** to smaller cities—showing widespread discontent over corruption",
+    "CNN’s **Matthew Chance** in Moscow notes the protests unite diverse groups, from truck drivers to intellectuals, raising questions about the Kremlin’s next move",
+    "Second, the **U.S. military investigates a controversial anti-ISIS airstrike in Mosul, Iraq**, where **over 100 bodies** were reportedly recovered, with civilians allegedly killed in the strike",
+    "Pentagon correspondent **Barbara Starr** explains the strike targeted a suspected ISIS suicide bomber, but civilians may have been used as **human shields**",
+    "Defense Secretary **James Mattis** insists the U.S. prioritizes civilian safety, though critics argue airstrikes in densely populated areas risk unintended casualties",
+    "The Pentagon is also reviewing other alleged civilian deaths and faces criticism for potential understaffing in investigations",
+    "Meanwhile, **250 U.S. troops** from the **82nd Airborne** are deploying to Mosul to advise Iraqi forces, with self-defense rights to call airstrikes",
+    "Blitzer highlights ISIS’s use of **booby traps and tunnels**, worsening civilian risks",
+    ""
+  ]
+}

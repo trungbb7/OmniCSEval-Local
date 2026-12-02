@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# admires a beautiful Tang-dynasty-style China-gown and requests to see it. #Person2# provides the gown and directs #Person1# to the fitting room. Upon trying it on, #Person1# finds it slightly tight around the waist. #Person2# apologizes and offers a larger size in a different color (green) in #Person1#'s size. #Person1# accepts and inquires about the price. #Person2# states the price is 486 yuan.",
+  "summ_sents": [
+    "#Person1# admires a beautiful Tang-dynasty-style China-gown and requests to see it",
+    "#Person2# provides the gown and directs #Person1# to the fitting room",
+    "Upon trying it on, #Person1# finds it slightly tight around the waist",
+    "#Person2# apologizes and offers a larger size in a different color (green) in #Person1#'s size",
+    "#Person1# accepts and inquires about the price",
+    "#Person2# states the price is 486 yuan",
+    ""
+  ]
+}

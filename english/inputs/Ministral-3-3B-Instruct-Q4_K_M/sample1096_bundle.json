@@ -1,0 +1,11 @@
+{
+  "summary": "Doctor praises the patient’s improved blood pressure, noting it has significantly improved despite past challenges with refractory hypertension. Patient expresses relief and gratitude. Doctor mentions the need to reschedule the patient’s appointment with an internist at the senior center. Patient confirms they forgot the appointment and agrees to reschedule it today. Doctor notes the patient’s overall improvement, emphasizing the importance of the internist visit. Patient thanks the doctor and agrees to follow up",
+  "summ_sents": [
+    "Doctor praises the patient’s improved blood pressure, noting it has significantly improved despite past challenges with refractory hypertension",
+    "Patient expresses relief and gratitude",
+    "Doctor mentions the need to reschedule the patient’s appointment with an internist at the senior center",
+    "Patient confirms they forgot the appointment and agrees to reschedule it today",
+    "Doctor notes the patient’s overall improvement, emphasizing the importance of the internist visit",
+    "Patient thanks the doctor and agrees to follow up"
+  ]
+}

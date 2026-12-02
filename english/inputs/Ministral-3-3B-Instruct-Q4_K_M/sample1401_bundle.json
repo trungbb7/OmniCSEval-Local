@@ -1,0 +1,17 @@
+{
+  "summary": "The patient reports experiencing persistent pain, redness, and occasional sharp stabbing sensations in their big toe for about two weeks, with severe discomfort during activities like walking or standing, particularly at a trade show. The pain is described as throbbing and exacerbated by movement, pressure, and rolling over at night. The patient has no history of injury but noticed worsening symptoms when the toe became red and warm. The doctor performs a physical examination, noting limited range of motion, grinding sensations, and a noticeable bone spur on the big toe joint. X-ray reveals significant cartilage loss and arthritis (hallux rigidus). Treatment plan includes an orthotic insert and a single daily dose of anti-inflammatory medication (meloxicam). Patient must avoid stomach irritation symptoms (heartburn) and resume regular activities. Follow-up in two weeks to assess improvement. If no significant relief occurs, more invasive options like joint injections or surgery (including joint fusion) may be considered. Patient insists on continuing work and testing treatments to avoid unnecessary rest. Doctor agrees to prioritize fishing activities later but maintains work schedule.",
+  "summ_sents": [
+    "The patient reports experiencing persistent pain, redness, and occasional sharp stabbing sensations in their big toe for about two weeks, with severe discomfort during activities like walking or standing, particularly at a trade show",
+    "The pain is described as throbbing and exacerbated by movement, pressure, and rolling over at night",
+    "The patient has no history of injury but noticed worsening symptoms when the toe became red and warm",
+    "The doctor performs a physical examination, noting limited range of motion, grinding sensations, and a noticeable bone spur on the big toe joint",
+    "X-ray reveals significant cartilage loss and arthritis (hallux rigidus)",
+    "Treatment plan includes an orthotic insert and a single daily dose of anti-inflammatory medication (meloxicam)",
+    "Patient must avoid stomach irritation symptoms (heartburn) and resume regular activities",
+    "Follow-up in two weeks to assess improvement",
+    "If no significant relief occurs, more invasive options like joint injections or surgery (including joint fusion) may be considered",
+    "Patient insists on continuing work and testing treatments to avoid unnecessary rest",
+    "Doctor agrees to prioritize fishing activities later but maintains work schedule",
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "summary": "The conversation revolves around discussions on data formats for storing and linking speech recognition outputs, annotations, and prosodic features. Key points include the following. Grad C and PhD F discuss the ease of bleeping out content and the need for a structured format to handle various annotations. PhD D mentions issues with equipment and channel noise, specifically breath noise, affecting recordings. Grad C proposes an XML-based format with a timeline and IDs for linking annotations, allowing for flexible and hierarchical data structures. PhD F seeks a format that can accommodate word transcriptions, annotations, and prosodic features, with the ability to handle changes in time boundaries. Grad C suggests using an existing XML format, but acknowledges the need for a more compact format for frame-level data, recommending P-files for such cases. PhD F and Grad C discuss the pros and cons of using ATLAS, a NIST-developed framework, which offers a graph-based representation and potential for future scalability. Grad A and PhD F highlight the need for efficient querying and merging of annotations, especially when dealing with different versions of the same data. Postdoc E proposes using time-marked annotations for overlap codes, ensuring flexibility and independence from time bin changes. Grad C and PhD A discuss the challenges of merging annotations from different sources, emphasizing the need for clear semantics and alignment tools. The conversation concludes with a decision to explore ATLAS and P-files for handling different data types, with Grad C agreeing to review ATLAS further.",
+  "summ_sents": [
+    "The conversation revolves around discussions on data formats for storing and linking speech recognition outputs, annotations, and prosodic features. Key points include the following",
+    "Grad C and PhD F discuss the ease of bleeping out content and the need for a structured format to handle various annotations",
+    "PhD D mentions issues with equipment and channel noise, specifically breath noise, affecting recordings",
+    "Grad C proposes an XML-based format with a timeline and IDs for linking annotations, allowing for flexible and hierarchical data structures",
+    "PhD F seeks a format that can accommodate word transcriptions, annotations, and prosodic features, with the ability to handle changes in time boundaries",
+    "Grad C suggests using an existing XML format, but acknowledges the need for a more compact format for frame-level data, recommending P-files for such cases",
+    "PhD F and Grad C discuss the pros and cons of using ATLAS, a NIST-developed framework, which offers a graph-based representation and potential for future scalability",
+    "Grad A and PhD F highlight the need for efficient querying and merging of annotations, especially when dealing with different versions of the same data",
+    "Postdoc E proposes using time-marked annotations for overlap codes, ensuring flexibility and independence from time bin changes",
+    "Grad C and PhD A discuss the challenges of merging annotations from different sources, emphasizing the need for clear semantics and alignment tools",
+    "The conversation concludes with a decision to explore ATLAS and P-files for handling different data types, with Grad C agreeing to review ATLAS further",
+    ""
+  ]
+}

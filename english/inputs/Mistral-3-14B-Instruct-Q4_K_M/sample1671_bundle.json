@@ -1,0 +1,21 @@
+{
+  "summary": "A group discusses logistics and updates for a project involving meeting recordings, transcriptions, and data processing. Grad C updates the meeting session number from R-9 to MR-11. They discuss audio monitoring issues, particularly spikes and clicks in recordings, and consider potential causes like touching microphones or wired connections. Grad C mentions new microphones and headsets are being assembled, with plans to replace wired mikes with wireless ones for better reliability. Professor E suggests reviewing the status of recordings, transcriptions, and corpus progress. They discuss the need for a clearer agenda system, with Grad C volunteering to send reminders for agenda items. Postdoc F reports on transcription progress, noting 11 hours transcribed with 11 hours remaining, and outlines plans for cleaning and channelizing data. PhD A shares updates on speech-nonspeech segmentation and recognition issues. Grad C introduces a web-based system for participants to review and bleep out sections of transcripts they don’t want included. Professor E expresses concerns about making the bleeping process too easy, suggesting a more cautious approach. They debate the best method for distributing transcripts and passwords, with Grad C proposing email and web access, and Professor E suggesting a more selective approach. They agree to refine the wording of communications to emphasize the preference for including all data. Postdoc F raises concerns about legal aspects and the need for participants to verify transcripts. Grad C finds additional digit forms that need processing, and they discuss the status of transcription forms. PhD B humorously compares the headset to working at Burger King.",
+  "summ_sents": [
+    "A group discusses logistics and updates for a project involving meeting recordings, transcriptions, and data processing",
+    "Grad C updates the meeting session number from R-9 to MR-11",
+    "They discuss audio monitoring issues, particularly spikes and clicks in recordings, and consider potential causes like touching microphones or wired connections",
+    "Grad C mentions new microphones and headsets are being assembled, with plans to replace wired mikes with wireless ones for better reliability",
+    "Professor E suggests reviewing the status of recordings, transcriptions, and corpus progress",
+    "They discuss the need for a clearer agenda system, with Grad C volunteering to send reminders for agenda items",
+    "Postdoc F reports on transcription progress, noting 11 hours transcribed with 11 hours remaining, and outlines plans for cleaning and channelizing data",
+    "PhD A shares updates on speech-nonspeech segmentation and recognition issues",
+    "Grad C introduces a web-based system for participants to review and bleep out sections of transcripts they don’t want included",
+    "Professor E expresses concerns about making the bleeping process too easy, suggesting a more cautious approach",
+    "They debate the best method for distributing transcripts and passwords, with Grad C proposing email and web access, and Professor E suggesting a more selective approach",
+    "They agree to refine the wording of communications to emphasize the preference for including all data",
+    "Postdoc F raises concerns about legal aspects and the need for participants to verify transcripts",
+    "Grad C finds additional digit forms that need processing, and they discuss the status of transcription forms",
+    "PhD B humorously compares the headset to working at Burger King",
+    ""
+  ]
+}

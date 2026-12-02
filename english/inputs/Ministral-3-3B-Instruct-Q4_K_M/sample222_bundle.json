@@ -1,0 +1,15 @@
+{
+  "summary": "A traveler plans a trip to Cambridge. They book a train from Leicester to Cambridge on Friday. The train is TR4625, departing at 13:09 and arriving at 14:54. Cost for 2 people is 75.59 GBP (reference: TGE8CAOR). They book a hotel in the East with free parking. The chosen hotel is Holiday Inn Cambridge. Booking is for 3 nights from Friday for 2 people. Reference number for the hotel is MTML5ASG. No further assistance is needed.",
+  "summ_sents": [
+    "A traveler plans a trip to Cambridge",
+    "They book a train from Leicester to Cambridge on Friday",
+    "The train is TR4625, departing at 13:09 and arriving at 14:54",
+    "Cost for 2 people is 75.59 GBP (reference: TGE8CAOR)",
+    "They book a hotel in the East with free parking",
+    "The chosen hotel is Holiday Inn Cambridge",
+    "Booking is for 3 nights from Friday for 2 people",
+    "Reference number for the hotel is MTML5ASG",
+    "No further assistance is needed",
+    ""
+  ]
+}

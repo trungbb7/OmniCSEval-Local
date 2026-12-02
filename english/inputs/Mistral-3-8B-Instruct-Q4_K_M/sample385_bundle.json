@@ -1,0 +1,14 @@
+{
+  "summary": "A team meeting involving Marketing, an Industrial Designer, a User Interface designer, and a Project Manager discusses the design and features of a new remote control, targeting a young audience with a trendy, innovative look-and-feel. The meeting covers several key points including market trends (fruits, vegetables, spongey materials, bright colors), user interface options (speech recognition, push buttons, scroll buttons), and design elements (case type, energy source, chip type). The team decides on a double-curved rubber case with primary colors and fruit-themed designs. They explore the use of kinetic energy for power, though they acknowledge potential cost and feasibility issues. The design includes a pop-up screen for advanced functions, with buttons for basic functions, and a focus on ergonomic usability. The team also discusses color schemes, button lighting, and the need for a distinctive, trendy appearance. The Project Manager names the product 'The Real Remote'. The meeting ends with the team tasked to finalize the design in their respective rooms, with a focus on integrating the name and ensuring the design is both innovative and user-friendly.",
+  "summ_sents": [
+    "A team meeting involving Marketing, an Industrial Designer, a User Interface designer, and a Project Manager discusses the design and features of a new remote control, targeting a young audience with a trendy, innovative look-and-feel",
+    "The meeting covers several key points including market trends (fruits, vegetables, spongey materials, bright colors), user interface options (speech recognition, push buttons, scroll buttons), and design elements (case type, energy source, chip type)",
+    "The team decides on a double-curved rubber case with primary colors and fruit-themed designs",
+    "They explore the use of kinetic energy for power, though they acknowledge potential cost and feasibility issues",
+    "The design includes a pop-up screen for advanced functions, with buttons for basic functions, and a focus on ergonomic usability",
+    "The team also discusses color schemes, button lighting, and the need for a distinctive, trendy appearance",
+    "The Project Manager names the product 'The Real Remote'",
+    "The meeting ends with the team tasked to finalize the design in their respective rooms, with a focus on integrating the name and ensuring the design is both innovative and user-friendly",
+    ""
+  ]
+}

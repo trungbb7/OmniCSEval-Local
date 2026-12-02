@@ -1,0 +1,18 @@
+{
+  "summary": "Adriana Katherine, a 26-year-old IT professional, visits the doctor due to a severe, persistent headache that started three days ago. The headache is primarily around her right eye but affects her entire head, with a rating of 8/10 in intensity. It is mostly dull but occasionally sharp, worsening over time. Adriana has tried Ibuprofen (three tablets a day) without success, though it usually helps her. She experiences light sensitivity, nausea, and neck stiffness but no vomiting, vision loss, or weakness. Adriana has no history of migraines but has a family history, as her mother and sister suffer from them. She lives with housemates, works in IT, and has been under mild stress due to a new project. She wears glasses but hasn’t had an eye exam in years. The doctor suspects a migraine-like headache due to her symptoms and family history. The doctor recommends stronger painkillers like Naproxen, Paracetamol, or Codeine, and suggests keeping a headache diary to identify triggers. Adriana is advised to return in 1-2 weeks if symptoms persist or worsen, or if she experiences vision problems, weakness, or severe discomfort. The doctor emphasizes seeking earlier follow-up if symptoms deteriorate.",
+  "summ_sents": [
+    "Adriana Katherine, a 26-year-old IT professional, visits the doctor due to a severe, persistent headache that started three days ago",
+    "The headache is primarily around her right eye but affects her entire head, with a rating of 8/10 in intensity",
+    "It is mostly dull but occasionally sharp, worsening over time",
+    "Adriana has tried Ibuprofen (three tablets a day) without success, though it usually helps her",
+    "She experiences light sensitivity, nausea, and neck stiffness but no vomiting, vision loss, or weakness",
+    "Adriana has no history of migraines but has a family history, as her mother and sister suffer from them",
+    "She lives with housemates, works in IT, and has been under mild stress due to a new project",
+    "She wears glasses but hasn’t had an eye exam in years",
+    "The doctor suspects a migraine-like headache due to her symptoms and family history",
+    "The doctor recommends stronger painkillers like Naproxen, Paracetamol, or Codeine, and suggests keeping a headache diary to identify triggers",
+    "Adriana is advised to return in 1-2 weeks if symptoms persist or worsen, or if she experiences vision problems, weakness, or severe discomfort",
+    "The doctor emphasizes seeking earlier follow-up if symptoms deteriorate",
+    ""
+  ]
+}

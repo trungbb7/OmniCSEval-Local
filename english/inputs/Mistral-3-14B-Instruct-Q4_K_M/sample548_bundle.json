@@ -1,0 +1,13 @@
+{
+  "summary": "A doctor begins by asking a 58-year-old white patient about her right knee pain, which has persisted for years. The patient confirms she has undergone two prior arthroscopies on the knee. When asked about conservative treatments like anti-inflammatories, rest, and activity modifications, the patient reports no improvement. The doctor explains the patient’s imaging shows **valgus degenerative osteoarthritis** with severe collapse and wear in the **lateral compartment** (outside of the knee). The **medial compartment** (inside of the knee) appears comparatively better but still has some arthritis. The patient confirms she can fully flex and extend the knee. Upon testing, the doctor notes **laxity** (looseness) on both sides of the knee.",
+  "summ_sents": [
+    "A doctor begins by asking a 58-year-old white patient about her right knee pain, which has persisted for years",
+    "The patient confirms she has undergone two prior arthroscopies on the knee",
+    "When asked about conservative treatments like anti-inflammatories, rest, and activity modifications, the patient reports no improvement",
+    "The doctor explains the patient’s imaging shows **valgus degenerative osteoarthritis** with severe collapse and wear in the **lateral compartment** (outside of the knee)",
+    "The **medial compartment** (inside of the knee) appears comparatively better but still has some arthritis",
+    "The patient confirms she can fully flex and extend the knee",
+    "Upon testing, the doctor notes **laxity** (looseness) on both sides of the knee",
+    ""
+  ]
+}

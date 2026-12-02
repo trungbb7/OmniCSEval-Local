@@ -1,0 +1,21 @@
+{
+  "summary": "Graduate student E starts a meeting with Professor B and others on a wireless connection, confirming everyone’s presence. They discuss the agenda, which includes topics on digits and forced alignment, with Jane mentioning Liz and Andreas had relevant information. Professor B mentions a Saturday meeting and asks if anyone has concerns. Grad E discusses the results of digit recognition tests, highlighting the lapel microphone’s performance and noting that the task was different from natural speech. PhD F and others discuss the SRI system’s superiority over HTK and the potential for testing it on the TI-digits dataset. They debate the feasibility of using a head-mounted phone for a participant who shuttles kids and can’t use a cell phone while driving. Grad E suggests trying the same digit recognition task with a far-field microphone. PhD A and others discuss forced alignment improvements, including constraints on word locations and pruning adjustments. Postdoc C shares insights on backchannels and speaker identification issues in transcripts. They discuss the possibility of using the alignment data for transcription and the need for a better interface. Professor B mentions Jose’s last day and thanks him for his contributions. The group decides to do a simultaneous digit reading task, with Jose offering chocolates as a reward. They discuss the logistics of the task, including synchronization and potential background noise. Grad E reminds everyone to read the transcript numbers. The meeting concludes with everyone preparing to read digits simultaneously.",
+  "summ_sents": [
+    "Graduate student E starts a meeting with Professor B and others on a wireless connection, confirming everyone’s presence",
+    "They discuss the agenda, which includes topics on digits and forced alignment, with Jane mentioning Liz and Andreas had relevant information",
+    "Professor B mentions a Saturday meeting and asks if anyone has concerns",
+    "Grad E discusses the results of digit recognition tests, highlighting the lapel microphone’s performance and noting that the task was different from natural speech",
+    "PhD F and others discuss the SRI system’s superiority over HTK and the potential for testing it on the TI-digits dataset",
+    "They debate the feasibility of using a head-mounted phone for a participant who shuttles kids and can’t use a cell phone while driving",
+    "Grad E suggests trying the same digit recognition task with a far-field microphone",
+    "PhD A and others discuss forced alignment improvements, including constraints on word locations and pruning adjustments",
+    "Postdoc C shares insights on backchannels and speaker identification issues in transcripts",
+    "They discuss the possibility of using the alignment data for transcription and the need for a better interface",
+    "Professor B mentions Jose’s last day and thanks him for his contributions",
+    "The group decides to do a simultaneous digit reading task, with Jose offering chocolates as a reward",
+    "They discuss the logistics of the task, including synchronization and potential background noise",
+    "Grad E reminds everyone to read the transcript numbers",
+    "The meeting concludes with everyone preparing to read digits simultaneously",
+    ""
+  ]
+}

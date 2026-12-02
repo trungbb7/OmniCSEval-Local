@@ -1,0 +1,17 @@
+{
+  "summary": "User requested Indonesian food options, but none were available. Later, they asked for modern European cuisine options. They preferred a riverside restaurant, specifically **Riverside Brasserie**. Provided details: address (Doubletree by Hilton Cambridge, Granta Place Mill Lane, **CB21 RT**), postcode (**CB21 RT**), and phone number (**01223 259988**). User also sought a **4-star hotel with free parking and free Wi-Fi**. Recommended **Huntingdon Marriott Hotel**. Located in the **west** of the city. Expensive price range. Phone number (**01480 446000**). No booking yet. Ended with a request for further assistance.",
+  "summ_sents": [
+    "User requested Indonesian food options, but none were available",
+    "Later, they asked for modern European cuisine options",
+    "They preferred a riverside restaurant, specifically **Riverside Brasserie**",
+    "Provided details: address (Doubletree by Hilton Cambridge, Granta Place Mill Lane, **CB21 RT**), postcode (**CB21 RT**), and phone number (**01223 259988**)",
+    "User also sought a **4-star hotel with free parking and free Wi-Fi**",
+    "Recommended **Huntingdon Marriott Hotel**",
+    "Located in the **west** of the city",
+    "Expensive price range",
+    "Phone number (**01480 446000**)",
+    "No booking yet",
+    "Ended with a request for further assistance",
+    ""
+  ]
+}

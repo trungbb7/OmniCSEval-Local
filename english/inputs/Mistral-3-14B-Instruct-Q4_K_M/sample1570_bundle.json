@@ -1,0 +1,13 @@
+{
+  "summary": "User requests a Kosher restaurant on Cambridge’s east side but is informed none exist. They then ask for an Indian restaurant in the same area, with 4 options provided (2 moderately priced, 2 expensive). A reservation for 8 people at **Curry Prince** is attempted for **12:15 on Tuesday**, but no availability exists. The user accepts an alternative time of **11:15**, and the reservation is confirmed with reference number **G3GJE7ZP**. They then request train tickets from **Bishops Stortford to Cambridge** on the same day, arriving by **8:00 AM**. The earliest available train (**05:29 departure, 06:07 arrival**) is booked for **8 people** at **£10.10 per ticket**, with reference number **Q0Y74QUR**. The user confirms no further assistance is needed.",
+  "summ_sents": [
+    "User requests a Kosher restaurant on Cambridge’s east side but is informed none exist",
+    "They then ask for an Indian restaurant in the same area, with 4 options provided (2 moderately priced, 2 expensive)",
+    "A reservation for 8 people at **Curry Prince** is attempted for **12:15 on Tuesday**, but no availability exists",
+    "The user accepts an alternative time of **11:15**, and the reservation is confirmed with reference number **G3GJE7ZP**",
+    "They then request train tickets from **Bishops Stortford to Cambridge** on the same day, arriving by **8:00 AM**",
+    "The earliest available train (**05:29 departure, 06:07 arrival**) is booked for **8 people** at **£10.10 per ticket**, with reference number **Q0Y74QUR**",
+    "The user confirms no further assistance is needed",
+    ""
+  ]
+}

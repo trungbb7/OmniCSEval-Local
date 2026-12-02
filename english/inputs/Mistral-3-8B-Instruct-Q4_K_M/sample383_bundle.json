@@ -1,0 +1,16 @@
+{
+  "summary": "#Person1# notices #Person2# looks unhappy and asks what’s wrong. #Person2# shares that their mom lost her job the previous day. #Person1# expresses sympathy and mentions the rising urban unemployment rate, particularly affecting women. #Person2# agrees, noting the imbalance in the job market. #Person1# inquires about #Person2#’s mom’s plans. #Person2# says she’s considering temporary work like household cleaning or babysitting in the community. #Person1# suggests it’s a viable short-term solution and encourages her to look for better opportunities when the market improves. #Person2# hopes their mom won’t feel depressed. #Person1# suggests searching for job information online. #Person2# thanks for the advice.",
+  "summ_sents": [
+    "#Person1# notices #Person2# looks unhappy and asks what’s wrong",
+    "#Person2# shares that their mom lost her job the previous day",
+    "#Person1# expresses sympathy and mentions the rising urban unemployment rate, particularly affecting women",
+    "#Person2# agrees, noting the imbalance in the job market",
+    "#Person1# inquires about #Person2#’s mom’s plans",
+    "#Person2# says she’s considering temporary work like household cleaning or babysitting in the community",
+    "#Person1# suggests it’s a viable short-term solution and encourages her to look for better opportunities when the market improves",
+    "#Person2# hopes their mom won’t feel depressed",
+    "#Person1# suggests searching for job information online",
+    "#Person2# thanks for the advice",
+    ""
+  ]
+}

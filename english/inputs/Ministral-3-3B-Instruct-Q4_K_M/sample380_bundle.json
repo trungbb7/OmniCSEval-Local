@@ -1,0 +1,12 @@
+{
+  "summary": "#Person1# inquired about the trip details of #Person2# to New York. #Person2# described taking a train from Southern California to Seattle, then transferring to a train crossing the northern U.S. to Chicago. The journey from Seattle to Chicago took 45 hours. The subsequent trip from Chicago to New York took 20 hours, with an amazing scenic view. #Person2# highlighted the beauty of the route but noted it was time-consuming, taking over three days in total. They recommended it for those interested in scenic travel rather than speed.",
+  "summ_sents": [
+    "#Person1# inquired about the trip details of #Person2# to New York",
+    "#Person2# described taking a train from Southern California to Seattle, then transferring to a train crossing the northern U.S. to Chicago",
+    "The journey from Seattle to Chicago took 45 hours",
+    "The subsequent trip from Chicago to New York took 20 hours, with an amazing scenic view",
+    "#Person2# highlighted the beauty of the route but noted it was time-consuming, taking over three days in total",
+    "They recommended it for those interested in scenic travel rather than speed",
+    ""
+  ]
+}

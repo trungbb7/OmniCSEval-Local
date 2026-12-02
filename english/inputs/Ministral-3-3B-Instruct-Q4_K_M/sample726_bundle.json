@@ -1,0 +1,11 @@
+{
+  "summary": "#Person2# (Mike Williams from Smiths retailers) contacts #Person1# (Benson Software customer service) regarding a discrepancy in the CD players delivered last week. Initially, he reports receiving only 50 units when he believes he ordered 150. #Person1# confirms the order was indeed for 50 units, admitting a misunderstanding. #Person2# insists on the original order amount and expresses confidence in the order error. To resolve the issue, #Person1# promises to send the additional 100 units promptly.",
+  "summ_sents": [
+    "#Person2# (Mike Williams from Smiths retailers) contacts #Person1# (Benson Software customer service) regarding a discrepancy in the CD players delivered last week",
+    "Initially, he reports receiving only 50 units when he believes he ordered 150",
+    "#Person1# confirms the order was indeed for 50 units, admitting a misunderstanding",
+    "#Person2# insists on the original order amount and expresses confidence in the order error",
+    "To resolve the issue, #Person1# promises to send the additional 100 units promptly",
+    ""
+  ]
+}

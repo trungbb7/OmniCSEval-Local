@@ -1,0 +1,15 @@
+{
+  "summary": "A patient from Italy presents with a two-day history of lower abdominal pain, mild nausea, occasional constipation (resolved), and recent urinary symptoms including slight pink urine, increased urination frequency, and mild thirst. The patient reported feeling intermittently hot and sweaty, with a measured temperature around 37°C. No history of similar symptoms previously. The patient also mentioned occasional back pain (denied currently) and a family history of breast cancer (cured). The patient lives with parents, drinks alcohol four times a week (about one beer per occasion), and smokes nothing. Doctor suspects a urinary tract infection (UTI). Recommends a three-day course of antibiotics (twice daily) from Babylon’s pharmacy. Advises to seek immediate recontact if pain worsens, fever rises, or new symptoms develop. Patient agrees and thanks the doctor.",
+  "summ_sents": [
+    "A patient from Italy presents with a two-day history of lower abdominal pain, mild nausea, occasional constipation (resolved), and recent urinary symptoms including slight pink urine, increased urination frequency, and mild thirst",
+    "The patient reported feeling intermittently hot and sweaty, with a measured temperature around 37°C",
+    "No history of similar symptoms previously",
+    "The patient also mentioned occasional back pain (denied currently) and a family history of breast cancer (cured)",
+    "The patient lives with parents, drinks alcohol four times a week (about one beer per occasion), and smokes nothing",
+    "Doctor suspects a urinary tract infection (UTI)",
+    "Recommends a three-day course of antibiotics (twice daily) from Babylon’s pharmacy",
+    "Advises to seek immediate recontact if pain worsens, fever rises, or new symptoms develop",
+    "Patient agrees and thanks the doctor",
+    ""
+  ]
+}

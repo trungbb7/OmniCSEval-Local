@@ -1,0 +1,8 @@
+{
+  "summary": "The conversation revolves around a collaborative project focused on noise suppression in speech enhancement, specifically comparing **spectral subtraction** and **Wiener filtering** methods. The team decided to combine their efforts into a unified software system that defaults to spectral subtraction with a performance metric of 53.66. Key discussions include the following points:",
+  "summ_sents": [
+    "The conversation revolves around a collaborative project focused on noise suppression in speech enhancement, specifically comparing **spectral subtraction** and **Wiener filtering** methods",
+    "The team decided to combine their efforts into a unified software system that defaults to spectral subtraction with a performance metric of 53.66",
+    "Key discussions include the following points:"
+  ]
+}
